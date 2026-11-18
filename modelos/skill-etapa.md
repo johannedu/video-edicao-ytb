@@ -43,10 +43,10 @@ Curto: o que foi feito, o que precisa da atenção de <nome>, o caminho da entre
 <Como <nome> devolve: por número (`<id>NN mais …`), por tempo ou pela volta do programa. Ajustar só o que foi citado, gerar versão nova, anotar aprendizados no caderno.>
 
 ## Aprovação
-Marque `concluido`, diga quantos aprendizados ficaram anotados e sugira `/clear` e `/<skill mestra>`.
+Marque `concluido`, diga quantos aprendizados ficaram anotados e sugira `/clear` e `/edit`.
 
 ## Regras comuns
-Antes de começar, leia `~/.claude/skills/<skill mestra>/regras-comuns.md` (uma vez por sessão).
+Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por sessão).
 
 ## Regras
 - Nunca mover, renomear ou apagar arquivos do projeto.

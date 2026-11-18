@@ -37,9 +37,9 @@ Formato: `- [ ] <etapa> · <o que foi pedido, com contexto> · <dd/mm>`. Depois 
 
 ## 4. Trechos, ponto salvo e fechar uma etapa
 - Cortes e plano de animação olham o vídeo inteiro. Render, câmera e som podem ir por trecho, escolhido na hora ("até 3:00", "o gancho"). Um item pertence ao trecho em que começa. Cada trecho lê o que os anteriores fizeram.
-- **Ponto salvo:** trecho ou etapa terminado, revisões aplicadas, entrega gerada. Só aí sugerir `/clear` e `/<skill mestra>`.
+- **Ponto salvo:** trecho ou etapa terminado, revisões aplicadas, entrega gerada. Só aí sugerir `/clear` e `/edit`.
 - **Pendência:** pedido ainda não aplicado é anotado na hora pelo script de estado e aparece no status.
-- **Fechar a etapa** (aprovada inteira): marcar `concluido`, dizer quantos aprendizados ficaram anotados, sugerir `/clear` e `/<skill mestra>`.
+- **Fechar a etapa** (aprovada inteira): marcar `concluido`, dizer quantos aprendizados ficaram anotados, sugerir `/clear` e `/edit`.
 
 ## 5. Aplicar os aprendizados (quando <nome> pedir)
 1. Ler as linhas `- [ ]` do caderno.

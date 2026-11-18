@@ -23,7 +23,7 @@ Fase atual: <0–7> · Atualizado em <data>
 - Câmera: <…>
 - Som: <biblioteca, fonte, música>
 - Revisões: <em quais etapas>
-- Nomes: prefixo <…>; skill mestra /<…>
+- Nomes: prefixo <…> (a skill mestra é sempre /edit)
 
 ## Perfil
 - <nome>: <o que já existe e o que falta>

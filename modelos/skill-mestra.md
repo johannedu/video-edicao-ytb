@@ -1,22 +1,22 @@
 # Modelo: skill mestra
 
-Vira `~/.claude/skills/<skill mestra>/SKILL.md`. É a recepcionista: não edita nada, mostra onde o vídeo está e abre a skill certa. A pessoa só precisa lembrar dela.
+Vira `~/.claude/skills/edit/SKILL.md`. É a recepcionista: não edita nada, mostra onde o vídeo está e abre a skill certa. A pessoa só precisa lembrar dela.
 
 ---
 
 ```markdown
 ---
-name: <skill mestra>
-description: "Ponto de entrada das skills de edição de <nome>: mostra onde o vídeo está (etapas, pendências, alertas, aprendizados anotados) e abre a skill da etapa certa. Também aplica os aprendizados (/<skill mestra> aprendizados). Use em /<skill mestra>, ao abrir ou retomar um vídeo, depois de um /clear, ou quando <nome> perguntar em que pé está o vídeo."
+name: edit
+description: "Ponto de entrada das skills de edição de <nome>: mostra onde o vídeo está (etapas, pendências, alertas, aprendizados anotados) e abre a skill da etapa certa. Também aplica os aprendizados (/edit aprendizados). Use em /edit, ao abrir ou retomar um vídeo, depois de um /clear, ou quando <nome> perguntar em que pé está o vídeo."
 ---
 
-# <skill mestra>
+# edit
 
 Fluxo: <etapa 1> → <etapa 2> → … → <última etapa>
 
 Antes de tudo, leia `regras-comuns.md` (nesta pasta), uma vez por sessão.
 
-## /<skill mestra>
+## /edit
 1. **Sem projeto:** se não existir `_CLAUDE/projeto.json` na pasta atual, diga que o vídeo ainda não foi iniciado e ofereça a `<prefixo>iniciar`. Se a pasta não parecer um projeto, pergunte se o Claude Code foi aberto no lugar certo.
 2. **Status:** rode `<script de estado> <pasta> status` e mostre de forma curta: etapas, o que já foi feito por trecho, pendências, alertas e quantos aprendizados estão anotados.
 3. **Próximo passo:** diga qual é e pergunte se segue. Com o "sim", abra a skill da etapa e siga as instruções dela.
@@ -26,7 +26,7 @@ Antes de tudo, leia `regras-comuns.md` (nesta pasta), uma vez por sessão.
 4. **Uma etapa por vez.** Não encadear etapas sozinho e não dar `/clear` (isso é sempre de <nome>).
 5. **Modelo:** lembre, numa linha, o modelo sugerido para a etapa. Trocar logo depois do `/clear` não custa nada.
 
-## /<skill mestra> aprendizados
+## /edit aprendizados
 Siga a seção 5 das regras comuns.
 
 ## Regras

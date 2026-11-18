@@ -54,4 +54,4 @@ Sugira o costume de deixar instruções faladas para o editor durante a gravaç�
 - Como ela prefere devolver correções: pelo chat, citando o tempo ou o número do item ("mo04 mais lento"), ou com marcadores no próprio programa.
 
 ## 11. Nome e comandos
-- Prefixo das skills (ex.: `edit-` gera `/edit-cortes`) e nome da skill mestra (ex.: `/editar`). Sem acento e sem espaço.
+- Prefixo das skills (ex.: `edit-` gera `/edit-cortes`). Sem acento e sem espaço. A skill mestra não entra na escolha: ela se chama sempre `/edit`.

@@ -35,7 +35,7 @@ Tudo o que for decidido fica em `<pasta de ferramentas>/montagem.md` (a pasta é
 
 ## Fase 0. Apresentar
 Leia `guias/principios-do-fluxo.md`. Em poucas linhas, diga à pessoa:
-- **que esta skill não edita vídeo: ela monta o fluxo.** No fim, a pessoa terá as próprias skills, entre elas uma skill mestra com o nome que ela escolher (ex.: `/editar`). **É essa skill mestra que ela vai usar para editar cada vídeo.** `/fluxo-de-edicao` volta a ser usada só para continuar a montagem ou mudar o fluxo;
+- **que esta skill não edita vídeo: ela monta o fluxo.** No fim, a pessoa terá as próprias skills, entre elas a skill mestra, que se chama sempre `/edit`. **É a `/edit` que ela vai usar para editar cada vídeo.** `/fluxo-de-edicao` volta a ser usada só para continuar a montagem ou mudar o fluxo;
 - o que vai acontecer (entrevista → referências → plano do fluxo → escrever as skills → teste num clipe curto);
 - que dá para parar e continuar depois (`/fluxo-de-edicao` de novo);
 - que o resultado é dela: skills em texto que ela pode ler e mudar.
@@ -64,7 +64,7 @@ Proponha as etapas, partindo das 8 de referência e adaptando às respostas:
 
 Mais a **skill mestra** (mostra onde o vídeo está e chama a etapa certa) e as **regras comuns** (o que vale para todas).
 
-Exemplos de adaptação: reels pode juntar etapas e pular assets; vídeo sem animação pula 4 a 6; quem não usa programa de edição ganha uma etapa final de render. Mostre a lista final com uma linha por etapa e espere a aprovação. Pergunte também o prefixo dos nomes (ex.: `edit-` gera `/edit-cortes`). A skill mestra não pode se chamar `fluxo-de-edicao`, que é esta.
+Exemplos de adaptação: reels pode juntar etapas e pular assets; vídeo sem animação pula 4 a 6; quem não usa programa de edição ganha uma etapa final de render. Mostre a lista final com uma linha por etapa e espere a aprovação. Pergunte também o prefixo dos nomes (ex.: `edit-` gera `/edit-cortes`). A skill mestra não entra nessa escolha: ela se chama sempre `edit`. Se já existir uma skill `edit` em `~/.claude/skills/`, mostre e pergunte antes de sobrescrever.
 
 ## Fase 5. Escrever as skills
 Na ordem: regras comuns → skill mestra → uma etapa por vez, na ordem do fluxo. Para cada uma:
@@ -81,11 +81,11 @@ Na ordem: regras comuns → skill mestra → uma etapa por vez, na ordem do flux
 Peça um vídeo de 1–3 minutos (pode ser gravado só para isso) e rode o fluxo inteiro com a pessoa, etapa por etapa, pela skill mestra. É aqui que os scripts nascem e os primeiros aprendizados entram no caderno. Corrija as skills com o que aparecer.
 
 ## Fase 7. Fechamento
-Mostre, em destaque e antes de tudo, **o comando para editar um vídeo**: "Para editar, abra o Claude Code na pasta do vídeo e digite `/<skill mestra>`. Ela vê em que etapa o vídeo está e te guia." Sugira que a pessoa anote esse comando. Se ela esquecer, basta digitar `/` para ver a lista de skills, ou perguntar ao Claude qual é a skill mestra dela; o nome também fica no `montagem.md`.
+Mostre, em destaque e antes de tudo, **o comando para editar um vídeo**: "Para editar, abra o Claude Code na pasta do vídeo e digite `/edit`. Ela vê em que etapa o vídeo está e te guia." Sugira que a pessoa anote esse comando. Se ela esquecer, basta digitar `/` para ver a lista de skills.
 
 Depois, mostre:
 - as skills criadas;
-- o ciclo do dia a dia: `/clear` e skill mestra a cada etapa; o caderno de aprendizados e como pedir para aplicá-los;
+- o ciclo do dia a dia: `/clear` e `/edit` a cada etapa; o caderno de aprendizados e como pedir para aplicá-los;
 - a sugestão de modelo por etapa (em `guias/principios-do-fluxo.md`).
 
 Marque a montagem como concluída no `montagem.md`. Para mudar o fluxo depois, a pessoa chama `/fluxo-de-edicao` de novo e diz o que quer mudar.
