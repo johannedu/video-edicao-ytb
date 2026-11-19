@@ -12,7 +12,8 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 - Legenda sobre o vídeo: branca.
 
 ## Fontes (arquivos em `C:\Users\johan\Documents\edicao-video-ytb\fontes\`)
-- **Creato Display** em tudo: Bold na tela branca e nos títulos dos cards; Medium na legenda; Regular na descrição dos cards.
+- **Creato Display** em tudo, menos na legenda: Bold na tela branca e nos títulos dos cards; Regular na descrição dos cards.
+- **Legenda: Inter** (variável, `Inter-VariableFont_opsz,wght.ttf`) peso 600, `letter-spacing: -0.02em` (pedido de Johann em 19/11; ele aceita 500–600).
 - Tela branca: Bold com letras apertadas (`letter-spacing: -0.03em`), parecida com a sans das refs. **Suposição de 19/11:** as refs usam uma sans tipo Helvetica/Inter; Johann não mandou a fonte exata, então ficou a Creato. Trocar aqui se ele mandar outra.
 - **Sem serifada.** Nada de Apple Garamond neste perfil.
 

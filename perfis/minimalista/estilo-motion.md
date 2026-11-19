@@ -38,6 +38,6 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`, tiras quad
 - Card: título em caixa alta (o nome da etapa) e uma linha curta de descrição (o que ela faz), por exemplo "ENTREVISTA · levanta os fatos do caso".
 
 ## §9 Sobre o apresentador
-- Legenda: **branca, Creato Display Medium, pequena (~46 px)**, 1–3 palavras por bloco, a **~50% da altura** (no peito, y≈960). A palavra ainda não dita aparece a ~45% e acende quando é dita (refs 02–05).
+- Legenda: **branca, Inter 600 (-0.02em), pequena (~46 px)**, 1–3 palavras por bloco, a **~50% da altura** (no peito, y≈960). A palavra ainda não dita aparece a ~45% e acende quando é dita (refs 02–05).
 - Sem palavra-chave em serifada e sem brilho colorido: só uma sombra preta suave para dar leitura.
 - Na tela branca, a legenda **some** (a tela já mostra a palavra).
