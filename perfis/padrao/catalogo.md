@@ -16,3 +16,10 @@ Repertório, nunca obrigação. Cresce com os vídeos aprovados.
 - Kicker azul caixa alta + palavra gigante + itálico (ref 4).
 - Texto sobre apresentador desfocado (ref 1).
 - CTA: caixa de comentário com a palavra sendo digitada (refs 1–3); botão "Saiba Mais →" (ref 4); logo no topo no fim (ref 4).
+
+## Aprovados nos vídeos advogados-indicacao (19/11/2026)
+- Enquete estilo story: pergunta, opções em cascata, um dedo toca a opção e a barra enche até 100% (3875 mo03).
+- Contador que acelera e trava num número grande ("+1.000") com meses virando acima (3874 mo08).
+- Fachada que racha: a peça bonita (proposta "Premium") racha e cai, mostrando o vazio por trás (3874 mo02).
+- Agenda cheia em que um bloco ("Divulgação") não cabe e é espremido no cantinho que sobrou (3875 mo06).
+- Celular à noite: grava, impulsiona, caixa de mensagens vazia com "digitando…" que some (3875 mo05).
