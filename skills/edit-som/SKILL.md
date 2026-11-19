@@ -45,7 +45,14 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `montar.py` (estende) | mixa voz + efeitos + música; revisão 540×960 com contador; **final 1080×1920 sem contador**, −14 LUFS | fades de 1 frame em cada efeito; nunca sobrescrever render |
 
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 19/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`; scripts em `_ferramentas\scripts\`:
+  1. `python sfx_catalogo.py` → `_ferramentas\sfx_catalogo.json` (só lê arquivos novos; `--forcar` refaz). A biblioteca muda: conferir o catálogo antes de escolher;
+  2. eventos: `_CLAUDE\motion\eventos.json` (motion) + `_CLAUDE\camera\eventos_camera.json` — ler os dois (ainda não há `som_eventos.py` separado);
+  3. o Claude escreve `_CLAUDE\som\rascunho.json` (`id, tempo, arquivo (relativo à biblioteca), alinhar pico|inicio, camada, ganho, max, evento`);
+  4. `python som_gravar.py <pasta>` → `_CLAUDE\som\sfx_vNN.wav` + bloco `sfx`; corrigir todos os avisos (repetido < 20 s, principais colados, arquivo fora do catálogo);
+  5. música no estado: `estado.py --set musica '{"arquivo":…,"inicio":2.0,"volume_db":-14,"fade_out":1.5,"limiar":0.02,"razao":6}'`;
+  6. `python montar.py <pasta> som` (revisão; loudnorm de 1 passada ≈ −15 LUFS) e, aprovado, o final em 2 passadas (medir com `loudnorm=print_format=json`, gravar em `som.loudnorm_medido`, depois `montar.py <pasta> final --final`).
+- **Visto no 1º vídeo:** 50 sons em 54 s (~0,9/s) para motion denso; alvos de pico por categoria no topo do `som_gravar.py`.
 
 ## Passo a passo
 1. Status e pendências.

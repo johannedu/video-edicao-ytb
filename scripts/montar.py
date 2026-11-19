@@ -118,6 +118,37 @@ if render_leg:
 fl.append(f"{cur}null[vc]")
 dur_seq = total
 
+# ---- som: voz (sem filtro) + trilha de efeitos + música com ducking, volume final −14 LUFS ----
+aout = "[ac]"
+sfx_r = d.get("sfx", {}).get("render", {}).get("arquivo") if not a.sem_camadas else None
+mus = d.get("musica") if not a.sem_camadas else None
+if sfx_r or mus:
+    partes = ["[vz]"]
+    fl.append("[ac]asplit=2[vz][vsc]" if mus else "[ac]anull[vz]")
+    if sfx_r:
+        ks = len(entradas) // 2
+        entradas += ["-i", os.path.join(a.pasta, sfx_r)]
+        fl.append(f"[{ks}:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={total:.4f}[sx]")
+        partes.append("[sx]")
+    if mus:
+        kmu = len(entradas) // 2
+        entradas += ["-i", mus["arquivo"]]
+        fim_fade = total - mus.get("fade_out", 1.5)
+        fl.append(f"[{kmu}:a]atrim=start={mus.get('inicio', 0):.3f}:duration={total:.4f},asetpts=PTS-STARTPTS,"
+                  f"aformat=sample_rates=48000:channel_layouts=stereo,volume={mus.get('volume_db', -14)}dB,"
+                  f"afade=t=in:d=0.4,afade=t=out:st={fim_fade:.3f}:d={mus.get('fade_out', 1.5)}[mu0]")
+        fl.append("[vsc]aformat=sample_rates=48000:channel_layouts=stereo[vsc2]")
+        fl.append(f"[mu0][vsc2]sidechaincompress=threshold={mus.get('limiar', 0.02)}:ratio={mus.get('razao', 6)}:attack=20:release=350[mu]")
+        partes.append("[mu]")
+    fl.append("".join(partes) + f"amix=inputs={len(partes)}:normalize=0:duration=first[mx]")
+    ln = d.get("som", {}).get("loudnorm_medido") if a.final else None
+    if ln:  # 2ª passada (medida antes): exato
+        fl.append(f"[mx]loudnorm=I=-14:TP=-1:LRA=11:measured_I={ln['input_i']}:measured_TP={ln['input_tp']}:"
+                  f"measured_LRA={ln['input_lra']}:measured_thresh={ln['input_thresh']}:offset={ln['target_offset']}:linear=true,aresample=48000[ao]")
+    else:
+        fl.append("[mx]loudnorm=I=-14:TP=-1:LRA=11,aresample=48000[ao]")
+    aout = "[ao]"
+
 if a.final:
     fl.append("[vc]scale=1080:1920:flags=lanczos,format=yuv420p[vo]")
     venc = ["-c:v", "libx264", "-crf", "16", "-preset", "slow"]
@@ -136,8 +167,8 @@ else:
 os.makedirs(os.path.join(a.pasta, "_CLAUDE", "renders"), exist_ok=True)
 script = os.path.join(a.pasta, "_CLAUDE", "renders", nome + ".filtro.txt")
 open(script, "w", encoding="utf-8").write(";\n".join(fl))
-cmd = ["ffmpeg", "-v", "error", "-y", *entradas, "-/filter_complex", script, "-map", "[vo]", "-map", "[ac]",
-       *venc, "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", saida]
+cmd = ["ffmpeg", "-v", "error", "-y", *entradas, "-/filter_complex", script, "-map", "[vo]", "-map", aout,
+       *venc, "-r", str(FPS), "-c:a", "aac", "-b:a", "256k" if a.final else "192k", "-movflags", "+faststart", saida]
 subprocess.run(cmd, check=True)
 json.dump({"render": nome, "versao_cortes": d["cortes"]["versao"], "duracao": dur_seq, "mapa": mapa,
            "marcadores": [{"id": mk["id"], "seq": round(origem_para_seq(mk["tempo"]), 2)} for mk in d.get("marcadores", [])]},
