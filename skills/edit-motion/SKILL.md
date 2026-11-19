@@ -30,6 +30,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 - Compor e renderizar em 1080×1920, 30 fps. Duração da raiz = `(N − 0,5) / 30`, N = frames do item na sequência.
 - Texto ≥ 28 px e dentro da área segura; nada sobre o rosto (palco 1: peças abaixo da legenda, ~65–80% da altura).
+- **Tempo de leitura de nome/logo:** o que entra numa palavra fica ≥ 0,8 s na tela antes de sair; se o corte vem logo depois, estica o item até o corte seguinte (no 1º vídeo a Meta sumia em 0,2 s).
 - **Saída marcada com a direção** ("para cima", "lateral esquerda"): a câmera usa isso.
 - **Eventos para o som** em `eventos.json` (tempo, tipo em palavras livres, força, duração, descrição) — ver `hyperframes.md`.
 - **Asset faltando:** marcador visível "ASSET FALTANDO: …" no lugar, no mesmo tamanho e tempo.

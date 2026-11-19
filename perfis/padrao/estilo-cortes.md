@@ -2,7 +2,7 @@
 
 Origem: decisão de 18/11/2026. Tendência, não regra.
 
-- Ritmo apertado: quase sem ar entre as frases (folgas a calibrar no primeiro vídeo).
+- Ritmo apertado: pausa interna ≥ 0,30 s vira corte deixando 0,14 s de ar; bordas ajustadas pela energia do áudio (folga 0,06 s antes, 0,10 s depois). Aprovado de primeira no vídeo teste-naodependa (18/11).
 - Tira só erros e sobras: "ééé", gaguejos, respirações, frases erradas, retomadas (fica o melhor take). Não tira frase inteira por conteúdo.
 - Na dúvida, não corta e marca.
 - Pode propor trazer uma frase forte para o começo como gancho (com aprovação).
