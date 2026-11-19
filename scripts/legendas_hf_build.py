@@ -48,18 +48,37 @@ n_frames = sum(s2f(s["fim"]) - s2f(s["inicio"]) for s in d["cortes"]["segmentos"
 n_frames += s2f(float(d.get("motions", {}).get("plano", {}).get("segurar_fim", 0) or 0))
 total = round((n_frames - 0.5) / 30, 3)
 
+POP = L.get("animacao") == "pop"  # palavra inteira com pop de escala (0 → ~1,15 → 1), sem fade; saída seca no fim do clip
+
+
+def caixa(t):
+    """legenda.json "caixa": "minuscula" → tudo minúsculo, menos siglas (IA, OAB); "sem_pontuacao" tira , . ; : do fim."""
+    if L.get("sem_pontuacao"):
+        t = t.rstrip(",.;:…")
+    if L.get("caixa") == "minuscula":
+        nucleo = "".join(ch for ch in t if ch.isalpha())
+        if not (len(nucleo) >= 2 and nucleo.isupper()):
+            t = t.lower()
+    return t
+
+
 marc, tw = [], []
 for b in blocos:
     dur = round(b["fim"] - b["inicio"], 3)
     ws = []
     for k, w in enumerate(b["palavras"]):
         cls = "w g" if (b.get("chave") == k and L["fonte_chave"]) else "w"
-        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(w["t"])}</span>')
+        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(caixa(w["t"]))}</span>')
         t = round(w["ini"] - b["inicio"], 3)
-        tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: {L["apagada"]}, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
+        if not POP:
+            tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: {L["apagada"]}, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
     marc.append(f'      <div id="{b["id"]}" class="clip bloco" data-start="{b["inicio"]}" data-duration="{dur}" data-track-index="1">'
                 f'<div id="{b["id"]}-in" class="linha">{" ".join(ws)}</div></div>')
-    tw.append(f'tl.fromTo("#{b["id"]}-in", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }}, {b["inicio"]:.3f});')
+    if POP:  # 0 → 1,15 em ~3,5 quadros, assenta em 1 até o quadro ~7,5 (30 fps); depois estática
+        tw.append(f'tl.fromTo("#{b["id"]}-in", {{ scale: 0 }}, {{ scale: 1.15, duration: 0.117, ease: "power2.out" }}, {b["inicio"]:.3f});')
+        tw.append(f'tl.to("#{b["id"]}-in", {{ scale: 1, duration: 0.133, ease: "sine.inOut" }}, {b["inicio"] + 0.117:.3f});')
+    else:
+        tw.append(f'tl.fromTo("#{b["id"]}-in", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }}, {b["inicio"]:.3f});')
 
 idx = f"""<!doctype html>
 <html lang="pt-BR">
@@ -74,9 +93,9 @@ idx = f"""<!doctype html>
       html, body {{ margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
       #root {{ position: relative; width: 100%; height: 100%; }}
       .bloco {{ position: absolute; left: 90px; right: 90px; top: {a.y}px; text-align: center; }}
-      .linha {{ font-family: "Creato", sans-serif; font-weight: {L["peso"]}; font-size: {a.tamanho}px; line-height: 1.15; color: {L["cor"]};
-               letter-spacing: {L["espacamento"]}; text-shadow: {L["sombra"]}; }}
-      .w {{ display: inline-block; opacity: {L["apagada"]}; }}
+      .linha {{ font-family: "Creato", sans-serif; font-weight: {L["peso"]}; font-size: {a.tamanho}px; line-height: {L.get("altura_linha", 1.15)}; color: {L["cor"]};
+               letter-spacing: {L["espacamento"]}; text-shadow: {L["sombra"]}; transform-origin: 50% 50%; }}
+      .w {{ display: inline-block; opacity: {1 if POP else L["apagada"]}; }}
       .g {{ font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0; padding: 0 0.04em; }}
     </style>
   </head>

@@ -1,12 +1,17 @@
 {
-  "_origem": "refs 02-05 (19/11/2026): legenda branca pequena, sans medium, no peito (~50% da altura), sem palavra-chave em serifada, sombra preta suave; 19/11: Johann trocou para Inter 500–600, letter-spacing ~-0.02em (ficou 600 pela leitura sobre a camisa branca)",
-  "fonte": "Inter-VariableFont_opsz,wght.ttf",
-  "peso": 600,
-  "tamanho": 46,
+  "_origem": "refs 02-05 (19/11/2026): legenda branca pequena, sans medium, no peito (~50% da altura), sem palavra-chave em serifada, sombra preta suave; 19/11: Johann trocou para Inter 500–600, letter-spacing ~-0.02em; 19/11 (2ª): Johann pediu uma palavra por tela em Helvetica Neue Bold, minúsculas (siglas em maiúsculo), letter-spacing -0.035em, line-height 1, pop de escala com overshoot ~1,15 em ~8 quadros, sem fade, saída seca. Blocos com legendas_blocos.py --max_palavras 1. Sobre a tela branca a legenda some (o motion já mostra a palavra); se um dia aparecer lá: azul-marinho, sem sombra, centro da tela.",
+  "fonte": "HelveticaNeue Bold.ttf",
+  "peso": 700,
+  "tamanho": 64,
   "y": 940,
-  "cor": "#fff",
-  "espacamento": "-0.02em",
-  "apagada": 0.45,
-  "sombra": "0 2px 12px rgba(0,0,0,0.45), 0 1px 2px rgba(0,0,0,0.5)",
-  "fonte_chave": null
+  "cor": "#FFFFFF",
+  "espacamento": "-0.035em",
+  "altura_linha": 1,
+  "apagada": 1,
+  "sombra": "0 4px 15px rgba(0,0,0,0.6)",
+  "fonte_chave": null,
+  "animacao": "pop",
+  "caixa": "minuscula",
+  "sem_pontuacao": true,
+  "max_palavras": 1
 }

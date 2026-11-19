@@ -30,7 +30,11 @@ cat = json.load(open(cat_p, encoding="utf-8"))
 bib = cat["biblioteca"]
 cat = {s["arquivo"]: s for s in cat["sons"]}
 mot = d["motions"]
-total = max(i["fim"] for i in mot["itens"]) + float(mot["plano"].get("segurar_fim", 0) or 0)
+# duração = sequência inteira (cortes + segurar_fim), a mesma conta do montar.py e do legendas_hf_build.py.
+# Antes era o fim do último motion, o que cortava os efeitos depois dele (minimalista: motion acaba antes do vídeo).
+from tempo import s2f
+_nf = sum(s2f(s["fim"]) - s2f(s["inicio"]) for s in d["cortes"]["segmentos"])
+total = (_nf + s2f(float(mot["plano"].get("segurar_fim", 0) or 0))) / FPS
 buf = np.zeros((int(total * SR) + SR, 2), dtype=np.float32)
 avisos, itens, usados = [], [], {}
 for r in sorted(rasc, key=lambda x: x["tempo"]):
