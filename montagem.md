@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
+Fase atual: 4 (plano do fluxo) · Atualizado em 18/11/2026
 
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
@@ -20,7 +20,7 @@ Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
 - Nomes: prefixo `edit-` (a skill mestra é sempre /edit)
 
 ## Perfil
-- padrao: referências (4 vídeos) analisadas na 1ª passada → `perfispadraonalisesintese.md`. Logo em `marcaogo.jpg` (baixa resolução). Falta: confirmar a síntese com a pessoa e escrever os arquivos do perfil.
+- padrao: referências (4 vídeos) analisadas na 1ª passada → `perfispadraonalisesintese.md`. Logo em `marcaogo.jpg` (baixa resolução). Síntese confirmada; perfil escrito (identidade, estilo-motion, estilo-camera, estilo-cortes, estilo-som, catalogo). Falta: logo em PNG/SVG.
 - Identidade: #245FDE, off-white, preto (explorar tons do azul); Creato Display + Apple Garamond; cor do vídeo = a do iPhone (sem correção); voz gravada com microfone, sem tratamento.
 
 ## Fluxo aprovado
@@ -30,4 +30,4 @@ Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 3: confirmar a síntese do estilo e escrever o perfil.
+Fase 4: propor e aprovar o plano das etapas.
