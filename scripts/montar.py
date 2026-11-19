@@ -148,14 +148,17 @@ if sfx_r or mus:
         fl.append(f"[mu0][vsc2]sidechaincompress=threshold={mus.get('limiar', 0.02)}:ratio={mus.get('razao', 6)}:attack=20:release=350[mu]")
         partes.append("[mu]")
     fl.append("".join(partes) + f"amix=inputs={len(partes)}:normalize=0:duration=first[mx]")
+    # Limitador de pico depois do loudnorm (19/11): quando a mistura passa de 0 dBTP, o loudnorm não segura o teto
+    # e o AAC estoura (organico-padrao5 saiu com +1,5 dB). Sobreamostrado 4× para pegar o pico real; teto −2 dBFS.
+    LIMITADOR = ",aresample=192000,alimiter=limit=0.79:level=disabled:attack=1:release=50,aresample=48000"
     ln = d.get("som", {}).get("loudnorm_medido") if a.final else None
     if ln:  # 2ª passada (medida antes): exato
         fl.append(f"[mx]loudnorm=I=-14:TP=-1:LRA=11:measured_I={ln['input_i']}:measured_TP={ln['input_tp']}:"
-                  f"measured_LRA={ln['input_lra']}:measured_thresh={ln['input_thresh']}:offset={ln['target_offset']}:linear=true,aresample=48000[ao]")
+                  f"measured_LRA={ln['input_lra']}:measured_thresh={ln['input_thresh']}:offset={ln['target_offset']}:linear=true{LIMITADOR}[ao]")
     elif a.medir:
         fl.append("[mx]loudnorm=I=-14:TP=-1:LRA=11:print_format=json[ao]")
     else:
-        fl.append("[mx]loudnorm=I=-14:TP=-1:LRA=11,aresample=48000[ao]")
+        fl.append(f"[mx]loudnorm=I=-14:TP=-1:LRA=11{LIMITADOR}[ao]")
     aout = "[ao]"
 
 if a.final:
