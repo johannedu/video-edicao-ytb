@@ -20,7 +20,8 @@ Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
 - Nomes: prefixo `edit-` (a skill mestra é sempre /edit)
 
 ## Perfil
-- <ainda não criado>
+- padrao: referências (4 vídeos) analisadas na 1ª passada → `perfispadraonalisesintese.md`. Logo em `marcaogo.jpg` (baixa resolução). Falta: confirmar a síntese com a pessoa e escrever os arquivos do perfil.
+- Identidade: #245FDE, off-white, preto (explorar tons do azul); Creato Display + Apple Garamond; cor do vídeo = a do iPhone (sem correção); voz gravada com microfone, sem tratamento.
 
 ## Fluxo aprovado
 <fase 4>
@@ -29,4 +30,4 @@ Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 3: juntar referências e criar o perfil.
+Fase 3: confirmar a síntese do estilo e escrever o perfil.
