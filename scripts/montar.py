@@ -60,16 +60,24 @@ nome = f"{base}{max(vs + [0]) + 1:02d}"
 saida = os.path.join(rd, nome + ".mp4")
 
 fl = []
+entradas = ["-i", fonte_video]
+render_cam = d.get("camera", {}).get("render", {}).get("arquivo") if not a.sem_camadas else None
 for i, m in enumerate(mapa):
     n = s2f(m["origem_fim"]) - s2f(m["origem_ini"])
     dur = f2s(n)
-    fl.append(f"[0:v]trim=start_frame={s2f(m['origem_ini'])}:end_frame={s2f(m['origem_fim'])},setpts=PTS-STARTPTS[v{i}]")
+    if not render_cam:
+        fl.append(f"[0:v]trim=start_frame={s2f(m['origem_ini'])}:end_frame={s2f(m['origem_fim'])},setpts=PTS-STARTPTS[v{i}]")
     fl.append(f"[0:a]atrim=start={m['origem_ini']:.5f}:end={m['origem_fim']:.5f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d={1/FPS:.4f},afade=t=out:st={dur - 1/FPS:.4f}:d={1/FPS:.4f}[a{i}]")
-fl.append("".join(f"[v{i}][a{i}]" for i in range(len(mapa))) + f"concat=n={len(mapa)}:v=1:a=1[vc0][ac0]")
+if render_cam:
+    # câmera já enquadrada quadro a quadro na sequência (camera_calc.py); o áudio continua vindo da origem
+    entradas += ["-i", os.path.join(a.pasta, render_cam)]
+    fl.append("".join(f"[a{i}]" for i in range(len(mapa))) + f"concat=n={len(mapa)}:v=0:a=1[ac0]")
+    fl.append("[1:v]setpts=PTS-STARTPTS[vc0]")
+else:
+    fl.append("".join(f"[v{i}][a{i}]" for i in range(len(mapa))) + f"concat=n={len(mapa)}:v=1:a=1[vc0][ac0]")
 
 # ---- camadas por cima do corte (cada etapa acrescenta) ----
-entradas = ["-i", fonte_video]
 mot = d.get("motions", {})
 render_motion = mot.get("render", {}).get("arquivo") if not a.sem_camadas else None
 itens = mot.get("itens", []) if render_motion else []
@@ -96,8 +104,9 @@ for k, (x, y) in enumerate(des):
     cur = f"[bD{k}]"
 # animações (camada com transparência)
 if render_motion:
+    km = len(entradas) // 2
     entradas += ["-i", os.path.join(a.pasta, render_motion)]
-    fl.append(f"{cur}[1:v]overlay=0:0:format=auto:eof_action=pass[cm]")
+    fl.append(f"{cur}[{km}:v]overlay=0:0:format=auto:eof_action=pass[cm]")
     cur = "[cm]"
 # legendas (camada com transparência, por cima do motion; some sozinha sob as telas cheias)
 render_leg = d.get("legendas", {}).get("render", {}).get("arquivo") if not a.sem_camadas else None

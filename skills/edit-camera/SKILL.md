@@ -44,7 +44,12 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `montar.py` (estende) | aplica a câmera por quadro no vídeo da câmera (e o layout `dividida`) | qualidade do redimensionamento (lanczos) para o zoom não borrar |
 
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`; scripts em `_ferramentas\scripts\`:
+  1. `python rosto.py <pasta> --fixo cx,cy,tam` — o OpenCV 5 instalado **não tem mais o Haar**, e o YuNet pede o modelo .onnx (download: pedir a Johann antes). Com a pessoa sentada no lugar, medir o rosto numa grade de 6 quadros (`drawgrid`) e usar o modo fixo; no 1º vídeo: `558,720,180`;
+  2. o Claude escreve `_CLAUDE\camera\movimentos.json` (`aberto`, `fechado`, `push`, `olhos_y`, `split_escala`, `split_alvo_y`, `movs` com `punch` / `acelera` / `chega` / `sobe`, ids `cam01…`);
+  3. `python camera_calc.py <pasta> --so_calcular` para ver os avisos; sem a flag, renderiza `_CLAUDE\camera\camera_vNN.mp4` (OpenCV, Lanczos, ~1,5 min para 52 s) e grava `camera.render`;
+  4. `python montar.py <pasta> camera` — usa a câmera enquadrada como base (o áudio continua vindo da origem).
+- **Plano do corte:** escolhido pelo lugar onde a câmera terminou (escala ≥ meio do caminho → abre; senão fecha), inclusive dentro da tela dividida (`split_escala ± ~0,07`). Valores iniciais: aberto 1,0, fechado 1,2, push 4%, punch 1,08–1,10 em 5 quadros, `sobe` −50 px nos palcos 1 com peça embaixo.
 
 ## Passo a passo
 1. Status e pendências.
