@@ -57,6 +57,9 @@ Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
   - `python motion_registrar.py <pasta> _CLAUDE/motion/renders/motion_vNN.mov` (confere 1080×1920, 30 fps, alfa, frames, canto transparente no palco 1) → `motions.render`.
   - `python montar.py <pasta> motion --sem_marcadores` compõe sobre a câmera (tela dividida recorta 1080×960 a partir de `camera.dividida_y`, padrão 200; desfoque com fade nas ênfases); `python motion_folha.py <pasta> <video composto>` → `_CLAUDE\motion\folha_vNN.jpg`.
   - Eventos para o som: `_CLAUDE\motion\eventos.json` (item, tempo na sequência, tipo, força, descrição).
+- **Conferência de bordas (obrigatória antes de mostrar):** `python conferir_bordas.py <pasta> <video composto> [--palcos 2,enfase]` → tiras quadro a quadro de ±0,3 s em volta de cada entrada e saída, em `_CLAUDE\motion\bordas\`. Olhar todas. A folha de quadros-chave não pega erro de borda.
+- **Tela dividida (regra firme):** o fundo do painel cobre a metade de cima **o item inteiro, parado**; só o conteúdo desce/sobe. Se o painel deslizar, a câmera cheia aparece atrás e o rosto fica duplicado (Johann pegou em 18/11). Começo e fim do item caem num corte.
+- **`fromTo` com opacidade > 0 no "from"** sem `immediateRender: false` aparece desde o tempo 0 da cena (o anel do mo07 ficou visível o tempo todo): todo tween que não é o primeiro do elemento leva `immediateRender: false`, e o estado escondido vem do CSS.
 - **Armadilhas vistas:** área segura do Reels/TikTok (texto fora dos 168 px de cima e acima de ~1330 px; o `check` avisa); `tl.set` de esconder no tempo 0 não vale — esconder pelo CSS; notificações empilhadas sobrepostas acusam erro de layout (deixar as de trás sem texto); texto < 28 px é aviso.
 
 ## Resumo no chat
