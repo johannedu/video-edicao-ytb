@@ -17,7 +17,7 @@ Se `camera` não estiver `concluido`, pare e sugira terminar.
 Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por sessão).
 
 ## Perfil
-`estilo-som.md`: densidade (~1 efeito a cada 2–5 s, preso a mudança visual), batida 1–2 frames antes da imagem, whoosh começando ~0,5 s antes e com pico no corte, voz sem tratamento, final −14 LUFS.
+`estilo-som.md` do perfil do vídeo (`perfis\<perfil>\`); quando ele disser outra coisa, vale o perfil (o `minimalista` pede só ~6–10 efeitos baixos, junto com a imagem, e música a confirmar). Exemplo do `padrao`: densidade (~1 efeito a cada 2–5 s, preso a mudança visual), batida 1–2 frames antes da imagem, whoosh começando ~0,5 s antes e com pico no corte, voz sem tratamento, final −14 LUFS.
 
 ## Biblioteca
 - `C:\Users\johan\Documents\edicao-video-ytb\sfx\` (click, extras, impact, pop, riser, whoosh). **Não reorganizar** a pasta de Johann.

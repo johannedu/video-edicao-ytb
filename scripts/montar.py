@@ -7,7 +7,7 @@ Saída: Renders/<projeto>_<etapa>_vNN.mp4 (nunca sobrescreve) e _CLAUDE/renders/
        sequência ↔ origem (o tempo_revisao.py usa esse mapa).
 Camadas: cortes (segmentos do arquivo normalizado) + tela dividida (palco 2: câmera na metade de baixo,
   recorte a partir de camera.dividida_y) + desfoque nas ênfases + motion (MOV com alfa, motions.render.arquivo)
-  + marcadores + contador M:SS,d. O fim segura o último quadro por motions.plano.segurar_fim.
+  + flash de negativo (camera.flashes) + marcadores + contador M:SS,d. O fim segura o último quadro por motions.plano.segurar_fim.
   Áudio: fade de 1 frame em cada ponta de segmento (tira o estalo das junções). Voz sem nenhum outro filtro.
 Próximas etapas acrescentam: motion (sobreposições/telas), legendas, câmera (escala/posição por quadro), som.
 """
@@ -116,6 +116,12 @@ if render_leg:
     entradas += ["-i", os.path.join(a.pasta, render_leg)]
     fl.append(f"{cur}[{k}:v]overlay=0:0:format=auto:eof_action=pass[cl]")
     cur = "[cl]"
+# flash de negativo (perfil minimalista): inverte o quadro inteiro nos trechos de camera.flashes ([[ini, fim], ...] em s da sequência)
+fla = d.get("camera", {}).get("flashes", []) if not a.sem_camadas else []
+if fla:
+    en = "+".join(f"between(t\\,{x:.4f}\\,{y - 0.001:.4f})" for x, y in fla)
+    fl.append(f"{cur}negate=enable='{en}'[cneg]")
+    cur = "[cneg]"
 fl.append(f"{cur}null[vc]")
 dur_seq = total
 

@@ -13,10 +13,21 @@ import estado
 
 ap = argparse.ArgumentParser()
 ap.add_argument("pasta")
-ap.add_argument("--y", type=int, default=1040)
-ap.add_argument("--tamanho", type=int, default=60)
+ap.add_argument("--y", type=int, default=None)
+ap.add_argument("--tamanho", type=int, default=None)
 a = ap.parse_args()
 d = estado.ler(a.pasta)
+
+# estilo da legenda: perfis/<perfil>/pecas/legenda.json (sem o arquivo, vale o do padrao, como antes)
+L = {"fonte": "CreatoDisplay-Bold.otf", "peso": 700, "tamanho": 60, "y": 1040, "cor": "#fff",
+     "espacamento": "-0.01em", "apagada": 0.45,
+     "sombra": "0 0 26px rgba(12,32,90,0.80), 0 2px 10px rgba(12,32,90,0.70), 0 1px 2px rgba(0,0,0,0.45)",
+     "fonte_chave": "AppleGaramond-Italic.ttf"}
+_lj = os.path.join(os.path.dirname(__file__), "..", "perfis", d.get("perfil", "padrao"), "pecas", "legenda.json")
+if os.path.exists(_lj):
+    L.update(json.load(open(_lj, encoding="utf-8")))
+if a.y is None: a.y = L["y"]
+if a.tamanho is None: a.tamanho = L["tamanho"]
 ld = os.path.join(a.pasta, "_CLAUDE", "legendas")
 hf = os.path.join(ld, "hf")
 mot = os.path.join(a.pasta, "_CLAUDE", "motion", "hf")
@@ -25,7 +36,7 @@ for f in ("package.json", "hyperframes.json", "meta.json"):
     if os.path.exists(os.path.join(mot, f)) and not os.path.exists(os.path.join(hf, f)):
         shutil.copy2(os.path.join(mot, f), os.path.join(hf, f))
 fontes = os.path.join(os.path.dirname(__file__), "..", "..", "fontes")
-for f in ("CreatoDisplay-Bold.otf", "AppleGaramond-Italic.ttf"):
+for f in [x for x in (L["fonte"], L["fonte_chave"]) if x]:
     shutil.copy2(os.path.join(fontes, f), os.path.join(hf, "assets", "fonts", f))
 
 blocos = json.load(open(os.path.join(ld, "legendas.json"), encoding="utf-8"))["blocos"]
@@ -37,10 +48,10 @@ for b in blocos:
     dur = round(b["fim"] - b["inicio"], 3)
     ws = []
     for k, w in enumerate(b["palavras"]):
-        cls = "w g" if b.get("chave") == k else "w"
+        cls = "w g" if (b.get("chave") == k and L["fonte_chave"]) else "w"
         ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(w["t"])}</span>')
         t = round(w["ini"] - b["inicio"], 3)
-        tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: 0.45, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
+        tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: {L["apagada"]}, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
     marc.append(f'      <div id="{b["id"]}" class="clip bloco" data-start="{b["inicio"]}" data-duration="{dur}" data-track-index="1">'
                 f'<div id="{b["id"]}-in" class="linha">{" ".join(ws)}</div></div>')
     tw.append(f'tl.fromTo("#{b["id"]}-in", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }}, {b["inicio"]:.3f});')
@@ -52,15 +63,15 @@ idx = f"""<!doctype html>
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
-      @font-face {{ font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }}
-      @font-face {{ font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-style: italic; }}
+      @font-face {{ font-family: "Creato"; src: url("assets/fonts/{L["fonte"]}"); font-weight: {L["peso"]}; }}
+      {('@font-face { font-family: "Garamond"; src: url("assets/fonts/' + L["fonte_chave"] + '"); font-style: italic; }') if L["fonte_chave"] else ""}
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
       html, body {{ margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
       #root {{ position: relative; width: 100%; height: 100%; }}
       .bloco {{ position: absolute; left: 90px; right: 90px; top: {a.y}px; text-align: center; }}
-      .linha {{ font-family: "Creato", sans-serif; font-weight: 700; font-size: {a.tamanho}px; line-height: 1.15; color: #fff;
-               letter-spacing: -0.01em; text-shadow: 0 0 26px rgba(12,32,90,0.80), 0 2px 10px rgba(12,32,90,0.70), 0 1px 2px rgba(0,0,0,0.45); }}
-      .w {{ display: inline-block; opacity: 0.45; }}
+      .linha {{ font-family: "Creato", sans-serif; font-weight: {L["peso"]}; font-size: {a.tamanho}px; line-height: 1.15; color: {L["cor"]};
+               letter-spacing: {L["espacamento"]}; text-shadow: {L["sombra"]}; }}
+      .w {{ display: inline-block; opacity: {L["apagada"]}; }}
       .g {{ font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0; padding: 0 0.04em; }}
     </style>
   </head>

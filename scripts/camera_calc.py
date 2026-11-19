@@ -62,7 +62,13 @@ for i, (k, f, u) in enumerate(qs):
     t = f2s(i)
     fx, fy = ro["cx"][min(f, len(ro["cx"]) - 1)], ro["cy"][min(f, len(ro["cy"]) - 1)]
     div = item_em(t, "2")
-    if i == seg_ini[k]:
+    if cfg.get("planos"):
+        # perfil que troca plano por bloco (ex.: minimalista): [{"de": seg, "plano": "fechado"|"aberto"|escala}, ...]
+        for pl in cfg["planos"]:
+            if t >= pl["de"] - 1e-6:
+                v = pl["plano"]
+                plano_atual = cfg[v] if isinstance(v, str) else float(v)
+    elif i == seg_ini[k]:
         # plano do corte: escolhido pelo lugar onde a câmera de fato terminou (o corte sempre muda de plano)
         ult = out[-1][0] if out else 0
         if div:
@@ -99,7 +105,7 @@ for i, (k, f, u) in enumerate(qs):
     out.append((round(s, 5), round(tx, 2), round(ty, 2)))
 
 # avisos: corte sem mudança de plano (fora de tela cheia)
-for k in range(1, len(segs)):
+for k in range(1, len(segs) if not cfg.get("planos") else 1):  # com "planos", corte no mesmo plano é de propósito
     i = seg_ini[k]
     if item_em(f2s(i), "3") or item_em(f2s(i - 1), "3"):
         continue
