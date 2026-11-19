@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
+Fase atual: 3 (referências e perfil) · Atualizado em 18/11/2026
 
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
@@ -16,8 +16,8 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - Animação: HyperFrames (também monta o vídeo inteiro: cortes, animações, legendas, som). Densidade ALTA: gancho animado nos primeiros 3 s, ênfases frequentes nas palavras-chave (texto, ícones, logos, prints) e telas de destaque (tipografia em tela cheia, tela dividida). Legenda palavra por palavra sincronizada, palavra-chave destacada. Fontes: Creato Display (legenda normal) e Apple Garamond (destaques) — arquivos em `edicao-video-ytbontes` (pasta da pessoa, fora do Git; o perfil aponta para lá). Creato Display: SIL OFL. Apple Garamond: fonte da Apple, conferir licença para anúncio comercial.
 - Câmera: movimento completo sobre o iPhone parado: alternar plano aberto/fechado nos cortes, punch nas ênfases, aproximação lenta, zoom centrado no rosto (detector leve, ex. YuNet), câmera casada com a entrada/saída das animações (feita depois do motion).
 - Som: efeitos em camadas e enxutos, alinhados ao que se vê, abaixo da voz. Biblioteca `sfx` da pessoa, já organizada (223 wav: click 46, extras 93, impact 21, pop 15, riser 7, whoosh 41) — não reorganizar; o catálogo (duração, tempo até o pico) é gerado em `_ferramentas` na primeira vez. Música: o fluxo escolhe pelo clima entre as de `musicas` (5 mp3, Epidemic Sound, livres segundo a pessoa) e faz ducking sob a voz. Final em −14 LUFS.
-- Revisões: <…>
-- Nomes: <…> (a skill mestra é sempre /edit)
+- Revisões: vídeo leve de revisão (contador de tempo no canto) depois de cortes, de motion+legendas e de câmera; render final 1080×1920 depois do som. Plano das animações aprovado pelo chat (mo01…). Correções pelo chat, por tempo do vídeo de revisão ou número do item.
+- Nomes: prefixo `edit-` (a skill mestra é sempre /edit)
 
 ## Perfil
 - <ainda não criado>
@@ -29,4 +29,4 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 2, decisões 10 e 11: revisões e nomes.
+Fase 3: juntar referências e criar o perfil.
