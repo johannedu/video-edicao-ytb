@@ -46,7 +46,11 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `assets_buscar.py` | busca logos/ícones/prints e monta a folha de contato numerada | não baixar de fonte sem licença; SVG preferido |
 
 Na primeira vez, escreva, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`;
+  1. o Claude escreve `_CLAUDE\assets\pedido.json` (`[{"id":"a02","nome":"google","opcoes":["logos:google-icon","logos:google","simple-icons:google"]}]`; ids do Iconify `coleção:nome`);
+  2. `python _ferramentas\scripts\assets_buscar.py <pasta> buscar <pedido.json>` → SVGs em `Assets\_opcoes\`, `opcoes.json` e a folha `folha_vNN.png` (renderizada pelo Chrome/Edge sem interface; o FFmpeg não lê SVG);
+  3. `python ... escolher a02=1 a03=1` → copia para `Assets\<id>_<nome>.svg` e grava `assets.itens` (fonte, licença).
+- **Licenças vistas:** coleções `logos` e `simple-icons` do Iconify são CC0 (sem crédito); logos continuam sendo marcas: usar sem redesenhar. A API do Iconify recusa pedido sem User-Agent (403).
 
 ## Resumo e aprovação
 O que entrou (arquivo, fonte, licença), o que faltou e o que **Johann** precisa mandar, com o nome de arquivo esperado. O motion constrói com um marcador visível no lugar do que faltar. Com as escolhas feitas, marque `concluido` e sugira `/clear` e `/edit`.
