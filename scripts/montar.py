@@ -23,6 +23,7 @@ ap.add_argument("pasta")
 ap.add_argument("etapa")
 ap.add_argument("--final", action="store_true")
 ap.add_argument("--sem_marcadores", action="store_true")
+ap.add_argument("--medir", action="store_true", help="só mede a loudness da mistura (1ª passada) e grava em som.loudnorm_medido")
 ap.add_argument("--sem_camadas", action="store_true", help="só o corte (sem motion, legendas etc.)")
 a = ap.parse_args()
 
@@ -145,6 +146,8 @@ if sfx_r or mus:
     if ln:  # 2ª passada (medida antes): exato
         fl.append(f"[mx]loudnorm=I=-14:TP=-1:LRA=11:measured_I={ln['input_i']}:measured_TP={ln['input_tp']}:"
                   f"measured_LRA={ln['input_lra']}:measured_thresh={ln['input_thresh']}:offset={ln['target_offset']}:linear=true,aresample=48000[ao]")
+    elif a.medir:
+        fl.append("[mx]loudnorm=I=-14:TP=-1:LRA=11:print_format=json[ao]")
     else:
         fl.append("[mx]loudnorm=I=-14:TP=-1:LRA=11,aresample=48000[ao]")
     aout = "[ao]"
@@ -169,6 +172,16 @@ script = os.path.join(a.pasta, "_CLAUDE", "renders", nome + ".filtro.txt")
 open(script, "w", encoding="utf-8").write(";\n".join(fl))
 cmd = ["ffmpeg", "-v", "error", "-y", *entradas, "-/filter_complex", script, "-map", "[vo]", "-map", aout,
        *venc, "-r", str(FPS), "-c:a", "aac", "-b:a", "256k" if a.final else "192k", "-movflags", "+faststart", saida]
+if a.medir:
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-y", *entradas, "-/filter_complex", script, "-map", aout, "-map", "[vo]", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    t = r.stderr
+    med = json.loads(t[t.rindex("{"): t.rindex("}") + 1])
+    d2 = estado.ler(a.pasta)
+    d2.setdefault("som", {})["loudnorm_medido"] = med
+    estado.gravar(a.pasta, d2)
+    print(f"medido: I={med['input_i']} LUFS · TP={med['input_tp']} · LRA={med['input_lra']} (gravado em som.loudnorm_medido)")
+    sys.exit(0)
 subprocess.run(cmd, check=True)
 json.dump({"render": nome, "versao_cortes": d["cortes"]["versao"], "duracao": dur_seq, "mapa": mapa,
            "marcadores": [{"id": mk["id"], "seq": round(origem_para_seq(mk["tempo"]), 2)} for mk in d.get("marcadores", [])]},

@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 6 (teste num clipe curto) · Atualizado em 18/11/2026
+Fase atual: 7 (fechamento) · teste concluído em 19/11/2026 · Atualizado em 18/11/2026
 
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
@@ -41,5 +41,10 @@ Mais `/edit` (skill mestra) e `regras-comuns.md` (dentro de `~/.claude/skills/ed
 - [x] edit-iniciar, edit-preparar, edit-cortes, edit-mapa, edit-assets, edit-motion, edit-legendas, edit-camera, edit-som
 - Scripts: só `ref_sons_vs_imagem.py` (análise de referências). Os das etapas nascem no teste (fase 6).
 
+## Teste (fase 6) — vídeo `videos/2026-11-18_teste-naodependa`
+- Rodou o fluxo inteiro: iniciar → preparar → cortes → mapa → assets → motion → legendas → câmera → som → render final 1080×1920.
+- Scripts nasceram e foram anotados em cada skill: estado, tempo, inventario, normalizar, transcrever (Scribe), processar_transcricao, notas, cortes_bordas, montar (camadas), tempo_revisao, fala_sequencia, mapa_gravar, assets_buscar, motion_hf_build, motion_registrar, motion_folha, conferir_bordas, legendas_blocos, legendas_hf_build, rosto (modo fixo), camera_calc, sfx_catalogo, som_gravar.
+- Correções que vieram do teste: duas vozes (bastidor), um projeto HyperFrames por vídeo (camada única com alfa), tela dividida com fundo parado (duplicação), conferência de bordas quadro a quadro, brilho azul no texto, legenda com brilho azul-escuro.
+
 ## Próximo passo
-Fase 6: Johann manda um bruto de teste; rodar o fluxo inteiro pela `/edit`, criando os scripts e corrigindo as skills. Pendências: logo em PNG/SVG; conta e chave da ElevenLabs (na 1ª preparar); confirmar −14 LUFS no 1º render final; licença da Apple Garamond.
+Fechamento (fase 7) com Johann. Pendências: aplicar os aprendizados do caderno do vídeo de teste (`/edit aprendizados`); licença da Apple Garamond; trocar a chave da ElevenLabs (apareceu no chat); YuNet (modelo de rosto) se a pessoa se mexer mais nos próximos vídeos; instalar a /fluxo-de-edicao como skill, se Johann quiser.
