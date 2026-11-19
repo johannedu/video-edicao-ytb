@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 4 (plano do fluxo) · Atualizado em 18/11/2026
+Fase atual: 6 (teste num clipe curto) · Atualizado em 18/11/2026
 
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
@@ -24,10 +24,22 @@ Fase atual: 4 (plano do fluxo) · Atualizado em 18/11/2026
 - Identidade: #245FDE, off-white, preto (explorar tons do azul); Creato Display + Apple Garamond; cor do vídeo = a do iPhone (sem correção); voz gravada com microfone, sem tratamento.
 
 ## Fluxo aprovado
-<fase 4>
+1. iniciar — pasta do vídeo, cópia do bruto, estado, briefing
+2. preparar — normaliza o iPhone (30 fps constantes), transcreve no Scribe, notas faladas, pausas
+3. cortes — erros e sobras, melhor take, gancho opcional → vídeo leve
+4. mapa — plano das animações (três palcos) + intenção da câmera → chat
+5. assets — logos, ícones, prints → folha numerada
+6. motion — HyperFrames, por item → quadros-chave
+7. legendas — palavra por palavra, Creato + Garamond → vídeo leve (motion + legendas)
+8. camera — planos, punches, rosto, tela dividida, casada com as animações → vídeo leve
+9. som — efeitos, música, −14 LUFS, render final 1080×1920
+Mais `/edit` (skill mestra) e `regras-comuns.md` (dentro de `~/.claude/skills/edit/`).
 
-## Skills escritas
-- [ ] regras comuns
+## Skills escritas (em `~/.claude/skills/`; cópia versionada em `_ferramentas/skills/`, atualizar a cada mudança)
+- [x] regras comuns
+- [x] edit (mestra)
+- [x] edit-iniciar, edit-preparar, edit-cortes, edit-mapa, edit-assets, edit-motion, edit-legendas, edit-camera, edit-som
+- Scripts: só `ref_sons_vs_imagem.py` (análise de referências). Os das etapas nascem no teste (fase 6).
 
 ## Próximo passo
-Fase 4: propor e aprovar o plano das etapas.
+Fase 6: Johann manda um bruto de teste; rodar o fluxo inteiro pela `/edit`, criando os scripts e corrigindo as skills. Pendências: logo em PNG/SVG; conta e chave da ElevenLabs (na 1ª preparar); confirmar −14 LUFS no 1º render final; licença da Apple Garamond.
