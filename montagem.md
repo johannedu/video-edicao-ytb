@@ -1,6 +1,6 @@
 # Montagem do fluxo de edição
 
-Fase atual: 7 (fechamento) · teste concluído em 19/11/2026 · Atualizado em 18/11/2026
+Fase atual: concluída · teste e fechamento em 19/11/2026 · Atualizado em 18/11/2026
 
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
