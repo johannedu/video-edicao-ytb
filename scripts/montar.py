@@ -5,7 +5,9 @@ Uso: python montar.py <pasta do vídeo> <etapa> [--final] [--sem_marcadores]
   --final  1080×1920, qualidade alta, sem contador nem marcadores (só na edit-som)
 Saída: Renders/<projeto>_<etapa>_vNN.mp4 (nunca sobrescreve) e _CLAUDE/renders/<mesmo nome>.json com o mapa
        sequência ↔ origem (o tempo_revisao.py usa esse mapa).
-Camadas hoje: cortes (segmentos do arquivo normalizado) + marcadores + contador M:SS,d.
+Camadas: cortes (segmentos do arquivo normalizado) + tela dividida (palco 2: câmera na metade de baixo,
+  recorte a partir de camera.dividida_y) + desfoque nas ênfases + motion (MOV com alfa, motions.render.arquivo)
+  + marcadores + contador M:SS,d. O fim segura o último quadro por motions.plano.segurar_fim.
   Áudio: fade de 1 frame em cada ponta de segmento (tira o estalo das junções). Voz sem nenhum outro filtro.
 Próximas etapas acrescentam: motion (sobreposições/telas), legendas, câmera (escala/posição por quadro), som.
 """
@@ -21,6 +23,7 @@ ap.add_argument("pasta")
 ap.add_argument("etapa")
 ap.add_argument("--final", action="store_true")
 ap.add_argument("--sem_marcadores", action="store_true")
+ap.add_argument("--sem_camadas", action="store_true", help="só o corte (sem motion, legendas etc.)")
 a = ap.parse_args()
 
 d = estado.ler(a.pasta)
@@ -63,7 +66,41 @@ for i, m in enumerate(mapa):
     fl.append(f"[0:v]trim=start_frame={s2f(m['origem_ini'])}:end_frame={s2f(m['origem_fim'])},setpts=PTS-STARTPTS[v{i}]")
     fl.append(f"[0:a]atrim=start={m['origem_ini']:.5f}:end={m['origem_fim']:.5f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d={1/FPS:.4f},afade=t=out:st={dur - 1/FPS:.4f}:d={1/FPS:.4f}[a{i}]")
-fl.append("".join(f"[v{i}][a{i}]" for i in range(len(mapa))) + f"concat=n={len(mapa)}:v=1:a=1[vc][ac]")
+fl.append("".join(f"[v{i}][a{i}]" for i in range(len(mapa))) + f"concat=n={len(mapa)}:v=1:a=1[vc0][ac0]")
+
+# ---- camadas por cima do corte (cada etapa acrescenta) ----
+entradas = ["-i", fonte_video]
+mot = d.get("motions", {})
+render_motion = mot.get("render", {}).get("arquivo") if not a.sem_camadas else None
+itens = mot.get("itens", []) if render_motion else []
+segurar = float(mot.get("plano", {}).get("segurar_fim", 0) or 0) if render_motion else 0.0
+total = dur_seq + segurar
+fl.append(f"[vc0]tpad=stop_mode=clone:stop_duration={segurar:.3f}[vc1]")
+fl.append(f"[ac0]apad=whole_dur={total:.4f}[ac]")
+cur = "[vc1]"
+# tela dividida: a câmera ocupa a metade de baixo (recorte 1080×960 a partir de dividida_y)
+div = [(it["inicio"], it["fim"]) for it in itens if str(it.get("palco")) == "2"]
+if div:
+    y0 = int(d.get("camera", {}).get("dividida_y", 200))
+    en = "+".join(f"between(t\\,{x:.3f}\\,{y:.3f})" for x, y in div)
+    fl.append(f"{cur}split=2[cdA][cdB]")
+    fl.append(f"[cdB]crop=1080:960:0:{y0}[cdC]")
+    fl.append(f"[cdA][cdC]overlay=0:960:enable='{en}'[cdD]")
+    cur = "[cdD]"
+# ênfase: câmera desfocada só durante o item (entra e sai em 0,25 s)
+des = [(it["inicio"], it["fim"]) for it in itens if it.get("desfocar_camera")]
+for k, (x, y) in enumerate(des):
+    fl.append(f"{cur}split=2[bA{k}][bB{k}]")
+    fl.append(f"[bB{k}]gblur=sigma=26,format=yuva420p,fade=t=in:st={x:.3f}:d=0.25:alpha=1,fade=t=out:st={y - 0.25:.3f}:d=0.25:alpha=1[bC{k}]")
+    fl.append(f"[bA{k}][bC{k}]overlay=0:0:enable='between(t\\,{x:.3f}\\,{y:.3f})'[bD{k}]")
+    cur = f"[bD{k}]"
+# animações (camada com transparência)
+if render_motion:
+    entradas += ["-i", os.path.join(a.pasta, render_motion)]
+    fl.append(f"{cur}[1:v]overlay=0:0:format=auto:eof_action=pass[cm]")
+    cur = "[cm]"
+fl.append(f"{cur}null[vc]")
+dur_seq = total
 
 if a.final:
     fl.append("[vc]scale=1080:1920:flags=lanczos,format=yuv420p[vo]")
@@ -83,7 +120,7 @@ else:
 os.makedirs(os.path.join(a.pasta, "_CLAUDE", "renders"), exist_ok=True)
 script = os.path.join(a.pasta, "_CLAUDE", "renders", nome + ".filtro.txt")
 open(script, "w", encoding="utf-8").write(";\n".join(fl))
-cmd = ["ffmpeg", "-v", "error", "-y", "-i", fonte_video, "-/filter_complex", script, "-map", "[vo]", "-map", "[ac]",
+cmd = ["ffmpeg", "-v", "error", "-y", *entradas, "-/filter_complex", script, "-map", "[vo]", "-map", "[ac]",
        *venc, "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", saida]
 subprocess.run(cmd, check=True)
 json.dump({"render": nome, "versao_cortes": d["cortes"]["versao"], "duracao": dur_seq, "mapa": mapa,

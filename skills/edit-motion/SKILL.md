@@ -50,7 +50,14 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `montar.py` (estende) | passa a sobrepor os renders de motion no tempo de cada item, com os layouts de palco | sobreposição com alfa; layout `dividida`; desfoque da câmera só durante o item |
 
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa, HyperFrames 0.9.69):** `$env:PYTHONIOENCODING="utf-8"`.
+  - **Um projeto só por vídeo** (não um por item): `_CLAUDE\motion\hf\`, criado com `npx --yes hyperframes@<versão> init hf --skip-skills --skill=hyperframes`; fontes usadas copiadas para `hf\assets\fonts\`, assets para `hf\assets\img\`. Renderiza **uma camada transparente única** (`render --format mov --quality looks -o ..\renders\motion_vNN.mov` → ProRes 4444 com alfa; 54 s levaram ~3m40s e ~630 MB). Telas cheias são opacas dentro dela.
+  - Cada item tem uma fonte em `hf\src\<id>.html` com blocos `<style>`, `<markup>`, `<script>` (a variável `tl` e a duração `D` já existem; ids prefixados com o id do item). `python _ferramentas\scripts\motion_hf_build.py <pasta>` gera `compositions\<id>.html` (injeta `perfis\padrao\pecas\base.css`: fontes, cores, cards, fundos azul/off-white, `.lq-w` para palavra que acende) e o `index.html` (hosts no tempo da sequência; o último item ganha `segurar_fim`).
+  - `npx --yes hyperframes@<versão> check --json > ..\check.log` (a saída é longa: ler o JSON do log) e `snapshot --at t1,t2,…` (tempos da **sequência**). Avisos aceitos: `subcomposition_blanks_before_host` (é camada) e `film_silent` (o som vem depois).
+  - `python motion_registrar.py <pasta> _CLAUDE/motion/renders/motion_vNN.mov` (confere 1080×1920, 30 fps, alfa, frames, canto transparente no palco 1) → `motions.render`.
+  - `python montar.py <pasta> motion --sem_marcadores` compõe sobre a câmera (tela dividida recorta 1080×960 a partir de `camera.dividida_y`, padrão 200; desfoque com fade nas ênfases); `python motion_folha.py <pasta> <video composto>` → `_CLAUDE\motion\folha_vNN.jpg`.
+  - Eventos para o som: `_CLAUDE\motion\eventos.json` (item, tempo na sequência, tipo, força, descrição).
+- **Armadilhas vistas:** área segura do Reels/TikTok (texto fora dos 168 px de cima e acima de ~1330 px; o `check` avisa); `tl.set` de esconder no tempo 0 não vale — esconder pelo CSS; notificações empilhadas sobrepostas acusam erro de layout (deixar as de trás sem texto); texto < 28 px é aviso.
 
 ## Resumo no chat
 O que foi construído, o que não deu para fazer como no storyboard (e por quê), assets faltando, e a folha de quadros-chave. Marque `aguardando_aprovacao`.
