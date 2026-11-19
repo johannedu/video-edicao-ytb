@@ -34,3 +34,5 @@
 /* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
 .lq-w { display: inline-block; opacity: 0.16; }
 .lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }

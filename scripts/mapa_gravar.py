@@ -55,12 +55,13 @@ for x, y, z in zip(itens, itens[1:], itens[2:]):
         avisos.append(f"palco {x['palco']} 3 vezes seguidas: {x['id']}–{z['id']}")
 
 d.setdefault("motions", {})
-d["motions"]["plano"] = {"gancho_fim": plano.get("gancho_fim"), "tipo": plano.get("tipo"),
+d["motions"]["plano"] = {**d["motions"].get("plano", {}), "gancho_fim": plano.get("gancho_fim"), "tipo": plano.get("tipo"),
                          "fechamento_inicio": plano.get("fechamento_inicio"), "versao_cortes": d["cortes"]["versao"]}
 d["motions"]["itens"] = itens
 d.setdefault("camera", {})["intencoes"] = {"itens": {it["id"]: it.get("camera", {}) for it in itens},
                                            "batidas": plano.get("batidas_camera", [])}
-d.setdefault("assets", {})["itens"] = plano.get("assets", [])
+velhos_a = {x["id"]: x for x in d.get("assets", {}).get("itens", [])}
+d.setdefault("assets", {})["itens"] = [{**x, **velhos_a.get(x["id"], {})} for x in plano.get("assets", [])]
 estado.gravar(a.pasta, d)
 cob = sum(it["fim"] - it["inicio"] for it in itens)
 print(f"{len(itens)} itens gravados · cobrem {cob:.1f}s de {f2s(off):.1f}s · aprovados {sum(i['status']=='aprovado' for i in itens)}")
