@@ -43,7 +43,10 @@ Liste `Assets\` antes. Peça só o que não dá para desenhar no código: logo d
 | `mapa_gravar.py` | grava/atualiza os itens no estado preservando o status dos aprovados; avisa item que vaza frames num corte vizinho | ids estáveis |
 
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`; scripts em `_ferramentas\scripts\`:
+  1. `python fala_sequencia.py <pasta>` → `_CLAUDE\mapa\fala_sequencia.txt` (segmento, tempo de sequência, texto, `| corte X.XXXs`); `--palavras` dá `palavra@M:SS,d` (com `--de/--ate` para um trecho);
+  2. o Claude escreve `_CLAUDE\mapa\plano.json` (`gancho_fim`, `tipo`, `fechamento_inicio`, `itens[{id,inicio,fim,palco(1|2|3|enfase),painel,legenda(normal|faixa_apresentador|some),ideia,gatilhos[{palavra,tempo}],storyboard,saida,camera{antes,durante,depois},assets,desfocar_camera}]`, `batidas_camera[]`, `assets[]`);
+  3. `python mapa_gravar.py <pasta> [--aprovar mo01,mo02|todos]` → grava `motions`, `camera.intencoes`, `assets.itens`; avisa borda perto de corte, sobreposição, palco 3× seguido, gatilho fora do item.
 
 ## Passo a passo
 1. Status e pendências.
