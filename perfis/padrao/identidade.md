@@ -20,7 +20,7 @@ Origem: pedido da pessoa em 18/11/2026; estilo da casa visto na ref 4 (vídeo da
 - Manter a cor da gravação do iPhone: sem correção de cor nem LUT (pedido 18/11).
 
 ## Logo
-- `marca/logo.jpg` (150×150, fundo azul — provisório). Pedir PNG sem fundo ou SVG. Uso: no fim, pequeno, no topo (ref 4).
+- `marca/logo_500_branco_sem_fundo.png` (500×500, símbolo branco, sem fundo; enviado em 18/11). Usar sobre azul ou escuro; sobre off-white, recolorir para #245FDE ou preto. Uso: no fim, pequeno, no topo (ref 4), e em cards de marca.
 
 ## Nunca
 - Fontes fora das duas acima; cores fora da paleta sem motivo; copiar o desenho das referências (elas medem o jeito de mover).
