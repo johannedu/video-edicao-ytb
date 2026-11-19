@@ -10,7 +10,7 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`, tiras quad
 
 ## §1 Velocidade
 - Palavra na tela branca: **troca seca**, sem animação. Cada palavra aparece no começo da fala dela e fica até a próxima (ref 03, 18–19 s).
-- Card: sobe de baixo até o lugar em **3–4 quadros** (~0,13 s a 30 fps), com desfoque de movimento vertical forte no caminho (ref 03, 26–27 s). Sem pausa no meio.
+- Card: sobe de baixo até o lugar em **3 quadros** (~0,10 s a 30 fps; Johann pediu mais rápido, 19/11), com desfoque de movimento vertical forte no caminho (ref 03, 26–27 s). Sem pausa no meio.
 - Cards que já estão na tela não se mexem quando chega um novo: a pilha cresce para baixo.
 
 ## §2 Curvas
@@ -21,7 +21,7 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`, tiras quad
 1. **Apresentador** em tela cheia, só com a legenda. Alterna **plano fechado** (bloco do gancho) e **plano aberto**, trocando só nas viradas de bloco (ver `estilo-camera.md`).
 2. **Tela branca** opaca (cobre a câmera; a voz continua), em duas fases:
    - **fase palavra:** uma palavra azul-marinho por vez, no centro (50% da altura), Creato Bold ~72 px;
-   - **fase lista:** quando a fala começa a nomear etapas, os cards entram um por um, cada um na palavra que dá nome a ele, numa coluna centralizada (~570 px de largura, ~44 px de vão). A palavra falada continua aparecendo **embaixo da pilha**, menor (~40 px).
+   - **fase lista:** quando a fala começa a nomear etapas, os cards entram um por um, cada um na palavra que dá nome a ele, numa coluna centralizada, ~44 px de vão. Card **grande e "gordinho"** (Johann pediu maior em três rodadas, 19/11): **920 px de largura**, altura automática até **240 px** (168 px na pilha de 6), mesmo passando um pouco da área segura; ícone e letras no mínimo 1,3× os do `base.css`. A palavra falada continua aparecendo **embaixo da pilha**, em **80 px** (2× o `base.css`). Esses valores já são o padrão do `motion_branca.py`.
 - Sem tela dividida, sem ênfase com desfoque, sem peças sobre o apresentador.
 - **Transição entre palcos e entre planos: flash de negativo** (§5). Nunca whoosh visual, zoom ou deslize.
 
@@ -38,6 +38,6 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`, tiras quad
 - Card: título em caixa alta (o nome da etapa) e uma linha curta de descrição (o que ela faz), por exemplo "ENTREVISTA · levanta os fatos do caso".
 
 ## §9 Sobre o apresentador
-- Legenda: **branca, Inter 600 (-0.02em), pequena (~46 px)**, 1–3 palavras por bloco, a **~50% da altura** (no peito, y≈960). A palavra ainda não dita aparece a ~45% e acende quando é dita (refs 02–05).
+- Legenda (Johann, 19/11): **uma palavra por tela**, **Helvetica Neue Bold**, branca, minúsculas (siglas em maiúsculo), -0.035em, ~64 px, no peito (y≈940), sombra `0 4px 15px rgba(0,0,0,0.6)`. Entra no quadro da primeira sílaba com **pop de escala** (0 → ~1,15 em 3–4 quadros, assenta em 1 até o quadro 7–8), sem fade; depois fica parada e sai seca quando entra a próxima. Configuração em `pecas/legenda.json`; blocos com `legendas_blocos.py --max_palavras 1`.
 - Sem palavra-chave em serifada e sem brilho colorido: só uma sombra preta suave para dar leitura.
 - Na tela branca, a legenda **some** (a tela já mostra a palavra).

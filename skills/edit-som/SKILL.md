@@ -22,7 +22,8 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 ## Biblioteca
 - `C:\Users\johan\Documents\edicao-video-ytb\sfx\` (click, extras, impact, pop, riser, whoosh). **Não reorganizar** a pasta de Johann.
 - Catálogo em `_ferramentas\sfx_catalogo.json`, gerado por script na primeira vez e atualizado quando entrar som novo: duração útil (sem silêncio inicial), **tempo até o pico**, forma (ataque seco/crescendo), brilho, favoritos, "a conferir".
-- Músicas: `musicas\` (Epidemic Sound). Escolher pelo clima do briefing; se o briefing não disser, propor 1–2 com o porquê.
+- Músicas: `musicas\` (Epidemic Sound).
+- **Epidemic Sound (pedido 19/11):** sons, SFX e música também podem vir da conexão MCP do Epidemic Sound (`mcp__epidemic-sound__SearchSoundEffects`, `SearchRecordings`, `DownloadSoundEffect`, `DownloadRecording`). Baixado e aprovado, o arquivo é **copiado** para a pasta certa de `sfx\` ou `musicas\` e o catálogo é atualizado (`sfx_catalogo.py`). Arquivo mandado por Johann segue o mesmo caminho (ex.: `riser_04_inicio-metalico.mp3`, 19/11). Escolher pelo clima do briefing; se o briefing não disser, propor 1–2 com o porquê.
 
 ## Ofício
 1. **O som segue o que se vê.** Evento visível pede som; jump cut sem mudança de plano e o que acontece sob tela cheia, não. Movimento visível de câmera (chegada rápida, aceleração antes do corte, punch, rampa) é como uma animação.

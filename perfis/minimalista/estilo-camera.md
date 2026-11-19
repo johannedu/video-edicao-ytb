@@ -7,7 +7,7 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`). Tendênci
   1. **fechado** do começo até o fim do gancho ou da primeira ideia (~7–10 s nas refs);
   2. **aberto** (1,0×) até a tela branca;
   3. depois da tela branca, **aberto**; pode voltar ao fechado uma vez no CTA (ref 02).
-- **Escala do fechado:** nas refs (gravadas em 4K) o rosto fica ~1,7× maior. Com o bruto do iPhone, usar o máximo que não deixe a imagem mole: começar com **1,35×**, centrado no rosto, e calibrar no primeiro vídeo (anotar o que Johann aprovar).
+- **Escala do fechado:** nas refs (gravadas em 4K) o rosto fica ~1,7× maior. Com o bruto do iPhone, usar o máximo que não deixe a imagem mole: **1,35×**, rosto centrado, olhos a 35% da altura (aprovado por Johann nos vídeos 3874, 3875 e 3876, 19/11).
 - **Cortes dentro do bloco:** ficam no mesmo plano (corte seco, sem alternar). É isso que dá o ar mais calmo.
 - **Flash de negativo** (ver `estilo-motion.md` §5): os 2 últimos quadros antes da troca fechado → aberto; na saída da tela branca, o último quadro dela e o primeiro do vídeo.
 
