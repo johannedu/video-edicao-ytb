@@ -49,7 +49,12 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `tempo_revisao.py` | converte "em 0:23,5 do vídeo de revisão" para o tempo do arquivo de origem (e o segmento) | usar a mesma lista de segmentos do render citado |
 
 Na primeira vez, escreva os que faltam em `_ferramentas\scripts\`, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`; scripts em `_ferramentas\scripts\`:
+  1. o Claude escreve `_CLAUDE\cortes\escolha.json` (`[{"de":"w0018","ate":"w0035","nota":"f002"}]`, ids de `palavras.json`, na ordem do vídeo) e, se quiser, `_CLAUDE\cortes\marcadores.json` (`[{"tipo":"alerta","tempo":65.8,"texto":"..."}]`);
+  2. `python cortes_bordas.py <pasta>` → grava `cortes` e `marcadores` no estado (pausas internas ≥0,30 s viram corte deixando 0,14 s de ar; bordas pela energia; som dentro de pausa cortada vira marcador `hesitacao`). `--forcar` para nova versão depois de aprovado; parâmetros `--pausa_max`, `--ar`, `--folga_ini`, `--folga_fim`;
+  3. `python montar.py <pasta> cortes` → `Renders\<projeto>_cortes_vNN.mp4` (540×960, contador no canto direito, id do marcador no canto esquerdo) e o mapa em `_CLAUDE\renders\<nome>.json`. O FFmpeg 9 lê o filtro por `-/filter_complex <arquivo>` (o antigo `-filter_complex_script` não existe mais);
+  4. `python tempo_revisao.py <pasta> "0:23,5" [--render <nome>]` → segmento, tempo na origem e palavras em volta.
+- **Visto no 1º vídeo:** pares bastidor/apresentador → escolha = todas as frases `[P]`; 1:47 → 0:52.
 
 ## Passo a passo
 1. Status e pendências (`estado.py <pasta> status`).
