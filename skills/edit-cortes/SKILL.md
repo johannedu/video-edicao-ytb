@@ -21,6 +21,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 ## Ofício
 - **Leia por frase, decida por frase.** O arquivo por palavra só é aberto para um trecho específico, por script.
+- **Duas vozes:** usar só a voz principal (`[P]`, a mais alta, do microfone). Todo bastidor (`[B]`) sai: falas da outra pessoa, combinados, reações. `[?]` vira marcador.
 - **Takes:** frases repetidas ou parecidas, recomeços, frases abandonadas, "pera", "de novo", "vou repetir". Espere várias tentativas por trecho.
 - **Escolha do take, nesta ordem:** 1) a nota de edição sobre aquele trecho; 2) o último take completo; 3) se o último tropeçou e um anterior está limpo, o anterior. Com dois bons e escolha difícil, escolha um e **marque** o outro.
 - **Antes de descartar uma frase como incompleta**, procure outro take dela que a transcrição tenha perdido (trecho com som e sem palavra).

@@ -28,6 +28,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 - **Áudio para transcrever:** extraído do normalizado (WAV ou formato aceito pela API, mono). O áudio principal é o do bruto (microfone).
 - **Transcrição (Scribe):**
   - idioma português; tempo por palavra; eventos de áudio ligados (risada, respiração etc. ajudam o corte); passar os "termos" do briefing quando a API aceitar;
+  - **duas vozes:** ligar a separação de falantes (diarização) quando a API oferecer e medir o nível de áudio de cada frase. Marcar em `frases.txt` quem fala: `[P]` principal (voz mais alta, microfone) e `[B]` bastidor (mais baixa). Na dúvida, `[?]`. A etapa de cortes tira todo `[B]` (perfil `estilo-cortes.md`);
   - guardar a resposta bruta em `_CLAUDE\transcricao\scribe_raw.json` (é paga: nunca transcrever de novo sem necessidade);
   - **hesitações:** manter tudo o que vier ("ééé", "hum", recomeços). Nada de limpar o texto;
   - **conferir o que foi engolido:** trechos com energia de áudio e sem palavra viram alerta para a etapa de cortes (retranscrever só esses trechos, se forem longos);

@@ -19,7 +19,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 2. **Que vídeo é:**
    - pergunte o nome curto (sem acento e sem espaço) ou proponha um;
    - a data é a de hoje;
-   - pergunte onde está o bruto (e o roteiro, se Johann quiser mandar; é opcional).
+   - o bruto costuma estar em `C:\Users\johan\Documents\edicao-video-ytb\videos-brutos\`; confirme qual arquivo (e o roteiro, se Johann quiser mandar; é opcional).
 3. **Criar a pasta** `videos\AAAA-MM-DD_Nome\` com `Brutos\`, `Docs\`, `Assets\`, `Renders\` e `_CLAUDE\`.
    - **Copie** (nunca mova) o bruto para `Brutos\` e o roteiro para `Docs\`, dizendo o tamanho antes.
 4. **Script de estado:**
