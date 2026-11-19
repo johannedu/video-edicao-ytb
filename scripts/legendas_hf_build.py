@@ -4,12 +4,14 @@ Uso: python legendas_hf_build.py <pasta do vídeo> [--y 1040] [--tamanho 58]
 Cria _CLAUDE/legendas/hf/ (se não existir, copia o scaffold do projeto de motion: package.json, hyperframes.json)
 com as fontes do perfil e escreve index.html: um bloco .clip por legenda, palavras que acendem no tempo de cada uma
 (a linha toda aparece apagada e cada palavra acende quando é dita — não precisa recentralizar), palavra-chave em
-Garamond itálica, resto em Creato Display branca com sombra suave. Fundo transparente; duração = a do motion.
+Garamond itálica, resto em Creato Display branca com sombra suave. Fundo transparente; duração = a da sequência inteira (cortes + segurar_fim), igual ao montar.py,
+em (N − 0,5)/30 s. Antes era o fim do último motion, o que cortava a legenda quando o motion acaba antes do vídeo (minimalista).
 Render: npx --yes hyperframes@<versão> render --format mov --quality looks -o ../legendas_vNN.mov
 """
 import sys, os, json, shutil, argparse, html
 sys.path.insert(0, os.path.dirname(__file__))
 import estado
+from tempo import s2f
 
 ap = argparse.ArgumentParser()
 ap.add_argument("pasta")
@@ -41,7 +43,10 @@ for f in [x for x in (L["fonte"], L["fonte_chave"]) if x]:
 
 blocos = json.load(open(os.path.join(ld, "legendas.json"), encoding="utf-8"))["blocos"]
 itens = d["motions"]["itens"]
-total = round(max(i["fim"] for i in itens) + float(d["motions"]["plano"].get("segurar_fim", 0) or 0), 3)
+# duração = sequência inteira (mesma conta do montar.py), não o fim do motion
+n_frames = sum(s2f(s["fim"]) - s2f(s["inicio"]) for s in d["cortes"]["segmentos"])
+n_frames += s2f(float(d.get("motions", {}).get("plano", {}).get("segurar_fim", 0) or 0))
+total = round((n_frames - 0.5) / 30, 3)
 
 marc, tw = [], []
 for b in blocos:
