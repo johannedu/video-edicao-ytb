@@ -43,7 +43,7 @@ Os blocos inteiros são gravados pelos scripts de cada etapa.
 ## 5. Renders e revisão (Johann revisa assistindo)
 - O vídeo é montado por script (cortes + câmera + animações + legendas + sons + música), a partir do estado. Sem programa de edição.
 - **Render de revisão:** leve (540×960, qualidade baixa), com um **contador de tempo pequeno num canto**, em `Renders\<projeto>_<etapa>_vNN.mp4`. Rodar em segundo plano.
-- **Render final:** só na `/edit-som`, 1080×1920, sem contador: `Renders\<projeto>_final_vNN.mp4`.
+- **Render final:** só na `/edit-som`, 1080×1920, sem contador: `Renders\<projeto>_final_vNN.mp4`. Aprovado, uma cópia vai para `entrega videos\DD-MM - ASSUNTO\` na raiz (ex.: `19-11 - MARKETING`).
 - **Cor:** manter a do iPhone. Nenhuma correção de cor, LUT ou filtro no vídeo da câmera.
 - **Voz:** sem tratamento (gravada com microfone). Só o volume final do vídeo é igualado na `/edit-som`.
 - **Pedidos da pessoa:**
@@ -75,6 +75,7 @@ Anotar não é mudar: as skills e o perfil só mudam quando Johann pedir (seçã
 1. Ler as linhas `- [ ]` do caderno (do vídeo atual, ou de todos os vídeos em `videos\`, se pedir).
 2. Propor onde cada uma entra:
    - gosto vai para o perfil (`estilo-*.md`, `identidade.md`, `catalogo.md`);
+   - **motion e animações vão só para o perfil do vídeo de onde vieram** (`padrao`, `minimalista`…): nunca para a skill edit-motion nem para outro perfil, porque cada modelo de edição tem o seu gosto (pedido 19/11);
    - ofício (vale para qualquer vídeo) vai para a skill da etapa;
    - o que vale para todas as etapas vai para este arquivo.
 3. Johann filtra. Gravar só o aprovado, mostrando antes o texto das mudanças maiores. Commit no Git de `_ferramentas\`. Marcar cada linha.

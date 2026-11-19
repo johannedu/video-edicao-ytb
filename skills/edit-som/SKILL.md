@@ -69,7 +69,9 @@ Quantos sons e de que tipo, a música escolhida e por quê, a loudness final, o 
 Por número: "sfx12 mais baixo" (−3 dB), "sfx05 tira", "troca o sfx07" (outro do mesmo papel), "sfx03 um frame antes"; música: "troca a música", "música mais baixa". Agrupar pedidos, nova versão. Anotar aprendizados (sons favoritos e níveis vão para o perfil).
 
 ## Aprovação
-Render final entregue e aprovado: marque `som` como `concluido`, diga quantos aprendizados ficaram anotados e sugira `/edit aprendizados` quando houver vários.
+Render final entregue e aprovado:
+1. **Entrega:** copie (nunca mova) `Renders\<projeto>_final_vNN.mp4` para `C:\Users\johan\Documents\edicao-video-ytb\entrega videos\DD-MM - ASSUNTO\` (ex.: `19-11 - MARKETING`): uma pasta por dia (data da aprovação) e assunto, criada se não existir; todo vídeo do mesmo dia e assunto vai para a mesma pasta. O assunto vem do briefing; se não estiver claro, pergunte a Johann. Não sobrescreva arquivo que já esteja lá.
+2. Marque `som` como `concluido`, diga onde o vídeo foi entregue e quantos aprendizados ficaram anotados, e sugira `/edit aprendizados` quando houver vários.
 
 ## Regras
 - Nunca mover, renomear ou apagar arquivos do projeto (nem da biblioteca de sons).
