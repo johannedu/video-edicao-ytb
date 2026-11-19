@@ -1,0 +1,31 @@
+# Montagem do fluxo de edição
+
+Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
+
+## Ambiente
+- Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
+- Instalado nesta montagem: nada ainda
+
+## Decisões
+- Revisão: vídeo pronto (só assistindo; correções pelo chat)
+- Tipo e formato: apresentador falando para a câmera (anúncio ou orgânico) · vertical 9:16 · iPhone 30–60 fps (variável) · entrega 1080×1920 a 30 fps constantes · bruto ~2:30 → final 40–60 s (sem trabalho por trecho)
+- Pastas: raiz `C:\Users\johan\Documents\edicao-video-ytb\`; ferramentas `_ferramentas\`; sons `sfx\`; músicas `musicas\`; vídeos `videos\AAAA-MM-DD_Nome\` com `Brutos\ Docs\ Assets\ Renders\ _CLAUDE\` (tudo fora do Git do repositório da skill)
+- Transcrição: <…>
+- Notas faladas: <…>
+- Animação: <…>
+- Câmera: <…>
+- Som: <…>
+- Revisões: <…>
+- Nomes: <…> (a skill mestra é sempre /edit)
+
+## Perfil
+- <ainda não criado>
+
+## Fluxo aprovado
+<fase 4>
+
+## Skills escritas
+- [ ] regras comuns
+
+## Próximo passo
+Fase 2, decisão 4: transcrição.
