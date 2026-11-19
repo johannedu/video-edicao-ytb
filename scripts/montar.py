@@ -99,6 +99,13 @@ if render_motion:
     entradas += ["-i", os.path.join(a.pasta, render_motion)]
     fl.append(f"{cur}[1:v]overlay=0:0:format=auto:eof_action=pass[cm]")
     cur = "[cm]"
+# legendas (camada com transparência, por cima do motion; some sozinha sob as telas cheias)
+render_leg = d.get("legendas", {}).get("render", {}).get("arquivo") if not a.sem_camadas else None
+if render_leg:
+    k = len(entradas) // 2
+    entradas += ["-i", os.path.join(a.pasta, render_leg)]
+    fl.append(f"{cur}[{k}:v]overlay=0:0:format=auto:eof_action=pass[cl]")
+    cur = "[cl]"
 fl.append(f"{cur}null[vc]")
 dur_seq = total
 

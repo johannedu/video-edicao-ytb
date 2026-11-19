@@ -1,0 +1,80 @@
+"""Monta o projeto HyperFrames da legenda a partir de _CLAUDE/legendas/legendas.json (uma composição só).
+
+Uso: python legendas_hf_build.py <pasta do vídeo> [--y 1040] [--tamanho 58]
+Cria _CLAUDE/legendas/hf/ (se não existir, copia o scaffold do projeto de motion: package.json, hyperframes.json)
+com as fontes do perfil e escreve index.html: um bloco .clip por legenda, palavras que acendem no tempo de cada uma
+(a linha toda aparece apagada e cada palavra acende quando é dita — não precisa recentralizar), palavra-chave em
+Garamond itálica, resto em Creato Display branca com sombra suave. Fundo transparente; duração = a do motion.
+Render: npx --yes hyperframes@<versão> render --format mov --quality looks -o ../legendas_vNN.mov
+"""
+import sys, os, json, shutil, argparse, html
+sys.path.insert(0, os.path.dirname(__file__))
+import estado
+
+ap = argparse.ArgumentParser()
+ap.add_argument("pasta")
+ap.add_argument("--y", type=int, default=1040)
+ap.add_argument("--tamanho", type=int, default=60)
+a = ap.parse_args()
+d = estado.ler(a.pasta)
+ld = os.path.join(a.pasta, "_CLAUDE", "legendas")
+hf = os.path.join(ld, "hf")
+mot = os.path.join(a.pasta, "_CLAUDE", "motion", "hf")
+os.makedirs(os.path.join(hf, "assets", "fonts"), exist_ok=True)
+for f in ("package.json", "hyperframes.json", "meta.json"):
+    if os.path.exists(os.path.join(mot, f)) and not os.path.exists(os.path.join(hf, f)):
+        shutil.copy2(os.path.join(mot, f), os.path.join(hf, f))
+fontes = os.path.join(os.path.dirname(__file__), "..", "..", "fontes")
+for f in ("CreatoDisplay-Bold.otf", "AppleGaramond-Italic.ttf"):
+    shutil.copy2(os.path.join(fontes, f), os.path.join(hf, "assets", "fonts", f))
+
+blocos = json.load(open(os.path.join(ld, "legendas.json"), encoding="utf-8"))["blocos"]
+itens = d["motions"]["itens"]
+total = round(max(i["fim"] for i in itens) + float(d["motions"]["plano"].get("segurar_fim", 0) or 0), 3)
+
+marc, tw = [], []
+for b in blocos:
+    dur = round(b["fim"] - b["inicio"], 3)
+    ws = []
+    for k, w in enumerate(b["palavras"]):
+        cls = "w g" if b.get("chave") == k else "w"
+        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(w["t"])}</span>')
+        t = round(w["ini"] - b["inicio"], 3)
+        tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: 0.45, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
+    marc.append(f'      <div id="{b["id"]}" class="clip bloco" data-start="{b["inicio"]}" data-duration="{dur}" data-track-index="1">'
+                f'<div id="{b["id"]}-in" class="linha">{" ".join(ws)}</div></div>')
+    tw.append(f'tl.fromTo("#{b["id"]}-in", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }}, {b["inicio"]:.3f});')
+
+idx = f"""<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {{ font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }}
+      @font-face {{ font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-style: italic; }}
+      * {{ margin: 0; padding: 0; box-sizing: border-box; }}
+      html, body {{ margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
+      #root {{ position: relative; width: 100%; height: 100%; }}
+      .bloco {{ position: absolute; left: 90px; right: 90px; top: {a.y}px; text-align: center; }}
+      .linha {{ font-family: "Creato", sans-serif; font-weight: 700; font-size: {a.tamanho}px; line-height: 1.15; color: #fff;
+               letter-spacing: -0.01em; text-shadow: 0 0 26px rgba(12,32,90,0.80), 0 2px 10px rgba(12,32,90,0.70), 0 1px 2px rgba(0,0,0,0.45); }}
+      .w {{ display: inline-block; opacity: 0.45; }}
+      .g {{ font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0; padding: 0 0.04em; }}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
+{chr(10).join(marc)}
+    </div>
+    <script>
+      const tl = gsap.timeline({{ paused: true }});
+{chr(10).join('      ' + t for t in tw)}
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
+"""
+open(os.path.join(hf, "index.html"), "w", encoding="utf-8").write(idx)
+print(f"legendas: {len(blocos)} blocos · duração {total}s · {hf}")

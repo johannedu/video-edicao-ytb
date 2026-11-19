@@ -32,7 +32,13 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `montar.py` (estende) | passa a sobrepor a legenda (alfa) | a legenda fica acima do motion do palco 1 e abaixo das telas cheias |
 
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`;
+  1. `python _ferramentas\scripts\legendas_blocos.py <pasta>` → `_CLAUDE\legendas\legendas.json` e a lista numerada (`l01 … 0:palavra 1:palavra`); blocos sob itens `some` são descartados; palavras fracas não ficam no fim do bloco;
+  2. o Claude grava as palavras-chave no campo `chave` (índice da palavra) de cada bloco — no máximo 1 por bloco, ~1 a cada 2 blocos;
+  3. `python legendas_hf_build.py <pasta> [--y 1040] [--tamanho 60]` → projeto `_CLAUDE\legendas\hf\` (uma composição, fundo transparente, mesma duração do motion);
+  4. render: `npx --yes hyperframes@<versão> render --format mov --quality looks -o ..\legendas_vNN.mov` (~4 min para 54 s); registrar com `estado.py --set legendas '{"arquivo":…,"render":{"arquivo":"_CLAUDE/legendas/legendas_vNN.mov","versao":N}}'`;
+  5. `python montar.py <pasta> motion-legendas` (a legenda entra por cima do motion).
+- **Visto no 1º vídeo:** fundo de janela clara apaga legenda branca com sombra preta fraca → brilho azul-escuro forte (`0 0 26px rgba(12,32,90,.8)`); palavra ainda não dita a 45% de opacidade. Na tela dividida, a legenda em y≈1040 fica logo abaixo do painel, acima da cabeça: serve para os dois modos.
 
 ## Passo a passo
 1. Status e pendências.
