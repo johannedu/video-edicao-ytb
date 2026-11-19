@@ -5,6 +5,7 @@ Card maior e mais rápido que o base.css a pedido de Johann (19/11, duas rodadas
 Área segura medida no check (0.9.70): o rodapé até top ≈1190 px; o título do 1º card abaixo de ≈250 px.
 Lê:  estado (motions.itens[id]: inicio, fim, fases.cards[{palavra,tempo,titulo,descricao,icone}], cortes),
      _CLAUDE/transcricao/palavras.json, ícones Lucide em _CLAUDE/motion/hf/assets/icons/<icone>.svg
+Opcional (organico): fases.destaques = [palavras] → classe .mn-ouro (dourada, maior).
 Grava: _CLAUDE/motion/hf/src/<id>.html (blocos <style>/<markup>/<script> do motion_hf_build.py)
        e acrescenta/atualiza os eventos do item em _CLAUDE/motion/eventos.json.
 Regras (estilo-motion do minimalista):
@@ -104,6 +105,7 @@ def icone(nome):
     return s
 
 
+DESTAQ = {norm(x) for x in it.get("fases", {}).get("destaques", [])}  # opcional: palavras em dourado
 mk = [f'<div class="mn-branco"></div>']
 sc = [f"// gerado por motion_branca.py · {n} cards · palavras {len(ws)}"]
 # palavras
@@ -111,6 +113,8 @@ for k, (t, w) in enumerate(ws):
     t0 = max(round(t - ini, 3), 2 / 30)
     t1 = round(ws[k + 1][0] - ini, 3) if k + 1 < len(ws) else D
     cls = "mn-rodape" if t0 >= t_lista - 0.001 else "mn-palavra"
+    if norm(w) in DESTAQ:  # perfil organico: palavra-chave da frase em dourado (classe .mn-ouro do base.css)
+        cls += " mn-ouro"
     sty = f' style="top:{rod_top}px"' if cls == "mn-rodape" else ""
     mk.append(f'<div id="{iid}-w{k:02d}" class="{cls} {iid}-w"{sty}>{html.escape(limpa(w))}</div>')
     sc.append(f'tl.set("#{iid}-w{k:02d}", {{ visibility: "visible" }}, {t0});')

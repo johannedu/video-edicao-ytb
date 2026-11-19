@@ -1,10 +1,14 @@
-# Estilo de câmera — organico (herdado do padrao em 19/11)
+# Estilo de câmera — organico
 
-Origem: decisão de 18/11/2026, refs 1–3 e valores aprovados de primeira no vídeo teste-naodependa (19/11). Tendência, não regra.
+Origem: pedido de Johann em 19/11/2026 ("edição dopaminérgica", punches nos cortes). Tendência, não regra; calibrar.
 
-- Alternar plano aberto/fechado a cada corte (ref 3, 14→15 s): aberto 1,0×, fechado 1,2× (aprovado). Aproximação lenta de 4% por trecho.
-- Punch curto nas ênfases: 1,08–1,10× entrando em 5 quadros (aprovado).
-- Aproximação lenta nos trechos mais longos sem animação.
-- Zoom sempre centrado no rosto (detector leve).
-- Câmera casada com as animações: acelera +10–12% nos 0,22 s antes de uma tela entrar no corte; chega de baixo e freia (0,5 s) depois que um painel sai para cima; rosto sobe 50 px enquanto há peça embaixo (aprovado). Feita depois do motion.
-- Tela dividida: rosto centrado na metade de baixo (escala 1,08–1,23, alternando nos cortes).
+- **Alternância a cada corte:** aberto (1,0×) ↔ fechado (**1,30×**, olhos a 35% da altura). Todo corte troca de plano: é o que dá ritmo. Primeiro segmento abre **fechado** (gancho com o rosto grande).
+- **Punch nas palavras-chave:** quando a legenda mostra uma palavra-chave dourada, punch seco na mesma palavra (+6–8%, 5 quadros, `power2.out`), assentando em ~0,3 s. Não em todas: ~metade, variando com a alternância.
+- **Aproximação lenta** por baixo (push ~3%) em cada take, para nunca ficar parado.
+- **Sob a tela preta:** sem movimento (a câmera não aparece).
+- **Flash de negativo** só nas entradas e saídas da tela preta (como no minimalista). Nas trocas de plano comuns, corte seco.
+- Nunca mostrar a borda do quadro; o bruto é 4K, então o 1,30× continua nítido.
+
+## Como aplicar (scripts)
+- `movimentos.json`: `{"aberto": 1.0, "fechado": 1.3, "push": 0.03, "olhos_y": 0.35, "comeca": "fechado", "movs": [punches]}`, sem `planos` (alternância automática do `camera_calc.py`).
+- Flashes: `estado.py <pasta> --set camera.flashes '[[t0, t1], ...]'`.

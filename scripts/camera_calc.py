@@ -75,7 +75,10 @@ for i, (k, f, u) in enumerate(qs):
             lo, hi = cfg["split_escala"] - 0.07, cfg["split_escala"] + 0.08
         else:
             lo, hi = cfg["aberto"], cfg["fechado"]
-        plano_atual = lo if (k == 0 or ult >= (lo + hi) / 2) else hi
+        if k == 0:  # "comeca": "fechado" (perfil organico) abre o gancho com o rosto grande; padrão: aberto
+            plano_atual = hi if (cfg.get("comeca") == "fechado" and not div) else lo
+        else:
+            plano_atual = lo if ult >= (lo + hi) / 2 else hi
     s = plano_atual * (1 + cfg["push"] * (0.5 if div else 1) * u)
     alvo_y = cfg["split_alvo_y"] if div else cfg["olhos_y"] * H
     dy = 0.0

@@ -1,34 +1,38 @@
 # Estilo de motion — organico
 
-Origem: pedido de Johann em 19/11/2026. Parte do `padrao` (refs 1–4, `analises/sintese.md`) com uma **edição dopaminérgica** feita de tipografia: pouca animação pesada e muitos efeitos de palavra. Tendência, não regra.
+Origem: pedido de Johann em 19/11/2026, a partir do `minimalista`. Tendência, não regra. Numeração igual à do ofício de motion.
 
 ## §0 Densidade
-- **MUITO ALTA:** algo muda na tela a cada **~1,5–2 s** (troca de fonte, tamanho ou cor numa palavra, punch, tela de troca, chip). O alvo é a retenção.
-- **Gancho obrigatório:** a **headline** (`.lq-headline`) aparece **no 1º segundo**, na faixa preta acima do especialista, em texto branco com palavra(s) em vermelho e 🚨/⚠️. Ela fica durante o gancho (~2,5–4 s) e sai seca para cima. Uma por vídeo, escrita sobre o assunto, curiosa e direta ("ENTENDA A PEGADINHA…", "… PROMETE!").
-- Fechamento: CTA simples (caixa de comentário ou "Siga para mais") e logo, ambos no escuro.
+- **MÉDIA, puxada pela palavra.** O vídeo é orgânico: o que prende é a **headline**, a **palavra-chave da legenda** (dourada, maior, outra fonte), o **punch da câmera** e o **som**. Animação grande só na tela preta.
+- **Headline (obrigatória):** aparece no **primeiro quadro** e fica no gancho (até o fim da primeira ideia, ~3–6 s); **volta no CTA** do fim até o último quadro (Johann, 19/11).
+- **Tela preta quadriculada:** **uma** por vídeo (duas acima de 60 s), de 6–14 s, no trecho que lista ou explica (como a tela branca do minimalista).
+- **Palavras-chave na legenda:** ~1 a cada 2–4 s de fala; só palavras que interessam diretamente ao público (dinheiro, direito, prazo, número, "proibido", "de graça", o nome da pegadinha). Nunca duas seguidas.
 
-## §1 Velocidade e §2 Curvas
-- Como no `padrao`: entradas secas de 5–10 frames, `expo.out`/`power3.out`, saídas rápidas. Pops de palavra em 3–5 frames, com um overshoot leve (escala 1,15 → 1).
+## §1 Headline
+- Caixa preta no alto, **acima da cabeça** do especialista (topo da caixa em y≈250, fora da área da interface do Instagram), largura até 960 px, centralizada.
+- Texto: Creato Black, caixa alta, branco, 2–3 linhas, ~62 px; **1 a 3 palavras em vermelho #FF2B2B** (o choque: "PEGADINHA", "PROMETE", "13º SALÁRIO"); começa com 🚨 (ou 🚨💰, ⚠️).
+- Tom de notícia, sobre o assunto do vídeo: "🚨 ENTENDA A PEGADINHA NA ESCALA 5x2!", "🚨💰 NOVEMBRO PROMETE, TRABALHADOR!". O Claude propõe no mapa; Johann aprova.
+- Entrada: já visível no quadro 0, com **pop** (escala 0,85 → 1,04 → 1 em 6 quadros). A sirene pisca (escala 1 → 1,18 → 1, a cada ~0,8 s).
+- Saída do gancho: sobe e some em 5 quadros (`power3.in`), no corte. Volta no CTA com o mesmo pop.
+- A legenda continua no peito, sem conflito com a headline.
 
-## §4 Troca de cena (três palcos)
-1. Apresentador em tela cheia, com a legenda e as **palavras de impacto** (o palco principal, já que o vídeo é orgânico).
-2. **Tela dividida:** painel **escuro quadriculado** em cima, apresentador embaixo. Usar pouco, só quando há uma explicação (lista, conta, comparação).
-3. **Tela de troca em tela cheia:** fundo **escuro quadriculado iluminado** (`.lq-fundo-escuro`), frase curta palavra a palavra em **branco e dourado**, com a palavra-chave grande. Substitui as telas off-white e azul do `padrao`.
-- Ênfase forte: apresentador desfocado com texto por cima, em branco e dourado.
+## §2 Legenda (palavra-chave)
+- Uma palavra por tela, Helvetica Neue Bold branca, com pop (igual ao minimalista).
+- **Palavra-chave:** Creato Display Black, **dourada #E2B862**, **1,4×**, CAIXA ALTA, com brilho dourado leve e sombra preta. Mesmo pop, um pouco mais forte (até 1,22).
+- Configuração em `pecas/legenda.json` (`chave`); a escolha das palavras fica no campo `chave` de cada bloco (`legendas.json`).
 
-## §5 Entradas e saídas
-- Texto entra palavra a palavra, no tempo da fala. A palavra de impacto **bate** (pop de escala ou um flash curto) na hora em que é dita.
+## §3 Curvas
+- Pops: `power2.out` até o pico e `sine.inOut` para assentar. Card: `expo.out`, sem overshoot, com desfoque de movimento.
 
-## §6 Texto vivo (o coração do orgânico)
-- Escolher as **palavras que interessam ao público** (dinheiro, direito, prazo, números, datas, "pegadinha", "grátis", "perde", "13º", "feriado") e mudar nelas **a fonte, o tamanho e a cor**:
-  - Creato Black **caixa alta dourada**, 1,4–1,8× o tamanho da legenda;
-  - ou Garamond itálica dourada grande;
-  - ou vermelho de alerta (palavras de risco), sem abusar.
-- Números grandes em dourado com o gradiente (`.lq-dourado-grad`).
-- Kicker em caixa alta dourada no topo das telas de troca.
-- Nunca mais de uma palavra de impacto por bloco de legenda.
+## §4 Troca de cena (dois palcos)
+1. **Apresentador** em tela cheia: legenda, headline (gancho e CTA) e câmera com punch (`estilo-camera.md`).
+2. **Tela preta quadriculada iluminada** (no lugar da tela branca do minimalista, mesmo script `motion_branca.py` e mesmas fases):
+   - **fase palavra:** uma palavra por vez, no centro, **branca**, Creato Bold ~80 px; a palavra-chave da frase em **dourado** e maior;
+   - **fase lista:** cards azul-marinho com borda dourada, que sobem e empilham na palavra que dá nome a eles; a palavra falada fica embaixo da pilha, branca.
+- Transição: **flash de negativo** do minimalista (2 quadros pretos na entrada, inversão na saída).
+
+## §5 Texto vivo
+- Palavra a palavra literal na tela preta; card com título em caixa alta e uma linha curta de descrição.
 
 ## §9 Sobre o apresentador
-- A legenda segue o `padrao` (Creato Bold 60 px em y≈1040, palavra por palavra), mas a **palavra-chave vira dourada** (Garamond itálica ou Creato Black caixa alta, maior), com brilho dourado. O resto fica branco, com brilho escuro.
-- A headline fica acima da cabeça (topo, y≈250), sem cobrir o rosto.
-- Nome ou logo que entra numa palavra fica ≥ 0,8 s na tela (como no `padrao`).
+- **Permitido** (diferente do minimalista): headline e palavra-chave colorida na legenda. Nada de cards, ícones ou tela dividida sobre o apresentador.

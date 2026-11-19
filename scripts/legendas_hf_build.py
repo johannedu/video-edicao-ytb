@@ -38,7 +38,9 @@ for f in ("package.json", "hyperframes.json", "meta.json"):
     if os.path.exists(os.path.join(mot, f)) and not os.path.exists(os.path.join(hf, f)):
         shutil.copy2(os.path.join(mot, f), os.path.join(hf, f))
 fontes = os.path.join(os.path.dirname(__file__), "..", "..", "fontes")
-for f in [x for x in (L["fonte"], L["fonte_chave"]) if x]:
+CH = L.get("chave_estilo")  # perfil organico: palavra-chave em outra fonte/cor/tamanho (sem serifada), ex.:
+# {"fonte": "CreatoDisplay-Black.otf", "peso": 900, "cor": "#E2B862", "escala": 1.4, "caixa": "maiuscula", "sombra": "..."}
+for f in [x for x in (L["fonte"], L["fonte_chave"], CH and CH["fonte"]) if x]:
     shutil.copy2(os.path.join(fontes, f), os.path.join(hf, "assets", "fonts", f))
 
 blocos = json.load(open(os.path.join(ld, "legendas.json"), encoding="utf-8"))["blocos"]
@@ -67,8 +69,12 @@ for b in blocos:
     dur = round(b["fim"] - b["inicio"], 3)
     ws = []
     for k, w in enumerate(b["palavras"]):
-        cls = "w g" if (b.get("chave") == k and L["fonte_chave"]) else "w"
-        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(caixa(w["t"]))}</span>')
+        eh_chave = b.get("chave") == k
+        cls = "w k" if (eh_chave and CH) else ("w g" if (eh_chave and L["fonte_chave"]) else "w")
+        txt = caixa(w["t"])
+        if eh_chave and CH and CH.get("caixa") == "maiuscula":
+            txt = txt.upper()
+        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(txt)}</span>')
         t = round(w["ini"] - b["inicio"], 3)
         if not POP:
             tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: {L["apagada"]}, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
@@ -96,6 +102,8 @@ idx = f"""<!doctype html>
       .linha {{ font-family: "Creato", sans-serif; font-weight: {L["peso"]}; font-size: {a.tamanho}px; line-height: {L.get("altura_linha", 1.15)}; color: {L["cor"]};
                letter-spacing: {L["espacamento"]}; text-shadow: {L["sombra"]}; transform-origin: 50% 50%; }}
       .w {{ display: inline-block; opacity: {1 if POP else L["apagada"]}; }}
+      {('@font-face { font-family: "Chave"; src: url("assets/fonts/' + CH["fonte"] + '"); font-weight: ' + str(CH.get("peso", 900)) + '; }') if CH else ""}
+      {('.k { font-family: "Chave", sans-serif; font-weight: ' + str(CH.get("peso", 900)) + '; color: ' + CH["cor"] + '; font-size: ' + str(CH.get("escala", 1.4)) + 'em; letter-spacing: ' + CH.get("espacamento", "-0.01em") + '; text-shadow: ' + CH.get("sombra", L["sombra"]) + '; }') if CH else ""}
       .g {{ font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0; padding: 0 0.04em; }}
     </style>
   </head>

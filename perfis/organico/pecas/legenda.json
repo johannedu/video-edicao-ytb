@@ -1,5 +1,5 @@
 {
-  "_origem": "refs 02-05 (19/11/2026): legenda branca pequena, sans medium, no peito (~50% da altura), sem palavra-chave em serifada, sombra preta suave; 19/11: Johann trocou para Inter 500–600, letter-spacing ~-0.02em; 19/11 (2ª): Johann pediu uma palavra por tela em Helvetica Neue Bold, minúsculas (siglas em maiúsculo), letter-spacing -0.035em, line-height 1, pop de escala com overshoot ~1,15 em ~8 quadros, sem fade, saída seca. Blocos com legendas_blocos.py --max_palavras 1. Sobre a tela branca a legenda some (o motion já mostra a palavra); se um dia aparecer lá: azul-marinho, sem sombra, centro da tela.",
+  "_origem": "organico (19/11/2026): legenda do minimalista (uma palavra por tela, Helvetica Neue Bold branca, pop) + palavra-chave em Creato Display Black dourada #E2B862, 1,4x, CAIXA ALTA (pedido de Johann). Palavras-chave ~1 a cada 2–4 s, nunca duas seguidas.",
   "fonte": "HelveticaNeue Bold.ttf",
   "peso": 700,
   "tamanho": 64,
@@ -13,5 +13,14 @@
   "animacao": "pop",
   "caixa": "minuscula",
   "sem_pontuacao": true,
-  "max_palavras": 1
+  "max_palavras": 1,
+  "chave_estilo": {
+    "fonte": "CreatoDisplay-Black.otf",
+    "peso": 900,
+    "cor": "#E2B862",
+    "escala": 1.4,
+    "caixa": "maiuscula",
+    "espacamento": "-0.015em",
+    "sombra": "0 0 22px rgba(226,184,98,0.45), 0 4px 15px rgba(0,0,0,0.7)"
+  }
 }
