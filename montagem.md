@@ -13,8 +13,8 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - Transcrição: ElevenLabs Scribe (nuvem; tempo por palavra, marca hesitações e eventos de áudio). Chave de API criada pela pessoa, guardada em variável de ambiente (nunca no Git). Depois de transcrever, procurar trechos com som e sem palavra.
 - Notas faladas: "nota de edição" … "fim da nota". Opcional: os brutos atuais não têm notas, então a etapa preparar procura e segue normalmente se não achar nenhuma.
 - Cortes: ritmo apertado (quase sem ar). Corta só erros e sobras (hesitações, gaguejos, respirações, frases erradas, retomadas; fica o melhor take). Não corta frase inteira por conteúdo. Na dúvida, não corta e marca. Pode propor reordenar trazendo uma frase forte para o começo como gancho (com aprovação). Grava com roteiro, mas manda só o vídeo: o roteiro é opcional.
-- Animação: HyperFrames (também monta o vídeo inteiro: cortes, animações, legendas, som). Densidade ALTA: gancho animado nos primeiros 3 s, ênfases frequentes nas palavras-chave (texto, ícones, logos, prints) e telas de destaque (tipografia em tela cheia, tela dividida). Legenda palavra por palavra sincronizada, palavra-chave destacada. Fontes: Creato Display (legenda normal) e Apple Garamond (destaques) — arquivos ainda não localizados no computador.
-- Câmera: <…>
+- Animação: HyperFrames (também monta o vídeo inteiro: cortes, animações, legendas, som). Densidade ALTA: gancho animado nos primeiros 3 s, ênfases frequentes nas palavras-chave (texto, ícones, logos, prints) e telas de destaque (tipografia em tela cheia, tela dividida). Legenda palavra por palavra sincronizada, palavra-chave destacada. Fontes: Creato Display (legenda normal) e Apple Garamond (destaques) — arquivos em `edicao-video-ytbontes` (pasta da pessoa, fora do Git; o perfil aponta para lá). Creato Display: SIL OFL. Apple Garamond: fonte da Apple, conferir licença para anúncio comercial.
+- Câmera: movimento completo sobre o iPhone parado: alternar plano aberto/fechado nos cortes, punch nas ênfases, aproximação lenta, zoom centrado no rosto (detector leve, ex. YuNet), câmera casada com a entrada/saída das animações (feita depois do motion).
 - Som: <…>
 - Revisões: <…>
 - Nomes: <…> (a skill mestra é sempre /edit)
@@ -29,4 +29,4 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 2, decisão 8: câmera. Pendente: arquivos das fontes.
+Fase 2, decisão 9: som.
