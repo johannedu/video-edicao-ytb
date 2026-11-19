@@ -10,7 +10,7 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - Revisão: vídeo pronto (só assistindo; correções pelo chat)
 - Tipo e formato: apresentador falando para a câmera (anúncio ou orgânico) · vertical 9:16 · iPhone 30–60 fps (variável) · entrega 1080×1920 a 30 fps constantes · bruto ~2:30 → final 40–60 s (sem trabalho por trecho)
 - Pastas: raiz `C:\Users\johan\Documents\edicao-video-ytb\`; ferramentas `_ferramentas\`; sons `sfx\`; músicas `musicas\`; vídeos `videos\AAAA-MM-DD_Nome\` com `Brutos\ Docs\ Assets\ Renders\ _CLAUDE\` (tudo fora do Git do repositório da skill)
-- Transcrição: <…>
+- Transcrição: ElevenLabs Scribe (nuvem; tempo por palavra, marca hesitações e eventos de áudio). Chave de API criada pela pessoa, guardada em variável de ambiente (nunca no Git). Depois de transcrever, procurar trechos com som e sem palavra.
 - Notas faladas: <…>
 - Animação: <…>
 - Câmera: <…>
@@ -28,4 +28,4 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 2, decisão 4: transcrição.
+Fase 2, decisão 5: notas faladas.
