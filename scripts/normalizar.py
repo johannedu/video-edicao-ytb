@@ -22,14 +22,18 @@ if os.path.exists(saida):
 
 hdr = any(a.startswith("HDR") for a in i["alertas"])
 cfr30 = abs(i["fps_r"] - 30) < 0.05 and abs(i["fps_media"] - 30) < 0.05
-if cfr30 and not hdr and not i["rotacao"]:
+# Bruto maior que 1080 de largura (ex.: iPhone em 4K) desce para 1080×1920, como os demais vídeos
+# (pedido de Johann em 19/11: 4K deixava a normalização lenta demais).
+grande = min(i["largura"], i["altura"]) > 1080
+if cfr30 and not hdr and not i["rotacao"] and not grande:
     cmd = ["ffmpeg", "-v", "error", "-i", bruto, "-map", "0:v:0", "-map", "0:a:0", "-c", "copy",
            "-movflags", "+faststart", saida]
     modo = "cópia sem reencodar"
 else:
-    vf = ["fps=30"]
+    vf = (["scale=1080:-2:flags=lanczos"] if grande else []) + ["fps=30"]
     if hdr:
-        vf = ["zscale=t=linear:npl=100", "format=gbrpf32le", "zscale=p=bt709", "tonemap=hable:desat=0",
+        tam = "w=1080:h=-2:filter=lanczos:" if grande else ""
+        vf = [f"zscale={tam}t=linear:npl=100", "format=gbrpf32le", "zscale=p=bt709", "tonemap=hable:desat=0",
               "zscale=t=bt709:m=bt709:r=tv", "format=yuv420p", "fps=30"]
     cmd = ["ffmpeg", "-v", "error", "-i", bruto, "-map", "0:v:0", "-map", "0:a:0", "-vf", ",".join(vf),
            "-c:v", "libx264", "-crf", "14", "-preset", "medium", "-pix_fmt", "yuv420p",
