@@ -12,6 +12,7 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - Pastas: raiz `C:\Users\johan\Documents\edicao-video-ytb\`; ferramentas `_ferramentas\`; sons `sfx\`; músicas `musicas\`; vídeos `videos\AAAA-MM-DD_Nome\` com `Brutos\ Docs\ Assets\ Renders\ _CLAUDE\` (tudo fora do Git do repositório da skill)
 - Transcrição: ElevenLabs Scribe (nuvem; tempo por palavra, marca hesitações e eventos de áudio). Chave de API criada pela pessoa, guardada em variável de ambiente (nunca no Git). Depois de transcrever, procurar trechos com som e sem palavra.
 - Notas faladas: "nota de edição" … "fim da nota". Opcional: os brutos atuais não têm notas, então a etapa preparar procura e segue normalmente se não achar nenhuma.
+- Cortes: ritmo apertado (quase sem ar). Corta só erros e sobras (hesitações, gaguejos, respirações, frases erradas, retomadas; fica o melhor take). Não corta frase inteira por conteúdo. Na dúvida, não corta e marca. Pode propor reordenar trazendo uma frase forte para o começo como gancho (com aprovação). Grava com roteiro, mas manda só o vídeo: o roteiro é opcional.
 - Animação: <…>
 - Câmera: <…>
 - Som: <…>
@@ -28,4 +29,4 @@ Fase atual: 2 (entrevista) · Atualizado em 18/11/2026
 - [ ] regras comuns
 
 ## Próximo passo
-Fase 2, decisão 6: cortes.
+Fase 2, decisão 7: animações.
