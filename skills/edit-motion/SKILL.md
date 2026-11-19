@@ -1,6 +1,6 @@
 ---
 name: edit-motion
-description: "Constrói no HyperFrames as animações aprovadas no mapa (peças de interface sobre o apresentador, tela dividida, telas de destaque azul ou off-white com tipografia, texto sobre o apresentador desfocado, CTA) e anota os eventos para o som. Use em /edit-motion, após a edit-assets (ou a edit-mapa)."
+description: "Constrói no HyperFrames as animações aprovadas no mapa, no estilo do perfil do vídeo (padrao, minimalista…): peças sobre o apresentador, tela dividida, telas de destaque com tipografia, texto sobre o apresentador desfocado, CTA, e anota os eventos para o som. Use em /edit-motion, após a edit-assets (ou a edit-mapa)."
 ---
 
 # edit-motion
@@ -17,8 +17,10 @@ Se `mapa` não estiver `concluido` (e `assets` `concluido` ou `nao_precisa`), pa
 Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por sessão). Leia `oficio-motion.md` e `hyperframes.md` (nesta pasta) antes de construir. Para comandos e opções da versão em uso, use as skills `hyperframes` e `hyperframes-cli`. **Quando o perfil disser outra coisa, vale o perfil.**
 
 ## Perfil
-- `identidade.md`: #245FDE, off-white, preto e tons do azul; **Creato Display** + **Apple Garamond Italic** (carregar com `@font-face` a partir de `C:\Users\johan\Documents\edicao-video-ytb\fontes\`, copiando os arquivos usados para a pasta do projeto HyperFrames); material plano, cards com cantos arredondados e sombra suave.
-- `estilo-motion.md`: entradas secas de 5–10 frames, desaceleração forte (`expo.out`/`power3.out`), saídas mais rápidas, três palcos.
+O perfil é o do campo `perfil` do `projeto.json` (`_ferramentas\perfis\<perfil>\`). Leia dele, antes de construir:
+- `identidade.md`: cores, fontes (carregar com `@font-face` a partir de `C:\Users\johan\Documents\edicao-video-ytb\fontes\`, copiando os arquivos usados para a pasta do projeto HyperFrames), material, logo, o que nunca usar.
+- `estilo-motion.md`: velocidades, curvas, palcos permitidos, densidade.
+- Exemplo (`padrao`): #245FDE, Creato Display + Apple Garamond Italic, entradas secas de 5–10 frames, três palcos. **Não use esses valores em outro perfil.**
 
 ## Formatos por palco (o `montar.py` compõe)
 | Palco | Render | Como entra no vídeo |
@@ -53,7 +55,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
 - **Uso (testado em 18/11, vídeo teste-naodependa, HyperFrames 0.9.69):** `$env:PYTHONIOENCODING="utf-8"`.
   - **Um projeto só por vídeo** (não um por item): `_CLAUDE\motion\hf\`, criado com `npx --yes hyperframes@<versão> init hf --skip-skills --skill=hyperframes`; fontes usadas copiadas para `hf\assets\fonts\`, assets para `hf\assets\img\`. Renderiza **uma camada transparente única** (`render --format mov --quality looks -o ..\renders\motion_vNN.mov` → ProRes 4444 com alfa; 54 s levaram ~3m40s e ~630 MB). Telas cheias são opacas dentro dela.
-  - Cada item tem uma fonte em `hf\src\<id>.html` com blocos `<style>`, `<markup>`, `<script>` (a variável `tl` e a duração `D` já existem; ids prefixados com o id do item). `python _ferramentas\scripts\motion_hf_build.py <pasta>` gera `compositions\<id>.html` (injeta `perfis\padrao\pecas\base.css`: fontes, cores, cards, fundos azul/off-white, `.lq-w` para palavra que acende) e o `index.html` (hosts no tempo da sequência; o último item ganha `segurar_fim`).
+  - Cada item tem uma fonte em `hf\src\<id>.html` com blocos `<style>`, `<markup>`, `<script>` (a variável `tl` e a duração `D` já existem; ids prefixados com o id do item). `python _ferramentas\scripts\motion_hf_build.py <pasta>` gera `compositions\<id>.html` (injeta `perfis\<perfil>\pecas\base.css` do perfil do vídeo — no `padrao`: fontes, cores, cards, fundos azul/off-white, `.lq-w` para palavra que acende) e o `index.html` (hosts no tempo da sequência; o último item ganha `segurar_fim`).
   - `npx --yes hyperframes@<versão> check --json > ..\check.log` (a saída é longa: ler o JSON do log) e `snapshot --at t1,t2,…` (tempos da **sequência**). Avisos aceitos: `subcomposition_blanks_before_host` (é camada) e `film_silent` (o som vem depois).
   - `python motion_registrar.py <pasta> _CLAUDE/motion/renders/motion_vNN.mov` (confere 1080×1920, 30 fps, alfa, frames, canto transparente no palco 1) → `motions.render`.
   - `python montar.py <pasta> motion --sem_marcadores` compõe sobre a câmera (tela dividida recorta 1080×960 a partir de `camera.dividida_y`, padrão 200; desfoque com fade nas ênfases); `python motion_folha.py <pasta> <video composto>` → `_CLAUDE\motion\folha_vNN.jpg`.
@@ -68,12 +70,12 @@ O que foi construído, o que não deu para fazer como no storyboard (e por quê)
 
 ## Revisão
 - Por número: "mo04 mais lento", "mo07 tira". Ajustar só os citados, nova versão.
-- **Feedback de qualidade geral** ("básico", "amador", "sem vida") pede **refazer**, não retocar: reler as referências (`perfis\padrao\analises\`), dizer numa frase a nova direção e construir de novo.
+- **Feedback de qualidade geral** ("básico", "amador", "sem vida") pede **refazer**, não retocar: reler as referências do perfil do vídeo (`perfis\<perfil>\analises\`), dizer numa frase a nova direção e construir de novo.
 - Mudou a duração de um item: mudar no plano e registrar de novo.
 - Anotar aprendizados no caderno.
 
 ## Aprovação
-Marque `concluido`. Olhe o que deu certo: um padrão que se repetiu vira item do `catalogo.md`; um elemento que ficou bom vira peça-base em `perfis\padrao\pecas\` (propor a Johann, gravar com o "sim"). Diga quantos aprendizados ficaram anotados e sugira `/clear` e `/edit`.
+Marque `concluido`. Olhe o que deu certo: um padrão que se repetiu vira item do `catalogo.md`; um elemento que ficou bom vira peça-base em `perfis\<perfil>\pecas\` (do perfil do vídeo) (propor a Johann, gravar com o "sim"). Diga quantos aprendizados ficaram anotados e sugira `/clear` e `/edit`.
 
 ## Regras
 - Nunca mover, renomear ou apagar arquivos do projeto.

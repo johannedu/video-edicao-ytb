@@ -1,6 +1,6 @@
 ---
 name: edit-mapa
-description: "Planeja as animações do reel (gancho, ênfases com peças de interface, tela dividida, telas de destaque azul ou off-white, texto sobre o apresentador desfocado, CTA) e a intenção da câmera em volta delas, sem animar nada. Proposta numerada (mo01…) aprovada pelo chat. Use em /edit-mapa, após a edit-cortes."
+description: "Planeja as animações do reel no estilo do perfil do vídeo (padrao, minimalista…): gancho, ênfases, tela dividida, telas de destaque, texto sobre o apresentador desfocado, CTA, e a intenção da câmera em volta delas, sem animar nada. Proposta numerada (mo01…) aprovada pelo chat. Use em /edit-mapa, após a edit-cortes."
 ---
 
 # edit-mapa
@@ -19,8 +19,8 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 ## Ofício
 - **O conteúdo decide a animação.** Para cada ideia, a forma visual que explica melhor *aquela* ideia. O catálogo do perfil é repertório, nunca obrigação. No gancho, um conceito próprio do assunto vale mais.
 - **Uma coisa protagonista por vez.**
-- **Densidade alta** (perfil): algo muda a cada ~2–3 s. Mas ênfase com critério: cada item explica ou destaca algo real, não enfeita.
-- **Três palcos** (perfil, `estilo-motion.md` §4) — alternar, nunca repetir o mesmo palco 3 vezes seguidas:
+- **O perfil do vídeo manda** (campo `perfil` do `projeto.json`): densidade, palcos permitidos, cores e o que nunca usar vêm do `estilo-motion.md` e do `identidade.md` dele. Um palco que o perfil não lista não entra no mapa. Em qualquer perfil, cada item explica ou destaca algo real, não enfeita.
+- **Exemplo do `padrao`** — densidade alta (algo muda a cada ~2–3 s) e **três palcos** (`estilo-motion.md` §4), alternando sem repetir o mesmo palco 3 vezes seguidas:
   1. **apresentador + peça:** Johann em tela cheia, peça de interface pequena sob a legenda, entrando na palavra;
   2. **tela dividida:** painel em cima (off-white ou azul) com a explicação animada, apresentador embaixo;
   3. **tela cheia de destaque:** azul texturizada ou off-white, tipografia escrita palavra a palavra + motion. A fala continua por baixo.

@@ -23,9 +23,9 @@ Antes de tudo, leia `regras-comuns.md` (nesta pasta), uma vez por sessão.
 
 ## /edit
 1. **Sem projeto:**
-   - Se a pasta atual não tiver `_CLAUDE\projeto.json`, liste os vídeos em `C:\Users\johan\Documents\edicao-video-ytb\videos\` e pergunte qual é, ou ofereça a `/edit-iniciar` para um vídeo novo.
+   - Se a pasta atual não tiver `_CLAUDE\projeto.json`, liste os vídeos em `C:\Users\johan\Documents\edicao-video-ytb\videos\` com o estilo (`perfil`) e a etapa em que cada um está, agrupados por estilo, e pergunte qual é, ou ofereça a `/edit-iniciar` para um vídeo novo.
    - Se a pasta não parecer um projeto, pergunte se o Claude Code foi aberto no lugar certo.
-2. **Status:** rode `estado.py <pasta> status` (regras comuns, seção 3) e mostre de forma curta: as etapas, as pendências, os alertas e quantos aprendizados estão anotados.
+2. **Status:** rode `estado.py <pasta> status` (regras comuns, seção 3) e mostre de forma curta, começando pelo **estilo do vídeo** (`perfil`): as etapas, as pendências, os alertas e quantos aprendizados estão anotados.
 3. **Próximo passo:** diga qual é e pergunte se segue. Com o "sim", abra a skill da etapa e siga as instruções dela.
    - **Etapa aguardando revisão:** o próximo passo é continuar essa mesma etapa, nunca pular.
    - **Alerta de algo desatualizado** (ex.: o corte mudou depois do motion): mostre primeiro e espere a decisão.

@@ -1,6 +1,6 @@
 ---
 name: edit-legendas
-description: "Cria as legendas palavra por palavra no estilo do perfil (Creato Display branca, palavra-chave em Apple Garamond itálica), sincronizadas pela transcrição, escondidas ou deslocadas sob as telas de motion, e entrega o vídeo leve de revisão com motion + legendas. Use em /edit-legendas, após a edit-motion."
+description: "Cria as legendas palavra por palavra no estilo do perfil do vídeo (fontes, cor, tamanho e posição do perfil; no padrao, Creato Display branca com palavra-chave em Apple Garamond itálica), sincronizadas pela transcrição, escondidas ou deslocadas sob as telas de motion, e entrega o vídeo leve de revisão com motion + legendas. Use em /edit-legendas, após a edit-motion."
 ---
 
 # edit-legendas
@@ -19,7 +19,8 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 ## Ofício
 - **Blocos curtos:** 2–5 palavras por bloco (1–2 linhas), quebrando em fronteira de frase/ideia, nunca deixando artigo ou preposição sozinho no fim da linha.
 - **Palavra por palavra:** cada palavra entra no tempo dela (transcrição); a linha se recentraliza a cada palavra (~0,5 s, `power3.out`) ou a linha inteira aparece apagada e cada palavra acende. Nunca revelar sem recentralizar.
-- **Palavra-chave:** no máximo 1 por bloco (e nem todo bloco), em **Apple Garamond Italic**; o resto em **Creato Display** branca. Escolha pelo sentido (o substantivo ou número que carrega a ideia), não por regra fixa.
+- **Estilo da legenda vem do perfil do vídeo** (`identidade.md` e `estilo-motion.md` §9 de `perfis\<perfil>\`): fontes, cor, tamanho, posição, se tem palavra-chave e como ela aparece. Os números abaixo são do `padrao`.
+- **Palavra-chave:** no máximo 1 por bloco (e nem todo bloco), na fonte de destaque do perfil (`padrao`: **Apple Garamond Italic**; o resto em **Creato Display** branca). Escolha pelo sentido (o substantivo ou número que carrega a ideia), não por regra fixa.
 - **Posição:** meio-baixo (~60–65% da altura), pequena como nas referências, sem cobrir o rosto nem as peças do palco 1 (que ficam logo abaixo).
 - **Sob o motion** (marcação do mapa por item): **some** nas telas cheias que já mostram o texto; **vai para a faixa do apresentador** na tela dividida; segue normal no palco 1.
 - **Grafia:** corrigir pela lista de termos do briefing; manter o que foi falado (sem reescrever frase). Hesitações cortadas não aparecem.

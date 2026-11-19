@@ -26,11 +26,11 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 ## Fontes
 - **Logo:** primeiro a biblioteca fixa; depois fontes oficiais em SVG e o Iconify (coleções `logos`, `devicon`). Pesquisar fontes atuais e licenças antes de escrever o script.
-- **Ícone:** Iconify, uma opção de cada coleção para dar variedade (Lucide, Phosphor, Tabler…). SVG de uma cor; o render recolore no azul da marca.
+- **Ícone:** Iconify, uma opção de cada coleção para dar variedade (Lucide, Phosphor, Tabler…). SVG de uma cor; o render recolore na cor de destaque do perfil do vídeo.
 - **Print de site:** navegador sem interface, na largura de celular (o vídeo é vertical), sem banner de cookies.
 
 ## Como mostrar
-- **Uma folha de contato numerada por rodada** (uma imagem só, opções lado a lado sobre o off-white do perfil).
+- **Uma folha de contato numerada por rodada** (uma imagem só, opções lado a lado sobre o fundo claro do perfil do vídeo).
 - Antes, descartar o que está claramente errado (marca errada, logo antigo, página não carregada).
 - A opção 1 é a recomendação. Johann responde por número ("a1 1, a3 2, a4 eu mando").
 - Perguntar quais vão para a biblioteca fixa.
