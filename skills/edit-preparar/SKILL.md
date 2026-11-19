@@ -46,7 +46,14 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 | `notas.py` | acha notas faladas | variações de transcrição ("nota de ediçã", "fim de nota") |
 
 Na primeira vez, escreva os que faltam em `_ferramentas\scripts\`, teste e anote o uso aqui. Nos próximos vídeos, reaproveite.
-- **Uso:** _(anotar aqui na primeira vez)_
+- **Uso (testado em 18/11, vídeo teste-naodependa):** `$env:PYTHONIOENCODING="utf-8"`; scripts em `_ferramentas\scripts\`:
+  1. `python inventario.py <bruto>`
+  2. `python normalizar.py <bruto> <pasta do vídeo>` → `_CLAUDE\midia\<nome>_30fps.mp4` + `<nome>_16k.wav` (copia sem reencodar quando já é 30 fps CFR SDR)
+  3. `python transcrever.py <pasta> --termos "a;b;c"` → `scribe_raw.json` (scribe_v2, `language_code=por`, diarize, tag_audio_events, keyterms; ~US$0,20/h + keyterms; não reenvia se já existe)
+  4. `python processar_transcricao.py <pasta>` → `palavras.json`, `frases.json`, `pausas.json`, `frases.txt` com `[P]/[B]/[?]` pelo nível de cada falante (grátis, roda de novo à vontade)
+  5. `python notas.py <pasta>` → `notas.json`
+- **Python:** o do sistema (3.11) já tem `numpy`, `opencv` e `requests`; o `.venv` só será criado se faltar algo.
+- **Visto no 1º vídeo:** o Scribe (v2) devolveu o texto **sem** "ééé" e sem eventos de áudio; hesitações têm de ser achadas pela energia na etapa de cortes. A gravação vem em **pares**: o bastidor lê a frase do roteiro (~17 dB mais baixo) e o apresentador repete. As "suspeitas" de pausa costumam ser respiração entre B e P.
 
 ## Passo a passo
 1. Status e pendências (`estado.py <pasta> status`).
