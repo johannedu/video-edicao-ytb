@@ -58,7 +58,7 @@ ws = [(t, w) for t, w in seq if ini - 0.01 <= t < fim]
 
 
 def limpa(w):
-    w = re.sub(r"[,.?!;:…\"“”]", "", w).strip()
+    w = re.sub(r"[,?!;:…\"“”]|\.(?!\d)", "", w).strip()  # mantém o ponto de milhar (4.750)
     return PROPRIOS.get(w.lower(), w.lower())
 
 
