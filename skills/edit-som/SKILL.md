@@ -53,6 +53,7 @@ Na primeira vez, escreva os que faltam, teste e anote o uso aqui.
   4. `python som_gravar.py <pasta>` → `_CLAUDE\som\sfx_vNN.wav` + bloco `sfx`; corrigir todos os avisos (repetido < 20 s, principais colados, arquivo fora do catálogo);
   5. música no estado: `estado.py --set musica '{"arquivo":…,"inicio":2.0,"volume_db":-14,"fade_out":1.5,"limiar":0.02,"razao":6}'`;
   6. `python montar.py <pasta> som` (revisão; loudnorm de 1 passada ≈ −15 LUFS) e, aprovado, o final em 2 passadas (medir com `loudnorm=print_format=json`, gravar em `som.loudnorm_medido`, depois `montar.py <pasta> final --final`).
+- **Perfil `minimalista` (20/11):** o passo 3 sai pronto com `python som_minimalista.py <pasta> [variacao]` (modelo do 3874: abertura, flash do gancho, tela branca, cards, volta e fechamento). Em lote, use `variacao` 0, 1, 2… para os cards não soarem iguais; música variando entre as de `musicas\` (fora a de Natal). Lote 20/11: 19–26 sons por vídeo, aprovado sem ajuste.
 - **Visto no 1º vídeo:** 50 sons em 54 s (~0,9/s) para motion denso; alvos de pico por categoria no topo do `som_gravar.py`.
 
 ## Passo a passo
