@@ -17,6 +17,8 @@ d = estado.ler(pasta)
 itens = d["motions"]["itens"]
 heads = [i for i in itens if i.get("palco") == "headline"]
 br = next(i for i in itens if i.get("palco") == "branca")
+listas = [i for i in itens if i.get("palco") == "lista"]  # tela de lista completa (organico-minimalista1, 20/11)
+fins_tela = [br["fim"]] + [l["fim"] for l in listas]
 ev = json.load(open(os.path.join(pasta, "_CLAUDE", "motion", "eventos.json"), encoding="utf-8"))
 leg = json.load(open(os.path.join(pasta, "_CLAUDE", "legendas", "legendas.json"), encoding="utf-8"))["blocos"]
 mov = json.load(open(os.path.join(pasta, "_CLAUDE", "camera", "movimentos.json"), encoding="utf-8"))
@@ -63,7 +65,7 @@ def add(t, arq, camada, evento, alinhar="inicio", ganho=0, mx=None):
 add(0.0, "riser/riser_04_inicio-metalico.mp3", "principal", "abertura: riser metálico de Johann", ganho=5)
 add(0.03, "extras/extras_83_notification-alert.wav", "apoio", "headline entra com sirene: alerta curto", ganho=-2)
 for h in heads:
-    if h["inicio"] > 0.5 and abs(h["inicio"] - br["fim"]) < 0.1:  # volta junto com a saída da tela preta: só um pop depois do flash
+    if h["inicio"] > 0.5 and any(abs(h["inicio"] - f) < 0.1 for f in fins_tela):  # volta junto com a saída da tela preta: só um pop depois do flash
         add(h["inicio"] + 0.2, "pop/pop_15_minimal.wav", "doce", f"{h['id']} headline volta (junto da saída da tela preta): pop")
     elif h["inicio"] > 0.5:  # volta no CTA
         add(h["inicio"], "extras/ES_User Interface, Alert, Notification, Message, Text - Epidemic Sound.wav", "principal",
@@ -88,13 +90,22 @@ add(t1, "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.
 add(t1, "extras/extras_05_camera-flash.wav", "apoio", "volta: flash de câmera")
 add(t1, "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav", "grave", "volta: batida glitch")
 
+# telas de lista: entrada com whoosh grave + papel folheando; volta com flash (arquivos diferentes da tela preta)
+for l in listas:
+    add(l["inicio"], "whoosh/ES_Swooshes, Whoosh, Deep, Low, Cinematic - Epidemic Sound.wav", "principal", f"{l['id']} lista: whoosh", alinhar="pico")
+    add(l["inicio"] + 0.02, "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav", "grave", f"{l['id']} lista: grave")
+    add(l["inicio"] + 0.08, "extras/ES_Paper, Handle, Notepad, Several Pages, Flick Through, Flip Over - Epidemic Sound.wav", "apoio",
+        f"{l['id']} lista: linhas entrando (papel)", ganho=-3)
+    add(l["fim"], "whoosh/ES_Swooshes, Whoosh, Medium, Rustle By - Epidemic Sound.mp3", "principal", f"{l['id']} volta: whoosh", alinhar="pico")
+    add(l["fim"], "extras/extras_06_camera.wav", "apoio", f"{l['id']} volta: flash de câmera")
+
 # punches
 for k, t in enumerate(punches):
     add(t, pega(WHOOSH, t), "principal", f"punch de câmera em {t}s: whoosh curto", alinhar="pico", ganho=-2)
     add(t, pega(THUD, t), "grave", f"punch em {t}s: batida leve", ganho=-3)
 
 # palavras-chave douradas (longe dos outros eventos: punch, headline, tela preta)
-ocupado = punches + [h["inicio"] for h in heads] + [br["inicio"], br["fim"]]
+ocupado = punches + [h["inicio"] for h in heads] + [br["inicio"], br["fim"]] + [t for l in listas for t in (l["inicio"], l["fim"])]
 k = 0
 for b in leg:
     if b.get("chave") is None:

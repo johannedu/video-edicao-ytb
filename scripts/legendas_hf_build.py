@@ -67,6 +67,8 @@ def caixa(t):
 marc, tw = [], []
 for b in blocos:
     dur = round(b["fim"] - b["inicio"], 3)
+    if dur < 1 / 30:  # palavra com duração zero na transcrição: o clip de 0 s ficava travado na tela (organico-minimalista1, 20/11)
+        continue
     ws = []
     for k, w in enumerate(b["palavras"]):
         eh_chave = b.get("chave") == k
