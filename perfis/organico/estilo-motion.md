@@ -9,8 +9,8 @@ Origem: pedido de Johann em 19/11/2026, a partir do `minimalista`. Tendência, n
 - **Palavras-chave na legenda:** ~1 a cada 2–4 s de fala; só palavras que interessam diretamente ao público (dinheiro, direito, prazo, número, "proibido", "de graça", o nome da pegadinha). Nunca duas seguidas.
 
 ## §1 Headline
-- Caixa preta no alto, **acima da cabeça** do especialista (topo da caixa em y≈250, fora da área da interface do Instagram), largura até 960 px, centralizada.
-- Texto: Creato Black, caixa alta, branco, 2–3 linhas, ~62 px; **1 a 3 palavras em vermelho #FF2B2B** (o choque: "PEGADINHA", "PROMETE", "13º SALÁRIO"); começa com 🚨 (ou 🚨💰, ⚠️).
+- Caixa preta no alto, **acima da cabeça** do especialista (topo da caixa em y≈300, fora da área da interface do Instagram), largura até 960 px, centralizada.
+- Texto: Creato Black, caixa alta, branco, 2–3 linhas, ~58 px; **1 a 3 palavras em vermelho #FF2B2B** (o choque: "PEGADINHA", "PROMETE", "13º SALÁRIO"); começa com 🚨 (ou 🚨💰, ⚠️).
 - Tom de notícia, sobre o assunto do vídeo: "🚨 ENTENDA A PEGADINHA NA ESCALA 5x2!", "🚨💰 NOVEMBRO PROMETE, TRABALHADOR!". O Claude propõe no mapa; Johann aprova.
 - Entrada: já visível no quadro 0, com **pop** (escala 0,85 → 1,04 → 1 em 6 quadros). A sirene pisca (escala 1 → 1,18 → 1, a cada ~0,8 s).
 - Saída do gancho: sobe e some em 5 quadros (`power3.in`), no corte. Volta no CTA com o mesmo pop.

@@ -27,6 +27,23 @@ if not itens:
     raise SystemExit("nenhum item de headline no mapa")
 
 
+EMO = os.path.join(os.path.dirname(__file__), "..", "perfis", d.get("perfil", "organico"), "pecas", "emoji")
+
+
+def emoji_svg(e):
+    """emoji → SVG do Twemoji (CC-BY 4.0) em pecas/emoji/<código>.svg, inline: o render não tem fonte de emoji colorida."""
+    out = []
+    for ch in e:
+        cp = f"{ord(ch):x}"
+        if cp in ("fe0f", "200d"):
+            continue
+        f = os.path.join(EMO, f"{cp}.svg")
+        if not os.path.exists(f):
+            raise SystemExit(f"falta o SVG do emoji {ch} ({cp}) em {EMO}")
+        out.append(open(f, encoding="utf-8").read().strip())
+    return "".join(out)
+
+
 def marca(t):
     t = html.escape(t)
     return re.sub(r"\*(.+?)\*", r'<span class="og-red">\1</span>', t)
@@ -40,8 +57,11 @@ for it in itens:
     linhas = H.get("linhas") or [H["texto"]]
     emoji = H.get("emoji", "🚨")
     corpo = "<br>".join(marca(l) for l in linhas)
-    mk = (f'<div class="og-wrap"><div id="{iid}-box" class="og-head"><div class="og-head-txt">'
-          f'<span id="{iid}-emo" class="og-emoji">{html.escape(emoji)}</span>{corpo}</div></div></div>')
+    # cada linha cabe inteira (sem quebra do navegador): Creato Black caixa alta ≈ 0,64 em por letra; 58 px no máximo
+    maior = max(len(l.replace("*", "")) for l in linhas) + 1.6  # + sirene
+    fs = min(58, int(890 / (maior * 0.64)))
+    mk = (f'<div class="og-wrap"><div id="{iid}-box" class="og-head"><div class="og-head-txt" style="font-size:{fs}px; white-space:nowrap">'
+          f'<span id="{iid}-emo" class="og-emoji">{emoji_svg(emoji)}</span>{corpo}</div></div></div>')
     sc = [f"// gerado por motion_headline.py · saida {H.get('saida', 'sobe')}",
           f'tl.fromTo("#{iid}-box", {{ scale: 0.85, opacity: 1 }}, {{ scale: 1.04, duration: 0.1, ease: "power2.out" }}, 0);',
           f'tl.to("#{iid}-box", {{ scale: 1, duration: 0.1, ease: "sine.inOut" }}, 0.1);']

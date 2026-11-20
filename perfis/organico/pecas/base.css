@@ -13,8 +13,8 @@
 .mn-branco { position: absolute; inset: 0; background: #060606; overflow: hidden; }
 .mn-branco::before { content: ""; position: absolute; inset: 0;
   background-image:
-    linear-gradient(rgba(255,255,255,0.075) 1.5px, transparent 1.5px),
-    linear-gradient(90deg, rgba(255,255,255,0.075) 1.5px, transparent 1.5px);
+    linear-gradient(rgba(255,255,255,0.11) 1.5px, transparent 1.5px),
+    linear-gradient(90deg, rgba(255,255,255,0.11) 1.5px, transparent 1.5px);
   background-size: 72px 72px; background-position: 36px 24px;
   -webkit-mask-image: radial-gradient(ellipse 75% 60% at 50% 42%, #000 35%, transparent 100%);
           mask-image: radial-gradient(ellipse 75% 60% at 50% 42%, #000 35%, transparent 100%); }
@@ -49,12 +49,12 @@
 .mn-card.mn-escondido { opacity: 0; }
 
 /* HEADLINE de notícia (gancho e CTA): caixa preta acima da cabeça, branco + palavras em vermelho, sirene */
-.og-wrap { position: absolute; left: 0; right: 0; top: 250px; display: flex; justify-content: center; }
+.og-wrap { position: absolute; left: 0; right: 0; top: 300px; display: flex; justify-content: center; }
 .og-head { position: relative; max-width: 960px;
   background: #000; border-radius: 14px; padding: 22px 34px 24px; text-align: center;
   box-shadow: 0 12px 34px rgba(0,0,0,0.55); transform-origin: 50% 0%; }
-.og-head-txt { font-family: "Creato", sans-serif; font-weight: 900; font-size: 62px; line-height: 1.08;
+.og-head-txt { font-family: "Creato", sans-serif; font-weight: 900; font-size: 58px; line-height: 1.08;
   letter-spacing: -0.01em; text-transform: uppercase; color: #fff; }
 .og-red { color: #FF2B2B; }
-.og-emoji { display: inline-block; font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
-  font-weight: 400; margin-right: 0.12em; transform-origin: 50% 60%; }
+.og-emoji { display: inline-block; margin-right: 0.18em; transform-origin: 50% 60%; vertical-align: -0.1em; }
+.og-emoji svg { width: 0.95em; height: 0.95em; display: inline-block; margin-right: 0.06em; }
