@@ -4,7 +4,7 @@ Uso: python legendas_blocos.py <pasta do vídeo> [--max_palavras 4] [--max_chars
 Lê:  estado (cortes, motions.itens com 'legenda': normal | faixa_apresentador | some), palavras.json, briefing (termos)
 Grava: _CLAUDE/legendas/legendas.json  {blocos:[{id,inicio,fim,modo,palavras:[{t,ini,fim}],chave:null}]}
        e imprime os blocos numerados para o Claude escolher as palavras-chave (campo "chave": índice da palavra).
-Regras: quebra em pontuação, em pausa ≥ 0,25 s, em corte de segmento com pausa, ao passar max_palavras/max_chars;
+Regras: quebra em pontuação, em frase nova sem ponto (maiúscula no meio, 23/11), em pausa ≥ 0,25 s, em corte de segmento com pausa, ao passar max_palavras/max_chars;
 nunca termina bloco em artigo/preposição/conjunção curta; bloco dentro de item 'some' é descartado (a tela já
 mostra o texto); o bloco segura até o próximo começar (máx. +0,6 s depois da última palavra).
 Se já existir legendas.json com chaves escolhidas, preserva as chaves dos blocos de mesmo texto.
@@ -35,6 +35,20 @@ for s in d["cortes"]["segmentos"]:
     off += f1 - f0
 total = f2s(off)
 
+# frase nova sem pontuação na transcrição (o Scribe às vezes não põe ponto): maiúscula no meio do texto abre bloco novo
+# (lote isca-playbook 23/11: "travando Se a campanha" → "travando" | "Se a campanha"). Siglas, nomes próprios e
+# sequências de título ("Saiba Mais") não quebram.
+PROPRIOS = {"laquila", "whatsapp", "meta", "google", "instagram", "facebook", "youtube"}
+def _limpa(t): return re.sub(r"[^\wà-úÀ-Ú]", "", t)
+def novafrase(i):
+    if i == 0 or i >= len(seq): return False
+    t = _limpa(seq[i]["t"]); ta = _limpa(seq[i - 1]["t"])
+    if not t or not t[0].isupper(): return False
+    if t.isupper() and len(t) > 1: return False          # sigla (CPL, CTR)
+    if t.lower() in PROPRIOS: return False
+    if ta and ta[0].isupper() and not re.search(r"[.!?;:,]$", seq[i - 1]["t"]) and ta.lower() not in PROPRIOS and not (ta.isupper() and len(ta) > 1):
+        return False                                       # sequência de título (Saiba Mais)
+    return True
 blocos, cur = [], []
 def fecha():
     global cur
@@ -45,9 +59,13 @@ for i, w in enumerate(seq):
     if cur:
         ant = cur[-1]
         chars = len(" ".join(x["t"] for x in cur + [w]))
-        quebra = (re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25
-                  or len(cur) >= a.max_palavras or chars > a.max_chars)
-        pausa = re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25
+        nf = novafrase(i)
+        # fim de frase logo depois desta palavra: aceita 1 palavra a mais para não sobrar palavra solta (23/11)
+        fim_frase_w = i + 1 >= len(seq) or novafrase(i + 1) or re.search(r"[.!?;:]$", w["t"]) or seq[i + 1]["ini"] - w["fim"] >= 0.25
+        cabe_mais = fim_frase_w and len(cur) < a.max_palavras + 1 and chars <= a.max_chars + 6
+        quebra = (re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25 or nf
+                  or ((len(cur) >= a.max_palavras or chars > a.max_chars) and not cabe_mais))
+        pausa = re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25 or nf
         if quebra:
             # não deixa palavra(s) fraca(s) no fim do bloco: leva para o começo do próximo
             levar = []
