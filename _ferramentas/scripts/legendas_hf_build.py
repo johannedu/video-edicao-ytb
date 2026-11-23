@@ -53,11 +53,24 @@ total = round((n_frames - 0.5) / 30, 3)
 POP = L.get("animacao") == "pop"  # palavra inteira com pop de escala (0 → ~1,15 → 1), sem fade; saída seca no fim do clip
 
 
-def caixa(t):
-    """legenda.json "caixa": "minuscula" → tudo minúsculo, menos siglas (IA, OAB); "sem_pontuacao" tira , . ; : do fim."""
+ESTILOS = {k: v for k, v in L.get("estilos", {}).items() if isinstance(v, dict)}  # blocos com "estilo": "<nome>" no legendas.json (ex.: hook, oferta) mudam y, tamanho, cor,
+# caixa e sombra (pedido 23/11, minimalista: hook verde maiúsculo acima da cabeça; "40% OFF" verde grande abaixo do peito).
+# Opcional: "fonte"/"peso" próprios (ex.: Creato Black, "mais gordinha") e "linhas": [1, 0.55] → cada palavra do texto
+# numa linha, com a escala de cada uma ("40%" grande em cima, "OFF" menor embaixo).
+for e in ESTILOS.values():
+    if e.get("fonte"):
+        shutil.copy2(os.path.join(fontes, e["fonte"]), os.path.join(hf, "assets", "fonts", os.path.basename(e["fonte"])))
+
+
+def caixa(t, c=None):
+    """legenda.json "caixa": "minuscula" → tudo minúsculo, menos siglas (IA, OAB); "maiuscula" → tudo maiúsculo;
+    "sem_pontuacao" tira , . ; : do fim."""
+    c = c or L.get("caixa")
     if L.get("sem_pontuacao"):
         t = t.rstrip(",.;:…")
-    if L.get("caixa") == "minuscula":
+    if c == "maiuscula":
+        return t.upper()
+    if c == "minuscula":
         nucleo = "".join(ch for ch in t if ch.isalpha())
         if not (len(nucleo) >= 2 and nucleo.isupper()):
             t = t.lower()
@@ -73,20 +86,40 @@ for b in blocos:
     for k, w in enumerate(b["palavras"]):
         eh_chave = b.get("chave") == k
         cls = "w k" if (eh_chave and CH) else ("w g" if (eh_chave and L["fonte_chave"]) else "w")
-        txt = caixa(w["t"])
+        txt = caixa(w["t"], ESTILOS.get(b.get("estilo"), {}).get("caixa"))
         if eh_chave and CH and CH.get("caixa") == "maiuscula":
             txt = txt.upper()
-        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{html.escape(txt)}</span>')
+        esc = ESTILOS.get(b.get("estilo"), {}).get("linhas")
+        if esc:  # uma linha por palavra, cada uma na sua escala
+            partes = txt.split()
+            txt_html = "".join(f'<span style="display:block;font-size:{esc[min(i, len(esc) - 1)]}em">{html.escape(p)}</span>'
+                               for i, p in enumerate(partes))
+        else:
+            txt_html = html.escape(txt)
+        ws.append(f'<span id="{b["id"]}-w{k}" class="{cls}">{txt_html}</span>')
         t = round(w["ini"] - b["inicio"], 3)
         if not POP:
             tw.append(f'tl.fromTo("#{b["id"]}-w{k}", {{ opacity: {L["apagada"]}, y: 6 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out", immediateRender: false }}, {b["inicio"] + max(0, t):.3f});')
-    marc.append(f'      <div id="{b["id"]}" class="clip bloco" data-start="{b["inicio"]}" data-duration="{dur}" data-track-index="1">'
+    ecls = (" e-" + b["estilo"]) if b.get("estilo") in ESTILOS else ""
+    marc.append(f'      <div id="{b["id"]}" class="clip bloco{ecls}" data-start="{b["inicio"]}" data-duration="{dur}" data-track-index="1">'
                 f'<div id="{b["id"]}-in" class="linha">{" ".join(ws)}</div></div>')
-    if POP:  # 0 → 1,15 em ~3,5 quadros, assenta em 1 até o quadro ~7,5 (30 fps); depois estática
+    ent = ESTILOS.get(b.get("estilo"), {}).get("entrada")
+    if ent == "sobe":  # sobe de baixo até o lugar, sem pop (pedido 23/11, "40% OFF" do minimalista)
+        tw.append(f'tl.fromTo("#{b["id"]}-in", {{ y: 160, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }}, {b["inicio"]:.3f});')
+    elif POP:  # 0 → 1,15 em ~3,5 quadros, assenta em 1 até o quadro ~7,5 (30 fps); depois estática
         tw.append(f'tl.fromTo("#{b["id"]}-in", {{ scale: 0 }}, {{ scale: 1.15, duration: 0.117, ease: "power2.out" }}, {b["inicio"]:.3f});')
         tw.append(f'tl.to("#{b["id"]}-in", {{ scale: 1, duration: 0.133, ease: "sine.inOut" }}, {b["inicio"] + 0.117:.3f});')
     else:
         tw.append(f'tl.fromTo("#{b["id"]}-in", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.12, ease: "power3.out" }}, {b["inicio"]:.3f});')
+
+css_estilos = "\n".join(
+    f'      .e-{n} {{ top: {e.get("y", a.y)}px; }} .e-{n} .linha {{ font-size: {e.get("tamanho", a.tamanho)}px; color: {e.get("cor", L["cor"])};'
+    f' text-shadow: {e.get("sombra", L["sombra"])}; letter-spacing: {e.get("espacamento", L["espacamento"])};'
+    f'{(" font-family: E" + n + ", sans-serif; font-weight: " + str(e.get("peso", 900)) + ";") if e.get("fonte") else ""}'
+    f'{(" line-height: " + str(e["altura_linha"]) + ";") if e.get("altura_linha") else ""} }}'
+    + ((f'\n      @font-face {{ font-family: "E{n}"; src: url("assets/fonts/{os.path.basename(e["fonte"])}"); font-weight: {e.get("peso", 900)}; }}')
+       if e.get("fonte") else "")
+    for n, e in ESTILOS.items())
 
 idx = f"""<!doctype html>
 <html lang="pt-BR">
@@ -106,6 +139,7 @@ idx = f"""<!doctype html>
       .w {{ display: inline-block; opacity: {1 if POP else L["apagada"]}; }}
       {('@font-face { font-family: "Chave"; src: url("assets/fonts/' + CH["fonte"] + '"); font-weight: ' + str(CH.get("peso", 900)) + '; }') if CH else ""}
       {('.k { font-family: "Chave", sans-serif; font-weight: ' + str(CH.get("peso", 900)) + '; color: ' + CH["cor"] + '; font-size: ' + str(CH.get("escala", 1.4)) + 'em; letter-spacing: ' + CH.get("espacamento", "-0.01em") + '; text-shadow: ' + CH.get("sombra", L["sombra"]) + '; }') if CH else ""}
+{css_estilos}
       .g {{ font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0; padding: 0 0.04em; }}
     </style>
   </head>

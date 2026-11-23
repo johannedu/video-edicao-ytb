@@ -31,4 +31,5 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 ## Nunca
 - Peça de interface, card ou ícone **sobre o apresentador**: todo o motion fica na tela branca.
 - Azul vivo #245FDE, off-white, brilho em texto, serifada itálica, tela dividida, apresentador desfocado: isso é do `padrao`.
+  - **Exceção (23/11, aprovada por Johann):** o hook (1ª frase) e o "40% off" da oferta usam Playfair Display SemiBold Italic, minúscula, no azul #245FDE (`pecas/legenda.json` → `estilos`). Fora desses dois pontos, vale a regra.
 - Mais de uma cor de destaque. Animação que enfeita sem explicar.
