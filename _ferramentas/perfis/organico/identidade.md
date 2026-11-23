@@ -1,6 +1,7 @@
 # Identidade — organico (Laquila)
 
 Origem: pedido de Johann em 19/11/2026. É o `minimalista` (mesmo jeito de cortar e de montar) adaptado para **conteúdo orgânico de retenção** ("edição dopaminérgica"): mais estímulo na tela, sem virar superanimação. Tendência, não regra; calibrar nos 4 primeiros vídeos (`organico-minimalista1…4`).
+**É minimalista na essência** (Johann ao aprovar os mapas, 19/11): limpo e calmo; headline, dourado, tela preta e punches entram como **toques por cima**, sem virar o `padrao` denso.
 Em uma linha: **headline de notícia no primeiro quadro, legenda de uma palavra com as palavras que importam em dourado e maiores, câmera com punch nos cortes e uma tela preta quadriculada iluminada com letras douradas e brancas.**
 
 ## Cores (azul, dourado e preto)
@@ -12,7 +13,7 @@ Em uma linha: **headline de notícia no primeiro quadro, legenda de uma palavra 
 - **Headline:** caixa preta **#000000**, texto branco, palavras de alerta em **vermelho #FF2B2B**.
 - Legenda sobre o vídeo: branca; palavra-chave dourada.
 
-## Fontes (`C:\Users\johan\Documents\edicao-video-ytb\fontes\`)
+## Fontes (`C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\fontes\`)
 - **Legenda:** Helvetica Neue Bold, uma palavra por tela (igual ao minimalista).
 - **Palavra-chave da legenda:** **Creato Display Black**, dourada, **1,4×** maior e em CAIXA ALTA (pedido de Johann, 19/11).
 - **Headline:** Creato Display Black, caixa alta.

@@ -11,7 +11,7 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 - Texto dentro do card: branco (título) e branco a 60% (descrição).
 - Legenda sobre o vídeo: branca.
 
-## Fontes (arquivos em `C:\Users\johan\Documents\edicao-video-ytb\fontes\`)
+## Fontes (arquivos em `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\fontes\`)
 - **Creato Display** em tudo, menos na legenda: Bold na tela branca e nos títulos dos cards; Regular na descrição dos cards.
 - **Legenda: Inter** (variável, `Inter-VariableFont_opsz,wght.ttf`) peso 600, `letter-spacing: -0.02em` (pedido de Johann em 19/11; ele aceita 500–600).
 - Tela branca: Bold com letras apertadas (`letter-spacing: -0.03em`), parecida com a sans das refs. **Suposição de 19/11:** as refs usam uma sans tipo Helvetica/Inter; Johann não mandou a fonte exata, então ficou a Creato. Trocar aqui se ele mandar outra.
@@ -27,6 +27,9 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 
 ## Logo
 - `marca/logo_500_branco_sem_fundo.png` (o mesmo do `padrao`). **As refs não usam logo:** usar só se o briefing pedir, pequeno, no fim. Na tela branca, recolorir para #0E3A60. **Suposição de 19/11:** o perfil é da Laquila; confirmar com Johann.
+
+## Marca
+- Sempre **Laquila** nas telas e na legenda. A transcrição escreve "lakela", "lacla", "lakla": corrigir no texto das telas (mapa/motion) e conferir antes do render (4621 e 4628, 23/11).
 
 ## Nunca
 - Peça de interface, card ou ícone **sobre o apresentador**: todo o motion fica na tela branca.

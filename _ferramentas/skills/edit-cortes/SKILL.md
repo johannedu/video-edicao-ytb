@@ -61,7 +61,8 @@ Na primeira vez, escreva os que faltam em `_ferramentas\scripts\`, teste e anote
 2. Ler `frases.txt` inteiro; marcar takes, erros, hesitações, pausas.
 3. Escrever a lista de segmentos (início/fim aproximados + texto) e os marcadores.
 4. Rodar `cortes_bordas.py`, depois `montar.py` (revisão, em segundo plano).
-5. Conferir o arquivo: duração esperada, nenhuma emenda no meio de palavra (ouvir não dá: conferir pelas palavras de borda e pela energia).
+5. **Conferir fatos:** frase com afirmação legal, técnica ou de número que pareça duvidosa vira marcador `alerta` e é citada no resumo, para Johann decidir antes do resto do fluxo (o "SUS, convênio ou particular valem igual" do organico-minimalista4 saiu no fim porque a Lei 605 dá ordem de preferência aos atestados, 20/11).
+6. Conferir o arquivo: duração esperada, nenhuma emenda no meio de palavra (ouvir não dá: conferir pelas palavras de borda e pela energia).
 
 ## Resumo no chat
 Duração do bruto → do corte, quantos segmentos, marcadores por tipo (com a linha de cada um), a sugestão de gancho (se houver) e o caminho do vídeo. Marque `aguardando_aprovacao`.
