@@ -1,0 +1,34 @@
+# Repositório privado do Johann: ferramentas + estado leve dos vídeos.
+# Vídeo pesado NÃO vai para o GitHub: vai por HD externo / Google Drive.
+
+# pastas de vídeo pesado
+videos-brutos/
+entrega videos/
+videos/*/Brutos/
+videos/*/Renders/
+videos/*/_CLAUDE/midia/
+videos/*/_CLAUDE/renders/
+videos/*/_CLAUDE/_lixo/
+videos/**/renders/
+videos/**/node_modules/
+videos/**/.thumbnails/
+
+# mídia dentro dos vídeos (estado leve fica: json, md, html, js, css, svg, fontes do motion)
+videos/**/*.mp4
+videos/**/*.MP4
+videos/**/*.mov
+videos/**/*.MOV
+videos/**/*.webm
+videos/**/*.mkv
+videos/**/*.wav
+
+# referências grandes demais para o GitHub (> 100 MB)
+_ferramentas/perfis/minimalista/referencias/criativo_03.mp4
+_ferramentas/perfis/minimalista/referencias/criativo_04.mp4
+
+# ambiente e lixo
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+_lixo/

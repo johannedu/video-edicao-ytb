@@ -1,0 +1,64 @@
+<style>
+#mo01-g { position: absolute; left: 50%; top: 1120px; width: 590px; margin-left: -295px; height: 214px; }
+#mo01-cal { position: absolute; left: 0; top: 0; width: 380px; height: 210px; perspective: 900px; }
+.mo01-fl { position: absolute; inset: 0; border-radius: 26px; overflow: hidden; background: rgba(14,14,16,0.94); border: 3px solid rgba(255,255,255,0.14);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+.mo01-mes { height: 70px; display: flex; align-items: center; justify-content: center; color: #111; font-weight: 900; font-size: 46px; letter-spacing: 0.12em;
+  background: linear-gradient(160deg, #F2CC5E, #C9952F); }
+.mo01-dias { display: flex; justify-content: center; gap: 24px; margin-top: 22px; }
+.mo01-d { position: relative; width: 130px; height: 96px; border-radius: 20px; display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 64px; color: rgba(255,255,255,0.35); background: rgba(255,255,255,0.06); }
+.mo01-on { position: absolute; inset: 0; border-radius: 20px; background: linear-gradient(160deg, #F2CC5E, #C9952F); opacity: 0; }
+.mo01-d span { position: relative; }
+#mo01-dez .mo01-mes { background: #FF2D2D; color: #fff; }
+#mo01-dez .mo01-d { color: #fff; }
+#mo01-dez { opacity: 0; }
+#mo01-moeda { position: absolute; left: 420px; top: 30px; width: 150px; height: 150px; opacity: 0; }
+#mo01-alerta { position: absolute; left: 412px; top: 20px; width: 170px; height: 170px; opacity: 0; }
+#mo01-hl .ic { display: inline-block; vertical-align: -8px; }
+</style>
+<markup>
+<div id="mo01-hl" class="lq-headline"><svg class="sir ic" width="62" height="62" viewBox="0 0 64 64"><path d="M14 50 V34 a18 18 0 0 1 36 0 V50 Z" fill="#FF2D2D"/><path d="M22 34 a10 10 0 0 1 10-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="8" y="50" width="48" height="8" rx="3" fill="#fff"/><path d="M32 4v8M6 16l6 5M58 16l-6 5" stroke="#FFD23F" stroke-width="4" stroke-linecap="round"/></svg><svg class="ic" width="62" height="62" viewBox="0 0 64 64"><defs><linearGradient id="mo01-cg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D774"/><stop offset="0.5" stop-color="#E3B341"/><stop offset="1" stop-color="#B8862A"/></linearGradient></defs><circle cx="32" cy="32" r="27" fill="url(#mo01-cg1)" stroke="#8A5F12" stroke-width="3"/><circle cx="32" cy="32" r="19" fill="none" stroke="#8A5F12" stroke-width="2.5" opacity="0.7"/><path d="M38 24 c-2-3-11-4-12 1 c-1 6 13 4 12 11 c-1 5-10 4-13 1 M32 18 v28" stroke="#6E4A0C" stroke-width="4" fill="none" stroke-linecap="round"/></svg> NOVEMBRO <span id="mo01-pro" class="lq-vermelho" style="display:inline-block">PROMETE</span>, TRABALHADOR!</div>
+<div id="mo01-g">
+  <div id="mo01-cal">
+    <div id="mo01-dez" class="mo01-fl" data-layout-allow-occlusion data-layout-allow-overlap><div class="mo01-mes">DEZ</div><div class="mo01-dias"><div class="mo01-d"><span>18</span></div><div class="mo01-d"><span>20</span></div></div></div>
+    <div id="mo01-nov" class="mo01-fl" data-layout-allow-occlusion data-layout-allow-overlap><div class="mo01-mes">NOV</div><div class="mo01-dias"><div class="mo01-d" id="mo01-d20"><div class="mo01-on"></div><span>20</span></div><div class="mo01-d" id="mo01-d30"><div class="mo01-on"></div><span>30</span></div></div></div>
+  </div>
+  <svg id="mo01-moeda" viewBox="0 0 64 64"><defs><linearGradient id="mo01-cg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D774"/><stop offset="0.5" stop-color="#E3B341"/><stop offset="1" stop-color="#B8862A"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="url(#mo01-cg2)" stroke="#8A5F12" stroke-width="2.5"/><circle cx="32" cy="32" r="20" fill="none" stroke="#8A5F12" stroke-width="2" opacity="0.7"/><path d="M38 24 c-2-3-11-4-12 1 c-1 6 13 4 12 11 c-1 5-10 4-13 1 M32 18 v28" stroke="#6E4A0C" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M15 22 a19 19 0 0 1 10-9" stroke="#FFF4C8" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/></svg>
+  <svg id="mo01-alerta" viewBox="0 0 64 64"><path d="M32 5 L61 57 H3 Z" fill="#FF2D2D" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M32 22 v18" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="48" r="3.6" fill="#fff"/></svg>
+</div>
+</markup>
+<script>
+// headline crava no frame 0 e sai seca para cima em 3,9 s
+tl.fromTo("#mo01-hl", { y: -20, scale: 0.96, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 0);
+tl.set("#mo01-pro", { transformOrigin: "50% 50%" }, 0.3);
+tl.fromTo("#mo01-pro", { scale: 1.25 }, { scale: 1, duration: 0.18, ease: "back.out(2)", immediateRender: false }, 0.3);
+tl.fromTo("#mo01-hl", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 3.9);
+// mini calendário NOV entra
+tl.fromTo("#mo01-cal", { y: 60, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.15);
+// "duas datas": 20 e 30 acendem em dourado
+tl.fromTo("#mo01-d20 .mo01-on", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 1.2);
+tl.fromTo("#mo01-d20 span", { color: "rgba(255,255,255,0.35)" }, { color: "#111111", duration: 0.1 }, 1.2);
+tl.set("#mo01-d20", { transformOrigin: "50% 50%" }, 1.2);
+tl.fromTo("#mo01-d20", { scale: 1.35 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 1.2);
+tl.fromTo("#mo01-d30 .mo01-on", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 1.6);
+tl.fromTo("#mo01-d30 span", { color: "rgba(255,255,255,0.35)" }, { color: "#111111", duration: 0.1 }, 1.6);
+tl.set("#mo01-d30", { transformOrigin: "50% 50%" }, 1.6);
+tl.fromTo("#mo01-d30", { scale: 1.35 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 1.6);
+// "bolso": a moeda pula
+tl.fromTo("#mo01-moeda", { y: 70, scale: 0.5, opacity: 0 }, { y: -30, scale: 1.1, opacity: 1, duration: 0.18, ease: "power2.out" }, 2.7);
+tl.fromTo("#mo01-moeda", { y: -30, scale: 1.1 }, { y: 0, scale: 1, duration: 0.22, ease: "bounce.out", immediateRender: false }, 2.88);
+tl.fromTo("#mo01-moeda", { filter: "brightness(1)" }, { filter: "brightness(1.35)", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 3.1);
+// "dezembro": a folha NOV vira para cima e mostra DEZ; a moeda apaga
+tl.fromTo("#mo01-dez", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 3.2);
+tl.set("#mo01-nov", { transformOrigin: "50% 0%" }, 3.2);
+tl.fromTo("#mo01-nov", { rotationX: 0, opacity: 1 }, { rotationX: 100, opacity: 0, duration: 0.3, ease: "power3.in", immediateRender: false }, 3.2);
+tl.fromTo("#mo01-moeda", { opacity: 1 }, { opacity: 0.5, duration: 0.2, immediateRender: false }, 3.3);
+// "pegadinha": o alerta vermelho bate no lugar da moeda (herói)
+tl.fromTo("#mo01-moeda", { opacity: 0.5, scale: 1 }, { opacity: 0, scale: 0.6, duration: 0.1, immediateRender: false }, 4.05);
+tl.set("#mo01-alerta", { transformOrigin: "50% 60%" }, 4.1);
+tl.fromTo("#mo01-alerta", { scale: 1.7, rotation: -12, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.2, ease: "back.out(2.4)" }, 4.1);
+tl.fromTo("#mo01-cal", { x: 0 }, { x: -10, duration: 0.05, ease: "power1.inOut", yoyo: true, repeat: 3, immediateRender: false }, 4.15);
+// saída: a folha DEZ cai no corte
+tl.fromTo("#mo01-g", { y: 0, scale: 1, opacity: 1 }, { y: 120, scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

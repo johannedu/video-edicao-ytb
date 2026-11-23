@@ -1,0 +1,131 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+#mo09-box { position: absolute; left: 50%; top: 1120px; width: 880px; margin-left: -440px; height: 214px; border-radius: 30px; background: rgba(14,14,16,0.93);
+  border: 3px solid rgba(227,179,65,0.6); box-shadow: 0 18px 44px rgba(0,0,0,0.5); padding: 24px 30px; }
+#mo09-q { display: flex; align-items: center; gap: 16px; color: #fff; font-weight: 800; font-size: 40px; white-space: nowrap; }
+#mo09-av { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(160deg, #F2CC5E, #C9952F); flex: none; }
+#mo09-data { display: inline-block; color: #E3B341; }
+#mo09-lin { display: flex; align-items: center; gap: 20px; margin-top: 22px; }
+#mo09-campo { position: relative; flex: 1; height: 80px; border-radius: 999px; border: 3px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.05);
+  display: flex; align-items: center; padding: 0 30px; font-weight: 900; font-size: 44px; color: #fff; white-space: nowrap; }
+#mo09-campo .n { color: #E3B341; display: inline-block; }
+#mo09-campo .t { display: none; }
+#mo09-ph { position: absolute; left: 30px; top: 0; line-height: 74px; font-weight: 600; font-size: 34px; color: rgba(255,255,255,0.4); }
+#mo09-car { display: inline-block; width: 4px; height: 46px; background: #E3B341; margin-left: 4px; opacity: 0; }
+#mo09-sv { position: relative; width: 80px; height: 80px; border-radius: 50%; border: 3px solid #E3B341; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo09-svf { position: absolute; inset: 0; border-radius: 50%; background: #E3B341; opacity: 0; }
+#mo09-sv svg { position: relative; width: 40px; height: 40px; }
+#mo09-ico { fill: none; stroke: #E3B341; }
+#mo09-toque { position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 4px solid rgba(255,255,255,0.85); opacity: 0; }
+#mo09-logo { position: absolute; left: 50%; top: 190px; width: 200px; height: 200px; margin-left: -100px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo09" data-width="1080" data-height="1920">
+    <div id="mo09-cena" class="clip" data-start="0" data-duration="5.2" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo09-box">
+  <div id="mo09-q"><div id="mo09-av"></div><span>Qual <span id="mo09-data">data</span> você ia deixar passar?</span></div>
+  <div id="mo09-lin">
+    <div id="mo09-campo"><div id="mo09-ph">Escreva um comentário…</div><span id="mo09-t1" class="t n">20</span><span id="mo09-t2" class="t">,&nbsp;</span><span id="mo09-t3" class="t n">30</span><span id="mo09-t4" class="t">&nbsp;ou&nbsp;</span><span id="mo09-t5" class="t n">18</span><span id="mo09-car"></span></div>
+    <div id="mo09-sv"><div id="mo09-svf"></div><svg viewBox="0 0 24 24"><path id="mo09-ico" d="M6 3 h12 v18 l-6 -4.5 L6 21 Z" stroke-width="2.4" stroke-linejoin="round"/></svg><div id="mo09-toque"></div></div>
+  </div>
+</div>
+<img id="mo09-logo" src="assets/img/logo.png" alt="">
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.2;
+tl.fromTo("#mo09-box", { y: 80, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.08);
+// "data"
+tl.set("#mo09-data", { transformOrigin: "50% 60%" }, 0.3);
+tl.fromTo("#mo09-data", { scale: 1.4 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 0.3);
+// "Comenta": o campo acende e o cursor pisca
+tl.fromTo("#mo09-campo", { borderColor: "rgba(255,255,255,0.25)" }, { borderColor: "rgba(227,179,65,1)", duration: 0.15, immediateRender: false }, 1.6);
+tl.fromTo("#mo09-ph", { opacity: 1 }, { opacity: 0, duration: 0.1, immediateRender: false }, 1.6);
+tl.fromTo("#mo09-car", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 1.6);
+tl.fromTo("#mo09-car", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 1.85);
+tl.fromTo("#mo09-car", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, 2.05);
+// digita "20, 30 ou 18" no tempo da fala (cada número dourado na hora)
+[["#mo09-t1", 2.2], ["#mo09-t2", 2.4], ["#mo09-t3", 2.6], ["#mo09-t4", 2.72], ["#mo09-t5", 2.8]].forEach(([s, t]) => {
+  tl.set(s, { display: "inline-block" }, t);
+});
+[["#mo09-t1", 2.2], ["#mo09-t3", 2.6], ["#mo09-t5", 2.8]].forEach(([s, t]) => {
+  tl.set(s, { transformOrigin: "50% 60%" }, t);
+  tl.fromTo(s, { scale: 1.5 }, { scale: 1, duration: 0.18, ease: "back.out(2)", immediateRender: false }, t);
+});
+tl.fromTo("#mo09-car", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 3.3);
+// "salva": o ícone de salvar é tocado e acende dourado
+tl.set("#mo09-toque", { transformOrigin: "50% 50%" }, 3.55);
+tl.fromTo("#mo09-toque", { scale: 0.4, opacity: 0.9 }, { scale: 1.2, opacity: 0, duration: 0.35, ease: "power2.out" }, 3.55);
+tl.fromTo("#mo09-svf", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 3.6);
+tl.fromTo("#mo09-ico", { stroke: "#E3B341", fill: "rgba(0,0,0,0)" }, { stroke: "#111111", fill: "#111111", duration: 0.1 }, 3.6);
+tl.set("#mo09-sv", { transformOrigin: "50% 50%" }, 3.6);
+tl.fromTo("#mo09-sv", { scale: 1 }, { scale: 1.18, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.6);
+// logo nos últimos 0,8 s
+tl.fromTo("#mo09-logo", { y: -40, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, D - 0.8);
+    window.__timelines["mo09"] = tl;
+  </script>
+</template>

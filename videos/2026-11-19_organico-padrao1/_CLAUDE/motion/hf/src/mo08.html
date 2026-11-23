@@ -1,0 +1,19 @@
+<style>
+.mo08-c { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+#mo08-c1 { top: 1130px; } #mo08-c2 { top: 1230px; }
+.mo08-ch { position: relative; display: inline-flex; align-items: center; border: 3px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 12px 34px;
+  background: rgba(12,12,14,0.88); color: #fff; font-weight: 900; font-size: 46px; white-space: nowrap; }
+.mo08-r { position: absolute; left: 18px; right: 18px; top: 50%; height: 8px; margin-top: -4px; border-radius: 4px; background: #FF2D2D; transform: scaleX(0); transform-origin: 0 50%; }
+</style>
+<markup>
+<div id="mo08-c1" class="mo08-c"><div class="mo08-ch">LEI NOVA<div class="mo08-r"></div></div></div>
+<div id="mo08-c2" class="mo08-c"><div class="mo08-ch">DECISÃO DO TST<div class="mo08-r"></div></div></div>
+</markup>
+<script>
+tl.fromTo("#mo08-c1", { y: 40, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 0.73);
+tl.fromTo("#mo08-c1 .mo08-r", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 1.1);
+tl.fromTo("#mo08-c1", { opacity: 1 }, { opacity: 0.55, duration: 0.2, immediateRender: false }, 1.6);
+tl.fromTo("#mo08-c2", { y: 40, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.73);
+tl.fromTo("#mo08-c2 .mo08-r", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 2.45);
+tl.fromTo(["#mo08-c1", "#mo08-c2"], { y: 0 }, { y: 160, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.03, immediateRender: false }, D - 0.24);
+</script>

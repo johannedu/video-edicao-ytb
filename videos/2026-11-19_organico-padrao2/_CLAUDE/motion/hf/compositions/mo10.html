@@ -1,0 +1,121 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+#mo10-box { position: absolute; left: 50%; top: 1120px; width: 860px; margin-left: -430px; height: 210px; border-radius: 30px; background: rgba(14,14,16,0.92);
+  border: 3px solid rgba(227,179,65,0.6); box-shadow: 0 18px 44px rgba(0,0,0,0.5); padding: 24px 30px; }
+#mo10-q { display: flex; align-items: center; gap: 16px; color: #fff; font-weight: 800; font-size: 40px; white-space: nowrap; }
+#mo10-av { width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(160deg, #F2CC5E, #C9952F); flex: none; display: flex; align-items: center; justify-content: center; }
+#mo10-af { display: inline-block; }
+#mo10-bt { position: relative; margin: 22px 0 0 auto; width: 340px; height: 82px; border-radius: 999px; border: 4px solid #E3B341; color: #E3B341;
+  font-weight: 900; font-size: 44px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+#mo10-fill { position: absolute; inset: 0; border-radius: 999px; background: #E3B341; opacity: 0; }
+#mo10-btt { position: relative; }
+#mo10-av2 { position: relative; width: 44px; height: 44px; }
+#mo10-pl { position: absolute; left: 0; top: 0; }
+#mo10-dedo { position: absolute; left: 875px; top: 1270px; width: 74px; height: 74px; margin: -37px 0 0 -37px; border-radius: 50%; background: rgba(255,255,255,0.9);
+  border: 4px solid rgba(17,17,17,0.35); box-shadow: 0 8px 24px rgba(0,0,0,0.5); opacity: 0; }
+#mo10-rip { position: absolute; left: 875px; top: 1270px; width: 140px; height: 140px; margin: -70px 0 0 -70px; border-radius: 50%; border: 5px solid #fff; opacity: 0; }
+#mo10-logo { position: absolute; left: 50%; top: 190px; width: 200px; height: 200px; margin-left: -100px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo10" data-width="1080" data-height="1920">
+    <div id="mo10-cena" class="clip" data-start="0" data-duration="2.2" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo10-box">
+  <div id="mo10-q"><div id="mo10-av"><svg width="34" height="34" viewBox="0 0 24 24" fill="#111"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21 a8.5 8 0 0 1 17 0 Z"/></svg></div><span>quem voltou de <span id="mo10-af" class="lq-dourado">afastamento</span></span></div>
+  <div id="mo10-bt"><div id="mo10-fill"></div><span id="mo10-btt">Enviar</span>
+    <div id="mo10-av2"><svg id="mo10-pl" width="44" height="44" viewBox="0 0 24 24"><path d="M2 11.5 L22 3 L15 21 L11.5 13 Z" fill="#E3B341"/><path d="M11.5 13 L22 3" stroke="#111" stroke-width="1.4"/></svg></div>
+  </div>
+</div>
+<div id="mo10-rip" data-layout-allow-occlusion data-layout-allow-overlap></div>
+<div id="mo10-dedo" data-layout-allow-occlusion data-layout-allow-overlap></div>
+<img id="mo10-logo" src="assets/img/logo.png" alt="">
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 2.2;
+// "Manda": o card de envio entra
+tl.fromTo("#mo10-box", { y: 80, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(1.6)" }, 0.0);
+// o dedo toca no botão
+tl.fromTo("#mo10-dedo", { x: 80, y: 90, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.2, ease: "power3.out" }, 0.15);
+tl.set("#mo10-dedo", { transformOrigin: "50% 50%" }, 0.38);
+tl.fromTo("#mo10-dedo", { scale: 1 }, { scale: 0.82, duration: 0.07, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 0.38);
+tl.set("#mo10-rip", { transformOrigin: "50% 50%" }, 0.42);
+tl.fromTo("#mo10-rip", { scale: 0.4, opacity: 0.9 }, { scale: 1.3, opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 0.42);
+tl.fromTo("#mo10-fill", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 0.42);
+tl.fromTo("#mo10-btt", { color: "#E3B341" }, { color: "#111111", duration: 0.1 }, 0.42);
+tl.set("#mo10-bt", { transformOrigin: "50% 50%" }, 0.42);
+tl.fromTo("#mo10-bt", { scale: 1 }, { scale: 1.07, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 0.42);
+// o avião de papel sai voando
+tl.fromTo("#mo10-pl", { x: 0, y: 0, rotation: 0, opacity: 1 }, { x: 260, y: -330, rotation: -12, opacity: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, 0.5);
+tl.fromTo("#mo10-dedo", { opacity: 1 }, { opacity: 0, y: 40, duration: 0.18, ease: "power2.in", immediateRender: false }, 0.65);
+// "afastamento" acende
+tl.set("#mo10-af", { transformOrigin: "50% 50%" }, 1.5);
+tl.fromTo("#mo10-af", { scale: 1.3 }, { scale: 1, duration: 0.2, ease: "back.out(2.2)", immediateRender: false }, 1.5);
+// logo nos últimos 0,8 s
+tl.fromTo("#mo10-logo", { y: -40, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, D - 0.8);
+    window.__timelines["mo10"] = tl;
+  </script>
+</template>

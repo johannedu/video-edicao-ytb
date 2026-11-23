@@ -1,0 +1,31 @@
+<style>
+#mo02-g { position: absolute; left: 0; right: 0; top: 1115px; height: 230px; }
+#mo02-et { position: absolute; left: 50%; top: 0; transform: translateX(-50%); white-space: nowrap; padding: 8px 26px; border-radius: 14px;
+  background: linear-gradient(160deg, #F2CC5E, #C9952F); color: #111; font-weight: 900; font-size: 34px; letter-spacing: 0.18em; box-shadow: 0 10px 26px rgba(0,0,0,0.4); }
+.mo02-c { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; display: inline-flex; align-items: center; gap: 16px;
+  border: 3px solid #E3B341; border-radius: 999px; padding: 12px 30px; background: rgba(14,14,16,0.92); color: #fff; font-weight: 800; font-size: 38px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45); }
+#mo02-c1 { top: 78px; }
+#mo02-c2 { top: 158px; }
+.mo02-ok { width: 46px; height: 46px; border-radius: 50%; background: #E3B341; display: flex; align-items: center; justify-content: center; flex: none; }
+</style>
+<markup>
+<div id="mo02-g">
+  <div id="mo02-et">EXEMPLO</div>
+  <div id="mo02-c1" class="mo02-c"><span>AVISO <span class="lq-dourado">INDENIZADO</span></span><div class="mo02-ok" id="mo02-ok1"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div></div>
+  <div id="mo02-c2" class="mo02-c"><span>FÉRIAS VENCIDAS <span class="lq-dourado">JÁ TIRADAS</span></span><div class="mo02-ok" id="mo02-ok2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div></div>
+</div>
+</markup>
+<script>
+// "Exemplo": etiqueta dourada crava
+tl.fromTo("#mo02-et", { y: 30, scale: 1.4, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 0.07);
+// "aviso": primeira premissa sobe; "indenizado": ✓ bate
+tl.fromTo("#mo02-c1", { y: 50, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.67);
+tl.fromTo("#mo02-ok1", { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.22, ease: "back.out(2.4)" }, 1.07);
+// "férias": segunda premissa sobe; "tiradas": ✓ bate (a primeira apaga para 0,5)
+tl.fromTo("#mo02-c1", { opacity: 1 }, { opacity: 0.5, duration: 0.15, immediateRender: false }, 1.97);
+tl.fromTo("#mo02-c2", { y: 50, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 1.97);
+tl.fromTo("#mo02-ok2", { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.22, ease: "back.out(2.4)" }, 2.97);
+// saída: as premissas sobem (viram o cabeçalho do recibo)
+tl.fromTo("#mo02-g", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

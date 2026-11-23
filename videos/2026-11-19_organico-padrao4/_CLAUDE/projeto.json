@@ -1,0 +1,2587 @@
+{
+  "projeto": "2026-11-19_organico-padrao4",
+  "perfil": "organico-padrao",
+  "criado_em": "2026-11-19",
+  "ferramentas": {
+    "hyperframes": "0.9.70"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "b4e6b32d84b5"
+    },
+    "mapa": {
+      "cortes": "574bce2e6afe"
+    },
+    "motion": {
+      "cortes": "574bce2e6afe",
+      "motions.plano": "a7d90000cfec"
+    },
+    "legendas": {
+      "cortes": "574bce2e6afe",
+      "motions.itens": "2f8b71b62e43"
+    },
+    "camera": {
+      "cortes": "574bce2e6afe",
+      "motions.itens": "2f8b71b62e43"
+    },
+    "som": {
+      "cortes": "574bce2e6afe",
+      "motions.itens": "2f8b71b62e43",
+      "camera": "2988d2404815"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "../../videos-brutos/organico-padrao4.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/organico-padrao4_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/organico-padrao4_16k.wav",
+    "info": {
+      "duracao": 137.6,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "bruto_resolucao": "3840x2160 (4K)",
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada, 4K reduzido para 1080×1920)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -22.3,
+      "speaker_0": -42.5
+    },
+    "n_palavras": 307,
+    "n_frases": 53,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)",
+    "custo_usd_aprox": 0.01
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 8.0667,
+        "fim": 11.4333,
+        "texto": "42 horas em cinco dias. Faz essa conta comigo.",
+        "de": "w0017",
+        "ate": "w0025"
+      },
+      {
+        "id": "s002",
+        "inicio": 14.2667,
+        "fim": 14.6667,
+        "texto": "42",
+        "de": "w0030",
+        "ate": "w0030"
+      },
+      {
+        "id": "s003",
+        "inicio": 14.8667,
+        "fim": 16.0,
+        "texto": "dividido por cinco.",
+        "de": "w0031",
+        "ate": "w0033"
+      },
+      {
+        "id": "s004",
+        "inicio": 18.4667,
+        "fim": 20.6333,
+        "texto": "Oito horas e 24 minutos por dia.",
+        "de": "w0041",
+        "ate": "w0047"
+      },
+      {
+        "id": "s005",
+        "inicio": 24.9333,
+        "fim": 26.2,
+        "texto": "Só que a Constituição",
+        "de": "w0058",
+        "ate": "w0061"
+      },
+      {
+        "id": "s006",
+        "inicio": 26.4333,
+        "fim": 29.2333,
+        "texto": "limita o dia em oito horas.",
+        "de": "w0062",
+        "ate": "w0067"
+      },
+      {
+        "id": "s007",
+        "inicio": 32.9333,
+        "fim": 36.3667,
+        "texto": "E pra passar disso, a emenda precisa ter acordo coletivo.",
+        "de": "w0077",
+        "ate": "w0086"
+      },
+      {
+        "id": "s008",
+        "inicio": 38.6,
+        "fim": 40.4,
+        "texto": "Aí o STF entrou.",
+        "de": "w0091",
+        "ate": "w0094"
+      },
+      {
+        "id": "s009",
+        "inicio": 48.0667,
+        "fim": 49.5,
+        "texto": "No dia 12 de novembro,",
+        "de": "w0107",
+        "ate": "w0111"
+      },
+      {
+        "id": "s010",
+        "inicio": 49.9333,
+        "fim": 52.1333,
+        "texto": "o ministro Flávio Dino liberou-",
+        "de": "w0112",
+        "ate": "w0116"
+      },
+      {
+        "id": "s011",
+        "inicio": 65.7667,
+        "fim": 66.6333,
+        "texto": "Por liminar,",
+        "de": "w0137",
+        "ate": "w0138"
+      },
+      {
+        "id": "s012",
+        "inicio": 66.8333,
+        "fim": 68.4333,
+        "texto": "às 08:24,",
+        "de": "w0139",
+        "ate": "w0140"
+      },
+      {
+        "id": "s013",
+        "inicio": 68.9,
+        "fim": 70.2333,
+        "texto": "sem hora extra.",
+        "de": "w0141",
+        "ate": "w0143"
+      },
+      {
+        "id": "s014",
+        "inicio": 72.3,
+        "fim": 72.8,
+        "texto": "Mesmo",
+        "de": "w0147",
+        "ate": "w0147"
+      },
+      {
+        "id": "s015",
+        "inicio": 73.3,
+        "fim": 74.0,
+        "texto": "sem acordo.",
+        "de": "w0148",
+        "ate": "w0149"
+      },
+      {
+        "id": "s016",
+        "inicio": 76.3667,
+        "fim": 78.1667,
+        "texto": "Essa liminar vale hoje.",
+        "de": "w0154",
+        "ate": "w0157"
+      },
+      {
+        "id": "s017",
+        "inicio": 82.2333,
+        "fim": 84.2333,
+        "texto": "Mas o plenário ainda vai julgar",
+        "de": "w0170",
+        "ate": "w0175"
+      },
+      {
+        "id": "s019",
+        "inicio": 95.5333,
+        "fim": 99.0333,
+        "texto": "O que já é certo, a partir do dia 16 de dezembro.",
+        "de": "w0213",
+        "ate": "w0224"
+      },
+      {
+        "id": "s020",
+        "inicio": 104.7667,
+        "fim": 107.2,
+        "texto": "Duas folgas até 42 horas",
+        "de": "w0236",
+        "ate": "w0240"
+      },
+      {
+        "id": "s021",
+        "inicio": 107.4333,
+        "fim": 108.5,
+        "texto": "e o mesmo salário.",
+        "de": "w0241",
+        "ate": "w0244"
+      },
+      {
+        "id": "s022",
+        "inicio": 111.7333,
+        "fim": 113.7333,
+        "texto": "E em dezembro de 2027,",
+        "de": "w0252",
+        "ate": "w0256"
+      },
+      {
+        "id": "s023",
+        "inicio": 114.2667,
+        "fim": 115.0333,
+        "texto": "40 horas.",
+        "de": "w0257",
+        "ate": "w0258"
+      },
+      {
+        "id": "s024",
+        "inicio": 120.5667,
+        "fim": 122.9667,
+        "texto": "E a sua empresa vai fazer oito horas",
+        "de": "w0267",
+        "ate": "w0274"
+      },
+      {
+        "id": "s025",
+        "inicio": 123.1333,
+        "fim": 124.2667,
+        "texto": "ou 08:24?",
+        "de": "w0275",
+        "ate": "w0276"
+      },
+      {
+        "id": "s026",
+        "inicio": 134.8333,
+        "fim": 137.0667,
+        "texto": "Comenta e segue pra saber se muda",
+        "de": "w0301",
+        "ate": "w0307"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -40.2
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "hesitacao",
+      "tempo": 14.58,
+      "texto": "som sem palavra entre '42' e 'dividido' (cortado): conferir",
+      "id": "m001"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 26.14,
+      "texto": "som sem palavra entre 'Constituição' e 'limita' (cortado): conferir",
+      "id": "m002"
+    },
+    {
+      "tipo": "alerta",
+      "tempo": 52.0,
+      "texto": "'o ministro Flavio Dino liberou-' emenda com 'por liminar, as 8h24' (retomada depois da conversa); conferir a emenda",
+      "id": "m003"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 66.58,
+      "texto": "som sem palavra entre 'liminar,' e 'às' (cortado): conferir",
+      "id": "m004"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 68.36,
+      "texto": "som sem palavra entre '08:24,' e 'sem' (cortado): conferir",
+      "id": "m005"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 113.66,
+      "texto": "som sem palavra entre '2027,' e '40' (cortado): conferir",
+      "id": "m006"
+    },
+    {
+      "tipo": "duvida_take",
+      "tempo": 134.9,
+      "texto": "CTA: usei o ultimo take 'Comenta e segue pra saber se muda' (o de 2:09,5 saiu 'saber segunda')",
+      "id": "m007"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 7.067,
+      "tipo": "orgânico",
+      "fechamento_inicio": 42.1,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0.0,
+        "fim": 7.067,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "HEADLINE no frame 0: '🚨 ESCALA 5x2: 8h24 POR DIA?' com 8h24 em vermelho; segura até 3,4 s e sai seca para cima. Embaixo, a conta se faz na tela: '42h' dourado em '42', '÷ 5 DIAS' em 'cinco'; no corte 3,367 a conta vira calculadora: '42 ÷ 5' e, em '24', o resultado '= 8h24 POR DIA' bate gigante com gradiente dourado",
+        "gatilhos": [
+          {
+            "palavra": "42",
+            "tempo": 0.2
+          },
+          {
+            "palavra": "cinco",
+            "tempo": 1.3
+          },
+          {
+            "palavra": "conta",
+            "tempo": 2.6
+          },
+          {
+            "palavra": "42",
+            "tempo": 3.5
+          },
+          {
+            "palavra": "cinco",
+            "tempo": 4.5
+          },
+          {
+            "palavra": "Oito",
+            "tempo": 5.0
+          },
+          {
+            "palavra": "24",
+            "tempo": 5.8
+          }
+        ],
+        "saida": "resultado vira etiqueta e sai no corte 7,067",
+        "camera": {
+          "durante": "rosto sobe ~50 px pela conta embaixo; punch 1,08× no corte 3,367 ('42')"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "storyboard": {
+          "conceito": "a conta feita junto com quem assiste",
+          "camadas": "topo: headline; meio: Johann; baixo: conta / calculadora",
+          "camera_virtual": "os números deslizam e se reorganizam como um grupo centrado",
+          "batidas": [
+            {
+              "tempo": 0.0,
+              "o_que": "headline crava"
+            },
+            {
+              "tempo": 0.2,
+              "o_que": "42h"
+            },
+            {
+              "tempo": 1.3,
+              "o_que": "÷ 5"
+            },
+            {
+              "tempo": 3.5,
+              "o_que": "calculadora"
+            },
+            {
+              "tempo": 5.8,
+              "o_que": "= 8h24 (herói)"
+            }
+          ],
+          "heroi": "o 8h24",
+          "vida": "cursor da calculadora piscando",
+          "saida": "vira etiqueta"
+        },
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 7.067,
+        "fim": 11.133,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Tela dividida: ícone de livro 'CONSTITUIÇÃO' em 'Constituição'; uma barra de horas sobe até a linha vermelha 'LIMITE: 8h' em 'oito horas'; a barra de 8h24 passa da linha e o excesso pisca vermelho",
+        "gatilhos": [
+          {
+            "palavra": "Constituição",
+            "tempo": 7.4
+          },
+          {
+            "palavra": "limita",
+            "tempo": 8.4
+          },
+          {
+            "palavra": "oito",
+            "tempo": 10.3
+          },
+          {
+            "palavra": "horas",
+            "tempo": 10.6
+          }
+        ],
+        "saida": "painel sobe e sai no corte 11,133",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "escuro-quadriculado",
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 11.133,
+        "fim": 14.567,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Chip escuro com aperto de mão: 'PRECISA DE ACORDO COLETIVO' com ACORDO COLETIVO dourado em 'acordo'",
+        "gatilhos": [
+          {
+            "palavra": "passar",
+            "tempo": 11.5
+          },
+          {
+            "palavra": "emenda",
+            "tempo": 12.4
+          },
+          {
+            "palavra": "acordo",
+            "tempo": 13.5
+          },
+          {
+            "palavra": "coletivo",
+            "tempo": 14.0
+          }
+        ],
+        "saida": "chip cai no corte 14,567",
+        "camera": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 14.567,
+        "fim": 20.0,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela de troca: kicker 'AÍ O' e 'STF ENTROU' grande em dourado em 'STF'; depois '12 DE NOVEMBRO' em '12' e 'MINISTRO FLÁVIO DINO' em 'Flávio' (nome fica ≥0,8 s)",
+        "gatilhos": [
+          {
+            "palavra": "STF",
+            "tempo": 15.5
+          },
+          {
+            "palavra": "entrou",
+            "tempo": 16.0
+          },
+          {
+            "palavra": "12",
+            "tempo": 16.8
+          },
+          {
+            "palavra": "ministro",
+            "tempo": 18.0
+          },
+          {
+            "palavra": "Flávio",
+            "tempo": 18.7
+          },
+          {
+            "palavra": "liberou",
+            "tempo": 19.5
+          }
+        ],
+        "saida": "speed ramp para baixo no corte 20,0",
+        "camera": {
+          "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+          "depois": "chega de baixo e freia (0,5 s)"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "escuro-quadriculado",
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 20.0,
+        "fim": 25.0,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Carimbo dourado 'LIMINAR' bate em 'liminar'; ao lado 'JORNADA 8h24 ✓' em '08:24'; 'SEM HORA EXTRA' em 'extra'; 'MESMO SEM ACORDO' em 'acordo' (um chip troca pelo outro, sempre um protagonista)",
+        "gatilhos": [
+          {
+            "palavra": "liminar",
+            "tempo": 20.3
+          },
+          {
+            "palavra": "08:24",
+            "tempo": 21.2
+          },
+          {
+            "palavra": "hora",
+            "tempo": 23.0
+          },
+          {
+            "palavra": "extra",
+            "tempo": 23.4
+          },
+          {
+            "palavra": "acordo",
+            "tempo": 24.6
+          }
+        ],
+        "saida": "chip cai no corte 25,0",
+        "camera": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 25.0,
+        "fim": 28.8,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Tela dividida: painel de status em 3 linhas: 'LIMINAR · VALE HOJE ✓' (dourado) em 'hoje'; 'PLENÁRIO · VAI JULGAR ⏳' em 'plenário'; 'GOVERNO · DECRETO PROMETIDO 📄' em 'decreto'",
+        "gatilhos": [
+          {
+            "palavra": "liminar",
+            "tempo": 25.3
+          },
+          {
+            "palavra": "hoje",
+            "tempo": 26.3
+          },
+          {
+            "palavra": "plenário",
+            "tempo": 27.2
+          },
+          {
+            "palavra": "julgar",
+            "tempo": 28.3
+          }
+        ],
+        "saida": "painel sobe e sai no corte 31,033",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "escuro-quadriculado",
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 28.8,
+        "fim": 32.3,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela de troca: kicker 'O QUE JÁ É CERTO' em 'certo'; '16 DE DEZEMBRO' gigante em dourado com gradiente em '16'",
+        "gatilhos": [
+          {
+            "palavra": "certo",
+            "tempo": 29.467
+          },
+          {
+            "palavra": "partir",
+            "tempo": 30.067
+          },
+          {
+            "palavra": "16",
+            "tempo": 30.967
+          },
+          {
+            "palavra": "dezembro",
+            "tempo": 31.667
+          }
+        ],
+        "saida": "speed ramp para baixo no corte 34,533",
+        "camera": {
+          "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+          "depois": "chega de baixo e freia (0,5 s)"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "escuro-quadriculado",
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 32.3,
+        "fim": 35.8,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Três chips dourados em cascata sob a legenda: '2 FOLGAS' em 'Duas', 'ATÉ 42h' em '42', 'MESMO SALÁRIO' em 'salário' (o grupo recentraliza a cada chip)",
+        "gatilhos": [
+          {
+            "palavra": "Duas",
+            "tempo": 32.367
+          },
+          {
+            "palavra": "folgas",
+            "tempo": 32.667
+          },
+          {
+            "palavra": "42",
+            "tempo": 33.867
+          },
+          {
+            "palavra": "mesmo",
+            "tempo": 34.967
+          },
+          {
+            "palavra": "salário",
+            "tempo": 35.267
+          }
+        ],
+        "saida": "chips caem no corte 38,033",
+        "camera": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo09",
+        "inicio": 35.8,
+        "fim": 38.567,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Tela dividida: linha do tempo 'DEZ/2026 · 42h' → 'DEZ/2027' que anda em '2027'; em '40' o número '40h' bate gigante em dourado",
+        "gatilhos": [
+          {
+            "palavra": "dezembro",
+            "tempo": 36.067
+          },
+          {
+            "palavra": "2027",
+            "tempo": 36.867
+          },
+          {
+            "palavra": "40",
+            "tempo": 37.867
+          }
+        ],
+        "saida": "painel sobe e sai no corte 40,8",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "escuro-quadriculado",
+        "status": "construido"
+      },
+      {
+        "id": "mo10",
+        "inicio": 38.567,
+        "fim": 42.1,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Pergunta: dois botões lado a lado, '8h' e '8h24', que acendem em dourado um de cada vez em 'oito horas' e em '08:24', com um '?' grande entre eles",
+        "gatilhos": [
+          {
+            "palavra": "empresa",
+            "tempo": 38.867
+          },
+          {
+            "palavra": "oito",
+            "tempo": 40.267
+          },
+          {
+            "palavra": "ou",
+            "tempo": 41.067
+          },
+          {
+            "palavra": "08:24",
+            "tempo": 41.167
+          }
+        ],
+        "saida": "botões viram a caixa de comentário do mo11",
+        "camera": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo11",
+        "inicio": 42.1,
+        "fim": 44.334,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "CTA: caixa de comentário escura digita '8h ou 8h24?' e um botão 'Seguir' com borda dourada é tocado em 'segue'; logo Laquila nos últimos 0,8 s",
+        "gatilhos": [
+          {
+            "palavra": "Comenta",
+            "tempo": 42.167
+          },
+          {
+            "palavra": "segue",
+            "tempo": 43.067
+          },
+          {
+            "palavra": "muda",
+            "tempo": 43.967
+          }
+        ],
+        "saida": "logo segura até o fim",
+        "camera": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v03.mov",
+      "versao": 3,
+      "frames": 1331,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "rosto sobe ~50 px pela conta embaixo; punch 1,08× no corte 3,367 ('42')"
+        },
+        "mo02": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo03": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "mo04": {
+          "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+          "depois": "chega de baixo e freia (0,5 s)"
+        },
+        "mo05": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "mo06": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo07": {
+          "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+          "depois": "chega de baixo e freia (0,5 s)"
+        },
+        "mo08": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "mo09": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo10": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        },
+        "mo11": {
+          "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "Constituição",
+          "tempo": 7.4,
+          "o_que": "(tela dividida: só enquadramento)"
+        },
+        {
+          "palavra": "liminar",
+          "tempo": 20.3,
+          "o_que": "punch seco 1,08×"
+        },
+        {
+          "palavra": "salário",
+          "tempo": 35.267,
+          "o_que": "punch 1,08×"
+        }
+      ]
+    },
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v02.mp4",
+      "versao": 2,
+      "quadros": 1330
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "sobe",
+        "de": 0.0,
+        "ate": 7.067,
+        "dy": -50,
+        "nota": "peça embaixo (mo01)"
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 3.367,
+        "alvo": 1.08,
+        "nota": "42"
+      },
+      {
+        "id": "cam03",
+        "tipo": "chega",
+        "desde": 11.133,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "painel do mo02 saiu"
+      },
+      {
+        "id": "cam04",
+        "tipo": "sobe",
+        "de": 11.133,
+        "ate": 14.567,
+        "dy": -50,
+        "nota": "peça embaixo (mo03)"
+      },
+      {
+        "id": "cam05",
+        "tipo": "acelera",
+        "ate": 14.567,
+        "dur": 0.22,
+        "forca": 0.12,
+        "nota": "entra na tela cheia (mo04)"
+      },
+      {
+        "id": "cam06",
+        "tipo": "chega",
+        "desde": 20.0,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "speed ramp do mo04 saiu"
+      },
+      {
+        "id": "cam07",
+        "tipo": "sobe",
+        "de": 20.0,
+        "ate": 25.0,
+        "dy": -50,
+        "nota": "peça embaixo (mo05)"
+      },
+      {
+        "id": "cam08",
+        "tipo": "punch",
+        "tempo": 20.3,
+        "alvo": 1.1,
+        "nota": "liminar"
+      },
+      {
+        "id": "cam09",
+        "tipo": "acelera",
+        "ate": 28.8,
+        "dur": 0.22,
+        "forca": 0.12,
+        "nota": "entra na tela cheia (mo07)"
+      },
+      {
+        "id": "cam10",
+        "tipo": "chega",
+        "desde": 32.3,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "speed ramp do mo07 saiu"
+      },
+      {
+        "id": "cam11",
+        "tipo": "sobe",
+        "de": 32.3,
+        "ate": 35.8,
+        "dy": -50,
+        "nota": "peça embaixo (mo08)"
+      },
+      {
+        "id": "cam12",
+        "tipo": "punch",
+        "tempo": 35.267,
+        "alvo": 1.08,
+        "nota": "salário"
+      },
+      {
+        "id": "cam13",
+        "tipo": "chega",
+        "desde": 38.567,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "painel do mo09 saiu"
+      },
+      {
+        "id": "cam14",
+        "tipo": "sobe",
+        "de": 38.567,
+        "ate": 44.334,
+        "dy": -50,
+        "nota": "peça embaixo (mo10, mo11)"
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.2,
+      "push": 0.04,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico de Johann, inteiro e bem presente",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx02",
+        "tempo": 0.0,
+        "arquivo": "impact/impact_20_deep-impact.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -2,
+        "max": 2.2,
+        "evento": "mo01 headline_crava: faixa preta da headline com sirene vermelha já na tela no frame 0, assenta seca",
+        "inicio": 0,
+        "ganho_db": -19.6,
+        "dur": 1.79
+      },
+      {
+        "id": "sfx03",
+        "tempo": 0.03,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo01 headline_crava: faixa preta da headline com sirene vermelha já na tela no frame 0, assenta seca",
+        "inicio": 0.03,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "id": "sfx04",
+        "tempo": 0.2,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo01 numero_bate: 42h dourado bate no centro com pop",
+        "inicio": 0.1667,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx05",
+        "tempo": 0.2,
+        "arquivo": "pop/pop_01_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 numero_bate: 42h dourado bate no centro com pop",
+        "inicio": 0.1667,
+        "ganho_db": -13.6,
+        "dur": 0.37
+      },
+      {
+        "id": "sfx06",
+        "tempo": 0.5,
+        "arquivo": "extras/ES_User Interface, Alert, Notification, Video Game, Error, Wrong, Negative 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo01 palavra_alerta_bate: 8h24 vermelho dá um pulo na headline",
+        "inicio": 0.4667,
+        "ganho_db": -21.8,
+        "dur": 0.597
+      },
+      {
+        "id": "sfx07",
+        "tempo": 1.3,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 numero_entra: ÷ 5 DIAS desliza da direita e o 42h abre espaço",
+        "inicio": 1.2667,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx08",
+        "tempo": 2.6,
+        "arquivo": "pop/ES_User Interface, Alert, Pops, Dull, Swallow, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.2,
+        "evento": "mo01 conta_pulsa: a conta 42h ÷ 5 DIAS pulsa",
+        "inicio": 2.5667,
+        "ganho_db": -0.8,
+        "dur": 0.283
+      },
+      {
+        "id": "sfx09",
+        "tempo": 3.367,
+        "arquivo": "pop/pop_04_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo01 calculadora_entra: a conta vira visor de calculadora escuro que sobe com mola",
+        "inicio": 3.3337,
+        "ganho_db": -8.3,
+        "dur": 0.547
+      },
+      {
+        "id": "sfx10",
+        "tempo": 3.4,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo01 headline_sai: headline sai seca para cima (whoosh curto)",
+        "inicio": 3.23,
+        "ganho_db": -19.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx11",
+        "tempo": 3.5,
+        "arquivo": "click/click_35_ui-typing.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo01 tecla_digita: 42 aparece no visor (tecla)",
+        "inicio": 3.4667,
+        "ganho_db": -26.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx12",
+        "tempo": 4.35,
+        "arquivo": "click/click_38_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo01 tecla_digita: ÷ e 5 aparecem no visor, um depois do outro (duas teclas) (tecla 1)",
+        "inicio": 4.3167,
+        "ganho_db": -5.5,
+        "dur": 0.211
+      },
+      {
+        "id": "sfx13",
+        "tempo": 4.425,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo01 tecla_digita: ÷ e 5 aparecem no visor, um depois do outro (duas teclas) (tecla 2)",
+        "inicio": 4.3917,
+        "ganho_db": -7.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx14",
+        "tempo": 5.0,
+        "arquivo": "click/click_43_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo01 tecla_igual: a conta sobe para a linha de cima e aparece = 8h (tecla de igual)",
+        "inicio": 4.9667,
+        "ganho_db": -5.3,
+        "dur": 0.153
+      },
+      {
+        "id": "sfx15",
+        "tempo": 5.03,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo01 tecla_igual: a conta sobe para a linha de cima e aparece = 8h (tecla de igual)",
+        "inicio": 4.9967,
+        "ganho_db": -24.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx16",
+        "tempo": 5.8,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 2.2,
+        "evento": "mo01 resultado_bate: 24 dourado gigante bate com pop e POR DIA entra (herói)",
+        "inicio": 5.7667,
+        "ganho_db": -11.0,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx17",
+        "tempo": 5.8,
+        "arquivo": "pop/ES_Water, Bubbles, Bubble, Single Pop 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 resultado_bate: 24 dourado gigante bate com pop e POR DIA entra (herói)",
+        "inicio": 5.7667,
+        "ganho_db": -19.4,
+        "dur": 0.407
+      },
+      {
+        "id": "sfx18",
+        "tempo": 5.85,
+        "arquivo": "extras/ES_Magic, Shimmer, Shing, Ringing Chime - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "doce",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo01 resultado_bate: 24 dourado gigante bate com pop e POR DIA entra (herói)",
+        "inicio": 5.63,
+        "ganho_db": -12.1,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx19",
+        "tempo": 6.55,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo01 vira_etiqueta: visor encolhe e vira etiqueta",
+        "inicio": 6.5,
+        "ganho_db": -10.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx20",
+        "tempo": 6.847,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo01 sai_para_baixo: etiqueta cai no corte",
+        "inicio": 6.517,
+        "ganho_db": -16.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx21",
+        "tempo": 7.067,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo02 painel_desce: painel escuro de tela dividida, conteúdo desce de cima",
+        "inicio": 6.697,
+        "ganho_db": -0.1,
+        "dur": 1.098
+      },
+      {
+        "id": "sfx22",
+        "tempo": 7.4,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo02 livro_crava: livro dourado da Constituição crava com giro curto",
+        "inicio": 7.3667,
+        "ganho_db": -4.7,
+        "dur": 0.542
+      },
+      {
+        "id": "sfx23",
+        "tempo": 7.4,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo02 livro_crava: livro dourado da Constituição crava com giro curto",
+        "inicio": 7.3667,
+        "ganho_db": -19.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx24",
+        "tempo": 10.0,
+        "arquivo": "riser/ES_Designed, Riser, Short, Fast, Build Up, Suspenseful - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "evento": "mo02 barra_sobe: barra de horas dourada sobe devagar até 8h24",
+        "inicio": 8.07,
+        "ganho_db": -13.5,
+        "dur": 2.28
+      },
+      {
+        "id": "sfx25",
+        "tempo": 10.0,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo02 barra_sobe: barra de horas dourada sobe devagar até 8h24",
+        "inicio": 9.9667,
+        "ganho_db": -15.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx26",
+        "tempo": 10.3,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.6,
+        "evento": "mo02 linha_risca: linha vermelha tracejada LIMITE: 8h risca a barra",
+        "inicio": 10.17,
+        "ganho_db": -17.5,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx27",
+        "tempo": 10.35,
+        "arquivo": "extras/extras_65_error.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo02 linha_risca: linha vermelha tracejada LIMITE: 8h risca a barra",
+        "inicio": 10.3167,
+        "ganho_db": -24.4,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx28",
+        "tempo": 10.6,
+        "arquivo": "extras/extras_21_beep.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo02 alerta_pisca: o excesso acima da linha pisca vermelho (bip de alerta)",
+        "inicio": 10.5667,
+        "ganho_db": -14.1,
+        "dur": 1.114
+      },
+      {
+        "id": "sfx29",
+        "tempo": 10.863,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo02 painel_sobe: conteúdo sobe rápido e sai",
+        "inicio": 10.573,
+        "ganho_db": -13.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx30",
+        "tempo": 11.133,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "cam03 câmera chega de baixo e freia",
+        "inicio": 10.513,
+        "ganho_db": -14.2,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx31",
+        "tempo": 11.5,
+        "arquivo": "pop/pop_13_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo03 chip_entra: chip escuro com aperto de mão PRECISA DE ACORDO COLETIVO sobe com mola",
+        "inicio": 11.4667,
+        "ganho_db": -20.5,
+        "dur": 0.532
+      },
+      {
+        "id": "sfx32",
+        "tempo": 12.4,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.2,
+        "evento": "mo03 chip_pulsa: chip pulsa em emenda",
+        "inicio": 12.3667,
+        "ganho_db": -20.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx33",
+        "tempo": 13.5,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Thud 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo03 palavra_brilha: ACORDO COLETIVO acende dourado com pop",
+        "inicio": 13.4667,
+        "ganho_db": -12.0,
+        "dur": 0.344
+      },
+      {
+        "id": "sfx34",
+        "tempo": 13.5,
+        "arquivo": "pop/pop_02_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo03 palavra_brilha: ACORDO COLETIVO acende dourado com pop",
+        "inicio": 13.4667,
+        "ganho_db": -18.2,
+        "dur": 0.485
+      },
+      {
+        "id": "sfx35",
+        "tempo": 13.54,
+        "arquivo": "extras/ES_Musical, Chime, Twinkle, Wood, Positive 04 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo03 palavra_brilha: ACORDO COLETIVO acende dourado com pop",
+        "inicio": 13.5067,
+        "ganho_db": -20.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx36",
+        "tempo": 14.347,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Deep Reversed, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo03 chip_cai: chip cai no corte",
+        "inicio": 14.017,
+        "ganho_db": -21.6,
+        "dur": 0.708
+      },
+      {
+        "id": "sfx37",
+        "tempo": 14.567,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Deep, Low, Cinematic - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.6,
+        "evento": "mo04 troca_tela: corte para tela escura quadriculada, conteúdo chega de cima (whoosh)",
+        "inicio": 13.567,
+        "ganho_db": -17.8,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx38",
+        "tempo": 14.567,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic, Deep, Boom, Impact - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -1,
+        "max": 2.2,
+        "evento": "mo04 troca_tela: corte para tela escura quadriculada, conteúdo chega de cima (whoosh)",
+        "inicio": 14.5337,
+        "ganho_db": -17.9,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx39",
+        "tempo": 14.667,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Option - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 kicker_crava: AÍ O dourado entra",
+        "inicio": 14.6337,
+        "ganho_db": -2.0,
+        "dur": 0.263
+      },
+      {
+        "id": "sfx40",
+        "tempo": 15.5,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 2.2,
+        "evento": "mo04 palavra_gigante_bate: STF gigante dourado bate com brilho (impacto grave)",
+        "inicio": 15.4667,
+        "ganho_db": -3.8,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx41",
+        "tempo": 15.5,
+        "arquivo": "pop/pop_07_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 palavra_gigante_bate: STF gigante dourado bate com brilho (impacto grave)",
+        "inicio": 15.4667,
+        "ganho_db": -19.7,
+        "dur": 0.585
+      },
+      {
+        "id": "sfx42",
+        "tempo": 15.55,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo04 palavra_gigante_bate: STF gigante dourado bate com brilho (impacto grave)",
+        "inicio": 15.5167,
+        "ganho_db": -29.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx43",
+        "tempo": 16.0,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 palavra_entra: ENTROU sobe",
+        "inicio": 15.9667,
+        "ganho_db": -11.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx44",
+        "tempo": 16.8,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo04 numero_bate: 12 DE NOVEMBRO entra e o 12 bate",
+        "inicio": 16.7667,
+        "ganho_db": -14.7,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx45",
+        "tempo": 16.8,
+        "arquivo": "pop/pop_03_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 numero_bate: 12 DE NOVEMBRO entra e o 12 bate",
+        "inicio": 16.7667,
+        "ganho_db": -11.2,
+        "dur": 0.589
+      },
+      {
+        "id": "sfx46",
+        "tempo": 18.0,
+        "arquivo": "pop/ES_Games, Video, Menu UI, Select, Notification 24 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 palavra_entra: MINISTRO entra",
+        "inicio": 17.9667,
+        "ganho_db": -10.3,
+        "dur": 0.615
+      },
+      {
+        "id": "sfx47",
+        "tempo": 18.7,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo04 nome_bate: Flávio Dino em itálico dourado bate",
+        "inicio": 18.6667,
+        "ganho_db": -8.9,
+        "dur": 0.823
+      },
+      {
+        "id": "sfx48",
+        "tempo": 18.7,
+        "arquivo": "pop/pop_09_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo04 nome_bate: Flávio Dino em itálico dourado bate",
+        "inicio": 18.6667,
+        "ganho_db": -24.6,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx49",
+        "tempo": 19.5,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.2,
+        "evento": "mo04 nome_pulsa: nome pulsa em liberou",
+        "inicio": 19.4667,
+        "ganho_db": -6.7,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx50",
+        "tempo": 19.99,
+        "arquivo": "whoosh/whoosh_01_acute.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo04 speed_ramp_saida: conteúdo acelera para baixo no corte",
+        "inicio": 19.15,
+        "ganho_db": -8.7,
+        "dur": 0.854
+      },
+      {
+        "id": "sfx51",
+        "tempo": 20.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Medium, Rustle By - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "cam06 câmera chega de baixo e freia",
+        "inicio": 19.72,
+        "ganho_db": -21.7,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx52",
+        "tempo": 20.3,
+        "arquivo": "extras/ES_Office Supplies, Rubber Stamp, Document 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 4,
+        "max": 1.2,
+        "evento": "mo05 carimbo_bate: carimbo dourado LIMINAR bate girando",
+        "inicio": 20.2667,
+        "ganho_db": 2.1,
+        "dur": 0.205
+      },
+      {
+        "id": "sfx53",
+        "tempo": 20.3,
+        "arquivo": "impact/impact_20_deep-impact.wav",
+        "alinhar": "pico",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 2.2,
+        "evento": "mo05 carimbo_bate: carimbo dourado LIMINAR bate girando",
+        "inicio": 19.89,
+        "ganho_db": -19.6,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx54",
+        "tempo": 20.35,
+        "arquivo": "extras/extras_38_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo05 carimbo_bate: carimbo dourado LIMINAR bate girando",
+        "inicio": 20.3167,
+        "ganho_db": -23.7,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx55",
+        "tempo": 21.1,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo05 carimbo_desliza: carimbo desliza para a esquerda e apaga",
+        "inicio": 20.93,
+        "ganho_db": -15.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx56",
+        "tempo": 21.2,
+        "arquivo": "pop/pop_01_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo05 chip_entra: chip JORNADA 8h24 ✓ sobe e o 8h24 bate",
+        "inicio": 21.1667,
+        "ganho_db": -10.6,
+        "dur": 0.37
+      },
+      {
+        "id": "sfx57",
+        "tempo": 22.85,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo05 chip_troca: chip sai para cima",
+        "inicio": 22.8,
+        "ganho_db": -10.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx58",
+        "tempo": 23.0,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 chip_entra: chip SEM HORA EXTRA sobe",
+        "inicio": 22.9667,
+        "ganho_db": -8.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx59",
+        "tempo": 23.4,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo05 palavra_brilha: EXTRA dourado bate",
+        "inicio": 23.3667,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx60",
+        "tempo": 23.4,
+        "arquivo": "pop/pop_04_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 palavra_brilha: EXTRA dourado bate",
+        "inicio": 23.3667,
+        "ganho_db": -16.3,
+        "dur": 0.547
+      },
+      {
+        "id": "sfx61",
+        "tempo": 23.44,
+        "arquivo": "extras/extras_41_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 palavra_brilha: EXTRA dourado bate",
+        "inicio": 23.4067,
+        "ganho_db": -31.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx62",
+        "tempo": 23.75,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo05 chip_troca: chip sai para cima",
+        "inicio": 23.42,
+        "ganho_db": -16.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx63",
+        "tempo": 23.85,
+        "arquivo": "pop/pop_05_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 chip_entra: chip MESMO SEM ACORDO sobe",
+        "inicio": 23.8167,
+        "ganho_db": -16.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx64",
+        "tempo": 24.6,
+        "arquivo": "impact/impact_17_bass.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo05 palavra_brilha: ACORDO dourado bate",
+        "inicio": 24.5667,
+        "ganho_db": -14.9,
+        "dur": 1.175
+      },
+      {
+        "id": "sfx65",
+        "tempo": 24.6,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 palavra_brilha: ACORDO dourado bate",
+        "inicio": 24.5667,
+        "ganho_db": -25.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx66",
+        "tempo": 24.64,
+        "arquivo": "extras/extras_37_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo05 palavra_brilha: ACORDO dourado bate",
+        "inicio": 24.6067,
+        "ganho_db": -31.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx67",
+        "tempo": 24.78,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo05 sai_para_baixo: carimbo e chip caem no corte",
+        "inicio": 24.65,
+        "ganho_db": -21.5,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx68",
+        "tempo": 25.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Tech, Data Transition 02 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo06 painel_desce: painel escuro de status desce de cima",
+        "inicio": 24.66,
+        "ganho_db": -4.7,
+        "dur": 1.39
+      },
+      {
+        "id": "sfx69",
+        "tempo": 25.3,
+        "arquivo": "pop/ES_Water, Bubbles, Bubble, Single Pop 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo06 linha_entra: linha LIMINAR desliza da esquerda",
+        "inicio": 25.2667,
+        "ganho_db": -15.4,
+        "dur": 0.407
+      },
+      {
+        "id": "sfx70",
+        "tempo": 26.3,
+        "arquivo": "extras/extras_57_success-confirm.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo06 check: VALE HOJE dourado acende e o check pulsa (acerto)",
+        "inicio": 26.2667,
+        "ganho_db": -13.4,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx71",
+        "tempo": 27.2,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo06 linha_entra: linha PLENÁRIO desliza da esquerda",
+        "inicio": 27.1667,
+        "ganho_db": -15.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx72",
+        "tempo": 28.3,
+        "arquivo": "extras/extras_13_clock.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo06 ampulheta_gira: VAI JULGAR acende e a ampulheta gira",
+        "inicio": 27.45,
+        "ganho_db": -21.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx76",
+        "tempo": 28.53,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo06 painel_sobe: conteúdo sobe rápido e sai",
+        "inicio": 28.24,
+        "ganho_db": -13.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx77",
+        "tempo": 28.8,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.6,
+        "evento": "mo07 troca_tela: corte para tela escura, conteúdo chega de cima",
+        "inicio": 28.18,
+        "ganho_db": -6.0,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx78",
+        "tempo": 28.8,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -1,
+        "max": 2.2,
+        "evento": "mo07 troca_tela: corte para tela escura, conteúdo chega de cima",
+        "inicio": 28.7667,
+        "ganho_db": -16.0,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx79",
+        "tempo": 29.467,
+        "arquivo": "impact/impact_16_bass.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo07 palavra_brilha: CERTO dourado dá pop no kicker",
+        "inicio": 29.4337,
+        "ganho_db": -15.0,
+        "dur": 1.772
+      },
+      {
+        "id": "sfx80",
+        "tempo": 29.467,
+        "arquivo": "pop/pop_02_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo07 palavra_brilha: CERTO dourado dá pop no kicker",
+        "inicio": 29.4337,
+        "ganho_db": -18.2,
+        "dur": 0.485
+      },
+      {
+        "id": "sfx81",
+        "tempo": 29.507,
+        "arquivo": "extras/ES_Magic, Shimmer, Shing, Ringing Chime - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "doce",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo07 palavra_brilha: CERTO dourado dá pop no kicker",
+        "inicio": 29.287,
+        "ganho_db": -14.1,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx82",
+        "tempo": 30.067,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Option - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo07 palavra_entra: A PARTIR DE sobe",
+        "inicio": 30.0337,
+        "ganho_db": 2.0,
+        "dur": 0.263
+      },
+      {
+        "id": "sfx83",
+        "tempo": 30.967,
+        "arquivo": "impact/impact_13_bass.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 2.2,
+        "evento": "mo07 numero_gigante_bate: 16 gigante dourado bate com flash (ápice)",
+        "inicio": 30.9337,
+        "ganho_db": -12.8,
+        "dur": 2.07
+      },
+      {
+        "id": "sfx84",
+        "tempo": 30.967,
+        "arquivo": "pop/pop_07_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo07 numero_gigante_bate: 16 gigante dourado bate com flash (ápice)",
+        "inicio": 30.9337,
+        "ganho_db": -19.7,
+        "dur": 0.585
+      },
+      {
+        "id": "sfx85",
+        "tempo": 30.967,
+        "arquivo": "riser/ES_Designed, Riser, Short, Fast, Build Up, Suspenseful - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "mo07 riser até o ápice",
+        "inicio": 29.037,
+        "ganho_db": -16.5,
+        "dur": 2.28
+      },
+      {
+        "id": "sfx86",
+        "tempo": 31.017,
+        "arquivo": "extras/ES_Musical, Chime, Twinkle, Wood, Positive 04 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo07 numero_gigante_bate: 16 gigante dourado bate com flash (ápice)",
+        "inicio": 30.9837,
+        "ganho_db": -18.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx87",
+        "tempo": 31.667,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Thud 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo07 palavra_bate: DE DEZEMBRO dourado bate",
+        "inicio": 31.6337,
+        "ganho_db": -12.0,
+        "dur": 0.344
+      },
+      {
+        "id": "sfx88",
+        "tempo": 31.667,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo07 palavra_bate: DE DEZEMBRO dourado bate",
+        "inicio": 31.6337,
+        "ganho_db": -15.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx89",
+        "tempo": 32.29,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Deep Reversed, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo07 speed_ramp_saida: conteúdo acelera para baixo no corte",
+        "inicio": 31.96,
+        "ganho_db": -18.6,
+        "dur": 0.708
+      },
+      {
+        "id": "sfx90",
+        "tempo": 32.367,
+        "arquivo": "pop/pop_03_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo08 chip_entra: chip dourado 2 FOLGAS sobe com mola",
+        "inicio": 32.3337,
+        "ganho_db": -7.2,
+        "dur": 0.589
+      },
+      {
+        "id": "sfx91",
+        "tempo": 33.867,
+        "arquivo": "pop/ES_Games, Video, Menu UI, Select, Notification 24 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo08 chip_entra: chip ATÉ 42h sobe e o grupo desliza para recentralizar",
+        "inicio": 33.8337,
+        "ganho_db": -7.3,
+        "dur": 0.615
+      },
+      {
+        "id": "sfx92",
+        "tempo": 34.967,
+        "arquivo": "pop/pop_09_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo08 chip_entra: chip MESMO SALÁRIO sobe e o grupo recentraliza",
+        "inicio": 34.9337,
+        "ganho_db": -17.6,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx93",
+        "tempo": 35.267,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.2,
+        "evento": "mo08 chip_pulsa: MESMO SALÁRIO pulsa (acerto)",
+        "inicio": 35.2337,
+        "ganho_db": -22.5,
+        "dur": 1.012
+      },
+      {
+        "id": "sfx94",
+        "tempo": 35.56,
+        "arquivo": "whoosh/whoosh_01_acute.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo08 chips_caem: chips caem no corte",
+        "inicio": 34.72,
+        "ganho_db": -11.7,
+        "dur": 0.854
+      },
+      {
+        "id": "sfx95",
+        "tempo": 35.8,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo09 painel_desce: painel escuro de linha do tempo desce de cima",
+        "inicio": 35.43,
+        "ganho_db": -0.1,
+        "dur": 1.098
+      },
+      {
+        "id": "sfx96",
+        "tempo": 36.067,
+        "arquivo": "pop/pop_01_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo09 marco_crava: marco DEZ/2025 · 42h crava",
+        "inicio": 36.0337,
+        "ganho_db": -9.6,
+        "dur": 0.37
+      },
+      {
+        "id": "sfx97",
+        "tempo": 36.867,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 2.2,
+        "evento": "mo09 marco_crava: marco DEZ/2027 crava",
+        "inicio": 36.8337,
+        "ganho_db": -14.7,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx98",
+        "tempo": 36.867,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo09 marco_crava: marco DEZ/2027 crava",
+        "inicio": 36.8337,
+        "ganho_db": -8.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx99",
+        "tempo": 36.95,
+        "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo09 linha_anda: linha do tempo dourada corre até DEZ/2027",
+        "inicio": 35.75,
+        "ganho_db": -25.0,
+        "dur": 1.374
+      },
+      {
+        "id": "sfx100",
+        "tempo": 37.867,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic, Deep, Boom, Impact - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 2.2,
+        "evento": "mo09 numero_gigante_bate: 40h gigante dourado bate com brilho",
+        "inicio": 37.8337,
+        "ganho_db": -12.9,
+        "dur": 2.2
+      },
+      {
+        "id": "sfx101",
+        "tempo": 37.867,
+        "arquivo": "pop/pop_04_pop.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo09 numero_gigante_bate: 40h gigante dourado bate com brilho",
+        "inicio": 37.8337,
+        "ganho_db": -16.3,
+        "dur": 0.547
+      },
+      {
+        "id": "sfx102",
+        "tempo": 37.917,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo09 numero_gigante_bate: 40h gigante dourado bate com brilho",
+        "inicio": 37.8837,
+        "ganho_db": -29.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx103",
+        "tempo": 38.297,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo09 painel_sobe: conteúdo sobe rápido e sai",
+        "inicio": 38.127,
+        "ganho_db": -15.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx104",
+        "tempo": 38.567,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "cam13 câmera chega de baixo e freia",
+        "inicio": 37.947,
+        "ganho_db": -14.2,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx105",
+        "tempo": 38.867,
+        "arquivo": "pop/pop_05_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo10 botoes_entram: botões 8h e 8h24 sobem com mola e o ? estoura entre eles",
+        "inicio": 38.8337,
+        "ganho_db": -8.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx106",
+        "tempo": 40.267,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo10 clique: 8h acende dourado (toque)",
+        "inicio": 40.2337,
+        "ganho_db": -15.5,
+        "dur": 1.057
+      },
+      {
+        "id": "sfx107",
+        "tempo": 40.307,
+        "arquivo": "pop/ES_User Interface, Alert, Pops, Dull, Swallow, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo10 clique: 8h acende dourado (toque)",
+        "inicio": 40.2737,
+        "ganho_db": -4.8,
+        "dur": 0.283
+      },
+      {
+        "id": "sfx108",
+        "tempo": 41.067,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.2,
+        "evento": "mo10 interrogacao_balanca: ? balança",
+        "inicio": 41.0337,
+        "ganho_db": -20.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx109",
+        "tempo": 41.167,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Glassy, Touch - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo10 clique: 8h apaga e 8h24 acende dourado (toque)",
+        "inicio": 41.1337,
+        "ganho_db": -4.2,
+        "dur": 0.176
+      },
+      {
+        "id": "sfx110",
+        "tempo": 41.207,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo10 clique: 8h apaga e 8h24 acende dourado (toque)",
+        "inicio": 41.1737,
+        "ganho_db": -10.7,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx111",
+        "tempo": 41.9,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo10 botoes_fundem: botões se fundem e somem para virar a caixa de comentário",
+        "inicio": 41.85,
+        "ganho_db": -10.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx112",
+        "tempo": 42.1,
+        "arquivo": "extras/extras_77_notificacao.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo11 caixa_comentario_entra: caixa de comentário nasce dos botões com mola",
+        "inicio": 42.0667,
+        "ganho_db": -7.5,
+        "dur": 0.499
+      },
+      {
+        "id": "sfx113",
+        "tempo": 42.1,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -4,
+        "max": 1.6,
+        "evento": "mo11 caixa_comentario_entra: caixa de comentário nasce dos botões com mola",
+        "inicio": 41.97,
+        "ganho_db": -26.5,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx114",
+        "tempo": 42.2,
+        "arquivo": "click/click_35_ui-typing.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 1)",
+        "inicio": 42.1667,
+        "ganho_db": -27.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx115",
+        "tempo": 42.275,
+        "arquivo": "click/click_38_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 2)",
+        "inicio": 42.2417,
+        "ganho_db": -9.5,
+        "dur": 0.211
+      },
+      {
+        "id": "sfx116",
+        "tempo": 42.35,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 3)",
+        "inicio": 42.3167,
+        "ganho_db": -7.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx117",
+        "tempo": 42.425,
+        "arquivo": "click/click_43_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 4)",
+        "inicio": 42.3917,
+        "ganho_db": -10.3,
+        "dur": 0.153
+      },
+      {
+        "id": "sfx118",
+        "tempo": 42.5,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 5)",
+        "inicio": 42.4667,
+        "ganho_db": -4.7,
+        "dur": 0.081
+      },
+      {
+        "id": "sfx119",
+        "tempo": 42.575,
+        "arquivo": "click/click_35_ui-typing.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 6)",
+        "inicio": 42.5417,
+        "ganho_db": -27.0,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx120",
+        "tempo": 42.65,
+        "arquivo": "click/click_38_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 7)",
+        "inicio": 42.6167,
+        "ganho_db": -9.5,
+        "dur": 0.211
+      },
+      {
+        "id": "sfx121",
+        "tempo": 42.725,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.2,
+        "evento": "mo11 digita: 8h ou 8h24? é digitado na caixa (tecla 8)",
+        "inicio": 42.6917,
+        "ganho_db": -7.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx122",
+        "tempo": 43.067,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Simple, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 1,
+        "max": 1.2,
+        "evento": "mo11 clique: botão Seguir é tocado e acende dourado (toque com onda)",
+        "inicio": 43.0337,
+        "ganho_db": 6.9,
+        "dur": 0.193
+      },
+      {
+        "id": "sfx123",
+        "tempo": 43.107,
+        "arquivo": "pop/pop_08_pop.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": 0,
+        "max": 1.2,
+        "evento": "mo11 clique: botão Seguir é tocado e acende dourado (toque com onda)",
+        "inicio": 43.0737,
+        "ganho_db": -19.3,
+        "dur": 0.127
+      },
+      {
+        "id": "sfx124",
+        "tempo": 43.534,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.6,
+        "evento": "mo11 logo_entra: logo Laquila desce no topo",
+        "inicio": 43.244,
+        "ganho_db": -13.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx125",
+        "tempo": 43.684,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "doce",
+        "ganho": -1,
+        "max": 1.2,
+        "evento": "mo11 logo_entra: logo Laquila desce no topo",
+        "inicio": 43.6507,
+        "ganho_db": -25.3,
+        "dur": 1.2
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v03.wav",
+      "versao": 3
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/johan/Documents/edicao-video-ytb/musicas/ES_Spectral - Christoffer Moe Ditlevsen.mp3",
+    "inicio": 0.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "escolhida por Johann; épica para a decisão do STF"
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-17.43",
+      "input_tp": "0.16",
+      "input_lra": "3.90",
+      "input_thresh": "-27.52",
+      "output_i": "-15.23",
+      "output_tp": "-1.00",
+      "output_lra": "3.80",
+      "output_thresh": "-25.26",
+      "normalization_type": "dynamic",
+      "target_offset": "1.23"
+    }
+  }
+}

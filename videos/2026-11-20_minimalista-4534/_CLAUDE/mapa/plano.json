@@ -1,0 +1,56 @@
+{
+ "gancho_fim": 6.0,
+ "tipo": "anúncio",
+ "fechamento_inicio": 32.9,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 11.4,
+   "fim": 27.433,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: quem conversa com o próximo cliente. Palavra a palavra 'Aí a pré-processual da Laquila fecha'; depois a pilha do que ela faz (entrevista, documentos, contrato), o que sobra para o advogado (validar) e o número (+1.000 contratos/mês)",
+   "fases": {
+    "palavra": {"texto": "Aí a pré-processual da Laquila fecha", "inicio": 11.4},
+    "cards": [
+     {"palavra": "Entrevista", "tempo": 14.1, "titulo": "ENTREVISTA", "descricao": "conversa com o próximo cliente", "icone": "message-circle"},
+     {"palavra": "pede", "tempo": 15.2, "titulo": "PEDE DOCUMENTOS", "descricao": "tudo o que o caso precisa", "icone": "file-stack"},
+     {"palavra": "preenche", "tempo": 16.4, "titulo": "PREENCHE O CONTRATO", "descricao": "sem ninguém digitando", "icone": "file-pen"},
+     {"palavra": "validar", "tempo": 19.5, "titulo": "VOCÊ SÓ VALIDA", "descricao": "a decisão jurídica é sua", "icone": "scale"},
+     {"palavra": "mil", "tempo": 25.2, "titulo": "+1.000 CONTRATOS", "descricao": "por mês, na nossa própria advocacia", "icone": "file-check"}
+    ],
+    "palavra_sob_pilha": "Entrevista… → …todos os meses (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 11.4},
+    {"palavra": "Entrevista", "tempo": 14.1},
+    {"palavra": "pede", "tempo": 15.2},
+    {"palavra": "preenche", "tempo": 16.4},
+    {"palavra": "validar", "tempo": 19.5},
+    {"palavra": "mil", "tempo": 25.2}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 27,433 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'enquanto você passa uma hora preenchendo o contrato, quem conversa com o próximo cliente?'"},
+  {"tempo": 6.0, "palavra": "Se", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 11.4, "palavra": "Aí", "o_que": "tela branca (mo01)"},
+  {"tempo": 27.433, "palavra": "Você", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 32.9, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clica em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado, enquanto você passa uma hora preenchendo o contrato, quem conversa com o próximo cliente?",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'próximo cliente?' (6,0 s)"
+ }
+}

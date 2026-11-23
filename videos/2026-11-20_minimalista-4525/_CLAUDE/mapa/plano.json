@@ -1,0 +1,52 @@
+{
+ "gancho_fim": 9.133,
+ "tipo": "anúncio",
+ "fechamento_inicio": 40.067,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 18.467,
+   "fim": 29.233,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a solução para o vai e volta. Palavra a palavra 'A IA pré-processual da Laquila acaba com esse vai e volta'; depois a pilha com o que ela faz (pede, confere, só segue completo)",
+   "fases": {
+    "palavra": {"texto": "A IA pré-processual da Laquila acaba com esse vai e volta", "inicio": 18.467},
+    "cards": [
+     {"palavra": "pede", "tempo": 23.3, "titulo": "PEDE TUDO", "descricao": "todos os documentos do caso", "icone": "file-stack"},
+     {"palavra": "confere", "tempo": 24.4, "titulo": "CONFERE TUDO", "descricao": "arquivo por arquivo", "icone": "file-search"},
+     {"palavra": "segue", "tempo": 26.1, "titulo": "SÓ SEGUE COMPLETO", "descricao": "nada vai pela metade", "icone": "circle-check"}
+    ],
+    "palavra_sob_pilha": "Ela pede tudo… → …tudo completo (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 18.467},
+    {"palavra": "pede", "tempo": 23.3},
+    {"palavra": "confere", "tempo": 24.4},
+    {"palavra": "segue", "tempo": 26.1}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 29,233 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Doutor", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'Doutor, falta só um documento'"},
+  {"tempo": 9.133, "palavra": "Não", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 18.467, "palavra": "A", "o_que": "tela branca (mo01)"},
+  {"tempo": 29.233, "palavra": "A gente", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 40.067, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clique em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Doutor, falta só um documento.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'essa semana?' (9,1 s)"
+ }
+}

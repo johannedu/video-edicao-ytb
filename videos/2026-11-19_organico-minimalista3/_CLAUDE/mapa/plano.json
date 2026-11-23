@@ -1,0 +1,157 @@
+{
+ "gancho_fim": 4.167,
+ "tipo": "orgânico",
+ "fechamento_inicio": 39.633,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0,
+   "fim": 4.167,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline do gancho: a dúvida que está circulando",
+   "headline": {
+    "texto": "O STF ACABOU COM O *PISO DA ENFERMAGEM*?",
+    "linhas": [
+     "O STF ACABOU COM O",
+     "*PISO DA ENFERMAGEM*?"
+    ],
+    "emoji": "🚨",
+    "saida": "sobe",
+    "alternativa": [
+     "PISO DA ENFERMAGEM:",
+     "*ACABOU* OU NÃO?"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(quadro 0)",
+     "tempo": 0
+    }
+   ],
+   "saida": "sobe e some em 5 quadros no corte",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.167,
+   "fim": 13.067,
+   "palco": "branca",
+   "painel": "preto quadriculado iluminado #060606",
+   "legenda": "some",
+   "ideia": "Tela preta: 'A lei de 2022 continua valendo' (VALENDO em dourado) e os 3 valores do piso em cards",
+   "fases": {
+    "palavra": {
+     "texto": "A lei de 2022 continua valendo.",
+     "inicio": 4.167
+    },
+    "destaques": [
+     "valendo"
+    ],
+    "cards": [
+     {
+      "palavra": "4.750",
+      "tempo": 7.0,
+      "titulo": "ENFERMEIRO · R$ 4.750",
+      "descricao": "o piso da lei de 2022",
+      "icone": "stethoscope"
+     },
+     {
+      "palavra": "70",
+      "tempo": 9.6,
+      "titulo": "TÉCNICO · 70%",
+      "descricao": "do piso · R$ 3.325",
+      "icone": "syringe"
+     },
+     {
+      "palavra": "50",
+      "tempo": 11.2,
+      "titulo": "AUXILIAR · 50%",
+      "descricao": "e parteira · R$ 2.375",
+      "icone": "heart-pulse"
+     }
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 4.167
+    },
+    {
+     "palavra": "4.750",
+     "tempo": 7.0
+    },
+    {
+     "palavra": "70",
+     "tempo": 9.6
+    },
+    {
+     "palavra": "50",
+     "tempo": 11.2
+    }
+   ],
+   "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+   "camera": {
+    "antes": "corte seco para os 2 quadros pretos",
+    "depois": "volta no plano fechado com flash de negativo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 43.433,
+   "fim": 46.467,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline volta no CTA: a pergunta para comentar",
+   "headline": {
+    "texto": "SEU SALÁRIO CHEGA NO *PISO*?",
+    "linhas": [
+     "SEU SALÁRIO CHEGA",
+     "NO *PISO*?"
+    ],
+    "emoji": "🚨",
+    "saida": "fica",
+    "alternativa": [
+     "CONFERE SEU",
+     "*CONTRACHEQUE*!"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(entrada do CTA)",
+     "tempo": 43.433
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "STF",
+   "tempo": 13.7,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "suspenso",
+   "tempo": 30.5,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "decisão",
+   "tempo": 35.0,
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": []
+}

@@ -1,0 +1,29 @@
+<style>
+#mo11-esc { position: absolute; left: 50%; top: 1085px; width: 760px; height: 250px; margin-left: -380px; opacity: 0; }
+#mo11-docs { position: absolute; left: 0; right: 0; top: 1125px; display: flex; justify-content: center; gap: 30px; }
+.mo11-d { width: 320px; height: 130px; border-radius: 22px; background: #F4F2EC; color: #111; display: flex; align-items: center; gap: 14px; padding: 0 22px;
+  font-weight: 900; font-size: 36px; line-height: 1.05; box-shadow: 0 12px 30px rgba(0,0,0,0.45); }
+.mo11-d svg { flex: none; }
+#mo11-chk { position: absolute; left: 0; right: 0; top: 1268px; display: flex; justify-content: center; gap: 20px; }
+.mo11-ok { font-weight: 900; font-size: 38px; padding: 8px 26px; border-radius: 999px; background: linear-gradient(160deg, #F2CC5E, #C9952F); color: #111; box-shadow: 0 8px 22px rgba(0,0,0,0.4); }
+</style>
+<markup>
+<svg id="mo11-esc" viewBox="0 0 700 250"><path d="M350 8 L660 50 Q660 190 350 242 Q40 190 40 50 Z" fill="rgba(227,179,65,0.16)" stroke="#E3B341" stroke-width="7"/></svg>
+<div id="mo11-docs">
+  <div class="mo11-d" id="mo11-d1"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#C9952F" stroke-width="2.4"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M12 8v7M8.5 11.5h7"/></svg><span>ATESTADO</span></div>
+  <div class="mo11-d" id="mo11-d2"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#C9952F" stroke-width="2.4"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>ART. 473<br><span id="mo11-clt">CLT</span></span></div>
+</div>
+<div id="mo11-chk"><div class="mo11-ok" id="mo11-k1">DIA ✓</div><div class="mo11-ok" id="mo11-k2">DESCANSO ✓</div></div>
+</markup>
+<script>
+tl.fromTo("#mo11-d1", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.1);
+tl.fromTo("#mo11-d2", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 2.5);
+tl.fromTo("#mo11-clt", { color: "#111111" }, { color: "#C9952F", duration: 0.15 }, 3.9);
+// "Protegem": escudo envolve os dois
+tl.set("#mo11-esc", { transformOrigin: "50% 50%" }, 4.5);
+tl.fromTo("#mo11-esc", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, 4.5);
+tl.fromTo("#mo11-docs", { scale: 1 }, { scale: 0.92, duration: 0.3, ease: "power3.out", immediateRender: false }, 4.5);
+tl.fromTo("#mo11-k1", { y: -20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 5.6);
+tl.fromTo("#mo11-k2", { y: -20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 6.2);
+tl.fromTo(["#mo11-esc", "#mo11-docs", "#mo11-chk"], { opacity: 1 }, { opacity: 0, y: 60, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

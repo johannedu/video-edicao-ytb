@@ -1,0 +1,434 @@
+{
+ "gancho_fim": 7.067,
+ "tipo": "orgânico",
+ "fechamento_inicio": 42.1,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 7.067,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "HEADLINE no frame 0: '🚨 ESCALA 5x2: 8h24 POR DIA?' com 8h24 em vermelho; segura até 3,4 s e sai seca para cima. Embaixo, a conta se faz na tela: '42h' dourado em '42', '÷ 5 DIAS' em 'cinco'; no corte 3,367 a conta vira calculadora: '42 ÷ 5' e, em '24', o resultado '= 8h24 POR DIA' bate gigante com gradiente dourado",
+   "gatilhos": [
+    {
+     "palavra": "42",
+     "tempo": 0.2
+    },
+    {
+     "palavra": "cinco",
+     "tempo": 1.3
+    },
+    {
+     "palavra": "conta",
+     "tempo": 2.6
+    },
+    {
+     "palavra": "42",
+     "tempo": 3.5
+    },
+    {
+     "palavra": "cinco",
+     "tempo": 4.5
+    },
+    {
+     "palavra": "Oito",
+     "tempo": 5.0
+    },
+    {
+     "palavra": "24",
+     "tempo": 5.8
+    }
+   ],
+   "saida": "resultado vira etiqueta e sai no corte 7,067",
+   "camera": {
+    "durante": "rosto sobe ~50 px pela conta embaixo; punch 1,08× no corte 3,367 ('42')"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "storyboard": {
+    "conceito": "a conta feita junto com quem assiste",
+    "camadas": "topo: headline; meio: Johann; baixo: conta / calculadora",
+    "camera_virtual": "os números deslizam e se reorganizam como um grupo centrado",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "headline crava"
+     },
+     {
+      "tempo": 0.2,
+      "o_que": "42h"
+     },
+     {
+      "tempo": 1.3,
+      "o_que": "÷ 5"
+     },
+     {
+      "tempo": 3.5,
+      "o_que": "calculadora"
+     },
+     {
+      "tempo": 5.8,
+      "o_que": "= 8h24 (herói)"
+     }
+    ],
+    "heroi": "o 8h24",
+    "vida": "cursor da calculadora piscando",
+    "saida": "vira etiqueta"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 7.067,
+   "fim": 11.133,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: ícone de livro 'CONSTITUIÇÃO' em 'Constituição'; uma barra de horas sobe até a linha vermelha 'LIMITE: 8h' em 'oito horas'; a barra de 8h24 passa da linha e o excesso pisca vermelho",
+   "gatilhos": [
+    {
+     "palavra": "Constituição",
+     "tempo": 7.4
+    },
+    {
+     "palavra": "limita",
+     "tempo": 8.4
+    },
+    {
+     "palavra": "oito",
+     "tempo": 10.3
+    },
+    {
+     "palavra": "horas",
+     "tempo": 10.6
+    }
+   ],
+   "saida": "painel sobe e sai no corte 11,133",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo03",
+   "inicio": 11.133,
+   "fim": 14.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chip escuro com aperto de mão: 'PRECISA DE ACORDO COLETIVO' com ACORDO COLETIVO dourado em 'acordo'",
+   "gatilhos": [
+    {
+     "palavra": "passar",
+     "tempo": 11.5
+    },
+    {
+     "palavra": "emenda",
+     "tempo": 12.4
+    },
+    {
+     "palavra": "acordo",
+     "tempo": 13.5
+    },
+    {
+     "palavra": "coletivo",
+     "tempo": 14.0
+    }
+   ],
+   "saida": "chip cai no corte 14,567",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 14.567,
+   "fim": 20.0,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'AÍ O' e 'STF ENTROU' grande em dourado em 'STF'; depois '12 DE NOVEMBRO' em '12' e 'MINISTRO FLÁVIO DINO' em 'Flávio' (nome fica ≥0,8 s)",
+   "gatilhos": [
+    {
+     "palavra": "STF",
+     "tempo": 15.5
+    },
+    {
+     "palavra": "entrou",
+     "tempo": 16.0
+    },
+    {
+     "palavra": "12",
+     "tempo": 16.8
+    },
+    {
+     "palavra": "ministro",
+     "tempo": 18.0
+    },
+    {
+     "palavra": "Flávio",
+     "tempo": 18.7
+    },
+    {
+     "palavra": "liberou",
+     "tempo": 19.5
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 20,0",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo05",
+   "inicio": 20.0,
+   "fim": 25.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Carimbo dourado 'LIMINAR' bate em 'liminar'; ao lado 'JORNADA 8h24 ✓' em '08:24'; 'SEM HORA EXTRA' em 'extra'; 'MESMO SEM ACORDO' em 'acordo' (um chip troca pelo outro, sempre um protagonista)",
+   "gatilhos": [
+    {
+     "palavra": "liminar",
+     "tempo": 20.3
+    },
+    {
+     "palavra": "08:24",
+     "tempo": 21.2
+    },
+    {
+     "palavra": "hora",
+     "tempo": 23.0
+    },
+    {
+     "palavra": "extra",
+     "tempo": 23.4
+    },
+    {
+     "palavra": "acordo",
+     "tempo": 24.6
+    }
+   ],
+   "saida": "chip cai no corte 25,0",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 25.0,
+   "fim": 28.8,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: painel de status em 3 linhas: 'LIMINAR · VALE HOJE ✓' (dourado) em 'hoje'; 'PLENÁRIO · VAI JULGAR ⏳' em 'plenário'; 'GOVERNO · DECRETO PROMETIDO 📄' em 'decreto'",
+   "gatilhos": [
+    {
+     "palavra": "liminar",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "hoje",
+     "tempo": 26.3
+    },
+    {
+     "palavra": "plenário",
+     "tempo": 27.2
+    },
+    {
+     "palavra": "julgar",
+     "tempo": 28.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 31,033",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo07",
+   "inicio": 28.8,
+   "fim": 32.3,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'O QUE JÁ É CERTO' em 'certo'; '16 DE DEZEMBRO' gigante em dourado com gradiente em '16'",
+   "gatilhos": [
+    {
+     "palavra": "certo",
+     "tempo": 29.467
+    },
+    {
+     "palavra": "partir",
+     "tempo": 30.067
+    },
+    {
+     "palavra": "16",
+     "tempo": 30.967
+    },
+    {
+     "palavra": "dezembro",
+     "tempo": 31.667
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 34,533",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo08",
+   "inicio": 32.3,
+   "fim": 35.8,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Três chips dourados em cascata sob a legenda: '2 FOLGAS' em 'Duas', 'ATÉ 42h' em '42', 'MESMO SALÁRIO' em 'salário' (o grupo recentraliza a cada chip)",
+   "gatilhos": [
+    {
+     "palavra": "Duas",
+     "tempo": 32.367
+    },
+    {
+     "palavra": "folgas",
+     "tempo": 32.667
+    },
+    {
+     "palavra": "42",
+     "tempo": 33.867
+    },
+    {
+     "palavra": "mesmo",
+     "tempo": 34.967
+    },
+    {
+     "palavra": "salário",
+     "tempo": 35.267
+    }
+   ],
+   "saida": "chips caem no corte 38,033",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 35.8,
+   "fim": 38.567,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: linha do tempo 'DEZ/2026 · 42h' → 'DEZ/2027' que anda em '2027'; em '40' o número '40h' bate gigante em dourado",
+   "gatilhos": [
+    {
+     "palavra": "dezembro",
+     "tempo": 36.067
+    },
+    {
+     "palavra": "2027",
+     "tempo": 36.867
+    },
+    {
+     "palavra": "40",
+     "tempo": 37.867
+    }
+   ],
+   "saida": "painel sobe e sai no corte 40,8",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo10",
+   "inicio": 38.567,
+   "fim": 42.1,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Pergunta: dois botões lado a lado, '8h' e '8h24', que acendem em dourado um de cada vez em 'oito horas' e em '08:24', com um '?' grande entre eles",
+   "gatilhos": [
+    {
+     "palavra": "empresa",
+     "tempo": 38.867
+    },
+    {
+     "palavra": "oito",
+     "tempo": 40.267
+    },
+    {
+     "palavra": "ou",
+     "tempo": 41.067
+    },
+    {
+     "palavra": "08:24",
+     "tempo": 41.167
+    }
+   ],
+   "saida": "botões viram a caixa de comentário do mo11",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo11",
+   "inicio": 42.1,
+   "fim": 44.334,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: caixa de comentário escura digita '8h ou 8h24?' e um botão 'Seguir' com borda dourada é tocado em 'segue'; logo Laquila nos últimos 0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "Comenta",
+     "tempo": 42.167
+    },
+    {
+     "palavra": "segue",
+     "tempo": 43.067
+    },
+    {
+     "palavra": "muda",
+     "tempo": 43.967
+    }
+   ],
+   "saida": "logo segura até o fim",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "Constituição",
+   "tempo": 7.4,
+   "o_que": "(tela dividida: só enquadramento)"
+  },
+  {
+   "palavra": "liminar",
+   "tempo": 20.3,
+   "o_que": "punch seco 1,08×"
+  },
+  {
+   "palavra": "salário",
+   "tempo": 35.267,
+   "o_que": "punch 1,08×"
+  }
+ ],
+ "assets": []
+}

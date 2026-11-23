@@ -1,0 +1,29 @@
+<style>
+#mo03-card { position: absolute; left: 50%; top: 1170px; width: 600px; margin-left: -300px; height: 124px; padding: 0 26px; display: flex; align-items: center; gap: 22px; }
+#mo03-ic { width: 80px; height: 80px; border-radius: 22px; background: #245FDE; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo03-t { font-weight: 800; font-size: 46px; flex: 1; }
+#mo03-tag { position: absolute; left: 50%; top: 1312px; width: 360px; margin-left: -180px; height: 84px; display: flex; align-items: center; justify-content: center; gap: 14px; font-weight: 700; font-size: 36px; padding: 0 26px; }
+#mo03-q { font-family: "Garamond", serif; font-style: italic; color: #9EC0FF; font-size: 64px; line-height: 1; display: inline-block; }
+#mo03-lupa { display: block; }
+</style>
+<markup>
+<div id="mo03-card" class="lq-card">
+  <div id="mo03-ic"><svg id="mo03-lupa" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></div>
+  <div id="mo03-t">Experiência</div>
+</div>
+<div id="mo03-tag" class="lq-pill-escura"><span>Origem:</span><span id="mo03-q">?</span></div>
+</markup>
+<script>
+// "entender": card com lupa
+tl.fromTo("#mo03-card", { y: 60, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.95);
+tl.fromTo("#mo03-lupa", { scale: 0.4, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)" }, 1.0);
+// lupa vasculha (vida)
+tl.fromTo("#mo03-lupa", { x: 0, y: 0 }, { x: 4, y: -3, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false }, 1.4);
+// "da onde": etiqueta Origem: ?
+tl.fromTo("#mo03-tag", { y: -30, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 2.0);
+// "experiência": card pulsa e o ? bate
+tl.fromTo("#mo03-card", { scale: 1 }, { scale: 1.06, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.9);
+tl.fromTo("#mo03-q", { scale: 1, rotation: 0 }, { scale: 1.35, rotation: 12, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 3, immediateRender: false }, 2.95);
+// saída: encolhe e some no corte
+tl.fromTo(["#mo03-card", "#mo03-tag"], { scale: 1, opacity: 1 }, { scale: 0.7, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.03, immediateRender: false }, D - 0.25);
+</script>

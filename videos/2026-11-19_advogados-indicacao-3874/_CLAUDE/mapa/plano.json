@@ -1,0 +1,454 @@
+{
+ "gancho_fim": 5.7,
+ "tipo": "anúncio",
+ "fechamento_inicio": 41.6,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 3.167,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Já no frame 0, painel de cima com propostas de agências passando rápido como um carrossel (slides de apresentação, cada uma mais enfeitada); kicker ADVOGADO no topo do painel na primeira palavra; em 'não escolha' o carrossel freia e um cursor para em cima da mais bonita; em 'equipe de tráfego' um chip 'Equipe de tráfego' encaixa no card",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "não",
+     "tempo": 0.8
+    },
+    {
+     "palavra": "escolha",
+     "tempo": 1.0
+    },
+    {
+     "palavra": "equipe",
+     "tempo": 2.2
+    },
+    {
+     "palavra": "tráfego",
+     "tempo": 2.7
+    }
+   ],
+   "saida": "o card escolhido cresce e vira a tela cheia do mo02 (zoom contínuo, sem corte visual)",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "escolher agência como quem escolhe a capa mais bonita",
+    "camadas": "fundo off-white com grade sutil; meio: carrossel de slides de proposta; frente: kicker ADVOGADO, cursor e chip",
+    "camera_virtual": "carrossel em movimento desde o frame 0 (sem tela parada); aproximação lenta no card escolhido",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "kicker ADVOGADO crava no topo"
+     },
+     {
+      "tempo": 1.0,
+      "o_que": "carrossel freia (power4.inOut), cursor para no card mais enfeitado"
+     },
+     {
+      "tempo": 2.7,
+      "o_que": "chip Equipe de tráfego encaixa"
+     }
+    ],
+    "heroi": "o card da apresentação mais bonita",
+    "vida": "brilhos pequenos cintilando no card enfeitado",
+    "saida": "card cresce até ocupar a tela (vira o mo02)"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 3.167,
+   "fim": 5.7,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela cheia: a apresentação 'perfeita' (gradiente, brilhos, selo 'Premium') com a frase 'baseado na apresentação mais bonita' escrita palavra a palavra, 'bonita' em Garamond itálica azul; em 'bonita' a camada brilhante racha e cai, mostrando por trás um slide quase vazio (só fachada)",
+   "gatilhos": [
+    {
+     "palavra": "baseado",
+     "tempo": 3.2
+    },
+    {
+     "palavra": "apresentação",
+     "tempo": 4.4
+    },
+    {
+     "palavra": "bonita",
+     "tempo": 5.3
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 5,7",
+   "camera": {
+    "depois": "Johann chega de cima, na direção do speed ramp, e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "apresentação bonita é fachada",
+    "camadas": "fundo: slide vazio cinza; meio: camada brilhante da proposta; frente: tipografia",
+    "camera_virtual": "deriva lenta para dentro do slide",
+    "batidas": [
+     {
+      "tempo": 4.4,
+      "o_que": "apresentação acende com brilho"
+     },
+     {
+      "tempo": 5.3,
+      "o_que": "racha e a camada cai (herói)"
+     }
+    ],
+    "heroi": "a racha mostrando o slide vazio",
+    "vida": "brilhos correndo no gradiente",
+    "saida": "speed ramp para baixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 5.7,
+   "fim": 9.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: lupa entra em 'entender' sobre um card 'Experiência'; em 'da onde que veio' surge uma etiqueta 'Origem: ?' com o '?' pulsando",
+   "gatilhos": [
+    {
+     "palavra": "entender",
+     "tempo": 6.7
+    },
+    {
+     "palavra": "onde",
+     "tempo": 7.7
+    },
+    {
+     "palavra": "experiência",
+     "tempo": 8.6
+    }
+   ],
+   "saida": "encolhe e some no corte 9,567",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 9.567,
+   "fim": 17.333,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: 'Perguntas antes de contratar' — três losangos numerados entram cada um na sua pergunta: 1 'Quem construiu a metodologia?' · 2 'Onde ela é utilizada?' · 3 'O que aprendeu numa operação jurídica de perto?'; caixas de check vazias ao lado",
+   "gatilhos": [
+    {
+     "palavra": "Quem",
+     "tempo": 9.6
+    },
+    {
+     "palavra": "metodologia",
+     "tempo": 10.4
+    },
+    {
+     "palavra": "Onde",
+     "tempo": 11.3
+    },
+    {
+     "palavra": "utilizada",
+     "tempo": 12.3
+    },
+    {
+     "palavra": "aprendeu",
+     "tempo": 13.8
+    },
+    {
+     "palavra": "jurídica",
+     "tempo": 16.4
+    }
+   ],
+   "saida": "painel sobe e sai no corte 17,333",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo05",
+   "inicio": 17.333,
+   "fim": 19.8,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Em 'Laquila' o logo entra num card azul com brilho; em 'tudo isso' as três caixas do mo04 voltam pequenas em fila sob a legenda e ganham check em cascata",
+   "gatilhos": [
+    {
+     "palavra": "Laquila",
+     "tempo": 17.5
+    },
+    {
+     "palavra": "responder",
+     "tempo": 18.7
+    },
+    {
+     "palavra": "tudo",
+     "tempo": 19.2
+    }
+   ],
+   "saida": "para cima no corte 19,8",
+   "camera": {
+    "durante": "punch seco em Laquila (17,5); rosto sobe por causa da fila embaixo"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo06",
+   "inicio": 19.8,
+   "fim": 22.4,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela off-white: kicker 'NA LAQUILA' e a frase 'olhando para os nossos próprios escritórios', 'próprios' em Garamond itálica azul; três cards de escritório (ícone de prédio) entram em cascata embaixo e acendem",
+   "gatilhos": [
+    {
+     "palavra": "olhando",
+     "tempo": 19.9
+    },
+    {
+     "palavra": "nossos",
+     "tempo": 20.9
+    },
+    {
+     "palavra": "próprios",
+     "tempo": 21.3
+    },
+    {
+     "palavra": "escritórios",
+     "tempo": 21.7
+    }
+   ],
+   "saida": "corte seco com assentamento",
+   "camera": {},
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 22.4,
+   "fim": 28.2,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel off-white com o ciclo da operação em três etapas ligadas por um trilho: 'Investimos' (card de campanha com moeda) → 'Recebemos' (notificações 'Nova oportunidade' empilhando) → 'Acompanhamos' (balão de conversa de atendimento); uma luz corre pelo trilho por trás dos nós",
+   "gatilhos": [
+    {
+     "palavra": "investimos",
+     "tempo": 23.3
+    },
+    {
+     "palavra": "campanhas",
+     "tempo": 24.0
+    },
+    {
+     "palavra": "recebemos",
+     "tempo": 24.7
+    },
+    {
+     "palavra": "oportunidades",
+     "tempo": 25.4
+    },
+    {
+     "palavra": "acompanhamos",
+     "tempo": 26.5
+    },
+    {
+     "palavra": "atendimento",
+     "tempo": 27.6
+    }
+   ],
+   "saida": "painel sobe e sai no corte 28,2",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo08",
+   "inicio": 28.2,
+   "fim": 33.133,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "ÁPICE. Tela azul quadriculada: kicker 'UMA DESSAS OPERAÇÕES'; em 'todos os meses' uma fileira de meses vira em sequência; um contador sobe rápido e trava em '+1.000' em 'mil', com 'contratos fechados por mês' embaixo e 'fechamentos' em Garamond itálica",
+   "gatilhos": [
+    {
+     "palavra": "operações",
+     "tempo": 28.7
+    },
+    {
+     "palavra": "todos",
+     "tempo": 29.9
+    },
+    {
+     "palavra": "meses",
+     "tempo": 30.3
+    },
+    {
+     "palavra": "mil",
+     "tempo": 31.7
+    },
+    {
+     "palavra": "fechamentos",
+     "tempo": 31.9
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 32.5
+    }
+   ],
+   "saida": "speed ramp para cima",
+   "camera": {
+    "depois": "Johann chega de baixo, rápido, e freia (casar com o speed ramp)"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo09",
+   "inicio": 33.133,
+   "fim": 37.8,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase forte: Johann desfocado com 'essa experiência' por cima, 'experiência' em Garamond itálica; em 'gestão de tráfego' entra embaixo um chip azul 'Gestão de tráfego'",
+   "gatilhos": [
+    {
+     "palavra": "justamente",
+     "tempo": 33.4
+    },
+    {
+     "palavra": "experiência",
+     "tempo": 34.1
+    },
+    {
+     "palavra": "compartilhamos",
+     "tempo": 35.4
+    },
+    {
+     "palavra": "gestão",
+     "tempo": 36.9
+    }
+   ],
+   "saida": "desfoque some e o texto encolhe no corte 37,8",
+   "camera": {
+    "antes": "aproximação lenta durante a frase"
+   },
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo10",
+   "inicio": 37.8,
+   "fim": 41.6,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Dois chips em pílula entram sob a legenda, cada um na sua palavra: 'Estrutura' e 'Momento', o grupo recentralizando; em 'cada escritório' um ponteiro pequeno ajusta entre os dois",
+   "gatilhos": [
+    {
+     "palavra": "estrutura",
+     "tempo": 38.8
+    },
+    {
+     "palavra": "momento",
+     "tempo": 39.8
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 41.0
+    }
+   ],
+   "saida": "para baixo no corte 41,6",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa dos chips"
+   }
+  },
+  {
+   "id": "mo11",
+   "inicio": 41.6,
+   "fim": 46.067,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA 1: botão 'Saiba Mais →' quica na parte de baixo em 'clica', seta apontando para baixo em 'embaixo', cursor clica no botão em 'Saiba mais' (afunda e volta); em 'preencha nossa aplicação' o botão vira um formulário curto que se preenche sozinho; em 'nossa equipe' um avatar da equipe aparece no canto do formulário",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 41.8
+    },
+    {
+     "palavra": "embaixo",
+     "tempo": 42.1
+    },
+    {
+     "palavra": "Saiba",
+     "tempo": 42.7
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 43.6
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 44.3
+    },
+    {
+     "palavra": "equipe",
+     "tempo": 45.2
+    }
+   ],
+   "saida": "formulário sobe e vira o painel do mo12",
+   "camera": {
+    "durante": "punch seco em clica (41,8)"
+   }
+  },
+  {
+   "id": "mo12",
+   "inicio": 46.067,
+   "fim": 49.033,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "CTA 2: tela azul; 'se é o momento de você absorver essa metodologia', 'momento' em Garamond itálica, palavra a palavra; fecha com o logo da Laquila pequeno no topo, que fica até o fim",
+   "gatilhos": [
+    {
+     "palavra": "momento",
+     "tempo": 46.5
+    },
+    {
+     "palavra": "absorver",
+     "tempo": 47.8
+    },
+    {
+     "palavra": "metodologia",
+     "tempo": 48.4
+    }
+   ],
+   "saida": "fica até o fim (herói: logo)",
+   "camera": {},
+   "painel": "azul",
+   "assets": [
+    "a01"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 17.5,
+   "palavra": "Laquila",
+   "o_que": "punch seco"
+  },
+  {
+   "tempo": 41.8,
+   "palavra": "clica",
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "logo",
+   "busca": "Laquila",
+   "atual": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png"
+  }
+ ]
+}

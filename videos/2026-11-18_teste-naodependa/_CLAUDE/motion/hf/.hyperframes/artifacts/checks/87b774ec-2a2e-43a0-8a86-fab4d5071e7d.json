@@ -1,0 +1,301 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "subcomposition_blanks_before_host",
+        "severity": "warning",
+        "message": "<div id=\"mo01\"> sub-composition ends at 1.9s but the composition runs to 52.933s, so its slot will be blank for ~51.033s.",
+        "selector": "#mo01",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-18_teste-naodependa\\_CLAUDE\\motion\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "data-duration is the slot's visible window. Set this sub-composition's data-duration to 52.933 to fill the host window, or add another clip to cover the remaining ~51.033s."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.941,
+        "selector": "#mo02-palco",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 16.95,
+          "top": -18.45,
+          "right": 1143.06,
+          "bottom": 982.55,
+          "width": 1126.12,
+          "height": 1000.99
+        },
+        "containerSelector": "#mo02-painel",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 960,
+          "width": 1080,
+          "height": 960
+        },
+        "overflow": {
+          "right": 63.06,
+          "top": 18.45,
+          "bottom": 22.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 16.95,
+          "y": -18.45,
+          "width": 1126.12,
+          "height": 1000.99
+        },
+        "firstSeen": 2.941,
+        "lastSeen": 2.941,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.941
+        ]
+      }
+    ],
+    "duration": 52.933,
+    "samples": [
+      2.941,
+      8.822,
+      14.704,
+      20.585,
+      26.467,
+      32.348,
+      38.229,
+      44.111,
+      49.992
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.941,
+      14.704,
+      26.467,
+      38.229,
+      49.992
+    ],
+    "checked": 5,
+    "passed": 5
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 53 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"o mês ruim chegou\" (4 words) is on screen 0.97 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "o mês ruim chegou",
+        "selector": "div.mo02-av2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 669,
+          "y": 276.72,
+          "width": 230.61,
+          "height": 34
+        },
+        "time": 5.868,
+        "words": 4,
+        "seconds": 0.967,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 5.493,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.618,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.868,
+            "opacity": 0.56,
+            "heightPx": 34
+          },
+          {
+            "time": 5.992,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.117,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.242,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.367,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.492,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.617,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.741,
+            "opacity": 0.75,
+            "heightPx": 34
+          },
+          {
+            "time": 6.866,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.991,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.116,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 42.94 s (6.99–49.93 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 6.991,
+        "seconds": 42.942,
+        "floorSeconds": 3,
+        "until": 49.933
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 424
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

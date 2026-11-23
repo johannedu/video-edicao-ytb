@@ -1,0 +1,58 @@
+<style>
+#mo13-fundo { position: absolute; inset: 0; opacity: 0; }
+#mo13-circ { position: absolute; left: 50%; top: 1250px; width: 300px; height: 300px; margin: -150px 0 0 -150px; border-radius: 50%; background: #245FDE; }
+#mo13-cena1 { position: absolute; inset: 0; }
+#mo13-k { position: absolute; left: 0; right: 0; top: 330px; text-align: center; color: #fff; font-weight: 800; font-size: 44px; letter-spacing: 0.16em; opacity: 0; }
+#mo13-tit { position: absolute; left: 60px; right: 60px; top: 470px; text-align: center; color: #fff; font-weight: 800; font-size: 64px; line-height: 1.14; letter-spacing: -0.02em; }
+#mo13-tit .lq-w { opacity: 0.22; }
+#mo13-met { display: inline-block; font-size: 190px; line-height: 1.05; padding: 0.04em 0.14em; margin: -0.04em -0.14em; position: relative; }
+#mo13-sub { position: absolute; left: 18%; right: 18%; bottom: 0.1em; height: 14px; border-radius: 8px; background: #9EC0FF; transform-origin: 0 50%; transform: scaleX(0); }
+#mo13-fim { position: absolute; inset: 0; opacity: 0; }
+#mo13-logo { position: absolute; left: 50%; top: 520px; width: 300px; height: 300px; margin-left: -150px; }
+#mo13-marca { position: absolute; left: 0; right: 0; top: 840px; text-align: center; color: #fff; font-weight: 900; font-size: 72px; letter-spacing: 0.02em; }
+#mo13-btn { position: absolute; left: 50%; top: 1030px; width: 560px; height: 130px; margin-left: -280px; border-radius: 999px; background: #fff; color: #245FDE;
+  font-weight: 800; font-size: 56px; display: flex; align-items: center; justify-content: center; gap: 18px; box-shadow: 0 18px 44px rgba(0,0,0,0.25); }
+</style>
+<markup>
+<div id="mo13-fundo" class="lq-fundo-azul"></div>
+<div id="mo13-circ"></div>
+<div id="mo13-cena1">
+  <div id="mo13-k">CONHEÇA</div>
+  <div id="mo13-tit">
+    <span class="lq-w">o</span><br>
+    <span id="mo13-met" class="lq-w lq-g">método<span id="mo13-sub"></span></span><br>
+    <span class="lq-w">que</span> <span class="lq-w">está</span> <span class="lq-w">revolucionando</span><br>
+    <span class="lq-w">a</span> <span class="lq-w">advocacia.</span>
+  </div>
+</div>
+<div id="mo13-fim">
+  <img id="mo13-logo" src="assets/img/a01_laquila.png" alt="">
+  <div id="mo13-marca">LAQUILA</div>
+  <div id="mo13-btn"><span>Saiba Mais</span><span>→</span></div>
+</div>
+</markup>
+<script>
+// o círculo do CTA anterior toma a tela inteira
+tl.fromTo("#mo13-circ", { scale: 2.2 }, { scale: 9, duration: 0.22, ease: "power3.out", lazy: false }, 0);
+tl.fromTo("#mo13-fundo", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false, lazy: false }, 0.2);
+tl.fromTo("#mo13-circ", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false, lazy: false }, 0.22);
+// "conheça"
+tl.fromTo("#mo13-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out", lazy: false }, 0.1);
+const w = gsap.utils.toArray("#mo13-tit .lq-w");
+// o · método · que · está · revolucionando · a · advocacia
+[0.8, 0.9, 1.2, 1.3, 1.6, 2.7, 2.8].forEach((t, i) => {
+  if (i === 1) return;
+  tl.fromTo(w[i], { opacity: 0.22, y: 8 }, { opacity: 1, y: 0, duration: 0.18, ease: "expo.out", lazy: false }, t);
+});
+tl.fromTo("#mo13-met", { opacity: 0.22, scale: 1.25, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.34, ease: "expo.out", lazy: false }, 0.9);
+tl.fromTo("#mo13-sub", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power3.out", lazy: false }, 1.1);
+// "revolucionando": a palavra dá um tranco
+tl.fromTo("#mo13-tit", { scale: 1 }, { scale: 1.04, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false, lazy: false }, 1.6);
+// fecha: tudo sobe rápido, entra a marca + Saiba Mais pulsando (segura até o fim)
+tl.fromTo("#mo13-cena1", { y: 0, opacity: 1 }, { y: -500, opacity: 0, duration: 0.3, ease: "power4.in", immediateRender: false, lazy: false }, 3.22);
+tl.fromTo("#mo13-fim", { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false, lazy: false }, 3.42);
+tl.fromTo("#mo13-logo", { y: 120, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: "expo.out", lazy: false }, 3.42);
+tl.fromTo("#mo13-marca", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "expo.out", lazy: false }, 3.49);
+tl.fromTo("#mo13-btn", { y: 80, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)", lazy: false }, 3.57);
+tl.fromTo("#mo13-btn", { scale: 1 }, { scale: 1.06, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false, lazy: false }, 4.2);
+</script>

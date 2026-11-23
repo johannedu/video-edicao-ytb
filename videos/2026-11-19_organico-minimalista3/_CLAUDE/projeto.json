@@ -1,0 +1,973 @@
+{
+  "projeto": "2026-11-19_organico-minimalista3",
+  "perfil": "organico",
+  "criado_em": "2026-11-19",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Normalização interrompida em 19/11 (lenta em 4K). Recomeçar em 1440×2560 quando Johann pedir; arquivo incompleto em _CLAUDE/_lixo.",
+      "aberta": false,
+      "criada": "2026-11-19T17:17"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "a475f243ffe0"
+    },
+    "mapa": {
+      "cortes": "ebb1297ba62d"
+    },
+    "motion": {
+      "cortes": "ebb1297ba62d",
+      "motions.plano": "7624e12b7068"
+    },
+    "camera": {
+      "cortes": "ebb1297ba62d",
+      "motions.itens": "d534c425c5b9"
+    },
+    "legendas": {
+      "cortes": "ebb1297ba62d",
+      "motions.itens": "d534c425c5b9"
+    },
+    "som": {
+      "cortes": "ebb1297ba62d",
+      "motions.itens": "d534c425c5b9",
+      "camera": "8ef6a55b2d70"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "../../videos-brutos/organico-minimalista3.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/organico-minimalista3_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/organico-minimalista3_16k.wav",
+    "info": {
+      "duracao": 130.933,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, 4K→1080, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -24.4,
+      "speaker_0": -40.2
+    },
+    "n_palavras": 297,
+    "n_frases": 48,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)"
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 9.1667,
+        "fim": 11.6333,
+        "texto": "O SDF acabou com o piso da enfermagem?",
+        "de": "w0021",
+        "ate": "w0028"
+      },
+      {
+        "id": "s002",
+        "inicio": 13.9333,
+        "fim": 14.3,
+        "texto": "Não,",
+        "de": "w0036",
+        "ate": "w0036"
+      },
+      {
+        "id": "s003",
+        "inicio": 14.6,
+        "fim": 15.9333,
+        "texto": "mas também não é tão simples.",
+        "de": "w0037",
+        "ate": "w0042"
+      },
+      {
+        "id": "s004",
+        "inicio": 19.0,
+        "fim": 21.6333,
+        "texto": "A lei de 2022 continua valendo.",
+        "de": "w0049",
+        "ate": "w0054"
+      },
+      {
+        "id": "s005",
+        "inicio": 24.8,
+        "fim": 27.5333,
+        "texto": "4.750 para enfermeiro.",
+        "de": "w0058",
+        "ate": "w0060"
+      },
+      {
+        "id": "s006",
+        "inicio": 29.9,
+        "fim": 31.4667,
+        "texto": "70% para o técnico.",
+        "de": "w0065",
+        "ate": "w0068"
+      },
+      {
+        "id": "s007",
+        "inicio": 35.6667,
+        "fim": 37.6333,
+        "texto": "50 para auxiliar e parteira.",
+        "de": "w0075",
+        "ate": "w0079"
+      },
+      {
+        "id": "s008",
+        "inicio": 50.2,
+        "fim": 52.8,
+        "texto": "O que o STF definiu foi",
+        "de": "w0110",
+        "ate": "w0115"
+      },
+      {
+        "id": "s009",
+        "inicio": 52.9667,
+        "fim": 54.9333,
+        "texto": "como esse piso funciona",
+        "de": "w0116",
+        "ate": "w0119"
+      },
+      {
+        "id": "s010",
+        "inicio": 55.1333,
+        "fim": 55.9,
+        "texto": "na prática.",
+        "de": "w0120",
+        "ate": "w0121"
+      },
+      {
+        "id": "s011",
+        "inicio": 59.8333,
+        "fim": 62.5667,
+        "texto": "No setor privado, ele passa por negociação coletiva.",
+        "de": "w0130",
+        "ate": "w0137"
+      },
+      {
+        "id": "s012",
+        "inicio": 67.7,
+        "fim": 73.4667,
+        "texto": "E por ser proporcional à jornada, a referência é 44 horas.",
+        "de": "w0150",
+        "ate": "w0160"
+      },
+      {
+        "id": "s013",
+        "inicio": 76.7667,
+        "fim": 79.0667,
+        "texto": "E aí vem a parte que está gerando confusão.",
+        "de": "w0170",
+        "ate": "w0178"
+      },
+      {
+        "id": "s014",
+        "inicio": 84.2333,
+        "fim": 86.9667,
+        "texto": "O julgamento final está suspenso desde outubro.",
+        "de": "w0188",
+        "ate": "w0194"
+      },
+      {
+        "id": "s015",
+        "inicio": 93.1,
+        "fim": 94.4,
+        "texto": "Tem voto falando em",
+        "de": "w0209",
+        "ate": "w0212"
+      },
+      {
+        "id": "s016",
+        "inicio": 94.6,
+        "fim": 95.3333,
+        "texto": "40 horas,",
+        "de": "w0213",
+        "ate": "w0214"
+      },
+      {
+        "id": "s017",
+        "inicio": 95.6,
+        "fim": 97.2,
+        "texto": "mas voto não é decisão.",
+        "de": "w0215",
+        "ate": "w0219"
+      },
+      {
+        "id": "s018",
+        "inicio": 101.4333,
+        "fim": 102.8,
+        "texto": "Até o plenário terminar,",
+        "de": "w0229",
+        "ate": "w0232"
+      },
+      {
+        "id": "s019",
+        "inicio": 103.2667,
+        "fim": 105.9667,
+        "texto": "vale a regra de 2023.",
+        "de": "w0233",
+        "ate": "w0237"
+      },
+      {
+        "id": "s020",
+        "inicio": 111.7333,
+        "fim": 115.5333,
+        "texto": "confere a convenção da sua categoria e o seu contracheque.",
+        "de": "w0250",
+        "ate": "w0259"
+      },
+      {
+        "id": "s021",
+        "inicio": 122.5667,
+        "fim": 125.6,
+        "texto": "Você é da enfermagem? Comenta se o seu salário chega no piso.",
+        "de": "w0278",
+        "ate": "w0289"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -42.4
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "hesitacao",
+      "tempo": 94.34,
+      "texto": "som sem palavra entre 'em' e '40' (cortado): conferir",
+      "id": "m001"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 4.167,
+      "tipo": "orgânico",
+      "fechamento_inicio": 39.633,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0,
+        "fim": 4.167,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline do gancho: a dúvida que está circulando",
+        "headline": {
+          "texto": "O STF ACABOU COM O *PISO DA ENFERMAGEM*?",
+          "linhas": [
+            "O STF ACABOU COM O",
+            "*PISO DA ENFERMAGEM*?"
+          ],
+          "emoji": "🚨",
+          "saida": "sobe",
+          "alternativa": [
+            "PISO DA ENFERMAGEM:",
+            "*ACABOU* OU NÃO?"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(quadro 0)",
+            "tempo": 0
+          }
+        ],
+        "saida": "sobe e some em 5 quadros no corte",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 4.167,
+        "fim": 13.067,
+        "palco": "branca",
+        "painel": "preto quadriculado iluminado #060606",
+        "legenda": "some",
+        "ideia": "Tela preta: 'A lei de 2022 continua valendo' (VALENDO em dourado) e os 3 valores do piso em cards",
+        "fases": {
+          "palavra": {
+            "texto": "A lei de 2022 continua valendo.",
+            "inicio": 4.167
+          },
+          "destaques": [
+            "valendo"
+          ],
+          "cards": [
+            {
+              "palavra": "4.750",
+              "tempo": 7.0,
+              "titulo": "ENFERMEIRO · R$ 4.750",
+              "descricao": "o piso da lei de 2022",
+              "icone": "stethoscope"
+            },
+            {
+              "palavra": "70",
+              "tempo": 9.6,
+              "titulo": "TÉCNICO · 70%",
+              "descricao": "do piso · R$ 3.325",
+              "icone": "syringe"
+            },
+            {
+              "palavra": "50",
+              "tempo": 11.2,
+              "titulo": "AUXILIAR · 50%",
+              "descricao": "e parteira · R$ 2.375",
+              "icone": "heart-pulse"
+            }
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 4.167
+          },
+          {
+            "palavra": "4.750",
+            "tempo": 7.0
+          },
+          {
+            "palavra": "70",
+            "tempo": 9.6
+          },
+          {
+            "palavra": "50",
+            "tempo": 11.2
+          }
+        ],
+        "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+        "camera": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 43.433,
+        "fim": 46.467,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline volta no CTA: a pergunta para comentar",
+        "headline": {
+          "texto": "SEU SALÁRIO CHEGA NO *PISO*?",
+          "linhas": [
+            "SEU SALÁRIO CHEGA",
+            "NO *PISO*?"
+          ],
+          "emoji": "🚨",
+          "saida": "fica",
+          "alternativa": [
+            "CONFERE SEU",
+            "*CONTRACHEQUE*!"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(entrada do CTA)",
+            "tempo": 43.433
+          }
+        ],
+        "saida": "fica até o fim",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 1395,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "mo02": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "mo03": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "STF",
+          "tempo": 13.7,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "suspenso",
+          "tempo": 30.5,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "decisão",
+          "tempo": 35.0,
+          "o_que": "punch seco"
+        }
+      ]
+    },
+    "flashes": [
+      [
+        13.034,
+        13.1
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1394
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "punch",
+        "tempo": 13.7,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 30.4,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam03",
+        "tipo": "punch",
+        "tempo": 35.0,
+        "alvo": 1.07
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.25,
+      "push": 0.02,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "comeca": "fechado"
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "sfx": {
+    "itens": [
+      {
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico de Johann",
+        "id": "sfx01",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "tempo": 0.03,
+        "arquivo": "extras/extras_83_notification-alert.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "headline entra com sirene: alerta curto",
+        "id": "sfx02",
+        "inicio": 0.03,
+        "ganho_db": -17.4,
+        "dur": 2.096
+      },
+      {
+        "tempo": 1.813,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l08 palavra-chave 'enfermagem?': pop",
+        "id": "sfx03",
+        "inicio": 1.813,
+        "ganho_db": -22.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 4.167,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: riser que corta seco na entrada",
+        "max": 1.7,
+        "id": "sfx04",
+        "inicio": 2.467,
+        "ganho_db": -21.9,
+        "dur": 1.7
+      },
+      {
+        "tempo": 4.167,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela preta: whoosh",
+        "id": "sfx05",
+        "inicio": 3.547,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "tempo": 4.187,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: estalo seco",
+        "id": "sfx06",
+        "inicio": 4.187,
+        "ganho_db": -18.7,
+        "dur": 6.814
+      },
+      {
+        "tempo": 4.187,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "tela preta: grave",
+        "id": "sfx07",
+        "inicio": 4.187,
+        "ganho_db": -7.8,
+        "dur": 3.317
+      },
+      {
+        "tempo": 6.96,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card: swish da subida",
+        "id": "sfx08",
+        "inicio": 6.96,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "tempo": 7.01,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card: clique na trava",
+        "id": "sfx09",
+        "inicio": 7.01,
+        "ganho_db": 1.3,
+        "dur": 0.081
+      },
+      {
+        "tempo": 9.593,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev005 card: swish da subida",
+        "id": "sfx10",
+        "inicio": 9.593,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "tempo": 9.643,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev005 card: clique na trava",
+        "id": "sfx11",
+        "inicio": 9.643,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 11.173,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev006 card: swish da subida",
+        "id": "sfx12",
+        "inicio": 11.173,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "tempo": 11.223,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev006 card: clique na trava",
+        "id": "sfx13",
+        "inicio": 11.223,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 13.067,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "id": "sfx14",
+        "inicio": 12.587,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "tempo": 13.067,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "id": "sfx15",
+        "inicio": 12.507,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "tempo": 13.067,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "id": "sfx16",
+        "inicio": 13.067,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "tempo": 13.067,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "id": "sfx17",
+        "inicio": 13.067,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "tempo": 13.7,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 13.7s: whoosh curto",
+        "id": "sfx18",
+        "inicio": 13.37,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 13.7,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 13.7s: batida leve",
+        "id": "sfx19",
+        "inicio": 13.7,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 17.9,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l27 palavra-chave 'prática.': pop",
+        "id": "sfx20",
+        "inicio": 17.9,
+        "ganho_db": -16.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 19.987,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l34 palavra-chave 'negociação': pop",
+        "id": "sfx21",
+        "inicio": 19.987,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      },
+      {
+        "tempo": 25.793,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l45 palavra-chave '44': pop",
+        "id": "sfx22",
+        "inicio": 25.793,
+        "ganho_db": -20.5,
+        "dur": 1.057
+      },
+      {
+        "tempo": 28.693,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l55 palavra-chave 'confusão.': pop",
+        "id": "sfx23",
+        "inicio": 28.693,
+        "ganho_db": -2.7,
+        "dur": 0.081
+      },
+      {
+        "tempo": 30.4,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 30.4s: whoosh curto",
+        "id": "sfx24",
+        "inicio": 29.78,
+        "ganho_db": -13.2,
+        "dur": 2.302
+      },
+      {
+        "tempo": 30.4,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 30.4s: batida leve",
+        "id": "sfx25",
+        "inicio": 30.4,
+        "ganho_db": -10.7,
+        "dur": 0.542
+      },
+      {
+        "tempo": 33.293,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l67 palavra-chave '40': pop",
+        "id": "sfx26",
+        "inicio": 33.293,
+        "ganho_db": -22.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 35.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 35.0s: whoosh curto",
+        "id": "sfx27",
+        "inicio": 34.67,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 35.0,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 35.0s: batida leve",
+        "id": "sfx28",
+        "inicio": 35.0,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 38.387,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l82 palavra-chave '2023.': pop",
+        "id": "sfx29",
+        "inicio": 38.387,
+        "ganho_db": -5.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 42.72,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l92 palavra-chave 'contracheque.': pop",
+        "id": "sfx30",
+        "inicio": 42.72,
+        "ganho_db": -16.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 43.433,
+        "arquivo": "extras/ES_User Interface, Alert, Notification, Message, Text - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "mo03 headline volta no CTA: alerta",
+        "id": "sfx31",
+        "inicio": 43.433,
+        "ganho_db": -11.6,
+        "dur": 1.144
+      },
+      {
+        "tempo": 43.463,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "mo03 headline volta: pop",
+        "id": "sfx32",
+        "inicio": 43.463,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 45.347,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l101 palavra-chave 'salário': pop",
+        "id": "sfx33",
+        "inicio": 45.347,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v02.wav",
+      "versao": 2
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/johan/Documents/edicao-video-ytb/musicas/ES_Love Can Grow (Instrumental Version) - Eva Hummingbird.mp3",
+    "inicio": 2.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "escolhida no briefing (variando entre as músicas); -18 dB como no minimalista"
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v01.mov",
+      "versao": 1
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-19.59",
+      "input_tp": "0.04",
+      "input_lra": "5.00",
+      "input_thresh": "-29.77",
+      "output_i": "-15.56",
+      "output_tp": "-1.00",
+      "output_lra": "4.40",
+      "output_thresh": "-25.68",
+      "normalization_type": "dynamic",
+      "target_offset": "1.56"
+    }
+  }
+}

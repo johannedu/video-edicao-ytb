@@ -1,0 +1,158 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+#mo07-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo07-cont { position: absolute; inset: 0; }
+#mo07-cal { position: absolute; left: 50px; top: 196px; width: 616px; border-radius: 30px; background: rgba(16,16,19,0.94); border: 3px solid rgba(255,255,255,0.12);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5); padding: 20px 29px 22px; }
+#mo07-mes { text-align: center; font-weight: 900; font-size: 46px; letter-spacing: 0.14em; color: #E3B341; height: 56px; }
+.mo07-gr { position: relative; display: grid; grid-template-columns: repeat(7, 72px); gap: 8px; width: 552px; }
+.mo07-sem div { text-align: center; font-weight: 800; font-size: 28px; color: rgba(255,255,255,0.5); height: 40px; line-height: 40px; }
+#mo07-dom { position: relative; }
+.mo07-c { position: relative; height: 60px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 32px; color: rgba(255,255,255,0.72); }
+.mo07-c span { position: relative; }
+.mo07-on { position: absolute; left: 50%; top: 50%; width: 70px; height: 70px; margin: -35px 0 0 -35px; border-radius: 50%; opacity: 0; }
+#mo07-d20 .mo07-on { background: #FF2D2D; box-shadow: 0 0 26px rgba(255,45,45,0.6); }
+#mo07-d20 .mo07-anel { position: absolute; left: 50%; top: 50%; width: 70px; height: 70px; margin: -35px 0 0 -35px; border-radius: 50%; border: 4px solid #fff; opacity: 0; }
+#mo07-d18 .mo07-on { background: linear-gradient(160deg, #F2CC5E, #C9952F); box-shadow: 0 0 26px rgba(227,179,65,0.6); }
+#mo07-seta { position: absolute; left: 0; top: 0; width: 552px; height: 332px; overflow: visible; }
+#mo07-dir { position: absolute; left: 700px; top: 230px; width: 340px; }
+#mo07-ano { font-weight: 900; font-size: 40px; letter-spacing: 0.14em; color: #E3B341; white-space: nowrap; opacity: 0; }
+#mo07-dia { margin-top: 18px; color: #fff; font-weight: 900; font-size: 60px; white-space: nowrap; opacity: 0; }
+#mo07-domw { margin-top: 10px; color: #FF2D2D; font-weight: 900; font-size: 70px; white-space: nowrap; text-shadow: 0 0 30px rgba(255,45,45,0.4); opacity: 0; }
+#mo07-et { position: absolute; left: 0; right: 0; top: 716px; text-align: center; color: #fff; font-weight: 800; font-size: 40px; letter-spacing: 0.04em; white-space: nowrap; opacity: 0; }
+#mo07-sx { position: absolute; left: 0; right: 0; top: 770px; height: 130px; display: flex; justify-content: center; align-items: center; gap: 26px; font-weight: 900; line-height: 1; }
+#mo07-sx1 { font-size: 104px; color: #E3B341; opacity: 0; }
+#mo07-18w { position: relative; width: 190px; height: 130px; }
+.mo07-18 { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 132px; }
+.mo07-18 span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo07-18b { color: #E3B341; filter: blur(36px); opacity: 0; }
+#mo07-18 { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo07" data-width="1080" data-height="1920">
+    <div id="mo07-cena" class="clip" data-start="0" data-duration="6.233" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo07-painel">
+  <div class="lq-fundo-escuro"></div>
+  <div id="mo07-cont">
+    <div id="mo07-cal">
+      <div id="mo07-mes">DEZEMBRO</div>
+      <div class="mo07-gr mo07-sem"><div id="mo07-dom">D</div><div>S</div><div>T</div><div>Q</div><div>Q</div><div>S</div><div>S</div></div>
+      <div class="mo07-gr">
+        <div class="mo07-c"></div><div class="mo07-c"></div><div class="mo07-c"><span>1</span></div><div class="mo07-c"><span>2</span></div><div class="mo07-c"><span>3</span></div><div class="mo07-c"><span>4</span></div><div class="mo07-c"><span>5</span></div>
+        <div class="mo07-c"><span>6</span></div><div class="mo07-c"><span>7</span></div><div class="mo07-c"><span>8</span></div><div class="mo07-c"><span>9</span></div><div class="mo07-c"><span>10</span></div><div class="mo07-c"><span>11</span></div><div class="mo07-c"><span>12</span></div>
+        <div class="mo07-c"><span>13</span></div><div class="mo07-c"><span>14</span></div><div class="mo07-c"><span>15</span></div><div class="mo07-c"><span>16</span></div><div class="mo07-c"><span>17</span></div><div class="mo07-c" id="mo07-d18"><div class="mo07-on"></div><span>18</span></div><div class="mo07-c"><span>19</span></div>
+        <div class="mo07-c" id="mo07-d20"><div class="mo07-on"></div><div class="mo07-anel"></div><span>20</span></div><div class="mo07-c"><span>21</span></div><div class="mo07-c"><span>22</span></div><div class="mo07-c"><span>23</span></div><div class="mo07-c"><span>24</span></div><div class="mo07-c"><span>25</span></div><div class="mo07-c"><span>26</span></div>
+        <div class="mo07-c"><span>27</span></div><div class="mo07-c"><span>28</span></div><div class="mo07-c"><span>29</span></div><div class="mo07-c"><span>30</span></div><div class="mo07-c"><span>31</span></div><div class="mo07-c"></div><div class="mo07-c"></div>
+        <svg id="mo07-seta" viewBox="0 0 552 332" data-layout-allow-occlusion data-layout-allow-overlap><path id="mo07-sp" d="M 16 206 C -16 176, -6 124, 40 124 L 412 124 Q 436 124 436 140" fill="none" stroke="#E3B341" stroke-width="7" stroke-linecap="round"/><path id="mo07-sh" d="M 424 128 L 436 142 L 448 128" fill="none" stroke="#E3B341" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+    <div id="mo07-dir">
+      <div id="mo07-ano">ESSE ANO</div>
+      <div id="mo07-dia">DIA 20</div>
+      <div id="mo07-domw">DOMINGO</div>
+    </div>
+    <div id="mo07-et">O DINHEIRO PRECISA SAIR ATÉ</div>
+    <div id="mo07-sx"><div id="mo07-sx1">SEXTA,</div><div id="mo07-18w"><div id="mo07-18b" data-layout-ignore class="mo07-18">18</div><div id="mo07-18" class="mo07-18"><span class="lq-dourado-grad">18</span></div></div></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.233;
+tl.fromTo("#mo07-cont", { y: -500, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// "esse ano"
+tl.fromTo("#mo07-ano", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0.7);
+// "dia 20": anel branco no 20
+tl.fromTo("#mo07-d20 .mo07-anel", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, 1.5);
+tl.fromTo("#mo07-dia", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 1.5);
+// "domingo": o 20 e a coluna DOM ficam vermelhos
+tl.fromTo("#mo07-d20 .mo07-on", { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "back.out(2)" }, 2.3);
+tl.fromTo("#mo07-d20 span", { color: "rgba(255,255,255,0.72)" }, { color: "#ffffff", duration: 0.08 }, 2.3);
+tl.fromTo("#mo07-dom", { color: "rgba(255,255,255,0.5)" }, { color: "#FF2D2D", duration: 0.1 }, 2.3);
+tl.set("#mo07-domw", { transformOrigin: "0% 50%" }, 2.3);
+tl.fromTo("#mo07-domw", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, 2.3);
+tl.fromTo("#mo07-cal", { x: 0 }, { x: 10, duration: 0.05, ease: "power1.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.35);
+// "dinheiro": etiqueta
+tl.fromTo("#mo07-et", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 3.4);
+// "sexta": seta dourada volta dois dias e crava o 18; DOMINGO apaga
+tl.fromTo(["#mo07-dir", "#mo07-d20"], { opacity: 1 }, { opacity: 0.5, duration: 0.2, immediateRender: false }, 4.6);
+tl.fromTo("#mo07-sp", { strokeDasharray: 600, strokeDashoffset: 600 }, { strokeDasharray: 600, strokeDashoffset: 0, duration: 0.35, ease: "power2.inOut" }, 4.5);
+tl.fromTo("#mo07-sh", { opacity: 0 }, { opacity: 1, duration: 0.06 }, 4.82);
+tl.fromTo("#mo07-d18 .mo07-on", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, 4.85);
+tl.fromTo("#mo07-d18 span", { color: "rgba(255,255,255,0.72)" }, { color: "#111111", duration: 0.08 }, 4.87);
+tl.set("#mo07-sx1", { transformOrigin: "50% 50%" }, 4.7);
+tl.fromTo("#mo07-sx1", { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 4.7);
+tl.fromTo("#mo07-et", { opacity: 1 }, { opacity: 0.6, duration: 0.2, immediateRender: false }, 4.7);
+// "18": número gigante bate
+tl.set("#mo07-18", { transformOrigin: "50% 50%" }, 5.8);
+tl.fromTo("#mo07-18", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.15, ease: "back.out(2.2)" }, 5.8);
+tl.fromTo("#mo07-18b", { opacity: 0 }, { opacity: 0.6, duration: 0.1, ease: "power2.out" }, 5.8);
+// conteúdo sobe no corte (o fundo fica parado)
+tl.fromTo("#mo07-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false }, D - 0.27);
+    window.__timelines["mo07"] = tl;
+  </script>
+</template>

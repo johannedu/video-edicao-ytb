@@ -1,0 +1,2015 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 48,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 47 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l01\"> is a timeline element that contains nested <div id=\"l01-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l01",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l01\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l02\"> is a timeline element that contains nested <div id=\"l02-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l02",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l02\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l03\"> is a timeline element that contains nested <div id=\"l03-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l03",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l03\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l04\"> is a timeline element that contains nested <div id=\"l04-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l04",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l04\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l05\"> is a timeline element that contains nested <div id=\"l05-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l05",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l05\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l06\"> is a timeline element that contains nested <div id=\"l06-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l06",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l06\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l07\"> is a timeline element that contains nested <div id=\"l07-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l07",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l07\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l08\"> is a timeline element that contains nested <div id=\"l08-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l08",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l08\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l09\"> is a timeline element that contains nested <div id=\"l09-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l09",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l09\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l10\"> is a timeline element that contains nested <div id=\"l10-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l10",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l10\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l11\"> is a timeline element that contains nested <div id=\"l11-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l11",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l11\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l12\"> is a timeline element that contains nested <div id=\"l12-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l12",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l12\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l13\"> is a timeline element that contains nested <div id=\"l13-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l13",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l13\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l14\"> is a timeline element that contains nested <div id=\"l14-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l14",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l14\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l15\"> is a timeline element that contains nested <div id=\"l15-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l15",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l15\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l16\"> is a timeline element that contains nested <div id=\"l16-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l16",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l16\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l17\"> is a timeline element that contains nested <div id=\"l17-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l17",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l17\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l18\"> is a timeline element that contains nested <div id=\"l18-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l18",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l18\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l19\"> is a timeline element that contains nested <div id=\"l19-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l19",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l19\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l20\"> is a timeline element that contains nested <div id=\"l20-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l20",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l20\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l21\"> is a timeline element that contains nested <div id=\"l21-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l21",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l21\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l22\"> is a timeline element that contains nested <div id=\"l22-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l22",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l22\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l23\"> is a timeline element that contains nested <div id=\"l23-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l23",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l23\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l24\"> is a timeline element that contains nested <div id=\"l24-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l24",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l24\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l25\"> is a timeline element that contains nested <div id=\"l25-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l25",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l25\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l26\"> is a timeline element that contains nested <div id=\"l26-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l26",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l26\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l27\"> is a timeline element that contains nested <div id=\"l27-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l27",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l27\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l28\"> is a timeline element that contains nested <div id=\"l28-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l28",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l28\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l29\"> is a timeline element that contains nested <div id=\"l29-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l29",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l29\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l30\"> is a timeline element that contains nested <div id=\"l30-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l30",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l30\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l31\"> is a timeline element that contains nested <div id=\"l31-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l31",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l31\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l32\"> is a timeline element that contains nested <div id=\"l32-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l32",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l32\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l33\"> is a timeline element that contains nested <div id=\"l33-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l33",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l33\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l34\"> is a timeline element that contains nested <div id=\"l34-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l34",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l34\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l35\"> is a timeline element that contains nested <div id=\"l35-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l35",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l35\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l36\"> is a timeline element that contains nested <div id=\"l36-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l36",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l36\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l37\"> is a timeline element that contains nested <div id=\"l37-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l37",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l37\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l38\"> is a timeline element that contains nested <div id=\"l38-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l38",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l38\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l39\"> is a timeline element that contains nested <div id=\"l39-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l39",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l39\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l40\"> is a timeline element that contains nested <div id=\"l40-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l40",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l40\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l41\"> is a timeline element that contains nested <div id=\"l41-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l41",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l41\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l42\"> is a timeline element that contains nested <div id=\"l42-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l42",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l42\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l43\"> is a timeline element that contains nested <div id=\"l43-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l43",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l43\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l44\"> is a timeline element that contains nested <div id=\"l44-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l44",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l44\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l45\"> is a timeline element that contains nested <div id=\"l45-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l45",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l45\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l46\"> is a timeline element that contains nested <div id=\"l46-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l46",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l46\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"l47\"> is a timeline element that contains nested <div id=\"l47-in\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#l47",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_minimalista-3876\\_CLAUDE\\legendas\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"l47\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 53.917,
+    "samples": [
+      2.995,
+      8.986,
+      14.977,
+      20.968,
+      26.959,
+      32.949,
+      38.94,
+      44.931,
+      50.922
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.995,
+      14.977,
+      26.959,
+      38.94,
+      50.922
+    ],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 17,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 54 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"que o mês ruim\" (4 words) is on screen 1.20 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "que o mês ruim",
+        "selector": "#l05-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 387.72,
+          "y": 938.05,
+          "width": 75.81,
+          "height": 55
+        },
+        "time": 4.54,
+        "words": 4,
+        "seconds": 1.201,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 4.243,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.368,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.493,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.618,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 4.743,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 4.868,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 4.992,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 5.242,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 5.367,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 5.492,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 5.616,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 5.741,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.866,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.991,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"cobrando de você\" (3 words) is on screen 1.00 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "cobrando de você",
+        "selector": "#l07-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 358.14,
+          "y": 938.02,
+          "width": 192.11,
+          "height": 55
+        },
+        "time": 6.404,
+        "words": 3,
+        "seconds": 0.999,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 6.116,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.24,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.365,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.49,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 6.615,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 6.74,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 6.864,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 6.989,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 7.114,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 7.239,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 7.364,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 7.488,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.613,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.738,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e a sua agenda\" (4 words) is on screen 0.94 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e a sua agenda",
+        "selector": "#l10-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 387.39,
+          "y": 938,
+          "width": 60.660000000000025,
+          "height": 56.16999999999996
+        },
+        "time": 8.768,
+        "words": 4,
+        "seconds": 0.936,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 8.487,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.612,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.737,
+            "opacity": 0.39,
+            "heightPx": 58
+          },
+          {
+            "time": 8.861,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 8.986,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 9.111,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 9.236,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 9.361,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 9.485,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 9.61,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 9.735,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.86,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.985,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Até o movimento\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Até o movimento",
+        "selector": "#l16-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 371.98,
+          "y": 938.02,
+          "width": 69.32999999999998,
+          "height": 55
+        },
+        "time": 13.635,
+        "words": 3,
+        "seconds": 0.804,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 13.354,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.479,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.604,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.729,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 13.854,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 13.978,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 14.103,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.228,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.353,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 14.478,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.603,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.727,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e você não saber\" (4 words) is on screen 1.20 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e você não saber",
+        "selector": "#l18-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 366.97,
+          "y": 941.95,
+          "width": 25.220000000000027,
+          "height": 55
+        },
+        "time": 15.204,
+        "words": 4,
+        "seconds": 1.201,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 14.852,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.977,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.102,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.227,
+            "opacity": 0.72,
+            "heightPx": 56
+          },
+          {
+            "time": 15.351,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 15.476,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.601,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 15.975,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.1,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 16.225,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.35,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.475,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.599,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.724,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"o que precisa\" (3 words) is on screen 0.63 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "o que precisa",
+        "selector": "#l19-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.56,
+          "y": 938.12,
+          "width": 25.769999999999982,
+          "height": 55
+        },
+        "time": 16.436,
+        "words": 3,
+        "seconds": 0.632,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 16.1,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.225,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.35,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.475,
+            "opacity": 0.99,
+            "heightPx": 55
+          },
+          {
+            "time": 16.599,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.724,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.849,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 16.974,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 17.099,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.223,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.348,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"o seu próximo\" (3 words) is on screen 0.56 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "o seu próximo",
+        "selector": "#l22-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 399.95,
+          "y": 939.91,
+          "width": 25.769999999999982,
+          "height": 55
+        },
+        "time": 18.339,
+        "words": 3,
+        "seconds": 0.561,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 17.972,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.097,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.347,
+            "opacity": 0.86,
+            "heightPx": 56
+          },
+          {
+            "time": 18.472,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 18.596,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 18.721,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 18.846,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 18.971,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.096,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.22,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"porque nós também\" (3 words) is on screen 0.60 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "porque nós também",
+        "selector": "#l27-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 339.25,
+          "y": 938,
+          "width": 143.15999999999997,
+          "height": 55
+        },
+        "time": 22.473,
+        "words": 3,
+        "seconds": 0.601,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 22.216,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.341,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.465,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.59,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 22.715,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 22.84,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 22.965,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 23.089,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.214,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.339,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 16.10 s (25.84–41.94 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 25.835,
+        "seconds": 16.1,
+        "floorSeconds": 3,
+        "until": 41.935
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"que você consegue\" (3 words) is on screen 0.87 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "que você consegue",
+        "selector": "#l34-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 342.92,
+          "y": 945.22,
+          "width": 75.81,
+          "height": 55
+        },
+        "time": 44.806,
+        "words": 3,
+        "seconds": 0.866,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 44.432,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 44.556,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 44.681,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 44.806,
+            "opacity": 0.51,
+            "heightPx": 57
+          },
+          {
+            "time": 44.931,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 45.056,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 45.18,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 45.305,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 45.43,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 45.555,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 45.68,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.804,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.929,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Então clica aqui\" (3 words) is on screen 0.44 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Então clica aqui",
+        "selector": "#l36-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 383.52,
+          "y": 938,
+          "width": 116.25,
+          "height": 55
+        },
+        "time": 46.335,
+        "words": 3,
+        "seconds": 0.436,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 46.054,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.179,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.304,
+            "opacity": 0.38,
+            "heightPx": 58
+          },
+          {
+            "time": 46.429,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 46.553,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 46.678,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 46.803,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.928,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.053,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"para que\" (2 words) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "para que",
+        "selector": "#l44-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 451.44,
+          "y": 939.25,
+          "width": 90.26000000000005,
+          "height": 55
+        },
+        "time": 51.873,
+        "words": 2,
+        "seconds": 0.164,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 51.546,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.795,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.92,
+            "opacity": 0.91,
+            "heightPx": 55
+          },
+          {
+            "time": 52.045,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.17,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.294,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"o seu escritório\" (3 words) is on screen 0.63 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "o seu escritório",
+        "selector": "#l45-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 385.44,
+          "y": 938,
+          "width": 309.10999999999996,
+          "height": 59.76999999999998
+        },
+        "time": 52.068,
+        "words": 3,
+        "seconds": 0.632,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 51.795,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.92,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.045,
+            "opacity": 0.25,
+            "heightPx": 59
+          },
+          {
+            "time": 52.17,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 52.294,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 52.419,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 52.544,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 52.669,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 52.794,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.919,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.043,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"de fato possa\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "de fato possa",
+        "selector": "#l46-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 403.08,
+          "y": 938.78,
+          "width": 51.44,
+          "height": 55
+        },
+        "time": 52.739,
+        "words": 3,
+        "seconds": 0.765,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 52.419,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.544,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.669,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.794,
+            "opacity": 0.94,
+            "heightPx": 55
+          },
+          {
+            "time": 52.919,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 53.043,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 53.168,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 53.293,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 53.418,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 53.543,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.667,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.792,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"crescer\" (1 word) is on screen 0.39 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "crescer",
+        "selector": "#l47-in",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 463.36,
+          "y": 939.91,
+          "width": 153.27999999999997,
+          "height": 55
+        },
+        "time": 53.535,
+        "words": 1,
+        "seconds": 0.386,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 53.168,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.293,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.418,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.543,
+            "opacity": 0.86,
+            "heightPx": 55
+          },
+          {
+            "time": 53.667,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 53.792,
+            "opacity": 1,
+            "heightPx": 55
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 432
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

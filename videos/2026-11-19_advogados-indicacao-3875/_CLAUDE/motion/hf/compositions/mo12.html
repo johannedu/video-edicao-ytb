@@ -1,0 +1,94 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo12-btn { position: absolute; left: 50%; top: 1150px; width: 560px; height: 128px; margin-left: -280px; border-radius: 999px; background: #245FDE; color: #fff;
+  font-weight: 800; font-size: 54px; display: flex; align-items: center; justify-content: center; gap: 18px; box-shadow: 0 18px 44px rgba(36,95,222,0.45); opacity: 0; }
+#mo12-seta { position: absolute; left: 50%; top: 1296px; width: 80px; margin-left: -40px; opacity: 0; }
+#mo12-cur { position: absolute; left: 730px; top: 1222px; width: 64px; height: 64px; z-index: 5; opacity: 0; }
+#mo12-form { position: absolute; left: 50%; top: 1130px; width: 640px; margin-left: -320px; padding: 26px 30px; opacity: 0; }
+.mo12-fh { font-weight: 800; font-size: 34px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+.mo12-fh span { font-size: 28px; color: #245FDE; background: #DCE6FB; padding: 6px 14px; border-radius: 999px; }
+.mo12-campo { height: 62px; border-radius: 14px; background: #F3F5FA; margin-bottom: 12px; display: flex; align-items: center; padding: 0 20px; font-size: 30px; font-weight: 500; }
+.mo12-campo b { font-weight: 700; color: #8A93A6; font-size: 28px; width: 150px; flex: none; }
+.mo12-v { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom; width: 0; }
+#mo12-ok { position: absolute; right: 30px; bottom: 26px; width: 64px; height: 64px; border-radius: 50%; background: #245FDE; color: #fff; font-weight: 900; font-size: 38px; display: flex; align-items: center; justify-content: center; transform: scale(0); }
+#mo12-circ { position: absolute; left: 50%; top: 1250px; width: 300px; height: 300px; margin: -150px 0 0 -150px; border-radius: 50%; background: #245FDE; transform: scale(0); }
+  </style>
+  <div id="root" data-composition-id="mo12" data-width="1080" data-height="1920">
+    <div id="mo12-cena" class="clip" data-start="0" data-duration="2.267" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo12-btn"><span>Saiba Mais</span><span>→</span></div>
+<svg id="mo12-seta" viewBox="0 0 40 40"><path d="M8 10l12 12 12-12M8 22l12 12 12-12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div id="mo12-form" class="lq-card">
+  <div class="mo12-fh">Aplicação <span>Laquila</span></div>
+  <div class="mo12-campo"><b>Nome</b><span class="mo12-v" id="mo12-v1">Dra. Ana Souza</span></div>
+  <div class="mo12-campo"><b>Área</b><span class="mo12-v" id="mo12-v2">Trabalhista</span></div>
+  <div id="mo12-ok">✓</div>
+</div>
+<svg id="mo12-cur" viewBox="0 0 24 24"><path d="M4 2l15 9-7 1.5L8.5 20z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+<div id="mo12-circ"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 2.267;
+// "Clica": botão quica na parte de baixo
+tl.fromTo("#mo12-btn", { y: 160, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.34, ease: "back.out(2)", lazy: false }, 0.03);
+// cursor chega em arco e clica (afunda e volta)
+tl.fromTo("#mo12-cur", { x: 260, y: 240, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.28, ease: "power2.out", lazy: false }, 0.06);
+tl.fromTo("#mo12-btn", { scale: 1 }, { scale: 0.92, duration: 0.07, ease: "power2.in", immediateRender: false, lazy: false }, 0.38);
+tl.fromTo("#mo12-btn", { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.5)", immediateRender: false, lazy: false }, 0.45);
+tl.fromTo("#mo12-cur", { scale: 1 }, { scale: 0.8, duration: 0.07, yoyo: true, repeat: 1, ease: "power2.inOut", immediateRender: false, lazy: false }, 0.38);
+// "embaixo": setas pulsando para baixo
+tl.fromTo("#mo12-seta", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out", lazy: false }, 0.36);
+tl.fromTo("#mo12-seta", { y: 0 }, { y: 14, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false, lazy: false }, 0.56);
+// "preencha": o botão vira formulário
+tl.fromTo(["#mo12-btn", "#mo12-seta", "#mo12-cur"], { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power2.in", immediateRender: false, lazy: false }, 0.92);
+tl.fromTo("#mo12-form", { scale: 0.7, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.6)", lazy: false }, 0.97);
+tl.fromTo("#mo12-v1", { width: 0 }, { width: 260, duration: 0.4, ease: "none", lazy: false }, 1.12);
+tl.fromTo("#mo12-v2", { width: 0 }, { width: 190, duration: 0.28, ease: "none", lazy: false }, 1.45);
+// "aplicação": enviado
+tl.fromTo("#mo12-ok", { scale: 0, rotation: -45 }, { scale: 1, rotation: 0, duration: 0.26, ease: "back.out(2.5)", lazy: false }, 1.68);
+// saída: o formulário some e um círculo azul cresce e abre a tela do mo13
+tl.fromTo("#mo12-form", { scale: 1, opacity: 1 }, { scale: 1.3, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false, lazy: false }, D - 0.3);
+tl.fromTo("#mo12-circ", { scale: 0 }, { scale: 2.2, duration: 0.28, ease: "power3.in", lazy: false }, D - 0.3);
+    window.__timelines["mo12"] = tl;
+  </script>
+</template>

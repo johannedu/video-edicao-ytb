@@ -1,0 +1,84 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo11-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 42% at 50% 47%, rgba(0,0,0,0.4), rgba(0,0,0,0.12) 70%, transparent); }
+#mo11-txt { position: absolute; left: 60px; right: 60px; top: 640px; text-align: center; color: #fff; }
+#mo11-a { font-weight: 700; font-size: 66px; }
+#mo11-a .lq-w { opacity: 0.25; }
+#mo11-mwrap { position: relative; width: 640px; height: 500px; margin: 90px auto 0; }
+#mo11-anel { position: absolute; left: 50%; top: 50%; width: 600px; height: 600px; margin: -300px 0 0 -300px; }
+#mo11-m { position: absolute; left: 0; right: 0; top: 50%; margin-top: -92px; font-size: 150px; line-height: 1.15; }
+#mo11-p { font-weight: 700; font-size: 58px; margin-top: 70px; }
+  </style>
+  <div id="root" data-composition-id="mo11" data-width="1080" data-height="1920">
+    <div id="mo11-cena" class="clip" data-start="0" data-duration="3.2" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo11-scrim"></div>
+<div id="mo11-txt" class="lq-sombra">
+  <div id="mo11-a"><span class="lq-w">aproveite</span> <span class="lq-w">esse</span></div>
+  <div id="mo11-mwrap">
+    <svg id="mo11-anel" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.6"/>
+      <circle id="mo11-arco" cx="50" cy="50" r="46" fill="none" stroke="#9EC0FF" stroke-width="2" stroke-linecap="round" transform="rotate(-90 50 50)" stroke-dasharray="289.03" stroke-dashoffset="289.03"/>
+    </svg>
+    <div id="mo11-m" class="lq-g">momento</div>
+  </div>
+  <div id="mo11-p">para se <span class="lq-g" style="font-weight:400;font-size:70px">planejar</span></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.2;
+tl.fromTo("#mo11-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.inOut" }, 0);
+const w = gsap.utils.toArray("#mo11-a .lq-w");
+tl.fromTo("#mo11-a", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.0);
+[0.02, 0.87].forEach((t, i) => tl.fromTo(w[i], { opacity: 0.25 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, t));
+tl.fromTo("#mo11-m", { scale: 1.3, opacity: 0, filter: "blur(12px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 1.07);
+tl.fromTo("#mo11-anel", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 1.12);
+// o anel fecha como um relógio até "planejar"
+tl.fromTo("#mo11-arco", { strokeDashoffset: 289.03 }, { strokeDashoffset: 0, duration: 1.65, ease: "none" }, 1.12);
+tl.fromTo("#mo11-p", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 2.72);
+tl.fromTo("#mo11-anel", { scale: 1 }, { scale: 1.12, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.77);
+// corte seco no CTA: só acelera para dentro nos últimos frames
+tl.fromTo("#mo11-txt", { scale: 1 }, { scale: 1.08, duration: 0.22, ease: "power4.in", immediateRender: false }, D - 0.24);
+    window.__timelines["mo11"] = tl;
+  </script>
+</template>

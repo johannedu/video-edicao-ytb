@@ -1,0 +1,279 @@
+<template>
+  <style>
+/* Peças-base do perfil minimalista (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e medidas de identidade.md e estilo-motion.md (refs 02–05, 19/11/2026). */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #0E3A60; }
+.mn-abs { position: absolute; }
+
+/* tela branca opaca (palco 2) e o preto do flash de entrada (2 quadros) */
+.mn-branco { position: absolute; inset: 0; background: #FFFFFF; }
+.mn-preto { position: absolute; inset: 0; background: #000; }
+
+/* fase palavra: uma palavra por vez, centro da tela (troca seca com tl.set) */
+.mn-palavra { position: absolute; left: 60px; right: 60px; top: 50%; transform: translateY(-50%);
+  text-align: center; font-weight: 700; font-size: 72px; line-height: 1.1; letter-spacing: -0.03em; color: #0E3A60; }
+
+/* fase lista: coluna de cards centralizada; a palavra falada fica embaixo da pilha (.mn-rodape) */
+.mn-pilha { position: absolute; left: 50%; transform: translateX(-50%); width: 570px;
+  display: flex; flex-direction: column; gap: 44px; }
+.mn-card { display: flex; align-items: center; gap: 22px; height: 118px; padding: 0 26px; border-radius: 22px;
+  background: linear-gradient(100deg, #042440 0%, #0B3358 100%); color: #fff;
+  box-shadow: 0 10px 26px rgba(4, 36, 64, 0.22); will-change: transform, filter; }
+.mn-icone { flex: none; width: 66px; height: 66px; border-radius: 16px; border: 2px solid #C9A45C;
+  display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.04); }
+.mn-icone svg, .mn-icone img { width: 34px; height: 34px; }
+.mn-titulo { font-weight: 700; font-size: 30px; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.05; }
+.mn-desc { font-weight: 400; font-size: 20px; opacity: 0.6; margin-top: 6px; line-height: 1.1; }
+.mn-rodape { position: absolute; left: 60px; right: 60px; text-align: center;
+  font-weight: 700; font-size: 40px; letter-spacing: -0.02em; color: #0E3A60; }
+
+/* entrada do card: sobe de baixo em 3–4 quadros, expo.out, com desfoque de movimento (ver estilo-motion §1–§2)
+   gsap: tl.fromTo(card, { y: 260, opacity: 0, filter: "blur(12px)" },
+                         { y: 0, opacity: 1, filter: "blur(0px)", duration: 4/30, ease: "expo.out", immediateRender: false }, t) */
+.mn-card.mn-escondido { opacity: 0; }
+
+.mo01-w { visibility: hidden; }
+.mn-pilha .mn-card { height: 167px; padding: 0 37px; gap: 31px; border-radius: 31px; }
+.mn-pilha .mn-icone { width: 93px; height: 93px; border-radius: 23px; }
+.mn-pilha .mn-icone svg { width: 48px; height: 48px; }
+.mn-pilha .mn-titulo { font-size: 42px; }
+.mn-rodape { font-size: 80px; line-height: 1.2; }
+.mn-pilha .mn-desc { font-size: 28px; margin-top: 8px; }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="13.533" data-track-index="0" style="position:absolute;inset:0">
+<div class="mn-branco"></div>
+<div id="mo01-w00" class="mn-palavra mo01-w">durante</div>
+<div id="mo01-w01" class="mn-palavra mo01-w">o</div>
+<div id="mo01-w02" class="mn-palavra mo01-w">dia</div>
+<div id="mo01-w03" class="mn-palavra mo01-w">você</div>
+<div id="mo01-w04" class="mn-rodape mo01-w" style="top:1343px">atende</div>
+<div id="mo01-w05" class="mn-rodape mo01-w" style="top:1343px">faz</div>
+<div id="mo01-w06" class="mn-rodape mo01-w" style="top:1343px">audiências</div>
+<div id="mo01-w07" class="mn-rodape mo01-w" style="top:1343px">e</div>
+<div id="mo01-w08" class="mn-rodape mo01-w" style="top:1343px">cumpre</div>
+<div id="mo01-w09" class="mn-rodape mo01-w" style="top:1343px">prazos</div>
+<div id="mo01-w10" class="mn-rodape mo01-w" style="top:1343px">de</div>
+<div id="mo01-w11" class="mn-rodape mo01-w" style="top:1343px">noite</div>
+<div id="mo01-w12" class="mn-rodape mo01-w" style="top:1343px">você</div>
+<div id="mo01-w13" class="mn-rodape mo01-w" style="top:1343px">grava</div>
+<div id="mo01-w14" class="mn-rodape mo01-w" style="top:1343px">vídeo</div>
+<div id="mo01-w15" class="mn-rodape mo01-w" style="top:1343px">impulsiona</div>
+<div id="mo01-w16" class="mn-rodape mo01-w" style="top:1343px">publicação</div>
+<div id="mo01-w17" class="mn-rodape mo01-w" style="top:1343px">e</div>
+<div id="mo01-w18" class="mn-rodape mo01-w" style="top:1343px">fica</div>
+<div id="mo01-w19" class="mn-rodape mo01-w" style="top:1343px">na</div>
+<div id="mo01-w20" class="mn-rodape mo01-w" style="top:1343px">torcida</div>
+<div id="mo01-w21" class="mn-rodape mo01-w" style="top:1343px">pra</div>
+<div id="mo01-w22" class="mn-rodape mo01-w" style="top:1343px">alguém</div>
+<div id="mo01-w23" class="mn-rodape mo01-w" style="top:1343px">te</div>
+<div id="mo01-w24" class="mn-rodape mo01-w" style="top:1343px">chamar</div>
+<div id="mo01-w25" class="mn-rodape mo01-w" style="top:1343px">toda</div>
+<div id="mo01-w26" class="mn-rodape mo01-w" style="top:1343px">essa</div>
+<div id="mo01-w27" class="mn-rodape mo01-w" style="top:1343px">divulgação</div>
+<div id="mo01-w28" class="mn-rodape mo01-w" style="top:1343px">acaba</div>
+<div id="mo01-w29" class="mn-rodape mo01-w" style="top:1343px">dependendo</div>
+<div id="mo01-w30" class="mn-rodape mo01-w" style="top:1343px">do</div>
+<div id="mo01-w31" class="mn-rodape mo01-w" style="top:1343px">tempo</div>
+<div id="mo01-w32" class="mn-rodape mo01-w" style="top:1343px">que</div>
+<div id="mo01-w33" class="mn-rodape mo01-w" style="top:1343px">sobrou</div>
+<div id="mo01-w34" class="mn-rodape mo01-w" style="top:1343px">na</div>
+<div id="mo01-w35" class="mn-rodape mo01-w" style="top:1343px">sua</div>
+<div id="mo01-w36" class="mn-rodape mo01-w" style="top:1343px">agenda</div>
+<div class="mn-pilha" style="top:201px; gap:20px; width:920px">
+  <div id="mo01-c0" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+</svg></div><div><div class="mn-titulo">ATENDE</div><div class="mn-desc">durante o dia</div></div></div>
+  <div id="mo01-c1" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8" />
+  <path d="m16 16 6-6" />
+  <path d="m8 8 6-6" />
+  <path d="m9 7 8 8" />
+  <path d="m21 11-8-8" />
+</svg></div><div><div class="mn-titulo">AUDIÊNCIAS</div><div class="mn-desc">durante o dia</div></div></div>
+  <div id="mo01-c2" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5" />
+  <path d="M16 2v4" />
+  <path d="M8 2v4" />
+  <path d="M3 10h5" />
+  <path d="M17.5 17.5 16 16.3V14" />
+  <circle cx="16" cy="16" r="6" />
+</svg></div><div><div class="mn-titulo">PRAZOS</div><div class="mn-desc">durante o dia</div></div></div>
+  <div id="mo01-c3" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
+  <rect x="2" y="6" width="14" height="12" rx="2" />
+</svg></div><div><div class="mn-titulo">GRAVA VÍDEO</div><div class="mn-desc">à noite</div></div></div>
+  <div id="mo01-c4" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+  <polyline points="16 7 22 7 22 13" />
+</svg></div><div><div class="mn-titulo">IMPULSIONA</div><div class="mn-desc">à noite</div></div></div>
+  <div id="mo01-c5" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 22h14" />
+  <path d="M5 2h14" />
+  <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" />
+  <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" />
+</svg></div><div><div class="mn-titulo">NA TORCIDA</div><div class="mn-desc">pra alguém te chamar</div></div></div>
+</div>
+<div id="mo01-preto" class="mn-preto"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 13.533;
+// gerado por motion_branca.py · 6 cards · palavras 37
+tl.set("#mo01-w00", { visibility: "visible" }, 0.073);
+tl.set("#mo01-w00", { visibility: "hidden" }, 0.293);
+tl.set("#mo01-w01", { visibility: "visible" }, 0.293);
+tl.set("#mo01-w01", { visibility: "hidden" }, 0.413);
+tl.set("#mo01-w02", { visibility: "visible" }, 0.413);
+tl.set("#mo01-w02", { visibility: "hidden" }, 0.953);
+tl.set("#mo01-w03", { visibility: "visible" }, 0.953);
+tl.set("#mo01-w03", { visibility: "hidden" }, 1.233);
+tl.set("#mo01-w04", { visibility: "visible" }, 1.233);
+tl.set("#mo01-w04", { visibility: "hidden" }, 1.84);
+tl.set("#mo01-w05", { visibility: "visible" }, 1.84);
+tl.set("#mo01-w05", { visibility: "hidden" }, 2.08);
+tl.set("#mo01-w06", { visibility: "visible" }, 2.08);
+tl.set("#mo01-w06", { visibility: "hidden" }, 2.8);
+tl.set("#mo01-w07", { visibility: "visible" }, 2.8);
+tl.set("#mo01-w07", { visibility: "hidden" }, 2.96);
+tl.set("#mo01-w08", { visibility: "visible" }, 2.96);
+tl.set("#mo01-w08", { visibility: "hidden" }, 3.28);
+tl.set("#mo01-w09", { visibility: "visible" }, 3.28);
+tl.set("#mo01-w09", { visibility: "hidden" }, 3.82);
+tl.set("#mo01-w10", { visibility: "visible" }, 3.82);
+tl.set("#mo01-w10", { visibility: "hidden" }, 3.94);
+tl.set("#mo01-w11", { visibility: "visible" }, 3.94);
+tl.set("#mo01-w11", { visibility: "hidden" }, 4.52);
+tl.set("#mo01-w12", { visibility: "visible" }, 4.52);
+tl.set("#mo01-w12", { visibility: "hidden" }, 4.72);
+tl.set("#mo01-w13", { visibility: "visible" }, 4.72);
+tl.set("#mo01-w13", { visibility: "hidden" }, 4.98);
+tl.set("#mo01-w14", { visibility: "visible" }, 4.98);
+tl.set("#mo01-w14", { visibility: "hidden" }, 5.7);
+tl.set("#mo01-w15", { visibility: "visible" }, 5.7);
+tl.set("#mo01-w15", { visibility: "hidden" }, 6.32);
+tl.set("#mo01-w16", { visibility: "visible" }, 6.32);
+tl.set("#mo01-w16", { visibility: "hidden" }, 6.96);
+tl.set("#mo01-w17", { visibility: "visible" }, 6.96);
+tl.set("#mo01-w17", { visibility: "hidden" }, 7.08);
+tl.set("#mo01-w18", { visibility: "visible" }, 7.08);
+tl.set("#mo01-w18", { visibility: "hidden" }, 7.28);
+tl.set("#mo01-w19", { visibility: "visible" }, 7.28);
+tl.set("#mo01-w19", { visibility: "hidden" }, 7.42);
+tl.set("#mo01-w20", { visibility: "visible" }, 7.42);
+tl.set("#mo01-w20", { visibility: "hidden" }, 8.26);
+tl.set("#mo01-w21", { visibility: "visible" }, 8.26);
+tl.set("#mo01-w21", { visibility: "hidden" }, 8.4);
+tl.set("#mo01-w22", { visibility: "visible" }, 8.4);
+tl.set("#mo01-w22", { visibility: "hidden" }, 8.74);
+tl.set("#mo01-w23", { visibility: "visible" }, 8.74);
+tl.set("#mo01-w23", { visibility: "hidden" }, 8.82);
+tl.set("#mo01-w24", { visibility: "visible" }, 8.82);
+tl.set("#mo01-w24", { visibility: "hidden" }, 9.267);
+tl.set("#mo01-w25", { visibility: "visible" }, 9.267);
+tl.set("#mo01-w25", { visibility: "hidden" }, 9.407);
+tl.set("#mo01-w26", { visibility: "visible" }, 9.407);
+tl.set("#mo01-w26", { visibility: "hidden" }, 9.587);
+tl.set("#mo01-w27", { visibility: "visible" }, 9.587);
+tl.set("#mo01-w27", { visibility: "hidden" }, 10.427);
+tl.set("#mo01-w28", { visibility: "visible" }, 10.427);
+tl.set("#mo01-w28", { visibility: "hidden" }, 10.867);
+tl.set("#mo01-w29", { visibility: "visible" }, 10.867);
+tl.set("#mo01-w29", { visibility: "hidden" }, 11.867);
+tl.set("#mo01-w30", { visibility: "visible" }, 11.867);
+tl.set("#mo01-w30", { visibility: "hidden" }, 12.107);
+tl.set("#mo01-w31", { visibility: "visible" }, 12.107);
+tl.set("#mo01-w31", { visibility: "hidden" }, 12.427);
+tl.set("#mo01-w32", { visibility: "visible" }, 12.427);
+tl.set("#mo01-w32", { visibility: "hidden" }, 12.587);
+tl.set("#mo01-w33", { visibility: "visible" }, 12.587);
+tl.set("#mo01-w33", { visibility: "hidden" }, 12.887);
+tl.set("#mo01-w34", { visibility: "visible" }, 12.887);
+tl.set("#mo01-w34", { visibility: "hidden" }, 12.987);
+tl.set("#mo01-w35", { visibility: "visible" }, 12.987);
+tl.set("#mo01-w35", { visibility: "hidden" }, 13.127);
+tl.set("#mo01-w36", { visibility: "visible" }, 13.127);
+tl.fromTo("#mo01-c0", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 1.233);
+tl.fromTo("#mo01-c1", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 2.08);
+tl.fromTo("#mo01-c2", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 3.28);
+tl.fromTo("#mo01-c3", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 4.72);
+tl.fromTo("#mo01-c4", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 5.7);
+tl.fromTo("#mo01-c5", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 7.42);
+tl.set("#mo01-preto", { visibility: "hidden" }, 0.0667);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

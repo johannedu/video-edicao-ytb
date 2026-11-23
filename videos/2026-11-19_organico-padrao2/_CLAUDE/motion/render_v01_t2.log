@@ -1,0 +1,807 @@
+
+◆  Rendering hf → C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao2\_CLAUDE\motion\renders\motion_v01.mov
+   30fps · looks · auto workers (12 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 10 error(s), 4 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: cache
+  Waiting for another render to finish (pid 20556, project C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao4\_CLAUDE\motion\hf, running 2s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\johan\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 30848, project C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao3\_CLAUDE\motion\hf, running 2m 36s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\johan\.cache\hyperframes\locks\render.lock
+[INFO] [Render] Pipeline started {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","platform":"win32","arch":"x64","nodeVersion":"v26.13.0","fps":{"num":30,"den":1},"format":"mov","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"pipeline","status":"checkpoint","elapsedMs":8,"message":"started","format":"mov","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":"auto"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"compile","status":"start","elapsedMs":11,"needsAlpha":true}
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+[INFO] [Compiler] Fetched 1 font face(s) for "Noto Color Emoji" from Google Fonts (cached to C:\Users\johan\.cache\hyperframes\fonts\noto-color-emoji)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[WARN] [Compiler] No deterministic font mapping for: Apple Color Emoji, Segoe UI Emoji\x0a  Mapped fonts: andale mono → jetbrains-mono, archivo black → archivo-black, arial black → montserrat, arial → inter, avenir next → inter, avenir → inter, bebas neue → league-gothic, book antiqua → eb-garamond, calibri → inter, cambria → eb-garamond, candara → inter, consolas → jetbrains-mono, corbel → inter, courier new → jetbrains-mono, courier → jetbrains-mono, dejavu sans mono → jetbrains-mono, dejavu sans → inter, dejavu serif → eb-garamond, din alternate → montserrat, eb garamond → eb-garamond, futura → montserrat, garamond → eb-garamond, geneva → inter, georgia → eb-garamond, helvetica bold → inter, helvetica neue → inter, helvetica → inter, ibm plex mono → ibm-plex-mono, inter, jetbrains mono → jetbrains-mono, lato, league gothic → league-gothic, liberation mono → jetbrains-mono, liberation sans → inter, liberation serif → eb-garamond, lucida console → jetbrains-mono, lucida grande → inter, lucida sans typewriter → jetbrains-mono, lucida sans unicode → inter, lucida sans → inter, menlo → jetbrains-mono, monaco → jetbrains-mono, montserrat, noto sans japanese → noto-sans-jp, noto sans jp → noto-sans-jp, noto sans → inter, nunito, open sans → open-sans, optima → inter, oswald, outfit, palatino linotype → eb-garamond, palatino → eb-garamond, playfair display → playfair-display, poppins, roboto, segoe ui → roboto, sf mono → jetbrains-mono, sf pro display → inter, sf pro rounded → inter, sf pro text → inter, sf pro → inter, source code pro → source-code-pro, space mono → space-mono, tahoma → inter, times new roman → eb-garamond, times → eb-garamond, trebuchet ms → inter, verdana → inter\x0a  To fix, pick one:\x0a    1. Use a mapped font name instead (see list above)\x0a    2. Add a @font-face block in your HTML with a local or hosted font file\x0a    3. Install the font locally on the render machine (Docker: add to Dockerfile)\x0a    4. Add an alias to FONT_ALIAS_MAP in packages/core/src/fonts/aliases.ts (for contributors)\x0a  Docs: https://hyperframes.heygen.com/docs/fonts
+[INFO] Compiled composition metadata {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","entryFile":"index.html","staticDuration":50.9,"width":1080,"height":1920,"videoCount":0,"audioCount":0,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"compile","status":"end","elapsedMs":1266,"durationMs":1255,"needsAlpha":true}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"compile","status":"checkpoint","elapsedMs":1267,"message":"composition metadata resolved","width":1080,"height":1920,"videoCount":0,"audioCount":0,"imageCount":1,"deviceScaleFactor":1,"forceScreenshot":false,"compositionHash":"537d2babe679b580"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"browser_probe","status":"start","elapsedMs":1268,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"browser_probe","status":"end","elapsedMs":1341,"durationMs":72,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"browser_probe","status":"checkpoint","elapsedMs":1343,"message":"duration resolved","durationSeconds":50.9,"totalFrames":1527,"compositionHash":"537d2babe679b580","beginFrameStalled":false}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"video_extract","status":"start","elapsedMs":1343,"videoCount":0}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"video_extract","status":"end","elapsedMs":1346,"durationMs":3,"videoCount":0}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"video_extract","status":"checkpoint","elapsedMs":1352,"message":"frames resolved","videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"avgFramesPerExtractedVideo":null,"vfrPreflightCount":null,"vfrPreflightMs":null,"cacheHits":null,"cacheMisses":null,"transientRetries":null,"minVideoFrameCoverageRatio":null,"authoredTimedClipCount":21}
+[INFO] [Render] No HDR sources detected, rendering SDR {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"hdr_detection","status":"checkpoint","elapsedMs":1353,"message":"resolved","requestedHdrMode":"auto","effectiveHdr":"sdr","nativeHdrVideoCount":0,"nativeHdrImageCount":0}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"audio_process","status":"start","elapsedMs":1354,"audioCount":0}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"file_server","status":"start","elapsedMs":1354,"reused":false}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"audio_process","status":"end","elapsedMs":1360,"durationMs":6,"audioCount":0}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"file_server","status":"end","elapsedMs":1362,"durationMs":7}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A8) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_calibration","status":"start","elapsedMs":2066,"stagePhase":"calibrating","forceScreenshot":false,"totalFrames":1527,"framesCompleted":0,"captureMode":"drawelement","captureOperation":"drawElement"}
+[INFO] [Render] Calibration config {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","protocolTimeout":30000,"parentProtocolTimeout":300000,"forceScreenshot":false,"totalFrames":1527}
+[INFO] Launching browser for capture calibration... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Measuring capture speed
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] Initializing calibration session... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration session ready, capturing test frames... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration: capturing test frame 1/5... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration: capturing test frame 2/5... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration: capturing test frame 3/5... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration: capturing test frame 4/5... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration: capturing test frame 5/5... {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] Calibration complete, estimated cost: 460ms/frame (p95) {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_calibration","status":"end","elapsedMs":21153,"durationMs":19086,"stagePhase":"calibrating","forceScreenshot":false,"totalFrames":1527,"framesCompleted":0,"captureMode":"drawelement","captureOperation":"drawElement"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_calibration","status":"checkpoint","elapsedMs":21154,"message":"resolved","forceScreenshot":false,"multiplier":1,"p95Ms":460,"medianMs":107}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"worker_resolution","status":"checkpoint","elapsedMs":21156,"message":"resolved","workerCount":4}
+[INFO] [Render] Fast capture: default-on drawElement disabled for this render: parallel capture has no runtime self-verification. Set PRODUCER_EXPERIMENTAL_FAST_CAPTURE=true to override. {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae"}
+[INFO] streaming-encode gate {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mov","workerCount":4,"durationSeconds":50.9,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_strategy","status":"checkpoint","elapsedMs":21158,"message":"resolved","workerCount":4,"forceScreenshot":false,"captureBeyondViewport":null,"useStreamingEncode":false,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_disk","status":"start","elapsedMs":21158,"stagePhase":"capturing","needsAlpha":true,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":0,"captureMode":"screenshot","captureOperation":"captureScreenshot"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/4 ready)
+@hf-progress {"code":"start_browsers","done":0,"total":4,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/4 ready)
+@hf-progress {"code":"start_browsers","done":1,"total":4,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/1527 (4 workers)
+@hf-progress {"code":"capture","done":1,"total":1527,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 4/1527 (4 workers)
+@hf-progress {"code":"capture","done":4,"total":1527,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 7/1527 (4 workers)
+@hf-progress {"code":"capture","done":7,"total":1527,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 12/1527 (4 workers)
+@hf-progress {"code":"capture","done":12,"total":1527,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 16/1527 (4 workers)
+@hf-progress {"code":"capture","done":16,"total":1527,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 20/1527 (4 workers)
+@hf-progress {"code":"capture","done":20,"total":1527,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 25/1527 (4 workers)
+@hf-progress {"code":"capture","done":25,"total":1527,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 31/1527 (4 workers)
+@hf-progress {"code":"capture","done":31,"total":1527,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 41/1527 (4 workers)
+@hf-progress {"code":"capture","done":41,"total":1527,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 47/1527 (4 workers)
+@hf-progress {"code":"capture","done":47,"total":1527,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 51/1527 (4 workers)
+@hf-progress {"code":"capture","done":51,"total":1527,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 59/1527 (4 workers)
+@hf-progress {"code":"capture","done":59,"total":1527,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 63/1527 (4 workers)
+@hf-progress {"code":"capture","done":63,"total":1527,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 69/1527 (4 workers)
+@hf-progress {"code":"capture","done":69,"total":1527,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 75/1527 (4 workers)
+@hf-progress {"code":"capture","done":75,"total":1527,"pct":27}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 85/1527 (4 workers)
+@hf-progress {"code":"capture","done":85,"total":1527,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 98/1527 (4 workers)
+@hf-progress {"code":"capture","done":98,"total":1527,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 102/1527 (4 workers)
+@hf-progress {"code":"capture","done":102,"total":1527,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 109/1527 (4 workers)
+@hf-progress {"code":"capture","done":109,"total":1527,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 124/1527 (4 workers)
+@hf-progress {"code":"capture","done":124,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 130/1527 (4 workers)
+@hf-progress {"code":"capture","done":130,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 135/1527 (4 workers)
+@hf-progress {"code":"capture","done":135,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 141/1527 (4 workers)
+@hf-progress {"code":"capture","done":141,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 146/1527 (4 workers)
+@hf-progress {"code":"capture","done":146,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 152/1527 (4 workers)
+@hf-progress {"code":"capture","done":152,"total":1527,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 159/1527 (4 workers)
+@hf-progress {"code":"capture","done":159,"total":1527,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 166/1527 (4 workers)
+@hf-progress {"code":"capture","done":166,"total":1527,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 173/1527 (4 workers)
+@hf-progress {"code":"capture","done":173,"total":1527,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 179/1527 (4 workers)
+@hf-progress {"code":"capture","done":179,"total":1527,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 196/1527 (4 workers)
+@hf-progress {"code":"capture","done":196,"total":1527,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 201/1527 (4 workers)
+@hf-progress {"code":"capture","done":201,"total":1527,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 206/1527 (4 workers)
+@hf-progress {"code":"capture","done":206,"total":1527,"pct":31}
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 228/1527 (4 workers)
+@hf-progress {"code":"capture","done":228,"total":1527,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 233/1527 (4 workers)
+@hf-progress {"code":"capture","done":233,"total":1527,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 239/1527 (4 workers)
+@hf-progress {"code":"capture","done":239,"total":1527,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 244/1527 (4 workers)
+@hf-progress {"code":"capture","done":244,"total":1527,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 252/1527 (4 workers)
+@hf-progress {"code":"capture","done":252,"total":1527,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 257/1527 (4 workers)
+@hf-progress {"code":"capture","done":257,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 264/1527 (4 workers)
+@hf-progress {"code":"capture","done":264,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 269/1527 (4 workers)
+@hf-progress {"code":"capture","done":269,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 274/1527 (4 workers)
+@hf-progress {"code":"capture","done":274,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 281/1527 (4 workers)
+@hf-progress {"code":"capture","done":281,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 285/1527 (4 workers)
+@hf-progress {"code":"capture","done":285,"total":1527,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 293/1527 (4 workers)
+@hf-progress {"code":"capture","done":293,"total":1527,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 302/1527 (4 workers)
+@hf-progress {"code":"capture","done":302,"total":1527,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 308/1527 (4 workers)
+@hf-progress {"code":"capture","done":308,"total":1527,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 325/1527 (4 workers)
+@hf-progress {"code":"capture","done":325,"total":1527,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 331/1527 (4 workers)
+@hf-progress {"code":"capture","done":331,"total":1527,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 337/1527 (4 workers)
+@hf-progress {"code":"capture","done":337,"total":1527,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 342/1527 (4 workers)
+@hf-progress {"code":"capture","done":342,"total":1527,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 353/1527 (4 workers)
+@hf-progress {"code":"capture","done":353,"total":1527,"pct":35}
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 366/1527 (4 workers)
+@hf-progress {"code":"capture","done":366,"total":1527,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 371/1527 (4 workers)
+@hf-progress {"code":"capture","done":371,"total":1527,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 376/1527 (4 workers)
+@hf-progress {"code":"capture","done":376,"total":1527,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 380/1527 (4 workers)
+@hf-progress {"code":"capture","done":380,"total":1527,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 395/1527 (4 workers)
+@hf-progress {"code":"capture","done":395,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 400/1527 (4 workers)
+@hf-progress {"code":"capture","done":400,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 405/1527 (4 workers)
+@hf-progress {"code":"capture","done":405,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 411/1527 (4 workers)
+@hf-progress {"code":"capture","done":411,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 416/1527 (4 workers)
+@hf-progress {"code":"capture","done":416,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 420/1527 (4 workers)
+@hf-progress {"code":"capture","done":420,"total":1527,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 426/1527 (4 workers)
+@hf-progress {"code":"capture","done":426,"total":1527,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 469/1527 (4 workers)
+@hf-progress {"code":"capture","done":469,"total":1527,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 475/1527 (4 workers)
+@hf-progress {"code":"capture","done":475,"total":1527,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 482/1527 (4 workers)
+@hf-progress {"code":"capture","done":482,"total":1527,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 487/1527 (4 workers)
+@hf-progress {"code":"capture","done":487,"total":1527,"pct":39}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 505/1527 (4 workers)
+@hf-progress {"code":"capture","done":505,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 508/1527 (4 workers)
+@hf-progress {"code":"capture","done":508,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 512/1527 (4 workers)
+@hf-progress {"code":"capture","done":512,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 517/1527 (4 workers)
+@hf-progress {"code":"capture","done":517,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 521/1527 (4 workers)
+@hf-progress {"code":"capture","done":521,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 524/1527 (4 workers)
+@hf-progress {"code":"capture","done":524,"total":1527,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 529/1527 (4 workers)
+@hf-progress {"code":"capture","done":529,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 534/1527 (4 workers)
+@hf-progress {"code":"capture","done":534,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 539/1527 (4 workers)
+@hf-progress {"code":"capture","done":539,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 541/1527 (4 workers)
+@hf-progress {"code":"capture","done":541,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 545/1527 (4 workers)
+@hf-progress {"code":"capture","done":545,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 549/1527 (4 workers)
+@hf-progress {"code":"capture","done":549,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 552/1527 (4 workers)
+@hf-progress {"code":"capture","done":552,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 555/1527 (4 workers)
+@hf-progress {"code":"capture","done":555,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 557/1527 (4 workers)
+@hf-progress {"code":"capture","done":557,"total":1527,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 561/1527 (4 workers)
+@hf-progress {"code":"capture","done":561,"total":1527,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 566/1527 (4 workers)
+@hf-progress {"code":"capture","done":566,"total":1527,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 570/1527 (4 workers)
+@hf-progress {"code":"capture","done":570,"total":1527,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 577/1527 (4 workers)
+@hf-progress {"code":"capture","done":577,"total":1527,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 606/1527 (4 workers)
+@hf-progress {"code":"capture","done":606,"total":1527,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 608/1527 (4 workers)
+@hf-progress {"code":"capture","done":608,"total":1527,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 613/1527 (4 workers)
+@hf-progress {"code":"capture","done":613,"total":1527,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 617/1527 (4 workers)
+@hf-progress {"code":"capture","done":617,"total":1527,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 621/1527 (4 workers)
+@hf-progress {"code":"capture","done":621,"total":1527,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 624/1527 (4 workers)
+@hf-progress {"code":"capture","done":624,"total":1527,"pct":43}
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 628/1527 (4 workers)
+@hf-progress {"code":"capture","done":628,"total":1527,"pct":44}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_disk","status":"checkpoint","elapsedMs":51171,"message":"stage still running","stagePhase":"capturing","needsAlpha":true,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":633,"captureMode":"screenshot","captureOperation":"captureScreenshot","heartbeatIndex":1,"stageElapsedMs":30012}
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 634/1527 (4 workers)
+@hf-progress {"code":"capture","done":634,"total":1527,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 639/1527 (4 workers)
+@hf-progress {"code":"capture","done":639,"total":1527,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 644/1527 (4 workers)
+@hf-progress {"code":"capture","done":644,"total":1527,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 649/1527 (4 workers)
+@hf-progress {"code":"capture","done":649,"total":1527,"pct":44}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 671/1527 (4 workers)
+@hf-progress {"code":"capture","done":671,"total":1527,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 675/1527 (4 workers)
+@hf-progress {"code":"capture","done":675,"total":1527,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 677/1527 (4 workers)
+@hf-progress {"code":"capture","done":677,"total":1527,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 682/1527 (4 workers)
+@hf-progress {"code":"capture","done":682,"total":1527,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 686/1527 (4 workers)
+@hf-progress {"code":"capture","done":686,"total":1527,"pct":45}
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 721/1527 (4 workers)
+@hf-progress {"code":"capture","done":721,"total":1527,"pct":46}
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 760/1527 (4 workers)
+@hf-progress {"code":"capture","done":760,"total":1527,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 762/1527 (4 workers)
+@hf-progress {"code":"capture","done":762,"total":1527,"pct":47}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 765/1527 (4 workers)
+@hf-progress {"code":"capture","done":765,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 779/1527 (4 workers)
+@hf-progress {"code":"capture","done":779,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 781/1527 (4 workers)
+@hf-progress {"code":"capture","done":781,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 785/1527 (4 workers)
+@hf-progress {"code":"capture","done":785,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 788/1527 (4 workers)
+@hf-progress {"code":"capture","done":788,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 791/1527 (4 workers)
+@hf-progress {"code":"capture","done":791,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 795/1527 (4 workers)
+@hf-progress {"code":"capture","done":795,"total":1527,"pct":48}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 799/1527 (4 workers)
+@hf-progress {"code":"capture","done":799,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 802/1527 (4 workers)
+@hf-progress {"code":"capture","done":802,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 805/1527 (4 workers)
+@hf-progress {"code":"capture","done":805,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 808/1527 (4 workers)
+@hf-progress {"code":"capture","done":808,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 810/1527 (4 workers)
+@hf-progress {"code":"capture","done":810,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 814/1527 (4 workers)
+@hf-progress {"code":"capture","done":814,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 818/1527 (4 workers)
+@hf-progress {"code":"capture","done":818,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 821/1527 (4 workers)
+@hf-progress {"code":"capture","done":821,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 825/1527 (4 workers)
+@hf-progress {"code":"capture","done":825,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 828/1527 (4 workers)
+@hf-progress {"code":"capture","done":828,"total":1527,"pct":49}
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 845/1527 (4 workers)
+@hf-progress {"code":"capture","done":845,"total":1527,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 861/1527 (4 workers)
+@hf-progress {"code":"capture","done":861,"total":1527,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 865/1527 (4 workers)
+@hf-progress {"code":"capture","done":865,"total":1527,"pct":50}
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 868/1527 (4 workers)
+@hf-progress {"code":"capture","done":868,"total":1527,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 872/1527 (4 workers)
+@hf-progress {"code":"capture","done":872,"total":1527,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 875/1527 (4 workers)
+@hf-progress {"code":"capture","done":875,"total":1527,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 892/1527 (4 workers)
+@hf-progress {"code":"capture","done":892,"total":1527,"pct":51}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 902/1527 (4 workers)
+@hf-progress {"code":"capture","done":902,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 905/1527 (4 workers)
+@hf-progress {"code":"capture","done":905,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 907/1527 (4 workers)
+@hf-progress {"code":"capture","done":907,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 911/1527 (4 workers)
+@hf-progress {"code":"capture","done":911,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 913/1527 (4 workers)
+@hf-progress {"code":"capture","done":913,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 923/1527 (4 workers)
+@hf-progress {"code":"capture","done":923,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 927/1527 (4 workers)
+@hf-progress {"code":"capture","done":927,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 930/1527 (4 workers)
+@hf-progress {"code":"capture","done":930,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 933/1527 (4 workers)
+@hf-progress {"code":"capture","done":933,"total":1527,"pct":52}
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 935/1527 (4 workers)
+@hf-progress {"code":"capture","done":935,"total":1527,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 938/1527 (4 workers)
+@hf-progress {"code":"capture","done":938,"total":1527,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 961/1527 (4 workers)
+@hf-progress {"code":"capture","done":961,"total":1527,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 965/1527 (4 workers)
+@hf-progress {"code":"capture","done":965,"total":1527,"pct":53}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 968/1527 (4 workers)
+@hf-progress {"code":"capture","done":968,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 972/1527 (4 workers)
+@hf-progress {"code":"capture","done":972,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 975/1527 (4 workers)
+@hf-progress {"code":"capture","done":975,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 982/1527 (4 workers)
+@hf-progress {"code":"capture","done":982,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 985/1527 (4 workers)
+@hf-progress {"code":"capture","done":985,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 988/1527 (4 workers)
+@hf-progress {"code":"capture","done":988,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 992/1527 (4 workers)
+@hf-progress {"code":"capture","done":992,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 994/1527 (4 workers)
+@hf-progress {"code":"capture","done":994,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 997/1527 (4 workers)
+@hf-progress {"code":"capture","done":997,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 1000/1527 (4 workers)
+@hf-progress {"code":"capture","done":1000,"total":1527,"pct":54}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1002/1527 (4 workers)
+@hf-progress {"code":"capture","done":1002,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1005/1527 (4 workers)
+@hf-progress {"code":"capture","done":1005,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1007/1527 (4 workers)
+@hf-progress {"code":"capture","done":1007,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1009/1527 (4 workers)
+@hf-progress {"code":"capture","done":1009,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1012/1527 (4 workers)
+@hf-progress {"code":"capture","done":1012,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1016/1527 (4 workers)
+@hf-progress {"code":"capture","done":1016,"total":1527,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 1030/1527 (4 workers)
+@hf-progress {"code":"capture","done":1030,"total":1527,"pct":55}
+[static-dedup] reused 75/382 frame(s) (20%), est. ~11550ms saved (avg 154ms/frame)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1058/1527 (4 workers)
+@hf-progress {"code":"capture","done":1058,"total":1527,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1061/1527 (4 workers)
+@hf-progress {"code":"capture","done":1061,"total":1527,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1065/1527 (4 workers)
+@hf-progress {"code":"capture","done":1065,"total":1527,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 1068/1527 (4 workers)
+@hf-progress {"code":"capture","done":1068,"total":1527,"pct":56}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1071/1527 (4 workers)
+@hf-progress {"code":"capture","done":1071,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1073/1527 (4 workers)
+@hf-progress {"code":"capture","done":1073,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1076/1527 (4 workers)
+@hf-progress {"code":"capture","done":1076,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1084/1527 (4 workers)
+@hf-progress {"code":"capture","done":1084,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1086/1527 (4 workers)
+@hf-progress {"code":"capture","done":1086,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 1088/1527 (4 workers)
+@hf-progress {"code":"capture","done":1088,"total":1527,"pct":57}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1110/1527 (4 workers)
+@hf-progress {"code":"capture","done":1110,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1111/1527 (4 workers)
+@hf-progress {"code":"capture","done":1111,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1113/1527 (4 workers)
+@hf-progress {"code":"capture","done":1113,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1117/1527 (4 workers)
+@hf-progress {"code":"capture","done":1117,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1119/1527 (4 workers)
+@hf-progress {"code":"capture","done":1119,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1121/1527 (4 workers)
+@hf-progress {"code":"capture","done":1121,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1130/1527 (4 workers)
+@hf-progress {"code":"capture","done":1130,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1132/1527 (4 workers)
+@hf-progress {"code":"capture","done":1132,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 1136/1527 (4 workers)
+@hf-progress {"code":"capture","done":1136,"total":1527,"pct":58}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1139/1527 (4 workers)
+@hf-progress {"code":"capture","done":1139,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1141/1527 (4 workers)
+@hf-progress {"code":"capture","done":1141,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1142/1527 (4 workers)
+@hf-progress {"code":"capture","done":1142,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1143/1527 (4 workers)
+@hf-progress {"code":"capture","done":1143,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1145/1527 (4 workers)
+@hf-progress {"code":"capture","done":1145,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1147/1527 (4 workers)
+@hf-progress {"code":"capture","done":1147,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1149/1527 (4 workers)
+@hf-progress {"code":"capture","done":1149,"total":1527,"pct":59}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_disk","status":"checkpoint","elapsedMs":81174,"message":"stage still running","stagePhase":"capturing","needsAlpha":true,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1150,"captureMode":"screenshot","captureOperation":"captureScreenshot","heartbeatIndex":2,"stageElapsedMs":60015}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1152/1527 (4 workers)
+@hf-progress {"code":"capture","done":1152,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1154/1527 (4 workers)
+@hf-progress {"code":"capture","done":1154,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1157/1527 (4 workers)
+@hf-progress {"code":"capture","done":1157,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1160/1527 (4 workers)
+@hf-progress {"code":"capture","done":1160,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1164/1527 (4 workers)
+@hf-progress {"code":"capture","done":1164,"total":1527,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 1169/1527 (4 workers)
+@hf-progress {"code":"capture","done":1169,"total":1527,"pct":59}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1173/1527 (4 workers)
+@hf-progress {"code":"capture","done":1173,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1177/1527 (4 workers)
+@hf-progress {"code":"capture","done":1177,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1180/1527 (4 workers)
+@hf-progress {"code":"capture","done":1180,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1184/1527 (4 workers)
+@hf-progress {"code":"capture","done":1184,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1188/1527 (4 workers)
+@hf-progress {"code":"capture","done":1188,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Capturing frame 1194/1527 (4 workers)
+@hf-progress {"code":"capture","done":1194,"total":1527,"pct":60}
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1254/1527 (4 workers)
+@hf-progress {"code":"capture","done":1254,"total":1527,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1257/1527 (4 workers)
+@hf-progress {"code":"capture","done":1257,"total":1527,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1261/1527 (4 workers)
+@hf-progress {"code":"capture","done":1261,"total":1527,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Capturing frame 1265/1527 (4 workers)
+@hf-progress {"code":"capture","done":1265,"total":1527,"pct":62}
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1281/1527 (4 workers)
+@hf-progress {"code":"capture","done":1281,"total":1527,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1287/1527 (4 workers)
+@hf-progress {"code":"capture","done":1287,"total":1527,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Capturing frame 1292/1527 (4 workers)
+@hf-progress {"code":"capture","done":1292,"total":1527,"pct":63}
+  ████████████████░░░░░░░░░  64%  Capturing frame 1337/1527 (4 workers)
+@hf-progress {"code":"capture","done":1337,"total":1527,"pct":64}
+  ████████████████░░░░░░░░░  65%  Capturing frame 1341/1527 (4 workers)
+@hf-progress {"code":"capture","done":1341,"total":1527,"pct":65}
+  ████████████████░░░░░░░░░  65%  Capturing frame 1345/1527 (4 workers)
+@hf-progress {"code":"capture","done":1345,"total":1527,"pct":65}
+  ████████████████░░░░░░░░░  65%  Capturing frame 1360/1527 (4 workers)
+@hf-progress {"code":"capture","done":1360,"total":1527,"pct":65}
+[static-dedup] reused 126/381 frame(s) (33%), est. ~30870ms saved (avg 245ms/frame)
+  ████████████████░░░░░░░░░  65%  Capturing frame 1363/1527 (4 workers)
+@hf-progress {"code":"capture","done":1363,"total":1527,"pct":65}
+  ████████████████░░░░░░░░░  65%  Capturing frame 1374/1527 (4 workers)
+@hf-progress {"code":"capture","done":1374,"total":1527,"pct":65}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1377/1527 (4 workers)
+@hf-progress {"code":"capture","done":1377,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1380/1527 (4 workers)
+@hf-progress {"code":"capture","done":1380,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1383/1527 (4 workers)
+@hf-progress {"code":"capture","done":1383,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1386/1527 (4 workers)
+@hf-progress {"code":"capture","done":1386,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1390/1527 (4 workers)
+@hf-progress {"code":"capture","done":1390,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1398/1527 (4 workers)
+@hf-progress {"code":"capture","done":1398,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1402/1527 (4 workers)
+@hf-progress {"code":"capture","done":1402,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  66%  Capturing frame 1406/1527 (4 workers)
+@hf-progress {"code":"capture","done":1406,"total":1527,"pct":66}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1409/1527 (4 workers)
+@hf-progress {"code":"capture","done":1409,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1413/1527 (4 workers)
+@hf-progress {"code":"capture","done":1413,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1431/1527 (4 workers)
+@hf-progress {"code":"capture","done":1431,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1435/1527 (4 workers)
+@hf-progress {"code":"capture","done":1435,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1437/1527 (4 workers)
+@hf-progress {"code":"capture","done":1437,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1440/1527 (4 workers)
+@hf-progress {"code":"capture","done":1440,"total":1527,"pct":67}
+  ████████████████░░░░░░░░░  67%  Capturing frame 1442/1527 (4 workers)
+@hf-progress {"code":"capture","done":1442,"total":1527,"pct":67}
+  █████████████████░░░░░░░░  68%  Capturing frame 1445/1527 (4 workers)
+@hf-progress {"code":"capture","done":1445,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1448/1527 (4 workers)
+@hf-progress {"code":"capture","done":1448,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1451/1527 (4 workers)
+@hf-progress {"code":"capture","done":1451,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1455/1527 (4 workers)
+@hf-progress {"code":"capture","done":1455,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1460/1527 (4 workers)
+@hf-progress {"code":"capture","done":1460,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1463/1527 (4 workers)
+@hf-progress {"code":"capture","done":1463,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1467/1527 (4 workers)
+@hf-progress {"code":"capture","done":1467,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  68%  Capturing frame 1470/1527 (4 workers)
+@hf-progress {"code":"capture","done":1470,"total":1527,"pct":68}
+  █████████████████░░░░░░░░  69%  Capturing frame 1507/1527 (4 workers)
+@hf-progress {"code":"capture","done":1507,"total":1527,"pct":69}
+  █████████████████░░░░░░░░  69%  Capturing frame 1509/1527 (4 workers)
+@hf-progress {"code":"capture","done":1509,"total":1527,"pct":69}
+[static-dedup] reused 202/382 frame(s) (53%), est. ~77366ms saved (avg 383ms/frame)
+  █████████████████░░░░░░░░  69%  Capturing frame 1510/1527 (4 workers)
+@hf-progress {"code":"capture","done":1510,"total":1527,"pct":69}
+  █████████████████░░░░░░░░  70%  Capturing frame 1511/1527 (4 workers)
+@hf-progress {"code":"capture","done":1511,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1512/1527 (4 workers)
+@hf-progress {"code":"capture","done":1512,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1513/1527 (4 workers)
+@hf-progress {"code":"capture","done":1513,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1514/1527 (4 workers)
+@hf-progress {"code":"capture","done":1514,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1515/1527 (4 workers)
+@hf-progress {"code":"capture","done":1515,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1516/1527 (4 workers)
+@hf-progress {"code":"capture","done":1516,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1517/1527 (4 workers)
+@hf-progress {"code":"capture","done":1517,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1518/1527 (4 workers)
+@hf-progress {"code":"capture","done":1518,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1519/1527 (4 workers)
+@hf-progress {"code":"capture","done":1519,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1520/1527 (4 workers)
+@hf-progress {"code":"capture","done":1520,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1521/1527 (4 workers)
+@hf-progress {"code":"capture","done":1521,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1522/1527 (4 workers)
+@hf-progress {"code":"capture","done":1522,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1523/1527 (4 workers)
+@hf-progress {"code":"capture","done":1523,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1524/1527 (4 workers)
+@hf-progress {"code":"capture","done":1524,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1525/1527 (4 workers)
+@hf-progress {"code":"capture","done":1525,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1526/1527 (4 workers)
+@hf-progress {"code":"capture","done":1526,"total":1527,"pct":70}
+  █████████████████░░░░░░░░  70%  Capturing frame 1527/1527 (4 workers)
+@hf-progress {"code":"capture","done":1527,"total":1527,"pct":70}
+[static-dedup] reused 196/382 frame(s) (51%), est. ~80948ms saved (avg 413ms/frame)
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"capture_disk","status":"end","elapsedMs":118159,"durationMs":97000,"stagePhase":"capturing","needsAlpha":true,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"encode","status":"start","elapsedMs":118160,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode"}
+  ██████████████████░░░░░░░  75%  Encoding video
+@hf-progress {"code":"encode","done":0,"total":1527,"pct":75}
+  ██████████████████░░░░░░░  75%  Encoding frame 12/1527
+@hf-progress {"code":"encode","done":12,"total":1527,"pct":75}
+  ██████████████████░░░░░░░  75%  Encoding frame 35/1527
+@hf-progress {"code":"encode","done":35,"total":1527,"pct":75}
+  ███████████████████░░░░░░  76%  Encoding frame 59/1527
+@hf-progress {"code":"encode","done":59,"total":1527,"pct":76}
+  ███████████████████░░░░░░  76%  Encoding frame 81/1527
+@hf-progress {"code":"encode","done":81,"total":1527,"pct":76}
+  ███████████████████░░░░░░  76%  Encoding frame 103/1527
+@hf-progress {"code":"encode","done":103,"total":1527,"pct":76}
+  ███████████████████░░░░░░  76%  Encoding frame 127/1527
+@hf-progress {"code":"encode","done":127,"total":1527,"pct":76}
+  ███████████████████░░░░░░  76%  Encoding frame 149/1527
+@hf-progress {"code":"encode","done":149,"total":1527,"pct":76}
+  ███████████████████░░░░░░  77%  Encoding frame 172/1527
+@hf-progress {"code":"encode","done":172,"total":1527,"pct":77}
+  ███████████████████░░░░░░  77%  Encoding frame 189/1527
+@hf-progress {"code":"encode","done":189,"total":1527,"pct":77}
+  ███████████████████░░░░░░  77%  Encoding frame 208/1527
+@hf-progress {"code":"encode","done":208,"total":1527,"pct":77}
+  ███████████████████░░░░░░  77%  Encoding frame 223/1527
+@hf-progress {"code":"encode","done":223,"total":1527,"pct":77}
+  ███████████████████░░░░░░  77%  Encoding frame 238/1527
+@hf-progress {"code":"encode","done":238,"total":1527,"pct":77}
+  ███████████████████░░░░░░  78%  Encoding frame 256/1527
+@hf-progress {"code":"encode","done":256,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 271/1527
+@hf-progress {"code":"encode","done":271,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 286/1527
+@hf-progress {"code":"encode","done":286,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 305/1527
+@hf-progress {"code":"encode","done":305,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 322/1527
+@hf-progress {"code":"encode","done":322,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 336/1527
+@hf-progress {"code":"encode","done":336,"total":1527,"pct":78}
+  ███████████████████░░░░░░  78%  Encoding frame 350/1527
+@hf-progress {"code":"encode","done":350,"total":1527,"pct":78}
+  ███████████████████░░░░░░  79%  Encoding frame 365/1527
+@hf-progress {"code":"encode","done":365,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 380/1527
+@hf-progress {"code":"encode","done":380,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 397/1527
+@hf-progress {"code":"encode","done":397,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 410/1527
+@hf-progress {"code":"encode","done":410,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 423/1527
+@hf-progress {"code":"encode","done":423,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 440/1527
+@hf-progress {"code":"encode","done":440,"total":1527,"pct":79}
+  ███████████████████░░░░░░  79%  Encoding frame 456/1527
+@hf-progress {"code":"encode","done":456,"total":1527,"pct":79}
+  ████████████████████░░░░░  80%  Encoding frame 468/1527
+@hf-progress {"code":"encode","done":468,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 483/1527
+@hf-progress {"code":"encode","done":483,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 496/1527
+@hf-progress {"code":"encode","done":496,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 508/1527
+@hf-progress {"code":"encode","done":508,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 521/1527
+@hf-progress {"code":"encode","done":521,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 528/1527
+@hf-progress {"code":"encode","done":528,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 541/1527
+@hf-progress {"code":"encode","done":541,"total":1527,"pct":80}
+  ████████████████████░░░░░  80%  Encoding frame 554/1527
+@hf-progress {"code":"encode","done":554,"total":1527,"pct":80}
+  ████████████████████░░░░░  81%  Encoding frame 572/1527
+@hf-progress {"code":"encode","done":572,"total":1527,"pct":81}
+  ████████████████████░░░░░  81%  Encoding frame 586/1527
+@hf-progress {"code":"encode","done":586,"total":1527,"pct":81}
+  ████████████████████░░░░░  81%  Encoding frame 599/1527
+@hf-progress {"code":"encode","done":599,"total":1527,"pct":81}
+  ████████████████████░░░░░  81%  Encoding frame 618/1527
+@hf-progress {"code":"encode","done":618,"total":1527,"pct":81}
+  ████████████████████░░░░░  81%  Encoding frame 635/1527
+@hf-progress {"code":"encode","done":635,"total":1527,"pct":81}
+  ████████████████████░░░░░  81%  Encoding frame 652/1527
+@hf-progress {"code":"encode","done":652,"total":1527,"pct":81}
+  ████████████████████░░░░░  82%  Encoding frame 668/1527
+@hf-progress {"code":"encode","done":668,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 683/1527
+@hf-progress {"code":"encode","done":683,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 699/1527
+@hf-progress {"code":"encode","done":699,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 714/1527
+@hf-progress {"code":"encode","done":714,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 728/1527
+@hf-progress {"code":"encode","done":728,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 740/1527
+@hf-progress {"code":"encode","done":740,"total":1527,"pct":82}
+  ████████████████████░░░░░  82%  Encoding frame 753/1527
+@hf-progress {"code":"encode","done":753,"total":1527,"pct":82}
+  ████████████████████░░░░░  83%  Encoding frame 766/1527
+@hf-progress {"code":"encode","done":766,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 778/1527
+@hf-progress {"code":"encode","done":778,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 793/1527
+@hf-progress {"code":"encode","done":793,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 803/1527
+@hf-progress {"code":"encode","done":803,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 808/1527
+@hf-progress {"code":"encode","done":808,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 821/1527
+@hf-progress {"code":"encode","done":821,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 833/1527
+@hf-progress {"code":"encode","done":833,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 840/1527
+@hf-progress {"code":"encode","done":840,"total":1527,"pct":83}
+  ████████████████████░░░░░  83%  Encoding frame 853/1527
+@hf-progress {"code":"encode","done":853,"total":1527,"pct":83}
+  █████████████████████░░░░  84%  Encoding frame 866/1527
+@hf-progress {"code":"encode","done":866,"total":1527,"pct":84}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"encode","status":"checkpoint","elapsedMs":148163,"message":"stage still running","stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode","heartbeatIndex":1,"stageElapsedMs":30003}
+  █████████████████████░░░░  84%  Encoding frame 877/1527
+@hf-progress {"code":"encode","done":877,"total":1527,"pct":84}
+  █████████████████████░░░░  84%  Encoding frame 891/1527
+@hf-progress {"code":"encode","done":891,"total":1527,"pct":84}
+  █████████████████████░░░░  84%  Encoding frame 912/1527
+@hf-progress {"code":"encode","done":912,"total":1527,"pct":84}
+  █████████████████████░░░░  84%  Encoding frame 929/1527
+@hf-progress {"code":"encode","done":929,"total":1527,"pct":84}
+  █████████████████████░░░░  84%  Encoding frame 941/1527
+@hf-progress {"code":"encode","done":941,"total":1527,"pct":84}
+  █████████████████████░░░░  84%  Encoding frame 960/1527
+@hf-progress {"code":"encode","done":960,"total":1527,"pct":84}
+  █████████████████████░░░░  85%  Encoding frame 973/1527
+@hf-progress {"code":"encode","done":973,"total":1527,"pct":85}
+  █████████████████████░░░░  85%  Encoding frame 985/1527
+@hf-progress {"code":"encode","done":985,"total":1527,"pct":85}
+  █████████████████████░░░░  85%  Encoding frame 1003/1527
+@hf-progress {"code":"encode","done":1003,"total":1527,"pct":85}
+  █████████████████████░░░░  85%  Encoding frame 1016/1527
+@hf-progress {"code":"encode","done":1016,"total":1527,"pct":85}
+  █████████████████████░░░░  85%  Encoding frame 1037/1527
+@hf-progress {"code":"encode","done":1037,"total":1527,"pct":85}
+  █████████████████████░░░░  85%  Encoding frame 1052/1527
+@hf-progress {"code":"encode","done":1052,"total":1527,"pct":85}
+  █████████████████████░░░░  86%  Encoding frame 1069/1527
+@hf-progress {"code":"encode","done":1069,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1082/1527
+@hf-progress {"code":"encode","done":1082,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1098/1527
+@hf-progress {"code":"encode","done":1098,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1110/1527
+@hf-progress {"code":"encode","done":1110,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1126/1527
+@hf-progress {"code":"encode","done":1126,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1133/1527
+@hf-progress {"code":"encode","done":1133,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1151/1527
+@hf-progress {"code":"encode","done":1151,"total":1527,"pct":86}
+  █████████████████████░░░░  86%  Encoding frame 1164/1527
+@hf-progress {"code":"encode","done":1164,"total":1527,"pct":86}
+  █████████████████████░░░░  87%  Encoding frame 1181/1527
+@hf-progress {"code":"encode","done":1181,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1195/1527
+@hf-progress {"code":"encode","done":1195,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1208/1527
+@hf-progress {"code":"encode","done":1208,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1227/1527
+@hf-progress {"code":"encode","done":1227,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1241/1527
+@hf-progress {"code":"encode","done":1241,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1255/1527
+@hf-progress {"code":"encode","done":1255,"total":1527,"pct":87}
+  █████████████████████░░░░  87%  Encoding frame 1270/1527
+@hf-progress {"code":"encode","done":1270,"total":1527,"pct":87}
+  ██████████████████████░░░  88%  Encoding frame 1286/1527
+@hf-progress {"code":"encode","done":1286,"total":1527,"pct":88}
+  ██████████████████████░░░  88%  Encoding frame 1299/1527
+@hf-progress {"code":"encode","done":1299,"total":1527,"pct":88}
+  ██████████████████████░░░  88%  Encoding frame 1313/1527
+@hf-progress {"code":"encode","done":1313,"total":1527,"pct":88}
+  ██████████████████████░░░  88%  Encoding frame 1327/1527
+@hf-progress {"code":"encode","done":1327,"total":1527,"pct":88}
+  ██████████████████████░░░  88%  Encoding frame 1340/1527
+@hf-progress {"code":"encode","done":1340,"total":1527,"pct":88}
+  ██████████████████████░░░  88%  Encoding frame 1361/1527
+@hf-progress {"code":"encode","done":1361,"total":1527,"pct":88}
+  ██████████████████████░░░  89%  Encoding frame 1376/1527
+@hf-progress {"code":"encode","done":1376,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1384/1527
+@hf-progress {"code":"encode","done":1384,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1401/1527
+@hf-progress {"code":"encode","done":1401,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1414/1527
+@hf-progress {"code":"encode","done":1414,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1429/1527
+@hf-progress {"code":"encode","done":1429,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1443/1527
+@hf-progress {"code":"encode","done":1443,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1462/1527
+@hf-progress {"code":"encode","done":1462,"total":1527,"pct":89}
+  ██████████████████████░░░  89%  Encoding frame 1476/1527
+@hf-progress {"code":"encode","done":1476,"total":1527,"pct":89}
+  ██████████████████████░░░  90%  Encoding frame 1493/1527
+@hf-progress {"code":"encode","done":1493,"total":1527,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 1511/1527
+@hf-progress {"code":"encode","done":1511,"total":1527,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 1527/1527
+@hf-progress {"code":"encode","done":1527,"total":1527,"pct":90}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"encode","status":"end","elapsedMs":170943,"durationMs":52783,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"assemble","status":"start","elapsedMs":170944,"stagePhase":"capturing","hasAudio":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode"}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":50.9,"pct":90}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"assemble","status":"end","elapsedMs":171209,"durationMs":264,"stagePhase":"capturing","hasAudio":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1527,"framesCompleted":1527,"captureMode":"screenshot","captureOperation":"encode"}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":50.9,"total":50.9,"pct":99}
+[INFO] [Render:trace] {"renderJobId":"9f0f7d93-1fe2-46d0-9062-3fd45d9e9aae","phase":"pipeline","status":"checkpoint","elapsedMs":171482,"message":"artifact validated","totalElapsedMs":171465}
+  █████████████████████████  100%  Render complete
+
+◇  C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao2\_CLAUDE\motion\renders\motion_v01.mov
+   561.6 MB · 50.9s video · rendered in 2m 53.6s
+   screenshot capture · hardware gpu · compile 1.3s · extract 0.0s · audio 0.0s · probe 0.1s · setup 19.8s · capture 1m 37.0s · encode 52.8s · assemble 0.3s
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=windows&src=cli
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"unknown"}}

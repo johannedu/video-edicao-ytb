@@ -1,0 +1,5 @@
+- [Só a pasta do projeto](so-a-pasta-do-projeto.md) — buscar brutos e referências só em edicao-video-ytb, nunca no resto do disco
+- [Aprendizados de motion por perfil](aprendizados-motion-por-perfil.md) — motion/animação vai só para o perfil do vídeo (padrao/minimalista)
+- [Entrega de vídeos por dia](entrega-videos-por-dia.md) — finais copiados para entrega videos\DD-MM - ASSUNTO
+- [Sempre em pt-br](sempre-pt-br.md) — toda mensagem para Johann em português, inclusive avisos e recaps
+- [Lote etapa por etapa](lote-etapa-por-etapa.md) — em lote, levar todos os vídeos até a mesma etapa antes da próxima

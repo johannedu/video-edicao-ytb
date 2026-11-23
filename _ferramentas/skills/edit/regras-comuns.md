@@ -3,7 +3,7 @@
 Lidas uma vez por sessão por todas as skills de edição. Mudou uma regra geral? Mude aqui, não em cada skill.
 
 - **Raiz:** `C:\Users\johan\Documents\edicao-video-ytb\`
-- **Ferramentas:** `_ferramentas\` (scripts em `scripts\`; Python do ambiente em `_ferramentas\.venv\Scripts\python.exe`, criado na primeira `/edit-preparar`; Git local).
+- **Ferramentas:** `_ferramentas\` (scripts em `scripts\`; Python do ambiente em `_ferramentas\.venv\Scripts\python.exe`, criado na primeira `/edit-preparar`; o Git é o da pasta raiz, com cópia no GitHub privado).
 - **Perfil (estilo):** `_ferramentas\perfis\<nome>\`. O nome vem do campo `perfil` do `projeto.json` do vídeo; **toda etapa lê o perfil desse campo, nunca um nome fixo**. Perfis hoje: `padrao` (motion denso, marca Laquila) e `minimalista`. Cor, fonte, palcos, densidade, legenda e som vêm do perfil; as skills só trazem o ofício.
 - **Fontes, cores e sons citados nas skills** são exemplos do `padrao`. Valendo outro perfil, vale o que ele disser.
 - **Fontes:** `fontes\` (Creato Display, Apple Garamond). **Sons:** `sfx\`. **Músicas:** `musicas\`.
@@ -16,7 +16,7 @@ Lidas uma vez por sessão por todas as skills de edição. Mudou uma regra geral
 - Apagar, quando precisar, é mover para `_CLAUDE\_lixo\` e deixar a pessoa apagar.
 - **Nuvem:** só a transcrição vai para fora (ElevenLabs Scribe, decidido na montagem). Nada mais sobe sem pedido. No HyperFrames, proibidos `publish`/`share`.
 - **Chave da ElevenLabs:** só pela variável de ambiente `ELEVENLABS_API_KEY`. Nunca escrever a chave em arquivo, comando, log ou chat.
-- Mudança em skill, script ou perfil: só com o "sim" da pessoa, com commit no Git de `_ferramentas\`.
+- Mudança em skill, script ou perfil: só com o "sim" da pessoa, com commit no Git da pasta raiz (e push para o GitHub privado). Nunca push no remoto `publico`.
 
 ## 2. Pasta do vídeo
 `videos\AAAA-MM-DD_Nome\` com `Brutos\`, `Docs\` (briefing e roteiro, se houver), `Assets\`, `Renders\` (entregas) e `_CLAUDE\` (estado, transcrição, projetos HyperFrames, caderno de aprendizados).
@@ -78,7 +78,7 @@ Anotar não é mudar: as skills e o perfil só mudam quando Johann pedir (seçã
    - **motion e animações vão só para o perfil do vídeo de onde vieram** (`padrao`, `minimalista`…): nunca para a skill edit-motion nem para outro perfil, porque cada modelo de edição tem o seu gosto (pedido 19/11);
    - ofício (vale para qualquer vídeo) vai para a skill da etapa;
    - o que vale para todas as etapas vai para este arquivo.
-3. Johann filtra. Gravar só o aprovado, mostrando antes o texto das mudanças maiores. Commit no Git de `_ferramentas\`. Marcar cada linha.
+3. Johann filtra. Gravar só o aprovado, mostrando antes o texto das mudanças maiores. Commit no Git da pasta raiz. Marcar cada linha.
 
 ## 9. Scripts
 - Script escrito num vídeo fica em `_ferramentas\scripts\` e é reaproveitado. Na primeira vez, testar e anotar o uso na skill da etapa.

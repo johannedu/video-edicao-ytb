@@ -1,0 +1,1007 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo02-tit .lq-w\" for opacity, y between 0.57s and 0.65s.",
+        "selector": "#mo02-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "6 tl.fromTo() calls target \"#mo02-tit .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.067s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo03-q .lq-w\" for opacity, y between 0.40s and 0.48s.",
+        "selector": "#mo03-q .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo03-q .lq-w\" for opacity, y between 1.30s and 1.38s.",
+        "selector": "#mo03-q .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "7 tl.fromTo() calls target \"#mo03-q .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo03-q .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.1s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo08-tit .lq-w\" for opacity, y between 1.70s and 1.78s.",
+        "selector": "#mo08-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo08.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "6 tl.fromTo() calls target \"#mo08-tit .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo08-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo08.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.08s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#mo09-a .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo09-a .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 1.167s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo13-tit .lq-w\" for opacity, y between 0.90s and 0.98s.",
+        "selector": "#mo13-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo13.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo13-tit .lq-w\" for opacity, y between 1.30s and 1.38s.",
+        "selector": "#mo13-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo13.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo13-tit .lq-w\" for opacity, y between 2.80s and 2.88s.",
+        "selector": "#mo13-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo13.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "7 tl.fromTo() calls target \"#mo13-tit .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo13-tit .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\hf\\compositions\\mo13.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.8s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      }
+    ],
+    "filesScanned": 14
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 6,
+    "findings": [
+      {
+        "selector": "#mo01-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 270.53,
+          "y": 222,
+          "width": 538.92,
+          "height": 105
+        },
+        "time": 3.133,
+        "rect": {
+          "left": 270.53,
+          "top": 222,
+          "right": 809.45,
+          "bottom": 327,
+          "width": 538.92,
+          "height": 105
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ADVOGADO",
+        "message": "<div> \"ADVOGADO\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.133,
+        "lastSeen": 3.133,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.133
+        ]
+      },
+      {
+        "selector": "#mo03-card",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 188,
+          "y": 268,
+          "width": 157.98,
+          "height": 34
+        },
+        "time": 9.4,
+        "rect": {
+          "left": 188,
+          "top": 268,
+          "right": 345.98,
+          "bottom": 302,
+          "width": 157.98,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ENQUETE",
+        "message": "<div> \"ENQUETE\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.4,
+        "lastSeen": 9.4,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.4
+        ]
+      },
+      {
+        "selector": "#mo04-c2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 617.61,
+          "y": 1176,
+          "width": 200.77,
+          "height": 48
+        },
+        "time": 15.667,
+        "rect": {
+          "left": 617.61,
+          "top": 1176,
+          "right": 818.38,
+          "bottom": 1224,
+          "width": 200.77,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Audiências",
+        "message": "<div> \"Audiências\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.667,
+        "lastSeen": 15.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.667
+        ]
+      },
+      {
+        "selector": "#mo05-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 110,
+          "y": 449.57,
+          "width": 234.53,
+          "height": 48
+        },
+        "time": 21.933,
+        "rect": {
+          "left": 110,
+          "top": 449.57,
+          "right": 344.53,
+          "bottom": 497.57,
+          "width": 234.53,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "DE NOITE",
+        "message": "<div> \"DE NOITE\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.933,
+        "lastSeen": 21.933,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.933
+        ]
+      },
+      {
+        "selector": "#mo05-hora",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 110,
+          "y": 503.57,
+          "width": 160.14,
+          "height": 76
+        },
+        "time": 21.933,
+        "rect": {
+          "left": 110,
+          "top": 503.57,
+          "right": 270.14,
+          "bottom": 579.57,
+          "width": 160.14,
+          "height": 76
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "23:12",
+        "message": "<div> \"23:12\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.933,
+        "lastSeen": 21.933,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.933
+        ]
+      },
+      {
+        "selector": "#mo10-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 264.2,
+          "y": 214,
+          "width": 551.6,
+          "height": 40
+        },
+        "time": 40.733,
+        "rect": {
+          "left": 264.2,
+          "top": 214,
+          "right": 815.8,
+          "bottom": 254,
+          "width": 551.6,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A ROTINA DO ESCRITÓRIO",
+        "message": "<div> \"A ROTINA DO ESCRITÓRIO\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.733,
+        "lastSeen": 40.733,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.733
+        ]
+      },
+      {
+        "selector": "#mo10-r1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 90,
+          "y": 299,
+          "width": 234.09,
+          "height": 57
+        },
+        "time": 40.733,
+        "rect": {
+          "left": 90,
+          "top": 299,
+          "right": 324.09,
+          "bottom": 356,
+          "width": 234.09,
+          "height": 57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Atender bem",
+        "message": "<div> \"Atender bem\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.733,
+        "lastSeen": 40.733,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.733
+        ]
+      },
+      {
+        "selector": "#mo13-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo13.html",
+        "bbox": {
+          "x": 189.98,
+          "y": 468,
+          "width": 700.04,
+          "height": 429.41
+        },
+        "time": 53.267,
+        "rect": {
+          "left": 189.98,
+          "top": 468,
+          "right": 890.02,
+          "bottom": 897.41,
+          "width": 700.04,
+          "height": 429.41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "o método que está revolucionando a advocacia.",
+        "message": "<div> \"o método que está revolucionando a advocacia.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 53.267,
+        "lastSeen": 53.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.133,
+        "selector": "#mo01-min",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 172.99,
+          "top": 858.61,
+          "right": 278.75,
+          "bottom": 914.95,
+          "width": 105.76,
+          "height": 56.33
+        },
+        "containerSelector": "#mo01-face > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 130,
+          "top": 416,
+          "right": 410,
+          "bottom": 696,
+          "width": 280,
+          "height": 280
+        },
+        "overflow": {
+          "bottom": 218.95
+        },
+        "dataAttributes": {
+          "data-svg-origin": "275 176"
+        },
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 172.99,
+          "y": 858.61,
+          "width": 105.76,
+          "height": 56.33
+        },
+        "firstSeen": 3.133,
+        "lastSeen": 3.133,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.133
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 23.946,
+        "selector": "#mo06-grade > div:nth-of-type(2) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 314.5,
+          "top": 397,
+          "right": 403.91,
+          "bottom": 431,
+          "width": 89.41,
+          "height": 34
+        },
+        "containerSelector": "#mo06-div",
+        "text": "Cliente",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 314.5,
+          "y": 397,
+          "width": 89.41,
+          "height": 34
+        },
+        "firstSeen": 23.946,
+        "lastSeen": 23.946,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.946
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 24.892,
+        "selector": "#mo06-grade > div:nth-of-type(4) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 657.86,
+          "top": 447,
+          "right": 783.75,
+          "bottom": 481,
+          "width": 125.89,
+          "height": 34
+        },
+        "containerSelector": "#mo06-div",
+        "text": "Audiência",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 657.86,
+          "y": 447,
+          "width": 125.89,
+          "height": 34
+        },
+        "firstSeen": 24.892,
+        "lastSeen": 24.892,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.892
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 25.522,
+        "selector": "#mo06-sex > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 865.06,
+          "top": 407,
+          "right": 938.13,
+          "bottom": 441,
+          "width": 73.07,
+          "height": 34
+        },
+        "containerSelector": "#mo06-div",
+        "text": "Prazo",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 865.06,
+          "y": 407,
+          "width": 73.07,
+          "height": 34
+        },
+        "firstSeen": 25.522,
+        "lastSeen": 25.522,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.522
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 28.2,
+        "selector": "#mo07-br",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 958.16,
+          "top": 1102,
+          "right": 1171.84,
+          "bottom": 1298,
+          "width": 213.68,
+          "height": 196
+        },
+        "containerSelector": "#mo07-luz",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 290,
+          "top": 1130,
+          "right": 790,
+          "bottom": 1270,
+          "width": 500,
+          "height": 140
+        },
+        "overflow": {
+          "right": 381.84,
+          "top": 28,
+          "bottom": 28
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 958.16,
+          "y": 1102,
+          "width": 213.68,
+          "height": 196
+        },
+        "firstSeen": 28.2,
+        "lastSeen": 28.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.2
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 28.2,
+        "selector": "#mo07-br",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 958.16,
+          "top": 1102,
+          "right": 1171.84,
+          "bottom": 1298,
+          "width": 213.68,
+          "height": 196
+        },
+        "containerSelector": "#mo07-luz",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 290,
+          "top": 1130,
+          "right": 790,
+          "bottom": 1270,
+          "width": 500,
+          "height": 140
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 958.16,
+          "y": 1102,
+          "width": 213.68,
+          "height": 196
+        },
+        "firstSeen": 28.2,
+        "lastSeen": 28.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.2
+        ]
+      }
+    ],
+    "duration": 56.4,
+    "samples": [
+      3.133,
+      9.4,
+      15.667,
+      21.933,
+      28.2,
+      34.467,
+      40.733,
+      47,
+      53.267
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 14,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.133,
+      15.667,
+      28.2,
+      40.733,
+      53.267
+    ],
+    "checked": 33,
+    "passed": 33
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 56 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0%\" (1 word) is on screen 0.17 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0%",
+        "selector": "#mo03-o1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 824.34,
+          "y": 509.44,
+          "width": 55.65999999999997,
+          "height": 43.00000000000006
+        },
+        "time": 10.934,
+        "words": 1,
+        "seconds": 0.171,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 10.606,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.731,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.856,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.981,
+            "opacity": 0.67,
+            "heightPx": 43
+          },
+          {
+            "time": 11.105,
+            "opacity": 0.47,
+            "heightPx": 43
+          },
+          {
+            "time": 11.23,
+            "opacity": 0.45,
+            "heightPx": 43
+          },
+          {
+            "time": 11.355,
+            "opacity": 0.45,
+            "heightPx": 43
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0%\" (1 word) is on screen 0.17 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0%",
+        "selector": "#mo03-o2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 824.34,
+          "y": 625.44,
+          "width": 55.65999999999997,
+          "height": 43
+        },
+        "time": 10.934,
+        "words": 1,
+        "seconds": 0.171,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 10.606,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.731,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.856,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.981,
+            "opacity": 0.67,
+            "heightPx": 43
+          },
+          {
+            "time": 11.105,
+            "opacity": 0.47,
+            "heightPx": 43
+          },
+          {
+            "time": 11.23,
+            "opacity": 0.45,
+            "heightPx": 43
+          },
+          {
+            "time": 11.355,
+            "opacity": 0.45,
+            "heightPx": 43
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"nasceu dentro da advocacia\" (4 words) is on screen 0.66 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "nasceu dentro da advocacia",
+        "selector": "#mo09-txt",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 244.21,
+          "y": 868.01,
+          "width": 591.58,
+          "height": 184.67000000000007
+        },
+        "time": 36.17,
+        "words": 4,
+        "seconds": 0.663,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 35.812,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.936,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.061,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.186,
+            "opacity": 0.68,
+            "heightPx": 185
+          },
+          {
+            "time": 36.311,
+            "opacity": 0.98,
+            "heightPx": 178
+          },
+          {
+            "time": 36.435,
+            "opacity": 1,
+            "heightPx": 177
+          },
+          {
+            "time": 36.56,
+            "opacity": 1,
+            "heightPx": 178
+          },
+          {
+            "time": 36.685,
+            "opacity": 1,
+            "heightPx": 178
+          },
+          {
+            "time": 36.81,
+            "opacity": 0.66,
+            "heightPx": 178
+          },
+          {
+            "time": 36.935,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.059,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.184,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 452
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

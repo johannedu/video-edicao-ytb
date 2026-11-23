@@ -1,0 +1,72 @@
+<style>
+#mo10-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo10-cont { position: absolute; inset: 0; }
+#mo10-k { position: absolute; left: 0; right: 0; top: 214px; text-align: center; font-weight: 800; font-size: 34px; letter-spacing: 0.16em; color: #245FDE; opacity: 0; }
+.mo10-raia { position: absolute; top: 270px; width: 450px; height: 630px; padding: 30px; }
+#mo10-r1 { left: 60px; }
+#mo10-r2 { left: 570px; }
+.mo10-t { font-weight: 800; font-size: 40px; line-height: 1.1; height: 96px; }
+.mo10-t .lq-g { color: #245FDE; font-size: 50px; }
+.mo10-at { height: 78px; border-radius: 16px; background: #F3F5FA; margin-bottom: 14px; display: flex; align-items: center; gap: 16px; padding: 0 18px; font-weight: 700; font-size: 30px; opacity: 0; }
+.mo10-av { width: 46px; height: 46px; border-radius: 50%; background: #DCE6FB; flex: none; }
+.mo10-ck { margin-left: auto; width: 44px; height: 44px; border-radius: 12px; background: #245FDE; color: #fff; font-weight: 900; font-size: 28px; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#mo10-svg { position: absolute; left: 30px; right: 30px; top: 150px; height: 380px; }
+.mo10-prog { position: absolute; left: 30px; right: 30px; bottom: 30px; height: 14px; border-radius: 7px; background: #EEF1F7; overflow: hidden; }
+.mo10-pb { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 7px; background: #245FDE; transform-origin: 0 50%; transform: scaleX(0); }
+.mo10-dim { opacity: 0.4; }
+</style>
+<markup>
+<div id="mo10-painel">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo10-cont">
+    <div id="mo10-k">A ROTINA DO ESCRITÓRIO</div>
+    <div id="mo10-r1" class="mo10-raia lq-card">
+      <div class="mo10-t">Atender <span class="lq-g">bem</span></div>
+      <div class="mo10-at" id="mo10-a1"><div class="mo10-av"></div>Cliente novo<div class="mo10-ck">✓</div></div>
+      <div class="mo10-at" id="mo10-a2"><div class="mo10-av"></div>Retorno<div class="mo10-ck">✓</div></div>
+      <div class="mo10-at" id="mo10-a3"><div class="mo10-av"></div>Audiência<div class="mo10-ck">✓</div></div>
+      <div class="mo10-at" id="mo10-a4"><div class="mo10-av"></div>Contrato<div class="mo10-ck">✓</div></div>
+      <div class="mo10-prog"><div class="mo10-pb" id="mo10-p1"></div></div>
+    </div>
+    <div id="mo10-r2" class="mo10-raia lq-card">
+      <div class="mo10-t">Desenvolver o <span class="lq-g">escritório</span></div>
+      <svg id="mo10-svg" viewBox="0 0 390 380" preserveAspectRatio="none">
+        <line x1="0" y1="360" x2="390" y2="360" stroke="#E6E8EE" stroke-width="3"/>
+        <line x1="0" y1="240" x2="390" y2="240" stroke="#F0F1F5" stroke-width="2"/>
+        <line x1="0" y1="120" x2="390" y2="120" stroke="#F0F1F5" stroke-width="2"/>
+        <path id="mo10-area" d="M0 340 C 80 330, 140 300, 200 250 S 320 110, 380 40 L 380 360 L 0 360 Z" fill="rgba(36,95,222,0.10)" opacity="0"/>
+        <path id="mo10-linha" d="M0 340 C 80 330, 140 300, 200 250 S 320 110, 380 40" fill="none" stroke="#245FDE" stroke-width="9" stroke-linecap="round"/>
+        <circle id="mo10-pt" cx="380" cy="40" r="14" fill="#245FDE"/>
+      </svg>
+      <div class="mo10-prog"><div class="mo10-pb" id="mo10-p2"></div></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo10-cont", { y: -700, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out", lazy: false }, 0);
+// as duas raias chegam apagadas
+tl.fromTo("#mo10-r1", { y: 60, opacity: 0 }, { y: 0, opacity: 0.45, duration: 0.35, ease: "expo.out", lazy: false }, 0.12);
+tl.fromTo("#mo10-r2", { y: 60, opacity: 0 }, { y: 0, opacity: 0.45, duration: 0.35, ease: "expo.out", lazy: false }, 0.2);
+// "rotina": kicker
+tl.fromTo("#mo10-k", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out", lazy: false }, 1.433);
+// "atender bem": a raia da esquerda acende e enche de atendimentos com check
+tl.fromTo("#mo10-r1", { opacity: 0.45, scale: 1 }, { opacity: 1, scale: 1.03, duration: 0.2, ease: "power2.out", immediateRender: false, lazy: false }, 2.65);
+tl.fromTo("#mo10-r1", { scale: 1.03 }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false, lazy: false }, 2.85);
+["#mo10-a1", "#mo10-a2", "#mo10-a3", "#mo10-a4"].forEach((s, i) => {
+  tl.fromTo(s, { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "expo.out", lazy: false }, 2.733 + i * 0.12);
+  tl.fromTo(s + " .mo10-ck", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.5)", lazy: false }, 2.95 + i * 0.12);
+});
+// "seguir desenvolvendo": a raia da direita acende e o gráfico sobe
+tl.fromTo("#mo10-r2", { opacity: 0.45, scale: 1 }, { opacity: 1, scale: 1.03, duration: 0.2, ease: "power2.out", immediateRender: false, lazy: false }, 3.733);
+tl.fromTo("#mo10-r2", { scale: 1.03 }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false, lazy: false }, 3.933);
+const L = document.querySelector("#mo10-linha").getTotalLength();
+tl.fromTo("#mo10-linha", { strokeDasharray: L, strokeDashoffset: L }, { strokeDasharray: L, strokeDashoffset: 0, duration: 1.3, ease: "power2.inOut", lazy: false }, 4.133);
+tl.fromTo("#mo10-area", { opacity: 0 }, { opacity: 1, duration: 1.0, ease: "power1.in", lazy: false }, 4.4);
+tl.fromTo("#mo10-pt", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, ease: "back.out(3)", lazy: false }, 5.433);
+// as duas seguem andando juntas (barras de progresso lineares)
+tl.fromTo("#mo10-p1", { scaleX: 0 }, { scaleX: 1, duration: D - 2.9, ease: "none", lazy: false }, 2.85);
+tl.fromTo("#mo10-p2", { scaleX: 0 }, { scaleX: 0.8, duration: D - 3.9, ease: "none", lazy: false }, 3.85);
+// saída: o conteúdo sobe no corte
+tl.fromTo("#mo10-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false, lazy: false }, D - 0.27);
+</script>

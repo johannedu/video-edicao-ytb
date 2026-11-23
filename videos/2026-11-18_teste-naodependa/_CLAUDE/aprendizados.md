@@ -1,0 +1,7 @@
+- [x] cortes · ritmo apertado aprovado de primeira: pausas internas ≥0,30 s viram corte com 0,14 s de ar, bordas pela energia (vídeo teste-naodependa) · 18/11 → perfil estilo-cortes.md
+- [x] motion · texto sem sombra/brilho branco; usar um brilho azul suave para reluzir (pedido no ADVOGADO do mo01) · 18/11 → perfil identidade.md (Material, Nunca)
+- [-] motion · comparação de plataformas (Google, Meta) empilhada: uma em cima da outra, não lado a lado (talvez só deste vídeo) · 18/11
+- [x] motion · logo/nome que entra na palavra precisa ficar ≥0,8 s na tela antes de sair; esticar o item até o próximo corte se precisar (Meta sumia em 0,2 s) · 18/11 → skill edit-motion + estilo-motion.md §9
+- [x] motion · nunca deixar a câmera aparecer duas vezes (tela dividida entrando/saindo com o painel deslizando revelava a câmera cheia por trás) → o fundo do painel fica parado o item inteiro e só o conteúdo desliza; conferir bordas quadro a quadro antes de mostrar · 18/11 → skill edit-motion (regra firme da tela dividida + conferir_bordas.py)
+- [x] legendas · palavra por palavra com brilho azul-escuro (lê bem sobre janela clara), chave em Garamond ~1 a cada 2 blocos: aprovado de primeira · 18/11 → perfil estilo-motion.md §9
+- [x] camera · valores aprovados de primeira: aberto 1,0 / fechado 1,2, push 4%, punch 1,08–1,10, acelera +10–12% antes das telas, chega de baixo após painel subir, rosto sobe 50 px com peça embaixo · 18/11 → perfil estilo-camera.md

@@ -1,0 +1,53 @@
+<style>
+#mo11-btn { position: absolute; left: 50%; top: 1180px; width: 560px; height: 128px; margin-left: -280px; border-radius: 999px; background: #245FDE; color: #fff;
+  font-weight: 800; font-size: 54px; display: flex; align-items: center; justify-content: center; gap: 18px; box-shadow: 0 18px 44px rgba(36,95,222,0.45); }
+#mo11-seta { position: absolute; left: 50%; top: 1330px; width: 80px; margin-left: -40px; }
+#mo11-cur { position: absolute; left: 640px; top: 1225px; width: 64px; height: 64px; z-index: 5; }
+#mo11-form { position: absolute; left: 50%; top: 1150px; width: 660px; margin-left: -330px; padding: 26px 30px; }
+.mo11-fh { font-weight: 800; font-size: 36px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+.mo11-fh span { font-size: 28px; color: #245FDE; background: #DCE6FB; padding: 6px 14px; border-radius: 999px; }
+.mo11-campo { height: 62px; border-radius: 14px; background: #F3F5FA; margin-bottom: 12px; display: flex; align-items: center; padding: 0 20px; font-size: 30px; font-weight: 500; }
+.mo11-campo b { font-weight: 700; color: #8A93A6; font-size: 28px; width: 170px; flex: none; }
+.mo11-v { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom; }
+#mo11-ok { position: absolute; right: 30px; bottom: 26px; width: 64px; height: 64px; border-radius: 50%; background: #245FDE; color: #fff; font-weight: 900; font-size: 38px; display: flex; align-items: center; justify-content: center; }
+.mo11-fh { position: relative; }
+#mo11-eq { position: absolute; right: 0; top: 50%; margin-top: -32px; height: 64px; display: flex; align-items: center; gap: 14px; padding: 0 18px; font-weight: 700; font-size: 28px; background: #111; color: #fff; border-radius: 999px; white-space: nowrap; opacity: 0; }
+.mo11-av { width: 40px; height: 40px; border-radius: 50%; border: 3px solid #fff; margin-left: -18px; flex: none; }
+.mo11-av:first-child { margin-left: 0; }
+</style>
+<markup>
+<div id="mo11-btn"><span>Saiba Mais</span><span>→</span></div>
+<svg id="mo11-seta" viewBox="0 0 40 40"><path d="M8 10l12 12 12-12M8 22l12 12 12-12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div id="mo11-form" class="lq-card">
+  <div class="mo11-fh">Aplicação <span id="mo11-tag">Laquila</span>
+    <div id="mo11-eq"><div style="display:flex"><div class="mo11-av" style="background:#245FDE"></div><div class="mo11-av" style="background:#7FA6F5"></div><div class="mo11-av" style="background:#DCE6FB"></div></div><span>nossa equipe</span></div></div>
+  <div class="mo11-campo"><b>Nome</b><span class="mo11-v" id="mo11-v1">Dra. Ana Souza</span></div>
+  <div class="mo11-campo"><b>Escritório</b><span class="mo11-v" id="mo11-v2">Souza Advocacia</span></div>
+  <div id="mo11-ok">✓</div>
+</div>
+<svg id="mo11-cur" viewBox="0 0 24 24"><path d="M4 2l15 9-7 1.5L8.5 20z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+</markup>
+<script>
+// "clica": botão quica na parte de baixo
+tl.fromTo("#mo11-btn", { y: 160, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.36, ease: "back.out(2)" }, 0.15);
+// "embaixo": setas pulsando para baixo
+tl.fromTo("#mo11-seta", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.48);
+tl.fromTo("#mo11-seta", { y: 0 }, { y: 14, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 0.68);
+// cursor chega em arco e clica em "Saiba mais" (afunda e volta)
+tl.fromTo("#mo11-cur", { x: 260, y: 240, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 0.65);
+tl.fromTo("#mo11-btn", { scale: 1 }, { scale: 0.92, duration: 0.07, ease: "power2.in", immediateRender: false }, 1.1);
+tl.fromTo("#mo11-btn", { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.5)", immediateRender: false }, 1.17);
+tl.fromTo("#mo11-cur", { scale: 1 }, { scale: 0.8, duration: 0.07, yoyo: true, repeat: 1, ease: "power2.inOut", immediateRender: false }, 1.1);
+// "preencha": botão vira formulário que se preenche
+tl.fromTo(["#mo11-btn", "#mo11-seta", "#mo11-cur"], { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power2.in", immediateRender: false }, 1.9);
+tl.fromTo("#mo11-form", { scale: 0.7, y: 40, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 1.95);
+tl.fromTo("#mo11-v1", { width: 0 }, { width: 260, duration: 0.45, ease: "none" }, 2.15);
+tl.fromTo("#mo11-v2", { width: 0 }, { width: 290, duration: 0.45, ease: "none" }, 2.65);
+// "aplicação": enviada
+tl.fromTo("#mo11-ok", { scale: 0, rotation: -45 }, { scale: 1, rotation: 0, duration: 0.28, ease: "back.out(2.5)" }, 3.15);
+// "nossa equipe": pílula da equipe entra embaixo
+tl.fromTo("#mo11-tag", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 3.5);
+tl.fromTo("#mo11-eq", { x: 30, opacity: 0, scale: 0.85 }, { x: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 3.55);
+// saída: o formulário cresce e abre a próxima tela
+tl.fromTo("#mo11-form", { scale: 1, opacity: 1 }, { scale: 1.5, opacity: 0, duration: 0.22, ease: "power3.in", immediateRender: false }, D - 0.24);
+</script>

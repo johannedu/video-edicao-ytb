@@ -1,0 +1,37 @@
+<style>
+#mo05-cont { position: absolute; inset: 0; }
+#mo05-k { position: absolute; left: 0; right: 0; top: 560px; text-align: center; color: #fff; font-weight: 900; font-size: 50px; letter-spacing: 0.08em; white-space: nowrap; }
+#mo05-f { position: absolute; left: 60px; right: 60px; top: 700px; text-align: center; color: #fff; font-weight: 900; font-size: 92px; line-height: 1.08; text-transform: uppercase; }
+#mo05-ex { position: absolute; left: 0; right: 0; top: 920px; height: 240px; text-align: center; }
+#mo05-exg, #mo05-ext { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 180px; line-height: 240px; }
+#mo05-exg { color: #E3B341; filter: blur(36px); opacity: 0; }
+#mo05-ext span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo05-ext { opacity: 0; }
+</style>
+<markup>
+<div class="lq-fundo-escuro"></div>
+<div id="mo05-cont">
+  <div id="mo05-k"><span class="lq-w">O</span> <span class="lq-w">QUE</span> <span class="lq-w lq-dourado">POUCA</span> <span class="lq-w lq-dourado">GENTE</span> <span class="lq-w">SABE</span></div>
+  <div id="mo05-f">
+    <span class="lq-w">vale</span> <span class="lq-w">até</span> <span class="lq-w">no</span><br>
+    <span class="lq-w">contrato</span> <span class="lq-w">de</span>
+  </div>
+  <div id="mo05-ex"><div id="mo05-exg" class="lq-g">experiência</div><div id="mo05-ext" class="lq-g"><span class="lq-dourado-grad">experiência</span></div></div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo05-cont", { y: -300, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// "o que pouca gente sabe": acende palavra a palavra
+const k = gsap.utils.toArray("#mo05-k .lq-w");
+[0.6, 0.8, 1.1, 1.35, 1.7].forEach((t, i) => tl.fromTo(k[i], { opacity: 0.16, y: 8 }, { opacity: 1, y: 0, duration: 0.15, ease: "expo.out" }, t));
+// "vale até no contrato de"
+tl.fromTo("#mo05-k", { opacity: 1 }, { opacity: 0.5, duration: 0.2, immediateRender: false }, 2.2);
+const w = gsap.utils.toArray("#mo05-f .lq-w");
+[2.2, 2.6, 3.3, 3.7, 4.2].forEach((t, i) => tl.fromTo(w[i], { opacity: 0.16, y: 8 }, { opacity: 1, y: 0, duration: 0.15, ease: "expo.out" }, t));
+// "experiência": gigante em Garamond dourada
+tl.set("#mo05-ext", { transformOrigin: "50% 55%" }, 4.6);
+tl.fromTo("#mo05-ext", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 4.6);
+tl.fromTo("#mo05-exg", { opacity: 0 }, { opacity: 0.55, duration: 0.3, ease: "power2.out" }, 4.65);
+// speed ramp para baixo no corte
+tl.fromTo("#mo05-cont", { y: 0 }, { y: 700, duration: 0.24, ease: "power4.in", immediateRender: false }, D - 0.25);
+</script>

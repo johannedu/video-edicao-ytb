@@ -1,0 +1,78 @@
+<style>
+#mo01-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo01-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 108px; letter-spacing: -0.01em; color: #245FDE; }
+#mo01-palco { position: absolute; inset: 0; }
+#mo01-trilho { position: absolute; left: 0; top: 360px; height: 440px; width: 2800px; }
+.mo01-s { position: absolute; top: 0; width: 360px; height: 420px; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 16px 40px rgba(17,17,17,0.13); }
+.mo01-s .h { height: 54px; display: flex; align-items: center; gap: 8px; padding: 0 20px; }
+.mo01-s .h i { width: 12px; height: 12px; border-radius: 50%; background: rgba(17,17,17,0.18); display: block; }
+.mo01-s .img { margin: 6px 20px 0; height: 170px; border-radius: 16px; }
+.mo01-s .l { margin: 16px 20px 0; height: 22px; border-radius: 8px; background: #E9ECF2; }
+.mo01-s .l.c { width: 60%; }
+#mo01-s0 .img { background: linear-gradient(135deg, #F2C8B4, #E8A88C); }
+#mo01-s1 .img { background: linear-gradient(135deg, #CFE3D6, #9CC7AE); }
+#mo01-s2 .img { background: linear-gradient(135deg, #E9D9F4, #C9AEE6); }
+#mo01-s4 .img { background: linear-gradient(135deg, #FBE6A8, #F2C75C); }
+#mo01-s5 .img { background: linear-gradient(135deg, #D3E0F7, #A9C1EE); }
+#mo01-s6 .img { background: linear-gradient(135deg, #F5D0D8, #E8A2B2); }
+/* a mais enfeitada */
+#mo01-s3 { background: linear-gradient(160deg, #3E77F0 0%, #245FDE 45%, #1A47B3 100%); box-shadow: 0 22px 60px rgba(36,95,222,0.45); }
+#mo01-s3 .h i { background: rgba(255,255,255,0.55); }
+#mo01-s3 .img { background: radial-gradient(circle at 30% 30%, #FFFFFF 0%, #BFD3FF 30%, #7FA6F5 70%); }
+#mo01-s3 .l { background: rgba(255,255,255,0.55); }
+#mo01-selo { position: absolute; right: 18px; top: 14px; background: #fff; color: #245FDE; font-weight: 900; font-size: 28px; padding: 6px 16px; border-radius: 999px; }
+.mo01-br { position: absolute; width: 34px; height: 34px; }
+.mo01-br::before, .mo01-br::after { content: ""; position: absolute; left: 50%; top: 50%; background: #fff; border-radius: 4px; }
+.mo01-br::before { width: 6px; height: 34px; margin: -17px 0 0 -3px; }
+.mo01-br::after { width: 34px; height: 6px; margin: -3px 0 0 -17px; }
+#mo01-br1 { left: 40px; top: 90px; }
+#mo01-br2 { right: 50px; top: 200px; transform: scale(0.7); }
+#mo01-br3 { left: 160px; top: 330px; transform: scale(0.55); }
+#mo01-cur { position: absolute; left: 640px; top: 640px; width: 66px; height: 66px; z-index: 5; }
+#mo01-chip { position: absolute; left: 50%; top: 820px; transform: translateX(-50%); font-size: 40px; z-index: 4; white-space: nowrap; }
+#mo01-chip b { width: 20px; height: 20px; border-radius: 50%; background: #245FDE; display: block; }
+</style>
+<markup>
+<div id="mo01-painel">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo01-palco">
+    <div id="mo01-trilho">
+      <div id="mo01-s0" class="mo01-s" style="left:0px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+      <div id="mo01-s1" class="mo01-s" style="left:400px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+      <div id="mo01-s2" class="mo01-s" style="left:800px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+      <div id="mo01-s3" class="mo01-s" style="left:1200px"><div class="h"><i></i><i></i><i></i></div><div id="mo01-selo">Premium</div><div class="img"></div><div class="l"></div><div class="l c"></div>
+        <div id="mo01-br1" class="mo01-br"></div><div id="mo01-br2" class="mo01-br"></div><div id="mo01-br3" class="mo01-br"></div></div>
+      <div id="mo01-s4" class="mo01-s" style="left:1600px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+      <div id="mo01-s5" class="mo01-s" style="left:2000px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+      <div id="mo01-s6" class="mo01-s" style="left:2400px"><div class="h"><i></i><i></i><i></i></div><div class="img"></div><div class="l"></div><div class="l c"></div></div>
+    </div>
+    <div id="mo01-chip" class="lq-chip"><b></b>Equipe de tráfego</div>
+    <svg id="mo01-cur" viewBox="0 0 24 24"><path d="M4 2l15 9-7 1.5L8.5 20z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  </div>
+  <div id="mo01-k" class="lq-brilho-azul">ADVOGADO</div>
+</div>
+</markup>
+<script>
+// frame 0 já em movimento: o carrossel de propostas passa rápido e freia na mais enfeitada em "escolha"
+tl.fromTo("#mo01-trilho", { x: 900 }, { x: -840, duration: 1.15, ease: "power3.out" }, 0);
+// kicker crava no topo
+tl.fromTo("#mo01-k", { y: -60, scale: 1.12, opacity: 0.2, filter: "blur(10px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.05);
+// "não escolha": a proposta enfeitada se destaca, as outras apagam
+tl.fromTo(["#mo01-s2", "#mo01-s4"], { opacity: 1, scale: 1 }, { opacity: 0.45, scale: 0.92, duration: 0.3, ease: "power2.out", immediateRender: false }, 1.0);
+tl.fromTo("#mo01-s3", { scale: 1 }, { scale: 1.08, duration: 0.35, ease: "back.out(2)", immediateRender: false }, 1.0);
+// brilhos cintilando (vida)
+["#mo01-br1", "#mo01-br2", "#mo01-br3"].forEach((s, i) => {
+  tl.fromTo(s, { opacity: 0.2, rotation: 0 }, { opacity: 1, rotation: 90, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.2 + i * 0.17);
+});
+// cursor chega em arco e para em cima dela
+tl.fromTo("#mo01-cur", { x: 260, y: 220, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 0.95);
+tl.fromTo("#mo01-cur", { scale: 1 }, { scale: 0.85, duration: 0.07, yoyo: true, repeat: 1, ease: "power2.inOut", immediateRender: false }, 1.45);
+// "equipe de tráfego": chip encaixa embaixo da proposta
+tl.fromTo("#mo01-chip", { y: 60, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 2.2);
+tl.fromTo("#mo01-chip", { scale: 1 }, { scale: 1.07, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.7);
+// saída: a proposta cresce até tomar o painel (vira a tela cheia do mo02)
+tl.fromTo(["#mo01-cur", "#mo01-k", "#mo01-s2", "#mo01-s4"], { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power2.in", immediateRender: false }, D - 0.32);
+tl.fromTo("#mo01-chip", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power2.in", immediateRender: false }, D - 0.12);
+tl.set("#mo01-s3", { transformOrigin: "50% 50%" }, D - 0.3);
+tl.fromTo("#mo01-s3", { scale: 1.08 }, { scale: 2.6, duration: 0.3, ease: "power4.in", immediateRender: false }, D - 0.3);
+</script>

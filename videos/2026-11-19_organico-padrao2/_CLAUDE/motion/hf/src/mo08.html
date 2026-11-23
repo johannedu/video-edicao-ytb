@@ -1,0 +1,47 @@
+<style>
+#mo08-t1 { position: absolute; left: 60px; right: 60px; top: 780px; text-align: center; color: #fff; font-weight: 900; font-size: 104px; line-height: 1.06; text-transform: uppercase;
+  text-shadow: 0 6px 30px rgba(0,0,0,0.6); }
+#mo08-t1 .lq-w { opacity: 0.18; }
+#mo08-dem { color: #FF2D2D; }
+#mo08-t2 { position: absolute; left: 40px; right: 40px; top: 720px; text-align: center; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,0.6); opacity: 0; }
+#mo08-a { font-weight: 900; font-size: 84px; line-height: 1.05; text-transform: uppercase; white-space: nowrap; }
+#mo08-ou { font-weight: 900; font-size: 60px; letter-spacing: 0.12em; margin-top: 14px; }
+#mo08-ou .lq-w { opacity: 0.18; }
+#mo08-a .lq-w { opacity: 0.18; }
+#mo08-ind { position: relative; height: 230px; margin-top: 6px; }
+#mo08-indg, #mo08-indt { position: absolute; left: 0; right: 0; top: 0; font-size: 172px; line-height: 230px; text-shadow: none; }
+#mo08-indg { color: #E3B341; filter: blur(36px); opacity: 0; }
+#mo08-indt { opacity: 0; }
+#mo08-indt span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+</style>
+<markup>
+<div id="mo08-t1">
+  <span class="lq-w">foi</span> <span id="mo08-dem" class="lq-w">demitido</span><br>
+  <span class="lq-w">nesse</span> <span class="lq-w">período?</span>
+</div>
+<div id="mo08-t2">
+  <div id="mo08-a"><span class="lq-w">voltar</span> <span class="lq-w">ao</span> <span class="lq-w">emprego</span></div>
+  <div id="mo08-ou"><span class="lq-w">OU</span></div>
+  <div id="mo08-ind"><div id="mo08-indg" class="lq-g">indenização</div><div id="mo08-indt" class="lq-g"><span class="lq-dourado-grad">indenização</span></div></div>
+</div>
+</markup>
+<script>
+// fase 1: "Foi demitido nesse período?"
+tl.fromTo("#mo08-t1", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.0);
+const w1 = gsap.utils.toArray("#mo08-t1 .lq-w");
+[0.05, 0.17, 0.6, 0.97].forEach((t, i) => tl.fromTo(w1[i], { opacity: 0.18 }, { opacity: 1, duration: 0.12, ease: "expo.out" }, t));
+tl.set("#mo08-dem", { transformOrigin: "50% 50%" }, 0.17);
+tl.fromTo("#mo08-dem", { scale: 1.5, rotation: -6 }, { scale: 1, rotation: 0, duration: 0.22, ease: "back.out(2.4)", immediateRender: false }, 0.17);
+// "prevê": troca para a resposta
+tl.fromTo("#mo08-t1", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 1.75);
+tl.fromTo("#mo08-t2", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.92);
+const w2 = gsap.utils.toArray("#mo08-a .lq-w");
+[2.37, 2.7, 2.97].forEach((t, i) => tl.fromTo(w2[i], { opacity: 0.18 }, { opacity: 1, duration: 0.12, ease: "expo.out" }, t));
+tl.fromTo("#mo08-ou .lq-w", { opacity: 0.18 }, { opacity: 1, duration: 0.12, ease: "expo.out" }, 3.5);
+// "indenização": gigante dourada (ápice)
+tl.fromTo(["#mo08-a", "#mo08-ou"], { opacity: 1 }, { opacity: 0.55, duration: 0.2, immediateRender: false }, 3.97);
+tl.set("#mo08-indt", { transformOrigin: "50% 55%" }, 3.97);
+tl.fromTo("#mo08-indt", { opacity: 0, scale: 1.55 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.8)" }, 3.97);
+tl.fromTo("#mo08-indg", { opacity: 0 }, { opacity: 0.55, duration: 0.3, ease: "power2.out" }, 4.02);
+tl.fromTo("#mo08-t2", { y: 0 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

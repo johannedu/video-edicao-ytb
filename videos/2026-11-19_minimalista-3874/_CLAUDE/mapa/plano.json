@@ -1,0 +1,124 @@
+{
+ "gancho_fim": 6.167,
+ "tipo": "anúncio",
+ "fechamento_inicio": 43.133,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 18.0,
+   "fim": 34.4,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a prova de que a Laquila vive o que vende. Palavra a palavra a frase 'Na Laquila, nós podemos responder tudo isso…'; depois a pilha com o que os escritórios próprios fazem, fechando no número (+1.000 contratos/mês)",
+   "fases": {
+    "palavra": {
+     "texto": "Na Laquila, nós podemos responder tudo isso olhando para os nossos próprios escritórios",
+     "inicio": 18.0
+    },
+    "cards": [
+     {
+      "palavra": "campanhas",
+      "tempo": 24.9,
+      "titulo": "CAMPANHAS",
+      "descricao": "nós também investimos",
+      "icone": "megaphone"
+     },
+     {
+      "palavra": "oportunidades",
+      "tempo": 26.5,
+      "titulo": "OPORTUNIDADES",
+      "descricao": "recebemos os contatos",
+      "icone": "inbox"
+     },
+     {
+      "palavra": "atendimento",
+      "tempo": 28.8,
+      "titulo": "ATENDIMENTO",
+      "descricao": "acompanhamos de perto",
+      "icone": "headset"
+     },
+     {
+      "palavra": "mil",
+      "tempo": 32.9,
+      "titulo": "+1.000 CONTRATOS",
+      "descricao": "por mês, numa só operação",
+      "icone": "file-check"
+     }
+    ],
+    "palavra_sob_pilha": "Nós também investimos… → …fechamentos de contrato (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 18.0
+    },
+    {
+     "palavra": "campanhas",
+     "tempo": 24.9
+    },
+    {
+     "palavra": "oportunidades",
+     "tempo": 26.5
+    },
+    {
+     "palavra": "atendimento",
+     "tempo": 28.8
+    },
+    {
+     "palavra": "mil",
+     "tempo": 32.9
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho + 'peça para entender'"
+  },
+  {
+   "tempo": 10.233,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"
+  },
+  {
+   "tempo": 18.0,
+   "palavra": "",
+   "o_que": "plano tela branca (corte seco, câmera parada) · mo01"
+  },
+  {
+   "tempo": 34.4,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 43.133,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA 'Saiba mais'"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca pequena no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, não escolha a sua equipe de tráfego baseado na apresentação mais bonita.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até a primeira troca de bloco"
+ }
+}

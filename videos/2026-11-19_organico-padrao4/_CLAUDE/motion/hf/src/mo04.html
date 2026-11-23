@@ -1,0 +1,51 @@
+<style>
+#mo04-cont { position: absolute; inset: 0; }
+#mo04-k { position: absolute; left: 0; right: 0; top: 400px; text-align: center; font-weight: 900; font-size: 64px; letter-spacing: 0.16em; }
+#mo04-stfb { position: absolute; left: 0; right: 0; top: 480px; text-align: center; font-weight: 900; font-size: 250px; line-height: 1; color: #E3B341; filter: blur(36px); opacity: 0; }
+#mo04-stf { position: absolute; left: 0; right: 0; top: 480px; text-align: center; font-weight: 900; font-size: 250px; line-height: 1; opacity: 0; }
+#mo04-stf span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo04-ent { position: absolute; left: 0; right: 0; top: 750px; text-align: center; color: #fff; font-weight: 900; font-size: 96px; letter-spacing: 0.02em; opacity: 0; }
+#mo04-data { position: absolute; left: 0; right: 0; top: 920px; text-align: center; white-space: nowrap; color: #fff; font-weight: 900; font-size: 80px; opacity: 0; }
+#mo04-12 { display: inline-block; color: #E3B341; font-size: 110px; }
+#mo04-min { position: absolute; left: 0; right: 0; top: 1100px; text-align: center; color: rgba(255,255,255,0.85); font-weight: 800; font-size: 48px; letter-spacing: 0.2em; opacity: 0; }
+#mo04-nome { position: absolute; left: 0; right: 0; top: 1160px; text-align: center; font-size: 130px; line-height: 1.1; white-space: nowrap; opacity: 0; }
+#mo04-nome span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+</style>
+<markup>
+<div class="lq-fundo-escuro"></div>
+<div id="mo04-cont">
+  <div id="mo04-k" class="lq-dourado lq-brilho-dourado">AÍ O</div>
+  <div id="mo04-stfb">STF</div>
+  <div id="mo04-stf"><span class="lq-dourado-grad">STF</span></div>
+  <div id="mo04-ent">ENTROU</div>
+  <div id="mo04-data"><span id="mo04-12">12</span> DE NOVEMBRO</div>
+  <div id="mo04-min">MINISTRO</div>
+  <div id="mo04-nome" class="lq-g"><span class="lq-dourado-grad">Flávio Dino</span></div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo04-cont", { y: -300, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+tl.fromTo("#mo04-k", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.1);
+// "STF": bate gigante com brilho
+tl.set("#mo04-stf", { transformOrigin: "50% 50%" }, 0.93);
+tl.fromTo("#mo04-stf", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(1.8)" }, 0.93);
+tl.fromTo("#mo04-stfb", { opacity: 0 }, { opacity: 0.8, duration: 0.12, ease: "power2.out" }, 0.95);
+tl.fromTo("#mo04-stfb", { opacity: 0.8 }, { opacity: 0.35, duration: 0.4, ease: "power1.out", immediateRender: false }, 1.07);
+// "entrou"
+tl.fromTo("#mo04-ent", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 1.43);
+// "12": a data entra; o STF vira coadjuvante
+tl.fromTo(["#mo04-k", "#mo04-stf", "#mo04-ent"], { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 2.23);
+tl.fromTo("#mo04-stfb", { opacity: 0.35 }, { opacity: 0.12, duration: 0.25, immediateRender: false }, 2.23);
+tl.fromTo("#mo04-data", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 2.23);
+tl.set("#mo04-12", { transformOrigin: "50% 50%" }, 2.23);
+tl.fromTo("#mo04-12", { scale: 1.6 }, { scale: 1, duration: 0.22, ease: "back.out(2)", immediateRender: false }, 2.23);
+// "ministro" / "Flávio": o nome entra (fica 1,3 s)
+tl.fromTo("#mo04-data", { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 3.43);
+tl.fromTo("#mo04-min", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 3.43);
+tl.set("#mo04-nome", { transformOrigin: "50% 50%" }, 4.13);
+tl.fromTo("#mo04-nome", { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(1.8)" }, 4.13);
+// "liberou": pulso do nome
+tl.fromTo("#mo04-nome", { scale: 1 }, { scale: 1.06, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 4.93);
+// speed ramp para baixo no corte
+tl.fromTo("#mo04-cont", { y: 0 }, { y: 700, duration: 0.24, ease: "power4.in", immediateRender: false }, D - 0.25);
+</script>

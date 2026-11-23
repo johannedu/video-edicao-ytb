@@ -1,0 +1,152 @@
+{
+ "gancho_fim": 7.767,
+ "tipo": "orgânico",
+ "fechamento_inicio": 47.0,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0,
+   "fim": 7.767,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline do gancho: a pergunta do vídeo",
+   "headline": {
+    "texto": "A EMPRESA PODE RECUSAR ATESTADO *SEM CID*?",
+    "linhas": [
+     "A EMPRESA PODE RECUSAR",
+     "ATESTADO *SEM CID*?"
+    ],
+    "emoji": "🚨",
+    "saida": "sobe",
+    "alternativa": [
+     "ATESTADO SEM CID:",
+     "PODE *RECUSAR*?"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(quadro 0)",
+     "tempo": 0
+    }
+   ],
+   "saida": "sobe e some em 5 quadros no corte",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 38.067,
+   "fim": 47.0,
+   "palco": "branca",
+   "painel": "preto quadriculado iluminado #060606",
+   "legenda": "some",
+   "ideia": "Tela preta só no ponto 10 (o que 'mais salva'): a situação palavra a palavra (RECUSARAM em dourado) e os 3 passos em cards. Pontos 1 a 9 ficam no apresentador, com o número em dourado grande na legenda",
+   "fases": {
+    "palavra": {
+     "texto": "10: recusaram um atestado válido.",
+     "inicio": 41.7
+    },
+    "destaques": [
+     "recusaram"
+    ],
+    "cards": [
+     {
+      "palavra": "peça",
+      "tempo": 41.47,
+      "titulo": "PEÇA POR ESCRITO",
+      "descricao": "a recusa da empresa",
+      "icone": "file-text"
+     },
+     {
+      "palavra": "guarde",
+      "tempo": 43.97,
+      "titulo": "GUARDE TUDO",
+      "descricao": "atestado, cópia e recusa",
+      "icone": "archive"
+     },
+     {
+      "palavra": "procure",
+      "tempo": 45.47,
+      "titulo": "PROCURE ORIENTAÇÃO",
+      "descricao": "antes de aceitar o desconto",
+      "icone": "scale"
+     }
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 38.067
+    },
+    {
+     "palavra": "peça",
+     "tempo": 41.47
+    },
+    {
+     "palavra": "guarde",
+     "tempo": 43.97
+    },
+    {
+     "palavra": "procure",
+     "tempo": 45.47
+    }
+   ],
+   "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+   "camera": {
+    "antes": "corte seco para os 2 quadros pretos",
+    "depois": "volta no plano fechado com flash de negativo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 47.0,
+   "fim": 51.867,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline volta no CTA: a pergunta para comentar",
+   "headline": {
+    "texto": "QUAL DESSES VOCÊ *NÃO SABIA*?",
+    "linhas": [
+     "QUAL DESSES VOCÊ",
+     "*NÃO SABIA*?"
+    ],
+    "emoji": "🚨",
+    "saida": "fica",
+    "alternativa": [
+     "COMENTA O NÚMERO",
+     "E *SALVA*!"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(entrada do CTA)",
+     "tempo": 50.633
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "obrigatório",
+   "tempo": 13.5,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "crime",
+   "tempo": 37.6,
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": []
+}

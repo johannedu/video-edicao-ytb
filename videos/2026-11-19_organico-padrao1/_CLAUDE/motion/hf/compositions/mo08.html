@@ -1,0 +1,90 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+.mo08-c { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+#mo08-c1 { top: 1130px; } #mo08-c2 { top: 1230px; }
+.mo08-ch { position: relative; display: inline-flex; align-items: center; border: 3px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 12px 34px;
+  background: rgba(12,12,14,0.88); color: #fff; font-weight: 900; font-size: 46px; white-space: nowrap; }
+.mo08-r { position: absolute; left: 18px; right: 18px; top: 50%; height: 8px; margin-top: -4px; border-radius: 4px; background: #FF2D2D; transform: scaleX(0); transform-origin: 0 50%; }
+  </style>
+  <div id="root" data-composition-id="mo08" data-width="1080" data-height="1920">
+    <div id="mo08-cena" class="clip" data-start="0" data-duration="3.0" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo08-c1" class="mo08-c"><div class="mo08-ch">LEI NOVA<div class="mo08-r"></div></div></div>
+<div id="mo08-c2" class="mo08-c"><div class="mo08-ch">DECISÃO DO TST<div class="mo08-r"></div></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.0;
+tl.fromTo("#mo08-c1", { y: 40, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 0.73);
+tl.fromTo("#mo08-c1 .mo08-r", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 1.1);
+tl.fromTo("#mo08-c1", { opacity: 1 }, { opacity: 0.55, duration: 0.2, immediateRender: false }, 1.6);
+tl.fromTo("#mo08-c2", { y: 40, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.73);
+tl.fromTo("#mo08-c2 .mo08-r", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 2.45);
+tl.fromTo(["#mo08-c1", "#mo08-c2"], { y: 0 }, { y: 160, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.03, immediateRender: false }, D - 0.24);
+    window.__timelines["mo08"] = tl;
+  </script>
+</template>

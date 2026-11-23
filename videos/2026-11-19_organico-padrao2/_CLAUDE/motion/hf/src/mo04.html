@@ -1,0 +1,45 @@
+<style>
+#mo04-lt { position: absolute; left: 70px; width: 940px; top: 1120px; height: 210px; }
+#mo04-ax { position: absolute; left: 20px; right: 20px; top: 66px; height: 6px; border-radius: 3px; background: rgba(255,255,255,0.75); box-shadow: 0 4px 14px rgba(0,0,0,0.45); transform-origin: 0 50%; }
+.mo04-pt { position: absolute; top: 45px; width: 48px; height: 48px; margin-left: -24px; border-radius: 50%; box-shadow: 0 6px 18px rgba(0,0,0,0.5); }
+#mo04-pa { left: 120px; background: #9A9AA2; border: 6px solid #E4E4E8; }
+#mo04-pv { left: 390px; background: linear-gradient(160deg, #F2CC5E, #C9952F); border: 6px solid #FFF3CF; }
+.mo04-lb { position: absolute; top: 120px; width: 300px; margin-left: -150px; text-align: center; font-weight: 900; font-size: 40px; letter-spacing: 0.06em; white-space: nowrap;
+  text-shadow: 0 4px 18px rgba(0,0,0,0.7); }
+#mo04-la { left: 120px; color: #E4E4E8; }
+#mo04-lv { left: 390px; color: #E3B341; }
+#mo04-bar { position: absolute; left: 420px; right: 30px; top: 36px; height: 66px; border-radius: 33px; background: linear-gradient(160deg, #F2CC5E, #C9952F);
+  box-shadow: 0 12px 30px rgba(150,100,20,0.5); transform-origin: 0 50%; display: flex; align-items: center; justify-content: center; }
+#mo04-bt { color: #111; font-weight: 900; font-size: 44px; letter-spacing: 0.05em; white-space: nowrap; }
+#mo04-x { position: absolute; left: 120px; top: 34px; width: 70px; height: 70px; margin-left: -35px; opacity: 0; }
+#mo04-rl { position: absolute; left: 0; top: 145px; width: 260px; height: 8px; border-radius: 4px; background: #FF2D2D; transform: scaleX(0); transform-origin: 0 50%; }
+</style>
+<markup>
+<div id="mo04-lt">
+  <div id="mo04-ax"></div>
+  <div class="mo04-pt" id="mo04-pa"></div>
+  <div id="mo04-bar" data-layout-allow-occlusion data-layout-allow-overlap><span id="mo04-bt">12 MESES</span></div>
+  <div class="mo04-pt" id="mo04-pv" data-layout-allow-occlusion data-layout-allow-overlap></div>
+  <div class="mo04-lb" id="mo04-la">ACIDENTE</div>
+  <div class="mo04-lb" id="mo04-lv">VOLTA</div>
+  <svg id="mo04-x" viewBox="0 0 24 24" data-layout-allow-occlusion data-layout-allow-overlap><path d="M5 5l14 14M19 5L5 19" stroke="#FF2D2D" stroke-width="4" stroke-linecap="round"/></svg>
+  <div id="mo04-rl"></div>
+</div>
+</markup>
+<script>
+// "doze meses": a linha do tempo se desenha com os dois pontos
+tl.fromTo("#mo04-ax", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "expo.out" }, 0.25);
+tl.fromTo(["#mo04-pa", "#mo04-la"], { y: 20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.35);
+tl.fromTo(["#mo04-pv", "#mo04-lv"], { y: 20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.5);
+// "volta": a barra 12 MESES cresce a partir da volta
+tl.set("#mo04-pv", { transformOrigin: "50% 50%" }, 2.1);
+tl.fromTo("#mo04-pv", { scale: 1 }, { scale: 1.35, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.1);
+tl.fromTo("#mo04-bar", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.5, ease: "expo.out" }, 2.1);
+tl.fromTo("#mo04-bt", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.2, ease: "expo.out" }, 2.4);
+// "acidente": o ponto do acidente é riscado
+tl.fromTo(["#mo04-pa", "#mo04-la"], { opacity: 1 }, { opacity: 0.5, duration: 0.15, immediateRender: false }, 3.3);
+tl.set("#mo04-x", { transformOrigin: "50% 50%" }, 3.3);
+tl.fromTo("#mo04-x", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "back.out(2.4)", immediateRender: false }, 3.3);
+tl.fromTo("#mo04-rl", { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 3.35);
+tl.fromTo("#mo04-lt", { y: 0, opacity: 1 }, { y: 80, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

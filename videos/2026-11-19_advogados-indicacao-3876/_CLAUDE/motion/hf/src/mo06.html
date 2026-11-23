@@ -1,0 +1,21 @@
+<style>
+#mo06-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 40% at 50% 46%, rgba(0,0,0,0.38), rgba(0,0,0,0.12) 70%, transparent); }
+#mo06-txt { position: absolute; left: 60px; right: 60px; top: 720px; text-align: center; color: #fff; }
+#mo06-a { font-weight: 700; font-size: 64px; letter-spacing: -0.01em; }
+#mo06-b { font-size: 124px; line-height: 1.05; margin-top: 6px; }
+</style>
+<markup>
+<div id="mo06-scrim"></div>
+<div id="mo06-txt" class="lq-sombra">
+  <div id="mo06-a">essa</div>
+  <div id="mo06-b" class="lq-g">responsabilidade</div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo06-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.inOut" }, 0);
+tl.fromTo("#mo06-a", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 0.55);
+tl.fromTo("#mo06-b", { y: 40, scale: 1.12, opacity: 0, filter: "blur(10px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.88);
+tl.fromTo("#mo06-txt", { scale: 1 }, { scale: 1.04, duration: 1.0, ease: "none" }, 1.0);
+tl.fromTo(["#mo06-txt", "#mo06-scrim"], { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+tl.fromTo("#mo06-txt", { y: 0 }, { y: -30, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

@@ -1,0 +1,52 @@
+{
+ "gancho_fim": 7.8,
+ "tipo": "anúncio",
+ "fechamento_inicio": 36.8,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 13.567,
+   "fim": 26.867,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a solução. Palavra a palavra 'Aí a pré-processual do grupo Laquila pega tudo de uma vez'; depois a pilha com o que ela faz (confere, avisa, não para)",
+   "fases": {
+    "palavra": {"texto": "Aí a pré-processual do grupo Laquila pega tudo de uma vez", "inicio": 13.567},
+    "cards": [
+     {"palavra": "Confere", "tempo": 18.3, "titulo": "CONFERE", "descricao": "cada arquivo assim que chega", "icone": "file-search"},
+     {"palavra": "avisa", "tempo": 21.2, "titulo": "AVISA NA HORA", "descricao": "o que está faltando", "icone": "bell-ring"},
+     {"palavra": "madrugada", "tempo": 24.9, "titulo": "24 HORAS", "descricao": "madrugada e fim de semana", "icone": "moon"}
+    ],
+    "palavra_sob_pilha": "Confere cada arquivo… → …final de semana (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 13.567},
+    {"palavra": "Confere", "tempo": 18.3},
+    {"palavra": "avisa", "tempo": 21.2},
+    {"palavra": "madrugada", "tempo": 24.9}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 26,867 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'não estudou cinco anos pra cobrar holerite no WhatsApp'"},
+  {"tempo": 7.8, "palavra": "Pede", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 13.567, "palavra": "Aí", "o_que": "tela branca (mo01)"},
+  {"tempo": 26.867, "palavra": "É", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 36.8, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clica em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado, você não ficou estudando cinco anos pra ficar cobrando holerite no WhatsApp.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'Mas é isso que acontece' (7,8 s)"
+ }
+}

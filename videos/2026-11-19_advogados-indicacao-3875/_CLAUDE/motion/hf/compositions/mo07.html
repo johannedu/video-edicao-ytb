@@ -1,0 +1,91 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo07-card { position: absolute; left: 50%; top: 1130px; width: 500px; height: 140px; margin-left: -250px; display: flex; align-items: center; justify-content: center; gap: 22px; opacity: 0; }
+#mo07-logo { width: 96px; height: 96px; position: relative; z-index: 2; }
+#mo07-nome { position: relative; z-index: 2; font-weight: 900; font-size: 58px; letter-spacing: 0.04em; color: #fff; }
+#mo07-luz { position: absolute; inset: 0; z-index: 0; border-radius: 28px; overflow: hidden; }
+#mo07-br { position: absolute; top: -20%; left: -40%; width: 30%; height: 140%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent); transform: skewX(-18deg); }
+#mo07-time { position: absolute; left: 0; right: 0; top: 1240px; height: 110px; }
+.mo07-av { position: absolute; top: 0; width: 104px; height: 104px; margin-left: -52px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 10px 26px rgba(17,17,17,0.25); opacity: 0; overflow: hidden; }
+.mo07-av::before { content: ""; position: absolute; left: 31px; top: 18px; width: 32px; height: 32px; border-radius: 50%; background: #fff; }
+.mo07-av::after { content: ""; position: absolute; left: 19px; top: 56px; width: 56px; height: 40px; border-radius: 28px 28px 6px 6px; background: #fff; }
+#mo07-selo { position: absolute; left: 50%; top: 1362px; width: 520px; margin-left: -260px; justify-content: center; opacity: 0; font-size: 34px; padding: 10px 0; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="mo07" data-width="1080" data-height="1920">
+    <div id="mo07-cena" class="clip" data-start="0" data-duration="4.567" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo07-card" class="lq-card-azul">
+  <div id="mo07-luz"><div id="mo07-br"></div></div>
+  <img id="mo07-logo" src="assets/img/a01_laquila.png" alt="">
+  <div id="mo07-nome">LAQUILA</div>
+</div>
+<div id="mo07-time">
+  <div class="mo07-av" style="left:300px;background:#245FDE"></div>
+  <div class="mo07-av" style="left:420px;background:#4F82F0"></div>
+  <div class="mo07-av" style="left:540px;background:#1D4FC4"></div>
+  <div class="mo07-av" style="left:660px;background:#6E98F2"></div>
+  <div class="mo07-av" style="left:780px;background:#245FDE"></div>
+</div>
+<div id="mo07-selo" class="lq-chip">Marketing do escritório</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.567;
+// "Laquila": card azul com o logo entra na palavra
+tl.fromTo("#mo07-card", { y: 70, scale: 0.75, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.32, ease: "back.out(1.7)", lazy: false }, 0.167);
+tl.fromTo("#mo07-logo", { rotation: -60, scale: 0.4 }, { rotation: 0, scale: 1, duration: 0.4, ease: "back.out(2)", lazy: false }, 0.22);
+tl.fromTo("#mo07-br", { x: 0 }, { x: 900, duration: 0.9, ease: "power2.inOut", lazy: false }, 0.5);
+// "equipe": o card sobe e encolhe para dar lugar à equipe
+tl.fromTo("#mo07-card", { y: 0, scale: 1 }, { y: -40, scale: 0.72, duration: 0.35, ease: "power3.inOut", immediateRender: false, lazy: false }, 2.15);
+gsap.utils.toArray("#mo07-time .mo07-av").forEach((el, i) => {
+  tl.fromTo(el, { y: 50, scale: 0.3, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2.2)", lazy: false }, 2.267 + i * 0.07);
+});
+// "inteira": a fileira dá um pulo junto
+tl.fromTo("#mo07-time", { y: 0 }, { y: -12, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false, lazy: false }, 2.65);
+// "comandar essa frente": selo embaixo
+tl.fromTo("#mo07-selo", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out", lazy: false }, 3.367);
+// saída: encolhe e some no corte
+tl.fromTo(["#mo07-card", "#mo07-time", "#mo07-selo"], { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false, lazy: false }, D - 0.24);
+tl.fromTo("#mo07-time", { scale: 1 }, { scale: 0.85, duration: 0.2, ease: "power3.in", immediateRender: false, lazy: false }, D - 0.24);
+    window.__timelines["mo07"] = tl;
+  </script>
+</template>

@@ -1,0 +1,49 @@
+<style>
+#mo08-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.16), transparent); transform: skewX(-18deg); }
+#mo08-conteudo { position: absolute; inset: 0; }
+#mo08-tit { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; color: #fff; font-weight: 800; font-size: 70px; line-height: 1.1; letter-spacing: -0.02em; }
+#mo08-tit .lq-w { opacity: 0.22; }
+#mo08-met { display: inline-block; font-size: 180px; line-height: 1.05; padding: 0.04em 0.14em; margin: -0.04em -0.14em; position: relative; }
+#mo08-sub { position: absolute; left: 18%; right: 18%; bottom: 0.1em; height: 14px; border-radius: 8px; background: #9EC0FF; transform-origin: 0 50%; transform: scaleX(0); }
+#mo08-lista { position: absolute; left: 150px; right: 150px; top: 960px; }
+.mo08-item { display: flex; align-items: center; gap: 34px; height: 150px; margin-bottom: 26px; padding: 0 36px; border-radius: 28px; background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.25); opacity: 0; }
+.mo08-los { width: 84px; height: 84px; flex: none; position: relative; }
+.mo08-los::before { content: ""; position: absolute; inset: 8px; background: #fff; border-radius: 12px; transform: rotate(45deg); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.mo08-los span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #245FDE; font-weight: 900; font-size: 40px; }
+.mo08-nome { color: #fff; font-weight: 800; font-size: 58px; }
+</style>
+<markup>
+<div class="lq-fundo-azul"></div>
+<div id="mo08-luz"></div>
+<div id="mo08-conteudo">
+  <div id="mo08-tit">
+    <span class="lq-w">Com</span><br>
+    <span id="mo08-met" class="lq-w lq-g">método<span id="mo08-sub"></span></span><br>
+    <span class="lq-w">e</span> <span class="lq-w">todo</span> <span class="lq-w">o</span> <span class="lq-w">acompanhamento.</span>
+  </div>
+  <div id="mo08-lista">
+    <div id="mo08-i1" class="mo08-item"><div class="mo08-los"><span>1</span></div><div class="mo08-nome">Método</div></div>
+    <div id="mo08-i2" class="mo08-item"><div class="mo08-los"><span>2</span></div><div class="mo08-nome">Acompanhamento</div></div>
+  </div>
+</div>
+</markup>
+<script>
+// o conteúdo já chega andando (corte com assentamento)
+tl.fromTo("#mo08-conteudo", { y: 120, scale: 1.06 }, { y: 0, scale: 1, duration: 0.55, ease: "expo.out", lazy: false }, 0);
+tl.fromTo("#mo08-luz", { x: 0 }, { x: 1600, duration: D, ease: "none", lazy: false }, 0);
+const w = gsap.utils.toArray("#mo08-tit .lq-w");
+// Com · método · e · todo · o · acompanhamento
+[0.08, 0.4, 1.1, 1.3, 1.6, 1.7].forEach((t, i) => {
+  if (i === 1) return;
+  tl.fromTo(w[i], { opacity: 0.22, y: 8 }, { opacity: 1, y: 0, duration: 0.18, ease: "expo.out", lazy: false }, t);
+});
+// "método": punch + sublinhado
+tl.fromTo("#mo08-met", { opacity: 0.22, scale: 1.25, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out", lazy: false }, 0.4);
+tl.fromTo("#mo08-sub", { scaleX: 0 }, { scaleX: 1, duration: 0.28, ease: "power3.out", lazy: false }, 0.58);
+// losangos: 1 Método na palavra, 2 Acompanhamento na palavra
+tl.fromTo("#mo08-i1", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "expo.out", lazy: false }, 0.5);
+tl.fromTo("#mo08-i2", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "expo.out", lazy: false }, 1.7);
+tl.fromTo(".mo08-los", { rotation: 0 }, { rotation: 8, duration: 1.6, ease: "sine.inOut", lazy: false }, 0.7);
+// saída com speed ramp para cima
+tl.fromTo("#mo08-conteudo", { y: 0, filter: "blur(0px)" }, { y: -720, filter: "blur(6px)", duration: 0.34, ease: "power4.in", immediateRender: false, lazy: false }, D - 0.36);
+</script>

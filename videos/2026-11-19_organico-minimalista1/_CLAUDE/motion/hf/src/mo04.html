@@ -1,0 +1,45 @@
+<style>
+.lst-tit { position: absolute; left: 60px; right: 60px; top: 300px; text-align: center; font-weight: 900; font-size: 66px;
+  letter-spacing: -0.02em; color: #E2B862; text-shadow: 0 0 34px rgba(226,184,98,0.40); line-height: 1; }
+.lst-sub { position: absolute; left: 60px; right: 60px; top: 380px; text-align: center; font-weight: 500; font-size: 30px;
+  color: rgba(255,255,255,0.72); letter-spacing: 0.02em; }
+.lst-tab { position: absolute; left: 90px; right: 90px; top: 450px; display: flex; flex-direction: column; gap: 10px; }
+.lst-row { display: flex; align-items: center; height: 72px; padding: 0 26px; border-radius: 16px;
+  background: linear-gradient(100deg, #042440 0%, #0B3358 100%); border: 1.5px solid rgba(201,164,92,0.40);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45); opacity: 0; will-change: transform, opacity; }
+.lst-data { width: 120px; font-weight: 900; font-size: 34px; color: #E2B862; letter-spacing: -0.01em; }
+.lst-nome { flex: 1; font-weight: 700; font-size: 32px; color: #fff; letter-spacing: -0.01em; white-space: nowrap; }
+.lst-dia { min-width: 104px; text-align: center; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 26px;
+  text-transform: uppercase; letter-spacing: 0.04em; }
+.lst-longo { background: #E2B862; color: #060606; }
+.lst-meio { border: 1.5px solid rgba(255,255,255,0.55); color: #fff; }
+.lst-sab { background: rgba(255,255,255,0.10); color: rgba(255,255,255,0.45); }
+.lst-nota { position: absolute; left: 60px; right: 60px; top: 1290px; text-align: center; font-weight: 500; font-size: 28px;
+  color: rgba(255,255,255,0.62); }
+</style>
+<markup>
+<div class="mn-branco"></div>
+<div class="lst-tit">FERIADOS NACIONAIS 2027</div>
+<div class="lst-sub">salve para não esquecer</div>
+<div class="lst-tab">
+  <div id="mo04-r0" class="lst-row"><div class="lst-data">01/01</div><div class="lst-nome">Ano Novo</div><div class="lst-dia lst-longo">sex</div></div>
+  <div id="mo04-r1" class="lst-row"><div class="lst-data">26/03</div><div class="lst-nome">Sexta-feira Santa</div><div class="lst-dia lst-longo">sex</div></div>
+  <div id="mo04-r2" class="lst-row"><div class="lst-data">21/04</div><div class="lst-nome">Tiradentes</div><div class="lst-dia lst-meio">qua</div></div>
+  <div id="mo04-r3" class="lst-row"><div class="lst-data">01/05</div><div class="lst-nome">Dia do Trabalho</div><div class="lst-dia lst-sab">sáb</div></div>
+  <div id="mo04-r4" class="lst-row"><div class="lst-data">07/09</div><div class="lst-nome">Independência</div><div class="lst-dia lst-meio">ter</div></div>
+  <div id="mo04-r5" class="lst-row"><div class="lst-data">12/10</div><div class="lst-nome">N. Sra. Aparecida</div><div class="lst-dia lst-meio">ter</div></div>
+  <div id="mo04-r6" class="lst-row"><div class="lst-data">02/11</div><div class="lst-nome">Finados</div><div class="lst-dia lst-meio">ter</div></div>
+  <div id="mo04-r7" class="lst-row"><div class="lst-data">15/11</div><div class="lst-nome">Proclamação da República</div><div class="lst-dia lst-longo">seg</div></div>
+  <div id="mo04-r8" class="lst-row"><div class="lst-data">20/11</div><div class="lst-nome">Consciência Negra</div><div class="lst-dia lst-sab">sáb</div></div>
+  <div id="mo04-r9" class="lst-row"><div class="lst-data">25/12</div><div class="lst-nome">Natal</div><div class="lst-dia lst-sab">sáb</div></div>
+</div>
+<div class="lst-nota">Carnaval e Corpus Christi: ponto facultativo</div>
+<div id="mo04-preto" class="mn-preto"></div>
+</markup>
+<script>
+// tela da lista completa (pedido de Johann, 20/11): 2 quadros pretos, linhas sobem em cascata rápida e ficam
+tl.set("#mo04-preto", { visibility: "hidden" }, 2 / 30);
+for (let k = 0; k < 10; k++) {
+  tl.fromTo("#mo04-r" + k, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 4 / 30, ease: "expo.out", immediateRender: false }, 2 / 30 + k * 0.05);
+}
+</script>

@@ -1,0 +1,56 @@
+{
+ "gancho_fim": 6.4,
+ "tipo": "anúncio",
+ "fechamento_inicio": 34.633,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 15.233,
+   "fim": 27.0,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o que a IA faz na etapa pré-processual. Palavra a palavra 'E foi por isso que a gente colocou uma IA pra conduzir toda essa etapa'; depois a pilha das etapas (entrevista, documentos, confere, contrato) fechando na validação que fica com o advogado",
+   "fases": {
+    "palavra": {"texto": "E foi por isso que a gente colocou uma IA pra conduzir toda essa etapa", "inicio": 15.233},
+    "cards": [
+     {"palavra": "entrevista", "tempo": 19.5, "titulo": "ENTREVISTA", "descricao": "conversa com o cliente", "icone": "message-circle"},
+     {"palavra": "pede", "tempo": 20.5, "titulo": "PEDE DOCUMENTOS", "descricao": "tudo o que o caso precisa", "icone": "file-stack"},
+     {"palavra": "Confere", "tempo": 21.6, "titulo": "CONFERE", "descricao": "o que chegou", "icone": "file-search"},
+     {"palavra": "prepara", "tempo": 22.6, "titulo": "PREPARA O CONTRATO", "descricao": "pronto para assinar", "icone": "file-pen"},
+     {"palavra": "validação", "tempo": 24.3, "titulo": "VALIDAÇÃO JURÍDICA", "descricao": "continua com o advogado", "icone": "scale"}
+    ],
+    "palavra_sob_pilha": "Ela entrevista… → …com o advogado (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 15.233},
+    {"palavra": "entrevista", "tempo": 19.5},
+    {"palavra": "pede", "tempo": 20.5},
+    {"palavra": "Confere", "tempo": 21.6},
+    {"palavra": "prepara", "tempo": 22.6},
+    {"palavra": "validação", "tempo": 24.3}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 27,0 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'mil contratos por mês não passam na mão de um advogado só'"},
+  {"tempo": 6.4, "palavra": "Na", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 15.233, "palavra": "E", "o_que": "tela branca (mo01)"},
+  {"tempo": 27.0, "palavra": "E hoje", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 34.633, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clique em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado trabalhista, mil contratos por mês não passam na mão de um advogado só.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'vive isso' (6,4 s)"
+ }
+}

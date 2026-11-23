@@ -1,0 +1,21 @@
+<style>
+#mo09-card { position: absolute; left: 50%; top: 1195px; width: 640px; margin-left: -320px; height: 170px; padding: 0 30px; display: flex; align-items: center; gap: 26px; overflow: hidden; }
+#mo09-logo { width: 116px; height: 116px; flex: none; }
+#mo09-nome { font-weight: 900; font-size: 54px; line-height: 1; }
+#mo09-sub { font-size: 40px; margin-top: 8px; opacity: 0.95; }
+#mo09-brilho { position: absolute; top: -20px; bottom: -20px; left: -200px; width: 140px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent); transform: skewX(-20deg); }
+</style>
+<markup>
+<div id="mo09-card" class="lq-card-azul">
+  <img id="mo09-logo" src="assets/img/a01_laquila.png" alt="">
+  <div><div id="mo09-nome">Laquila</div><div id="mo09-sub" class="lq-g">experiência compartilhada</div></div>
+  <div id="mo09-brilho"></div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo09-card", { y: 50, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.7)" }, 1.32);
+tl.fromTo("#mo09-logo", { rotation: -25, scale: 0.4 }, { rotation: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 1.4);
+tl.fromTo("#mo09-brilho", { x: 0 }, { x: 1000, duration: 0.6, ease: "power2.inOut" }, 1.55);
+tl.fromTo("#mo09-sub", { opacity: 0, x: -20 }, { opacity: 0.95, x: 0, duration: 0.3, ease: "expo.out" }, 3.15);
+tl.fromTo("#mo09-card", { scale: 1, opacity: 1 }, { scale: 0.7, opacity: 0, duration: 0.22, ease: "power3.in", immediateRender: false }, D - 0.26);
+</script>

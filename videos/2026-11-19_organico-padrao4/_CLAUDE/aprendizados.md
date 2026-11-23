@@ -1,0 +1,1 @@
+- [-] cortes · Tirada a fala 'e o governo prometeu um decreto' e a linha GOVERNO/DECRETO PROMETIDO do mo06: o Decreto 13.173 saiu em 19/11 (checagem de fatos de 20/11) · 20/11

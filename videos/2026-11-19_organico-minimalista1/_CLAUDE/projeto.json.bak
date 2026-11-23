@@ -1,0 +1,1197 @@
+{
+  "projeto": "2026-11-19_organico-minimalista1",
+  "perfil": "organico",
+  "criado_em": "2026-11-19",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Normalização interrompida em 19/11 (lenta em 4K). Recomeçar em 1440×2560 quando Johann pedir; arquivo incompleto em _CLAUDE/_lixo.",
+      "aberta": false,
+      "criada": "2026-11-19T17:17"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "2c890b25f48c"
+    },
+    "mapa": {
+      "cortes": "05da12b21c01"
+    },
+    "motion": {
+      "cortes": "05da12b21c01",
+      "motions.plano": "49974e079d40"
+    },
+    "camera": {
+      "cortes": "05da12b21c01",
+      "motions.itens": "0ac50e70fc96"
+    },
+    "legendas": {
+      "cortes": "05da12b21c01",
+      "motions.itens": "0ac50e70fc96"
+    },
+    "som": {
+      "cortes": "05da12b21c01",
+      "motions.itens": "0ac50e70fc96",
+      "camera": "51482130265c"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/organico-minimalista1.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/organico-minimalista1_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/organico-minimalista1_16k.wav",
+    "info": {
+      "duracao": 113.415,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, 4K→1080, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -24.3,
+      "speaker_0": -43.4
+    },
+    "n_palavras": 291,
+    "n_frases": 47,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)"
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 6.1,
+        "fim": 10.5667,
+        "texto": "2027 tem três feriados caindo no sábado, e isso mexe na tua folga.",
+        "de": "w0014",
+        "ate": "w0026"
+      },
+      {
+        "id": "s002",
+        "inicio": 14.7667,
+        "fim": 14.9,
+        "texto": "1º",
+        "de": "w0036",
+        "ate": "w0036"
+      },
+      {
+        "id": "s003",
+        "inicio": 15.1,
+        "fim": 17.2667,
+        "texto": "de maio, 20 de novembro e Natal.",
+        "de": "w0037",
+        "ate": "w0043"
+      },
+      {
+        "id": "s004",
+        "inicio": 20.5,
+        "fim": 23.4,
+        "texto": "E quem já folga no sábado, não ganha extra.",
+        "de": "w0052",
+        "ate": "w0060"
+      },
+      {
+        "id": "s005",
+        "inicio": 25.0333,
+        "fim": 26.4,
+        "texto": "Agora, a parte boa.",
+        "de": "w0065",
+        "ate": "w0068"
+      },
+      {
+        "id": "s006",
+        "inicio": 30.4333,
+        "fim": 32.7,
+        "texto": "O Ano Novo e Sexta-feira Santa",
+        "de": "w0080",
+        "ate": "w0085"
+      },
+      {
+        "id": "s007",
+        "inicio": 32.9667,
+        "fim": 34.0667,
+        "texto": "caem na sexta.",
+        "de": "w0086",
+        "ate": "w0088"
+      },
+      {
+        "id": "s008",
+        "inicio": 36.7667,
+        "fim": 38.5333,
+        "texto": "15 de novembro, na segunda.",
+        "de": "w0094",
+        "ate": "w0098"
+      },
+      {
+        "id": "s009",
+        "inicio": 46.5667,
+        "fim": 48.1667,
+        "texto": "Fim de semana de três dias.",
+        "de": "w0114",
+        "ate": "w0119"
+      },
+      {
+        "id": "s010",
+        "inicio": 64.8333,
+        "fim": 68.6667,
+        "texto": "7 de setembro, 12 de outubro e Finados cai na terça.",
+        "de": "w0170",
+        "ate": "w0180"
+      },
+      {
+        "id": "s011",
+        "inicio": 72.9333,
+        "fim": 73.8,
+        "texto": "Mas a emenda",
+        "de": "w0191",
+        "ate": "w0193"
+      },
+      {
+        "id": "s012",
+        "inicio": 74.0667,
+        "fim": 74.8667,
+        "texto": "não é direito.",
+        "de": "w0194",
+        "ate": "w0196"
+      },
+      {
+        "id": "s013",
+        "inicio": 78.4667,
+        "fim": 81.8333,
+        "texto": "Quem decide a ponte é a empresa ou a convenção.",
+        "de": "w0207",
+        "ate": "w0216"
+      },
+      {
+        "id": "s014",
+        "inicio": 84.2667,
+        "fim": 85.2333,
+        "texto": "E o Carnaval",
+        "de": "w0224",
+        "ate": "w0226"
+      },
+      {
+        "id": "s015",
+        "inicio": 85.6667,
+        "fim": 86.8333,
+        "texto": "não é feriado nacional.",
+        "de": "w0227",
+        "ate": "w0230"
+      },
+      {
+        "id": "s016",
+        "inicio": 89.1667,
+        "fim": 89.8667,
+        "texto": "É ponto",
+        "de": "w0234",
+        "ate": "w0235"
+      },
+      {
+        "id": "s017",
+        "inicio": 90.0333,
+        "fim": 91.3333,
+        "texto": "facultativo.",
+        "de": "w0236",
+        "ate": "w0236"
+      },
+      {
+        "id": "s018",
+        "inicio": 95.1,
+        "fim": 98.8333,
+        "texto": "A não ser que a sua cidade, estado ou convenção",
+        "de": "w0250",
+        "ate": "w0259"
+      },
+      {
+        "id": "s019",
+        "inicio": 99.3333,
+        "fim": 100.3333,
+        "texto": "digam o contrário.",
+        "de": "w0260",
+        "ate": "w0262"
+      },
+      {
+        "id": "s020",
+        "inicio": 103.2,
+        "fim": 104.5,
+        "texto": "A lista completa",
+        "de": "w0270",
+        "ate": "w0272"
+      },
+      {
+        "id": "s021",
+        "inicio": 104.7,
+        "fim": 105.5,
+        "texto": "está na tela.",
+        "de": "w0273",
+        "ate": "w0275"
+      },
+      {
+        "id": "s022",
+        "inicio": 105.6667,
+        "fim": 106.1667,
+        "texto": "Salve.",
+        "de": "w0276",
+        "ate": "w0276"
+      },
+      {
+        "id": "s023",
+        "inicio": 110.1,
+        "fim": 111.5,
+        "texto": "Que feriado você quer emendar?",
+        "de": "w0285",
+        "ate": "w0289"
+      },
+      {
+        "id": "s024",
+        "inicio": 111.8,
+        "fim": 112.6333,
+        "texto": "Comenta mês",
+        "de": "w0290",
+        "ate": "w0291"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -41.9
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "hesitacao",
+      "tempo": 14.84,
+      "texto": "som sem palavra entre '1º' e 'de' (cortado): conferir",
+      "id": "m001"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 73.74,
+      "texto": "som sem palavra entre 'emenda' e 'não' (cortado): conferir",
+      "id": "m002"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 4.467,
+      "tipo": "orgânico",
+      "fechamento_inicio": 35.5,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0,
+        "fim": 4.467,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline do gancho: o fato que mexe na folga de quem assiste",
+        "headline": {
+          "texto": "2027 TEM 3 FERIADOS NO *SÁBADO*!",
+          "linhas": [
+            "2027 TEM 3 FERIADOS",
+            "NO *SÁBADO*!"
+          ],
+          "emoji": "🚨",
+          "saida": "sobe",
+          "alternativa": [
+            "2027 VAI MEXER",
+            "NA SUA *FOLGA*!"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(quadro 0)",
+            "tempo": 0
+          }
+        ],
+        "saida": "sobe e some em 5 quadros no corte",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 9.667,
+        "fim": 21.6,
+        "palco": "branca",
+        "painel": "preto quadriculado iluminado #060606",
+        "legenda": "some",
+        "ideia": "Tela preta: 'Agora, a parte boa' palavra a palavra (BOA em dourado) e a pilha dos feriados que viram fim de semana longo",
+        "fases": {
+          "palavra": {
+            "texto": "Agora, a parte boa.",
+            "inicio": 9.667
+          },
+          "destaques": [
+            "boa"
+          ],
+          "cards": [
+            {
+              "palavra": "Ano",
+              "tempo": 11.2,
+              "titulo": "ANO NOVO",
+              "descricao": "cai na sexta-feira",
+              "icone": "party-popper"
+            },
+            {
+              "palavra": "Sexta-feira",
+              "tempo": 12.1,
+              "titulo": "SEXTA-FEIRA SANTA",
+              "descricao": "cai na sexta-feira",
+              "icone": "church"
+            },
+            {
+              "palavra": "15",
+              "tempo": 14.5,
+              "titulo": "15 DE NOVEMBRO",
+              "descricao": "cai na segunda-feira",
+              "icone": "flag"
+            },
+            {
+              "palavra": "7",
+              "tempo": 17.8,
+              "titulo": "7 DE SETEMBRO",
+              "descricao": "cai na terça-feira",
+              "icone": "flag"
+            },
+            {
+              "palavra": "12",
+              "tempo": 18.8,
+              "titulo": "12 DE OUTUBRO",
+              "descricao": "cai na terça-feira",
+              "icone": "heart"
+            },
+            {
+              "palavra": "Finados",
+              "tempo": 19.9,
+              "titulo": "FINADOS",
+              "descricao": "cai na terça-feira",
+              "icone": "flower-2"
+            }
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 9.667
+          },
+          {
+            "palavra": "Ano",
+            "tempo": 11.2
+          },
+          {
+            "palavra": "Sexta-feira",
+            "tempo": 12.1
+          },
+          {
+            "palavra": "15",
+            "tempo": 14.5
+          },
+          {
+            "palavra": "7",
+            "tempo": 17.8
+          },
+          {
+            "palavra": "12",
+            "tempo": 18.8
+          },
+          {
+            "palavra": "Finados",
+            "tempo": 19.9
+          }
+        ],
+        "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+        "camera": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 35.5,
+        "fim": 38.1,
+        "palco": "lista",
+        "painel": "preto quadriculado iluminado #060606",
+        "legenda": "some",
+        "ideia": "Tela da lista completa dos feriados nacionais 2027 (pedido de Johann 20/11: ele fala 'a lista completa está na tela' e não havia nada), para printar/salvar",
+        "gatilhos": [
+          {
+            "palavra": "A lista completa",
+            "tempo": 35.5
+          }
+        ],
+        "saida": "sai de uma vez no corte com flash de negativo",
+        "camera": {
+          "antes": "corte seco para 2 quadros pretos",
+          "depois": "volta com flash de negativo e a headline do CTA"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 38.1,
+        "fim": 40.333,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline volta no CTA: a pergunta para comentar",
+        "headline": {
+          "texto": "QUAL FERIADO VOCÊ QUER *EMENDAR*?",
+          "linhas": [
+            "QUAL FERIADO VOCÊ",
+            "QUER *EMENDAR*?"
+          ],
+          "emoji": "🚨",
+          "saida": "fica",
+          "alternativa": [
+            "SALVA ESSA LISTA",
+            "DE *2027*!"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(entrada do CTA)",
+            "tempo": 38.1
+          }
+        ],
+        "saida": "fica até o fim",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 1210,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "mo02": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "mo04": {
+          "antes": "corte seco para 2 quadros pretos",
+          "depois": "volta com flash de negativo e a headline do CTA"
+        },
+        "mo03": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "sábado",
+          "tempo": 8.1,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "direito",
+          "tempo": 22.6,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "facultativo",
+          "tempo": 29.6,
+          "o_que": "punch seco"
+        }
+      ]
+    },
+    "flashes": [
+      [
+        21.567,
+        21.633
+      ],
+      [
+        38.067,
+        38.133
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1210
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "punch",
+        "tempo": 8.1,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 22.8,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam03",
+        "tipo": "punch",
+        "tempo": 29.5,
+        "alvo": 1.07
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.25,
+      "push": 0.02,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "comeca": "fechado"
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "sfx": {
+    "itens": [
+      {
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico de Johann",
+        "id": "sfx01",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "tempo": 0.03,
+        "arquivo": "extras/extras_83_notification-alert.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "headline entra com sirene: alerta curto",
+        "id": "sfx02",
+        "inicio": 0.03,
+        "ganho_db": -17.4,
+        "dur": 2.096
+      },
+      {
+        "tempo": 2.42,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l07 palavra-chave 'sábado,': pop",
+        "id": "sfx03",
+        "inicio": 2.42,
+        "ganho_db": -22.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 4.1,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l13 palavra-chave 'folga.': pop",
+        "id": "sfx04",
+        "inicio": 4.1,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      },
+      {
+        "tempo": 4.367,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -3,
+        "evento": "mo01 headline sobe e some: swish",
+        "id": "sfx05",
+        "inicio": 3.997,
+        "ganho_db": -7.1,
+        "dur": 1.098
+      },
+      {
+        "tempo": 8.1,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 8.1s: whoosh curto",
+        "id": "sfx06",
+        "inicio": 7.77,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 8.1,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 8.1s: batida leve",
+        "id": "sfx07",
+        "inicio": 8.1,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 9.307,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l30 palavra-chave 'extra.': pop",
+        "id": "sfx08",
+        "inicio": 9.307,
+        "ganho_db": -20.5,
+        "dur": 1.057
+      },
+      {
+        "tempo": 9.667,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: riser que corta seco na entrada",
+        "max": 1.7,
+        "id": "sfx09",
+        "inicio": 7.967,
+        "ganho_db": -21.9,
+        "dur": 1.7
+      },
+      {
+        "tempo": 9.667,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela preta: whoosh",
+        "id": "sfx10",
+        "inicio": 9.047,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "tempo": 9.687,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: estalo seco",
+        "id": "sfx11",
+        "inicio": 9.687,
+        "ganho_db": -18.7,
+        "dur": 6.814
+      },
+      {
+        "tempo": 9.687,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "tela preta: grave",
+        "id": "sfx12",
+        "inicio": 9.687,
+        "ganho_db": -7.8,
+        "dur": 3.317
+      },
+      {
+        "tempo": 11.18,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card: swish da subida",
+        "id": "sfx13",
+        "inicio": 11.18,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "tempo": 11.23,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card: clique na trava",
+        "id": "sfx14",
+        "inicio": 11.23,
+        "ganho_db": 1.3,
+        "dur": 0.081
+      },
+      {
+        "tempo": 12.14,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev005 card: swish da subida",
+        "id": "sfx15",
+        "inicio": 12.14,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "tempo": 12.19,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev005 card: clique na trava",
+        "id": "sfx16",
+        "inicio": 12.19,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 14.453,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev006 card: swish da subida",
+        "id": "sfx17",
+        "inicio": 14.453,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "tempo": 14.503,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev006 card: clique na trava",
+        "id": "sfx18",
+        "inicio": 14.503,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 17.833,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev007 card: swish da subida",
+        "id": "sfx19",
+        "inicio": 17.833,
+        "ganho_db": -18.4,
+        "dur": 1.06
+      },
+      {
+        "tempo": 17.883,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev007 card: clique na trava",
+        "id": "sfx20",
+        "inicio": 17.883,
+        "ganho_db": -12.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 18.793,
+        "arquivo": "whoosh/whoosh_01_acute.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev008 card: swish da subida",
+        "id": "sfx21",
+        "inicio": 18.793,
+        "ganho_db": -12.7,
+        "dur": 0.854
+      },
+      {
+        "tempo": 18.843,
+        "arquivo": "click/click_44_ui-pack2.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev008 card: clique na trava",
+        "id": "sfx22",
+        "inicio": 18.843,
+        "ganho_db": -9.4,
+        "dur": 1.864
+      },
+      {
+        "tempo": 19.893,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Airy - Epidemic Sound.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev009 card: swish da subida",
+        "id": "sfx23",
+        "inicio": 19.893,
+        "ganho_db": -22.0,
+        "dur": 3.18
+      },
+      {
+        "tempo": 19.943,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev009 card: clique na trava",
+        "id": "sfx24",
+        "inicio": 19.943,
+        "ganho_db": -2.7,
+        "dur": 1.308
+      },
+      {
+        "tempo": 21.6,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "id": "sfx25",
+        "inicio": 21.12,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "tempo": 21.6,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "id": "sfx26",
+        "inicio": 21.04,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "tempo": 21.6,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "id": "sfx27",
+        "inicio": 21.6,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "tempo": 21.6,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "id": "sfx28",
+        "inicio": 21.6,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "tempo": 21.967,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l33 palavra-chave 'emenda': pop",
+        "id": "sfx29",
+        "inicio": 21.967,
+        "ganho_db": -12.6,
+        "dur": 0.389
+      },
+      {
+        "tempo": 22.8,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 22.8s: whoosh curto",
+        "id": "sfx30",
+        "inicio": 22.18,
+        "ganho_db": -13.2,
+        "dur": 2.302
+      },
+      {
+        "tempo": 22.8,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 22.8s: batida leve",
+        "id": "sfx31",
+        "inicio": 22.8,
+        "ganho_db": -10.7,
+        "dur": 0.542
+      },
+      {
+        "tempo": 24.88,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l43 palavra-chave 'empresa': pop",
+        "id": "sfx32",
+        "inicio": 24.88,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      },
+      {
+        "tempo": 26.907,
+        "arquivo": "click/click_34_tiktok-drop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l49 palavra-chave 'Carnaval': pop",
+        "id": "sfx33",
+        "inicio": 26.907,
+        "ganho_db": -9.7,
+        "dur": 1.423
+      },
+      {
+        "tempo": 29.5,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 29.5s: whoosh curto",
+        "id": "sfx34",
+        "inicio": 29.17,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 29.5,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 29.5s: batida leve",
+        "id": "sfx35",
+        "inicio": 29.5,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 33.687,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l66 palavra-chave 'convenção': pop",
+        "id": "sfx36",
+        "inicio": 33.687,
+        "ganho_db": -2.7,
+        "dur": 0.081
+      },
+      {
+        "tempo": 35.5,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Deep, Low, Cinematic - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "mo04 lista: whoosh",
+        "id": "sfx37",
+        "inicio": 34.5,
+        "ganho_db": -18.8,
+        "dur": 2.397
+      },
+      {
+        "tempo": 35.52,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "mo04 lista: grave",
+        "id": "sfx38",
+        "inicio": 35.52,
+        "ganho_db": -15.0,
+        "dur": 3.459
+      },
+      {
+        "tempo": 35.58,
+        "arquivo": "extras/ES_Paper, Handle, Notepad, Several Pages, Flick Through, Flip Over - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -3,
+        "evento": "mo04 lista: linhas entrando (papel)",
+        "id": "sfx39",
+        "inicio": 35.58,
+        "ganho_db": -26.0,
+        "dur": 0.89
+      },
+      {
+        "tempo": 38.1,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Medium, Rustle By - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "mo04 volta: whoosh",
+        "id": "sfx40",
+        "inicio": 37.82,
+        "ganho_db": -14.7,
+        "dur": 2.08
+      },
+      {
+        "tempo": 38.1,
+        "arquivo": "extras/extras_06_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo04 volta: flash de câmera",
+        "id": "sfx41",
+        "inicio": 38.1,
+        "ganho_db": -23.2,
+        "dur": 0.416
+      },
+      {
+        "tempo": 38.3,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "mo03 headline volta (junto da saída da tela preta): pop",
+        "id": "sfx42",
+        "inicio": 38.3,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 39.02,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l74 palavra-chave 'emendar?': pop",
+        "id": "sfx43",
+        "inicio": 39.02,
+        "ganho_db": -22.5,
+        "dur": 0.436
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v03.wav",
+      "versao": 3
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/johan/Documents/edicao-video-ytb/musicas/ES_Seth - Martin Landstrom.mp3",
+    "inicio": 2.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "escolhida no briefing (variando entre as músicas); -18 dB como no minimalista"
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-18.62",
+      "input_tp": "-1.03",
+      "input_lra": "5.60",
+      "input_thresh": "-28.84",
+      "output_i": "-15.85",
+      "output_tp": "-1.00",
+      "output_lra": "4.20",
+      "output_thresh": "-26.04",
+      "normalization_type": "dynamic",
+      "target_offset": "1.85"
+    }
+  }
+}

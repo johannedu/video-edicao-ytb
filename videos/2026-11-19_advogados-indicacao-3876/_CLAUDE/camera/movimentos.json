@@ -1,0 +1,111 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "id": "cam01",
+   "tipo": "acelera",
+   "ate": 1.9,
+   "dur": 0.22,
+   "forca": 0.12,
+   "nota": "entra na tela dividida do gancho (mo02)"
+  },
+  {
+   "id": "cam02",
+   "tipo": "chega",
+   "desde": 6.9,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "painel do mo02 saiu para cima"
+  },
+  {
+   "id": "cam03",
+   "tipo": "sobe",
+   "de": 6.9,
+   "ate": 9.633,
+   "dy": -50,
+   "nota": "calendário embaixo (mo03)"
+  },
+  {
+   "id": "cam04",
+   "tipo": "chega",
+   "desde": 18.2,
+   "dir": "cima",
+   "dur": 0.5,
+   "nota": "painel do mo05 saiu para baixo"
+  },
+  {
+   "id": "cam05",
+   "tipo": "sobe",
+   "de": 21.3,
+   "ate": 24.7,
+   "dy": -50,
+   "nota": "peça embaixo (mo07)"
+  },
+  {
+   "id": "cam06",
+   "tipo": "punch",
+   "tempo": 24.013,
+   "alvo": 1.1,
+   "nota": "advocacia"
+  },
+  {
+   "id": "cam07",
+   "tipo": "acelera",
+   "ate": 24.7,
+   "dur": 0.22,
+   "forca": 0.12,
+   "nota": "entra na tela cheia (mo08)"
+  },
+  {
+   "id": "cam08",
+   "tipo": "chega",
+   "desde": 32.2,
+   "dir": "baixo",
+   "dur": 0.55,
+   "nota": "speed ramp do mo08 saiu para cima"
+  },
+  {
+   "id": "cam09",
+   "tipo": "sobe",
+   "de": 32.2,
+   "ate": 36.0,
+   "dy": -50,
+   "nota": "card da Laquila embaixo (mo09)"
+  },
+  {
+   "id": "cam10",
+   "tipo": "punch",
+   "tempo": 33.533,
+   "alvo": 1.1,
+   "nota": "Laquila"
+  },
+  {
+   "id": "cam11",
+   "tipo": "acelera",
+   "ate": 44.4,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra no CTA"
+  },
+  {
+   "id": "cam12",
+   "tipo": "sobe",
+   "de": 44.4,
+   "ate": 46.967,
+   "dy": -50,
+   "nota": "botão embaixo (mo12)"
+  },
+  {
+   "id": "cam13",
+   "tipo": "punch",
+   "tempo": 44.627,
+   "alvo": 1.08,
+   "nota": "clica"
+  }
+ ]
+}

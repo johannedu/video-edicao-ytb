@@ -1,0 +1,383 @@
+{
+ "gancho_fim": 5.333,
+ "tipo": "orgânico",
+ "fechamento_inicio": 40.267,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 5.333,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "HEADLINE no frame 0: '🚨💰 DEMITIDO SEM JUSTA CAUSA: QUANTO CAI NA CONTA?' com QUANTO em vermelho; segura até 3,9 s e sai seca para cima. Embaixo: card de perfil com '4 ANOS' em 'Quatro' e 'R$ 3 MIL' dourado em 'R$3'; carimbo vermelho 'DEMITIDO' bate em 'Demitido'; em 'conta' o card vira tela de app de banco com o saldo borrado e um '?' dourado",
+   "gatilhos": [
+    {
+     "palavra": "Quatro",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "anos",
+     "tempo": 0.5
+    },
+    {
+     "palavra": "R$3",
+     "tempo": 2.0
+    },
+    {
+     "palavra": "Demitido",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "quanto",
+     "tempo": 4.5
+    },
+    {
+     "palavra": "conta",
+     "tempo": 5.0
+    }
+   ],
+   "saida": "o '?' cresce e vira o kicker do mo02 no corte 5,333",
+   "camera": {
+    "durante": "rosto sobe ~50 px pelo card embaixo; punch 1,08× em 'Demitido'"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "storyboard": {
+    "conceito": "a pergunta que todo demitido faz, com o saldo escondido",
+    "camadas": "topo: headline; meio: Johann; baixo: card do trabalhador → app do banco",
+    "camera_virtual": "o card gira 180° e vira o app",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "headline crava"
+     },
+     {
+      "tempo": 0.1,
+      "o_que": "4 ANOS"
+     },
+     {
+      "tempo": 2.0,
+      "o_que": "R$ 3 MIL"
+     },
+     {
+      "tempo": 2.8,
+      "o_que": "carimbo DEMITIDO"
+     },
+     {
+      "tempo": 5.0,
+      "o_que": "saldo borrado + ? (herói)"
+     }
+    ],
+    "heroi": "o saldo escondido",
+    "vida": "borrado do saldo cintilando",
+    "saida": "? cresce"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 5.333,
+   "fim": 9.033,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Etiqueta 'EXEMPLO' dourada; duas premissas em chips: 'AVISO INDENIZADO ✓' em 'indenizado' e 'FÉRIAS VENCIDAS JÁ TIRADAS ✓' em 'tiradas'",
+   "gatilhos": [
+    {
+     "palavra": "Exemplo",
+     "tempo": 5.4
+    },
+    {
+     "palavra": "aviso",
+     "tempo": 6.0
+    },
+    {
+     "palavra": "indenizado",
+     "tempo": 6.4
+    },
+    {
+     "palavra": "férias",
+     "tempo": 7.3
+    },
+    {
+     "palavra": "tiradas",
+     "tempo": 8.3
+    }
+   ],
+   "saida": "chips sobem e viram o cabeçalho do extrato do mo03",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 9.033,
+   "fim": 19.8,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: recibo de rescisão escuro que imprime linha por linha, cada valor em dourado na hora: 'SALDO DE SALÁRIO · R$ 3.000' em 'R$3'; 'AVISO PRÉVIO (42 DIAS) · R$ 4.200' em 'R$4200'; '13º PROPORCIONAL · R$ 2.750' em 'R$2750'; 'FÉRIAS PROP. + 1/3 · R$ 3.000' em 'R$3000'",
+   "gatilhos": [
+    {
+     "palavra": "Salário",
+     "tempo": 9.1
+    },
+    {
+     "palavra": "R$3",
+     "tempo": 9.7
+    },
+    {
+     "palavra": "Aviso",
+     "tempo": 10.4
+    },
+    {
+     "palavra": "R$4200",
+     "tempo": 12.5
+    },
+    {
+     "palavra": "13º",
+     "tempo": 13.6
+    },
+    {
+     "palavra": "R$2750",
+     "tempo": 15.3
+    },
+    {
+     "palavra": "Férias",
+     "tempo": 16.6
+    },
+    {
+     "palavra": "R$3000",
+     "tempo": 19.2
+    }
+   ],
+   "saida": "o recibo é puxado para cima no corte 19,8 (vira a soma do mo04)",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo04",
+   "inicio": 19.8,
+   "fim": 23.567,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'TOTAL' em 'Total'; contador que acelera e trava em 'R$ 12.950' gigante dourado com gradiente; em 'descontos' a etiqueta pequena 'antes dos descontos'",
+   "gatilhos": [
+    {
+     "palavra": "Total",
+     "tempo": 19.9
+    },
+    {
+     "palavra": "R$12.950",
+     "tempo": 20.4
+    },
+    {
+     "palavra": "antes",
+     "tempo": 22.4
+    },
+    {
+     "palavra": "descontos",
+     "tempo": 22.8
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 23,567",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo05",
+   "inicio": 23.567,
+   "fim": 28.967,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chip 'FGTS · R$ 15.000' em 'FGTS'; em '40%' cresce um '+40%' dourado ao lado; em 'R$6000' o '+R$ 6.000' bate gigante com gradiente",
+   "gatilhos": [
+    {
+     "palavra": "FGTS",
+     "tempo": 24.0
+    },
+    {
+     "palavra": "R$15000",
+     "tempo": 25.0
+    },
+    {
+     "palavra": "multa",
+     "tempo": 25.9
+    },
+    {
+     "palavra": "40%",
+     "tempo": 26.7
+    },
+    {
+     "palavra": "R$6000",
+     "tempo": 27.8
+    }
+   ],
+   "saida": "chip sai no corte 28,967",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 28.967,
+   "fim": 31.3,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase (ápice): Johann desfocado; 'MAS TEM UM DETALHE…' em branco e, em 'R$3000', '+R$ 3.000' gigante dourado com flash curto no texto",
+   "gatilhos": [
+    {
+     "palavra": "detalhe",
+     "tempo": 29.3
+    },
+    {
+     "palavra": "valer",
+     "tempo": 30.1
+    },
+    {
+     "palavra": "R$3000",
+     "tempo": 30.7
+    }
+   ],
+   "saida": "texto sai para cima e o foco volta no corte 31,3",
+   "camera": {
+    "durante": "câmera desfocada e parada, aproximação lenta por baixo do texto"
+   },
+   "assets": [],
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo07",
+   "inicio": 31.3,
+   "fim": 35.667,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: cronômetro/calendário '10 DIAS PRA PAGAR' em '10' com os dias contando; em 'Atrasou' o contador estoura vermelho 'ATRASOU'; em 'salário' card dourado 'MULTA = 1 SALÁRIO'",
+   "gatilhos": [
+    {
+     "palavra": "10",
+     "tempo": 32.2
+    },
+    {
+     "palavra": "pagar",
+     "tempo": 32.9
+    },
+    {
+     "palavra": "Atrasou",
+     "tempo": 33.7
+    },
+    {
+     "palavra": "multa",
+     "tempo": 34.7
+    },
+    {
+     "palavra": "salário",
+     "tempo": 35.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 35,667",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo08",
+   "inicio": 35.667,
+   "fim": 40.267,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Três chips em cascata (grupo recentraliza): 'HORA EXTRA' em 'Hora', 'COMISSÃO' em 'comissão', 'CONVENÇÃO' em 'convenção'; em 'mudam' setas ↕ animam a conta; etiqueta 'É SÓ REFERÊNCIA' em 'referência'",
+   "gatilhos": [
+    {
+     "palavra": "Hora",
+     "tempo": 35.7
+    },
+    {
+     "palavra": "comissão",
+     "tempo": 36.5
+    },
+    {
+     "palavra": "convenção",
+     "tempo": 37.5
+    },
+    {
+     "palavra": "mudam",
+     "tempo": 38.4
+    },
+    {
+     "palavra": "referência",
+     "tempo": 39.6
+    }
+   ],
+   "saida": "chips viram a caixa de comentário do mo09",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 40.267,
+   "fim": 43.233,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: caixa de comentário com 'Quantos dias a sua rescisão demorou?'; em 'Comenta' o campo digita '__ dias' com o número piscando em dourado; logo Laquila nos últimos 0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "Quantos",
+     "tempo": 40.3
+    },
+    {
+     "palavra": "rescisão",
+     "tempo": 41.4
+    },
+    {
+     "palavra": "Comenta",
+     "tempo": 42.5
+    },
+    {
+     "palavra": "número",
+     "tempo": 42.8
+    }
+   ],
+   "saida": "logo segura até o fim",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "R$4200",
+   "tempo": 12.5,
+   "o_que": "(tela dividida: só enquadramento)"
+  },
+  {
+   "palavra": "R$6000",
+   "tempo": 27.8,
+   "o_que": "punch seco 1,08×"
+  },
+  {
+   "palavra": "referência",
+   "tempo": 39.6,
+   "o_que": "punch 1,08×"
+  }
+ ],
+ "assets": []
+}

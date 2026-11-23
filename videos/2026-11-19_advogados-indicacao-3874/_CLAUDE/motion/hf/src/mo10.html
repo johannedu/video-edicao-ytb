@@ -1,0 +1,28 @@
+<style>
+.mo10-chip { position: absolute; top: 1190px; width: 320px; justify-content: center; font-size: 44px; padding: 16px 0; }
+#mo10-c1 { left: 380px; }
+#mo10-c2 { left: 545px; }
+.mo10-chip svg { flex: none; }
+#mo10-reg { position: absolute; left: 50%; top: 1330px; width: 520px; margin-left: -260px; height: 80px; padding: 0 30px; display: flex; align-items: center; gap: 20px; }
+#mo10-trk { position: relative; width: 220px; flex: none; height: 10px; border-radius: 6px; background: #DCE6FB; }
+#mo10-knob { position: absolute; top: 50%; left: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px;  border-radius: 50%; background: #245FDE; box-shadow: 0 6px 16px rgba(36,95,222,0.45); }
+#mo10-lab { font-weight: 700; font-size: 30px; white-space: nowrap; }
+</style>
+<markup>
+<div id="mo10-c1" class="lq-chip mo10-chip"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2.4" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>Estrutura</div>
+<div id="mo10-c2" class="lq-chip mo10-chip"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Momento</div>
+<div id="mo10-reg" class="lq-card"><div id="mo10-lab">seu escritório</div><div id="mo10-trk"><div id="mo10-knob"></div></div></div>
+</markup>
+<script>
+// "estrutura": o primeiro chip nasce no centro
+tl.fromTo("#mo10-c1", { x: 0, y: 50, scale: 0.6, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.95);
+// "momento": o segundo chega e o grupo se recentraliza
+tl.fromTo("#mo10-c1", { x: 0 }, { x: -175, duration: 0.4, ease: "power3.out", immediateRender: false }, 1.95);
+tl.fromTo("#mo10-c2", { x: 120, y: 0, scale: 0.6, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 1.95);
+// "cada escritório": régua com ponteiro que se ajusta
+tl.fromTo("#mo10-reg", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out" }, 2.9);
+tl.fromTo("#mo10-knob", { x: 0 }, { x: 175, duration: 0.4, ease: "power3.out" }, 3.1);
+tl.fromTo("#mo10-knob", { x: 175 }, { x: 128, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 3.5);
+// saída para baixo no corte
+tl.fromTo(["#mo10-c1", "#mo10-c2", "#mo10-reg"], { y: 0, opacity: 1 }, { y: 90, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.02, immediateRender: false }, D - 0.25);
+</script>

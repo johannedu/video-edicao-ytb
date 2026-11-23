@@ -1,0 +1,157 @@
+{
+ "gancho_fim": 7.333,
+ "tipo": "orgânico",
+ "fechamento_inicio": 36.667,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0,
+   "fim": 7.333,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline do gancho: a confusão que custa dinheiro",
+   "headline": {
+    "texto": "FERIADO E PONTO FACULTATIVO *NÃO* SÃO A MESMA COISA!",
+    "linhas": [
+     "FERIADO E PONTO FACULTATIVO",
+     "*NÃO* SÃO A MESMA COISA!"
+    ],
+    "emoji": "🚨",
+    "saida": "sobe",
+    "alternativa": [
+     "CONFUNDIR ISSO PODE TE",
+     "CUSTAR *DINHEIRO*!"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(quadro 0)",
+     "tempo": 0
+    }
+   ],
+   "saida": "sobe e some em 5 quadros no corte",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 7.333,
+   "fim": 22.7,
+   "palco": "branca",
+   "painel": "preto quadriculado iluminado #060606",
+   "legenda": "some",
+   "ideia": "Tela preta: a frase do erro (ERRA em dourado) e a comparação em 3 cards: feriado × ponto facultativo × Carnaval",
+   "fases": {
+    "palavra": {
+     "texto": "E tem um ponto que quase todo mundo erra",
+     "inicio": 7.333
+    },
+    "destaques": [
+     "erra"
+    ],
+    "cards": [
+     {
+      "palavra": "Feriado",
+      "tempo": 9.5,
+      "titulo": "FERIADO",
+      "descricao": "obriga · descanso pago",
+      "icone": "calendar-check"
+     },
+     {
+      "palavra": "Ponto",
+      "tempo": 13.7,
+      "titulo": "PONTO FACULTATIVO",
+      "descricao": "não obriga a empresa privada",
+      "icone": "calendar-x"
+     },
+     {
+      "palavra": "Carnaval",
+      "tempo": 16.8,
+      "titulo": "CARNAVAL",
+      "descricao": "só se a lei, a convenção ou a empresa liberar",
+      "icone": "party-popper"
+     }
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 7.333
+    },
+    {
+     "palavra": "Feriado",
+     "tempo": 9.5
+    },
+    {
+     "palavra": "Ponto",
+     "tempo": 13.7
+    },
+    {
+     "palavra": "Carnaval",
+     "tempo": 16.8
+    }
+   ],
+   "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+   "camera": {
+    "antes": "corte seco para os 2 quadros pretos",
+    "depois": "volta no plano fechado com flash de negativo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 36.667,
+   "fim": 43.167,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline volta no CTA: o próximo feriado e a pergunta",
+   "headline": {
+    "texto": "DIA 20 É FOLGA NA SUA *CIDADE*?",
+    "linhas": [
+     "DIA 20 É FOLGA",
+     "NA SUA *CIDADE*?"
+    ],
+    "emoji": "🚨",
+    "saida": "fica",
+    "alternativa": [
+     "CONSCIÊNCIA NEGRA:",
+     "VOCÊ *FOLGA*?"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(entrada do CTA)",
+     "tempo": 36.667
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "dinheiro",
+   "tempo": 6.8,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "dobro",
+   "tempo": 26.9,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "erra",
+   "tempo": 30.6,
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": []
+}

@@ -1,0 +1,2001 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 9,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo01-q\" for scale between 5.11s and 5.18s.",
+        "selector": "#mo01-q",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo06-t .lq-w\" for opacity between 0.15s and 0.17s.",
+        "selector": "#mo06-t .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo06-t .lq-w\" for opacity between 0.25s and 0.27s.",
+        "selector": "#mo06-t .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#mo06-t .lq-w\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo06-t .lq-w",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.05s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo08.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      },
+      {
+        "code": "font_family_without_font_face",
+        "severity": "error",
+        "message": "Font families used without @font-face declaration: segoe ui emoji, apple color emoji, noto color emoji. These are not in the auto-resolved font list, so the renderer cannot supply them automatically. Text will fall back to a generic font, producing incorrect typography in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_organico-padrao5\\_CLAUDE\\motion\\hf\\compositions\\mo09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add @font-face { font-family: '...'; src: url('capture/assets/fonts/...woff2'); } for each font family, pointing to the captured .woff2 files, or switch to a Google Fonts family. An OS font such as PingFang SC or Hiragino Sans renders locally from the installed copy, but a cloud render has no copy and refuses it."
+      }
+    ],
+    "filesScanned": 10
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 3,
+    "warningCount": 20,
+    "infoCount": 3,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 21.617,
+        "selector": "#mo04-nb",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 137.97,
+          "top": 724,
+          "right": 942.03,
+          "bottom": 924,
+          "width": 804.06,
+          "height": 200
+        },
+        "containerSelector": "#mo04-nv",
+        "text": "R$ 12.950",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 19.8,
+          "end": 23.567
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 137.97,
+          "y": 724,
+          "width": 804.06,
+          "height": 200
+        },
+        "firstSeen": 21.617,
+        "lastSeen": 21.617,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.617
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 28.017,
+        "selector": "#mo05-sh",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 249.3,
+          "top": 1202,
+          "right": 830.7,
+          "bottom": 1340,
+          "width": 581.4,
+          "height": 138
+        },
+        "containerSelector": "#mo05-bb",
+        "text": "+R$ 6.000",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 249.3,
+          "y": 1202,
+          "width": 581.4,
+          "height": 138
+        },
+        "firstSeen": 28.017,
+        "lastSeen": 28.741,
+        "occurrences": 4,
+        "heldMs": 724.0000000000002,
+        "times": [
+          28.017,
+          28.258,
+          28.5,
+          28.741
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 31.224,
+        "selector": "#mo06-vb",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 164.55,
+          "top": 926.86,
+          "right": 915.45,
+          "bottom": 1105.86,
+          "width": 750.91,
+          "height": 179
+        },
+        "containerSelector": "#mo06-v > span:nth-of-type(1)",
+        "text": "+R$ 3.000",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 28.967,
+          "end": 31.299999999999997
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 164.55,
+          "y": 926.86,
+          "width": 750.91,
+          "height": 179
+        },
+        "firstSeen": 31.224,
+        "lastSeen": 31.224,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.224
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 12.009,
+        "selector": "#mo03-l1 > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Nowrap text is wider than its container.",
+        "rect": {
+          "left": 681.41,
+          "top": 337.41,
+          "right": 946.83,
+          "bottom": 414.59,
+          "width": 265.42,
+          "height": 77.19
+        },
+        "containerSelector": "#mo03-l1 > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 689.23,
+          "top": 343,
+          "right": 939,
+          "bottom": 409,
+          "width": 249.77,
+          "height": 66
+        },
+        "overflow": {
+          "left": 7.82,
+          "right": 7.83
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 681.41,
+          "y": 337.41,
+          "width": 265.42,
+          "height": 77.19
+        },
+        "firstSeen": 12.009,
+        "lastSeen": 16.813,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.009,
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo01-hl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 168.66,
+          "y": 272,
+          "width": 778.89,
+          "height": 207.91
+        },
+        "time": 2.402,
+        "rect": {
+          "left": 168.66,
+          "top": 272,
+          "right": 947.55,
+          "bottom": 479.91,
+          "width": 778.89,
+          "height": 207.91
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "DEMITIDO SEM JUSTA CAUSA: CAI NA CONTA? QUANTO",
+        "message": "<div> \"DEMITIDO SEM JUSTA CAUSA: CAI NA CONTA? QUANTO\" is outside the safe area: YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.402,
+        "lastSeen": 2.402,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.402
+        ]
+      },
+      {
+        "selector": "#mo01-s1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 323.77,
+          "y": 1244.64,
+          "width": 228.96,
+          "height": 36
+        },
+        "time": 2.402,
+        "rect": {
+          "left": 323.77,
+          "top": 1244.64,
+          "right": 552.73,
+          "bottom": 1280.64,
+          "width": 228.96,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NA EMPRESA",
+        "message": "<div> \"NA EMPRESA\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.402,
+        "lastSeen": 2.402,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.402
+        ]
+      },
+      {
+        "selector": "#mo01-s2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 651.03,
+          "y": 1164.34,
+          "width": 281.44,
+          "height": 79
+        },
+        "time": 2.402,
+        "rect": {
+          "left": 651.03,
+          "top": 1164.34,
+          "right": 932.47,
+          "bottom": 1243.34,
+          "width": 281.44,
+          "height": 79
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 3 MIL",
+        "message": "<div> \"R$ 3 MIL\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.402,
+        "lastSeen": 2.402,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.402
+        ]
+      },
+      {
+        "selector": "#mo01-s2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 685.89,
+          "y": 1244.64,
+          "width": 211.72,
+          "height": 36
+        },
+        "time": 2.402,
+        "rect": {
+          "left": 685.89,
+          "top": 1244.64,
+          "right": 897.61,
+          "bottom": 1280.64,
+          "width": 211.72,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "DE SALÁRIO",
+        "message": "<div> \"DE SALÁRIO\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.402,
+        "lastSeen": 2.402,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.402
+        ]
+      },
+      {
+        "selector": "#mo02-c1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 329.3,
+          "y": 1208.5,
+          "width": 359.2,
+          "height": 45
+        },
+        "time": 7.205,
+        "rect": {
+          "left": 329.3,
+          "top": 1208.5,
+          "right": 688.5,
+          "bottom": 1253.5,
+          "width": 359.2,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "AVISO INDENIZADO",
+        "message": "<span> \"AVISO INDENIZADO\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.205,
+        "lastSeen": 7.205,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.205
+        ]
+      },
+      {
+        "selector": "#mo03-h > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 141,
+          "y": 239,
+          "width": 548.11,
+          "height": 50
+        },
+        "time": 12.009,
+        "rect": {
+          "left": 141,
+          "top": 239,
+          "right": 689.11,
+          "bottom": 289,
+          "width": 548.11,
+          "height": 50
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RECIBO DE RESCISÃO",
+        "message": "<span> \"RECIBO DE RESCISÃO\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.009,
+        "lastSeen": 16.813,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.009,
+          16.813
+        ]
+      },
+      {
+        "selector": "span.s",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 776.88,
+          "y": 246,
+          "width": 162.12,
+          "height": 36
+        },
+        "time": 12.009,
+        "rect": {
+          "left": 776.88,
+          "top": 246,
+          "right": 939,
+          "bottom": 282,
+          "width": 162.12,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "EXEMPLO",
+        "message": "<span> \"EXEMPLO\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.009,
+        "lastSeen": 16.813,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.009,
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo03-l1 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 689.23,
+          "y": 343,
+          "width": 249.77,
+          "height": 66
+        },
+        "time": 12.009,
+        "rect": {
+          "left": 689.23,
+          "top": 343,
+          "right": 939,
+          "bottom": 409,
+          "width": 249.77,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 3.000",
+        "message": "<span> \"R$ 3.000\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.009,
+        "lastSeen": 16.813,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          12.009,
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo03-l2 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 857.45,
+          "y": 471,
+          "width": 81.55,
+          "height": 66
+        },
+        "time": 12.009,
+        "rect": {
+          "left": 857.45,
+          "top": 471,
+          "right": 939,
+          "bottom": 537,
+          "width": 81.55,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "····",
+        "message": "<span> \"····\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.009,
+        "lastSeen": 12.009,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.009
+        ]
+      },
+      {
+        "selector": "#mo03-l2 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 691.14,
+          "y": 471,
+          "width": 247.86,
+          "height": 66
+        },
+        "time": 16.813,
+        "rect": {
+          "left": 691.14,
+          "top": 471,
+          "right": 939,
+          "bottom": 537,
+          "width": 247.86,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 4.200",
+        "message": "<span> \"R$ 4.200\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.813,
+        "lastSeen": 16.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo03-l3 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 702.56,
+          "y": 599,
+          "width": 236.44,
+          "height": 66
+        },
+        "time": 16.813,
+        "rect": {
+          "left": 702.56,
+          "top": 599,
+          "right": 939,
+          "bottom": 665,
+          "width": 236.44,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 2.750",
+        "message": "<span> \"R$ 2.750\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.813,
+        "lastSeen": 16.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo03-l4 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 857.45,
+          "y": 726.97,
+          "width": 81.55,
+          "height": 66
+        },
+        "time": 16.813,
+        "rect": {
+          "left": 857.45,
+          "top": 726.97,
+          "right": 939,
+          "bottom": 792.97,
+          "width": 81.55,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "····",
+        "message": "<span> \"····\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.813,
+        "lastSeen": 16.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.813
+        ]
+      },
+      {
+        "selector": "#mo04-nb",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 137.97,
+          "y": 724,
+          "width": 804.06,
+          "height": 200
+        },
+        "time": 21.617,
+        "rect": {
+          "left": 137.97,
+          "top": 724,
+          "right": 942.03,
+          "bottom": 924,
+          "width": 804.06,
+          "height": 200
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 12.950",
+        "message": "<div> \"R$ 12.950\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.617,
+        "lastSeen": 21.617,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.617
+        ]
+      },
+      {
+        "selector": "#mo04-n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 137.97,
+          "y": 724,
+          "width": 804.06,
+          "height": 200
+        },
+        "time": 21.617,
+        "rect": {
+          "left": 137.97,
+          "top": 724,
+          "right": 942.03,
+          "bottom": 924,
+          "width": 804.06,
+          "height": 200
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 12.950",
+        "message": "<div> \"R$ 12.950\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.617,
+        "lastSeen": 21.617,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.617
+        ]
+      },
+      {
+        "selector": "#mo06-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 247.73,
+          "y": 616.86,
+          "width": 584.52,
+          "height": 242.03
+        },
+        "time": 31.224,
+        "rect": {
+          "left": 247.73,
+          "top": 616.86,
+          "right": 832.25,
+          "bottom": 858.89,
+          "width": 584.52,
+          "height": 242.03
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "mas tem um detalhe…",
+        "message": "<div> \"mas tem um detalhe…\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.224,
+        "lastSeen": 31.224,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.224
+        ]
+      },
+      {
+        "selector": "#mo06-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 226.25,
+          "y": 881.86,
+          "width": 627.5,
+          "height": 55
+        },
+        "time": 31.224,
+        "rect": {
+          "left": 226.25,
+          "top": 881.86,
+          "right": 853.75,
+          "bottom": 936.86,
+          "width": 627.5,
+          "height": 55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "QUE PODE VALER MAIS",
+        "message": "<div> \"QUE PODE VALER MAIS\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.224,
+        "lastSeen": 31.224,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.224
+        ]
+      },
+      {
+        "selector": "#mo06-vb",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 164.55,
+          "y": 926.86,
+          "width": 750.9,
+          "height": 179
+        },
+        "time": 31.224,
+        "rect": {
+          "left": 164.55,
+          "top": 926.86,
+          "right": 915.45,
+          "bottom": 1105.86,
+          "width": 750.9,
+          "height": 179
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "+R$ 3.000",
+        "message": "<div> \"+R$ 3.000\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.224,
+        "lastSeen": 31.224,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.224
+        ]
+      },
+      {
+        "selector": "#mo06-v",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 164.55,
+          "y": 926.86,
+          "width": 750.9,
+          "height": 179
+        },
+        "time": 31.224,
+        "rect": {
+          "left": 164.55,
+          "top": 926.86,
+          "right": 915.45,
+          "bottom": 1105.86,
+          "width": 750.9,
+          "height": 179
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "+R$ 3.000",
+        "message": "<div> \"+R$ 3.000\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.224,
+        "lastSeen": 31.224,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.224
+        ]
+      },
+      {
+        "selector": "#mo09-q > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 195,
+          "y": 1152.5,
+          "width": 684.14,
+          "height": 45
+        },
+        "time": 40.831,
+        "rect": {
+          "left": 195,
+          "top": 1152.5,
+          "right": 879.14,
+          "bottom": 1197.5,
+          "width": 684.14,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Quantos dias a sua demorou? rescisão",
+        "message": "<span> \"Quantos dias a sua demorou? rescisão\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.831,
+        "lastSeen": 40.831,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.831
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.402,
+        "selector": "span.mo01-gd.lq-dourado-grad",
+        "message": "Nowrap text is wider than its container.",
+        "rect": {
+          "left": 641.8,
+          "top": 1162.75,
+          "right": 941.7,
+          "bottom": 1245.23,
+          "width": 299.91,
+          "height": 82.48
+        },
+        "containerSelector": "#mo01-3m",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 651.03,
+          "top": 1169.34,
+          "right": 932.47,
+          "bottom": 1238.64,
+          "width": 281.44,
+          "height": 69.3
+        },
+        "overflow": {
+          "left": 9.23,
+          "right": 9.23
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 641.8,
+          "y": 1162.75,
+          "width": 299.91,
+          "height": 82.48
+        },
+        "firstSeen": 2.402,
+        "lastSeen": 2.402,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.402
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 16.813,
+        "selector": "#mo03-l2 > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Nowrap text is wider than its container.",
+        "rect": {
+          "left": 683.31,
+          "top": 465.41,
+          "right": 946.83,
+          "bottom": 542.59,
+          "width": 263.52,
+          "height": 77.19
+        },
+        "containerSelector": "#mo03-l2 > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 691.14,
+          "top": 471,
+          "right": 939,
+          "bottom": 537,
+          "width": 247.86,
+          "height": 66
+        },
+        "overflow": {
+          "left": 7.83,
+          "right": 7.83
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 683.31,
+          "y": 465.41,
+          "width": 263.52,
+          "height": 77.19
+        },
+        "firstSeen": 16.813,
+        "lastSeen": 16.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.813
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 16.813,
+        "selector": "#mo03-l3 > span:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Nowrap text is wider than its container.",
+        "rect": {
+          "left": 694.73,
+          "top": 593.41,
+          "right": 946.83,
+          "bottom": 670.59,
+          "width": 252.09,
+          "height": 77.19
+        },
+        "containerSelector": "#mo03-l3 > span:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 702.56,
+          "top": 599,
+          "right": 939,
+          "bottom": 665,
+          "width": 236.44,
+          "height": 66
+        },
+        "overflow": {
+          "left": 7.83,
+          "right": 7.83
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 694.73,
+          "y": 593.41,
+          "width": 252.09,
+          "height": 77.19
+        },
+        "firstSeen": 16.813,
+        "lastSeen": 16.813,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.813
+        ]
+      }
+    ],
+    "duration": 43.233,
+    "samples": [
+      2.402,
+      7.205,
+      12.009,
+      16.813,
+      21.617,
+      26.42,
+      31.224,
+      36.027,
+      40.831
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 26,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.25:1; WCAG AA requires 3:1.",
+        "text": "····",
+        "fg": "rgb(79,79,82)",
+        "bg": "rgb(20,20,24)",
+        "ratio": 2.25,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,98,100)",
+        "large": true,
+        "selector": "div > div:nth-of-type(3) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 857.453125,
+          "y": 471,
+          "width": 81.546875,
+          "height": 66
+        },
+        "time": 12.009,
+        "times": [
+          12.009
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.402,
+      12.009,
+      21.617,
+      31.224,
+      40.831
+    ],
+    "checked": 9,
+    "passed": 8
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 43 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"SALDO NA CONTA\" (3 words) is on screen 0.70 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "SALDO NA CONTA",
+        "selector": "#mo01-bk-l",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 264.6,
+          "y": 1165,
+          "width": 334.47,
+          "height": 36
+        },
+        "time": 4.639,
+        "words": 3,
+        "seconds": 0.695,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 4.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.748,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.873,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.998,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 5.123,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 5.248,
+            "opacity": 0.94,
+            "heightPx": 36
+          },
+          {
+            "time": 5.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.623,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"R$ 12.950\" (2 words) is on screen 0.27 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "R$ 12.950",
+        "selector": "#mo04-nb",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 137.97,
+          "y": 724,
+          "width": 804.06,
+          "height": 200
+        },
+        "time": 20.734,
+        "words": 2,
+        "seconds": 0.273,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 20.367,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.492,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.617,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.742,
+            "opacity": 0.56,
+            "heightPx": 200
+          },
+          {
+            "time": 20.867,
+            "opacity": 0.66,
+            "heightPx": 200
+          },
+          {
+            "time": 20.992,
+            "opacity": 0.5,
+            "heightPx": 200
+          },
+          {
+            "time": 21.117,
+            "opacity": 0.38,
+            "heightPx": 200
+          },
+          {
+            "time": 21.242,
+            "opacity": 0.35,
+            "heightPx": 200
+          },
+          {
+            "time": 21.367,
+            "opacity": 0.35,
+            "heightPx": 200
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"QUE PODE VALER MAIS\" (4 words) is on screen 1.03 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "QUE PODE VALER MAIS",
+        "selector": "#mo06-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 226.25,
+          "y": 900.07,
+          "width": 627.5,
+          "height": 55
+        },
+        "time": 30.136,
+        "words": 4,
+        "seconds": 1.031,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 29.863,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.988,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.113,
+            "opacity": 0.1,
+            "heightPx": 55
+          },
+          {
+            "time": 30.238,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 30.363,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 30.488,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 30.613,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 30.738,
+            "opacity": 0.79,
+            "heightPx": 55
+          },
+          {
+            "time": 30.863,
+            "opacity": 0.5,
+            "heightPx": 55
+          },
+          {
+            "time": 30.988,
+            "opacity": 0.5,
+            "heightPx": 55
+          },
+          {
+            "time": 31.113,
+            "opacity": 0.5,
+            "heightPx": 55
+          },
+          {
+            "time": 31.238,
+            "opacity": 0.33,
+            "heightPx": 55
+          },
+          {
+            "time": 31.363,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.488,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"+R$ 3.000\" (2 words) is on screen 0.17 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "+R$ 3.000",
+        "selector": "#mo06-vb",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 164.55,
+          "y": 945,
+          "width": 750.9000000000001,
+          "height": 179
+        },
+        "time": 30.769,
+        "words": 2,
+        "seconds": 0.172,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 30.488,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.613,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.738,
+            "opacity": 0.45,
+            "heightPx": 179
+          },
+          {
+            "time": 30.863,
+            "opacity": 0.74,
+            "heightPx": 179
+          },
+          {
+            "time": 30.988,
+            "opacity": 0.36,
+            "heightPx": 179
+          },
+          {
+            "time": 31.113,
+            "opacity": 0.3,
+            "heightPx": 179
+          },
+          {
+            "time": 31.238,
+            "opacity": 0.2,
+            "heightPx": 179
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"DIAS pra pagar\" (3 words) is on screen 0.90 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "DIAS pra pagar",
+        "selector": "#mo07-tx",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 470,
+          "y": 342.05,
+          "width": 374.81999999999994,
+          "height": 120.57999999999998
+        },
+        "time": 32.94,
+        "words": 3,
+        "seconds": 0.898,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 32.612,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.737,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.862,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.987,
+            "opacity": 0.96,
+            "heightPx": 121
+          },
+          {
+            "time": 33.112,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 33.237,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 33.362,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 33.487,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 33.612,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 33.737,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 33.862,
+            "opacity": 0.41,
+            "heightPx": 119
+          },
+          {
+            "time": 33.987,
+            "opacity": 0.35,
+            "heightPx": 119
+          },
+          {
+            "time": 34.112,
+            "opacity": 0.35,
+            "heightPx": 119
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ESTOUROU\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "ESTOUROU",
+        "selector": "#mo07-mesr",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 131.38,
+          "y": 229,
+          "width": 287.23,
+          "height": 52
+        },
+        "time": 33.737,
+        "words": 1,
+        "seconds": 0.102,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.362,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.487,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.612,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.737,
+            "opacity": 0.8,
+            "heightPx": 52
+          },
+          {
+            "time": 33.862,
+            "opacity": 0.41,
+            "heightPx": 52
+          },
+          {
+            "time": 33.987,
+            "opacity": 0.35,
+            "heightPx": 52
+          },
+          {
+            "time": 34.112,
+            "opacity": 0.35,
+            "heightPx": 52
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"MUDAM A CONTA\" (3 words) is on screen 0.90 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "MUDAM A CONTA",
+        "selector": "#mo08-mu > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 310.98,
+          "y": 1234.75,
+          "width": 458.03999999999996,
+          "height": 61
+        },
+        "time": 38.438,
+        "words": 3,
+        "seconds": 0.898,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 38.11,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.235,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.36,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.485,
+            "opacity": 0.89,
+            "heightPx": 61
+          },
+          {
+            "time": 38.61,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 38.735,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 38.86,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 38.985,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 39.11,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 39.235,
+            "opacity": 1,
+            "heightPx": 61
+          },
+          {
+            "time": 39.36,
+            "opacity": 0.12,
+            "heightPx": 61
+          },
+          {
+            "time": 39.484,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.609,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"d\" (1 word) is on screen 0.60 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "d",
+        "selector": "#mo09-campo > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 223,
+          "y": 1238.5,
+          "width": 28.060000000000002,
+          "height": 55
+        },
+        "time": 42.639,
+        "words": 1,
+        "seconds": 0.598,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 42.358,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.733,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.858,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.983,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 43.108,
+            "opacity": 1,
+            "heightPx": 55
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"i\" (1 word) is on screen 0.57 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "i",
+        "selector": "#mo09-campo > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 255.06,
+          "y": 1238.5,
+          "width": 12.160000000000025,
+          "height": 55
+        },
+        "time": 42.671,
+        "words": 1,
+        "seconds": 0.566,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 42.358,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.733,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.858,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.983,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 43.108,
+            "opacity": 1,
+            "heightPx": 55
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"a\" (1 word) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "a",
+        "selector": "#mo09-campo > span:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 271.22,
+          "y": 1238.5,
+          "width": 26.689999999999998,
+          "height": 55
+        },
+        "time": 42.741,
+        "words": 1,
+        "seconds": 0.496,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 42.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.733,
+            "opacity": 0.28,
+            "heightPx": 55
+          },
+          {
+            "time": 42.858,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.983,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 43.108,
+            "opacity": 1,
+            "heightPx": 55
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"s\" (1 word) is on screen 0.46 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "s",
+        "selector": "#mo09-campo > span:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 301.91,
+          "y": 1238.5,
+          "width": 25.670000000000016,
+          "height": 55
+        },
+        "time": 42.772,
+        "words": 1,
+        "seconds": 0.465,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 42.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.733,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.858,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 42.983,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 43.108,
+            "opacity": 1,
+            "heightPx": 55
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 346
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

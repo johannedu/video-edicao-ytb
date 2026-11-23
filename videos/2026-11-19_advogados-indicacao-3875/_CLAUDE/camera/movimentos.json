@@ -1,0 +1,120 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "id": "cam01",
+   "tipo": "acelera",
+   "ate": 4.733,
+   "dur": 0.22,
+   "forca": 0.12,
+   "nota": "sai da tela dividida para a tela cheia (mo02)"
+  },
+  {
+   "id": "cam02",
+   "tipo": "chega",
+   "desde": 13.067,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "painel do mo03 saiu para cima"
+  },
+  {
+   "id": "cam03",
+   "tipo": "sobe",
+   "de": 13.067,
+   "ate": 16.833,
+   "dy": -50,
+   "nota": "chips embaixo (mo04)"
+  },
+  {
+   "id": "cam04",
+   "tipo": "acelera",
+   "ate": 16.833,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo05)"
+  },
+  {
+   "id": "cam05",
+   "tipo": "chega",
+   "desde": 22.0,
+   "dir": "cima",
+   "dur": 0.5,
+   "nota": "celular do mo05 saiu para baixo"
+  },
+  {
+   "id": "cam06",
+   "tipo": "sobe",
+   "de": 26.333,
+   "ate": 30.9,
+   "dy": -50,
+   "nota": "peça embaixo (mo07)"
+  },
+  {
+   "id": "cam07",
+   "tipo": "punch",
+   "tempo": 26.527,
+   "alvo": 1.1,
+   "nota": "Laquila"
+  },
+  {
+   "id": "cam08",
+   "tipo": "acelera",
+   "ate": 30.9,
+   "dur": 0.22,
+   "forca": 0.12,
+   "nota": "entra na tela cheia (mo08)"
+  },
+  {
+   "id": "cam09",
+   "tipo": "chega",
+   "desde": 33.333,
+   "dir": "baixo",
+   "dur": 0.55,
+   "nota": "speed ramp do mo08 saiu para cima"
+  },
+  {
+   "id": "cam10",
+   "tipo": "chega",
+   "desde": 42.9,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "painel do mo10 saiu para cima"
+  },
+  {
+   "id": "cam11",
+   "tipo": "sobe",
+   "de": 42.9,
+   "ate": 48.533,
+   "dy": -50,
+   "nota": "organograma embaixo (mo11)"
+  },
+  {
+   "id": "cam12",
+   "tipo": "sobe",
+   "de": 48.533,
+   "ate": 50.8,
+   "dy": -50,
+   "nota": "botão e formulário embaixo (mo12)"
+  },
+  {
+   "id": "cam13",
+   "tipo": "punch",
+   "tempo": 48.587,
+   "alvo": 1.08,
+   "nota": "Clica"
+  },
+  {
+   "id": "cam14",
+   "tipo": "acelera",
+   "ate": 50.8,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra no fechamento (mo13)"
+  }
+ ]
+}

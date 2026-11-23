@@ -1,0 +1,51 @@
+{
+ "gancho_fim": 6.133,
+ "tipo": "anúncio",
+ "fechamento_inicio": 32.133,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 6.133,
+   "fim": 16.167,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o que travava mesmo contratando mais gente. Palavra a palavra 'a fila andava um pouco e novamente começava a travar'; depois a pilha dos gargalos (documento esquecido, cliente que sumia, contrato esperando). A virada 'o problema não era quantas pessoas…' fica no apresentador, depois do corte",
+   "fases": {
+    "palavra": {"texto": "a fila andava um pouco e novamente começava a travar", "inicio": 6.133},
+    "cards": [
+     {"palavra": "Documento", "tempo": 9.7, "titulo": "DOCUMENTO ESQUECIDO", "descricao": "o caso parava esperando", "icone": "file-x"},
+     {"palavra": "cliente", "tempo": 10.9, "titulo": "CLIENTE QUE SUMIA", "descricao": "sem resposta, desistia", "icone": "user-x"},
+     {"palavra": "contratos", "tempo": 12.3, "titulo": "CONTRATO ESPERANDO", "descricao": "alguém para preencher", "icone": "file-clock"}
+    ],
+    "palavra_sob_pilha": "Documento esquecido… → …a gente percebeu (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 6.133},
+    {"palavra": "Documento", "tempo": 9.7},
+    {"palavra": "cliente", "tempo": 10.9},
+    {"palavra": "contratos", "tempo": 12.3}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 16,167 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano fechado parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado, para a virada 'O problema não era…'"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Durante", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'a gente achou que o problema era falta de gente', segue no fechado até a tela branca"},
+  {"tempo": 6.133, "palavra": "a fila", "o_que": "tela branca (mo01)"},
+  {"tempo": 16.167, "palavra": "O problema", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 32.133, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · 'essa mesma IA está disponível' + CTA · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Durante muito tempo, a gente achou que o problema era a falta de gente.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até a tela branca (6,1 s)"
+ }
+}

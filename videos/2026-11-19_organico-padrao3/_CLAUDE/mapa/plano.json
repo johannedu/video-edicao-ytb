@@ -1,0 +1,384 @@
+{
+ "gancho_fim": 4.667,
+ "tipo": "orgânico",
+ "fechamento_inicio": 32.8,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.667,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "HEADLINE no frame 0: '🚨💰 NOVEMBRO PROMETE, TRABALHADOR!' com PROMETE em vermelho; segura até 3,9 s e sai seca para cima. Embaixo: mini calendário 'NOV' com os dias 20 e 30 acendendo em dourado em 'duas datas'; moeda 💰 pula em 'bolso'; em 'dezembro' a folha vira para 'DEZ' e um ⚠️ vermelho bate em 'pegadinha'",
+   "gatilhos": [
+    {
+     "palavra": "Novembro",
+     "tempo": 0.0
+    },
+    {
+     "palavra": "duas",
+     "tempo": 1.2
+    },
+    {
+     "palavra": "datas",
+     "tempo": 1.6
+    },
+    {
+     "palavra": "bolso",
+     "tempo": 2.7
+    },
+    {
+     "palavra": "dezembro",
+     "tempo": 3.2
+    },
+    {
+     "palavra": "pegadinha",
+     "tempo": 4.1
+    }
+   ],
+   "saida": "folha DEZ cai no corte 4,667",
+   "camera": {
+    "durante": "rosto sobe ~50 px pela peça embaixo; punch 1,08× em 'pegadinha'"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "storyboard": {
+    "conceito": "o calendário que mexe no bolso, com uma armadilha virando a página",
+    "camadas": "topo: headline; meio: Johann; baixo: calendário pequeno + moeda",
+    "camera_virtual": "nenhuma; a folha vira em 3D leve",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "headline crava"
+     },
+     {
+      "tempo": 1.2,
+      "o_que": "20 e 30 acendem"
+     },
+     {
+      "tempo": 2.7,
+      "o_que": "moeda pula"
+     },
+     {
+      "tempo": 3.2,
+      "o_que": "folha vira para DEZ"
+     },
+     {
+      "tempo": 4.1,
+      "o_que": "⚠️ pegadinha bate (herói)"
+     }
+    ],
+    "heroi": "a virada para DEZ com o alerta",
+    "vida": "brilho na moeda",
+    "saida": "cai no corte"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.667,
+   "fim": 8.567,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: calendário de novembro em grade escura; o dia 20 ganha círculo dourado em '20'; etiqueta 'SEXTA' em 'sexta'; 'CONSCIÊNCIA NEGRA' em 'Consciência'; chip 'FERIADO NACIONAL' dourado em 'feriado'",
+   "gatilhos": [
+    {
+     "palavra": "Primeira",
+     "tempo": 4.7
+    },
+    {
+     "palavra": "20",
+     "tempo": 5.7
+    },
+    {
+     "palavra": "sexta",
+     "tempo": 6.2
+    },
+    {
+     "palavra": "Consciência",
+     "tempo": 6.6
+    },
+    {
+     "palavra": "feriado",
+     "tempo": 7.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 8,567",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo03",
+   "inicio": 8.567,
+   "fim": 12.1,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: chip 'TRABALHOU' e chip 'FOLGA' riscado em 'folga'; em 'dobro' bate um 'x2' gigante dourado com gradiente: 'PAGAMENTO EM DOBRO'",
+   "gatilhos": [
+    {
+     "palavra": "Trabalhou",
+     "tempo": 8.6
+    },
+    {
+     "palavra": "folga",
+     "tempo": 10.1
+    },
+    {
+     "palavra": "pagamento",
+     "tempo": 11.2
+    },
+    {
+     "palavra": "dobro",
+     "tempo": 11.7
+    }
+   ],
+   "saida": "x2 sai no corte 12,1",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 12.1,
+   "fim": 16.1,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: volta o calendário de novembro; o dia 30 ganha círculo dourado em '30' com 'SEGUNDA'; embaixo card '1ª PARCELA DO' + '13º' gigante dourado em '13º'",
+   "gatilhos": [
+    {
+     "palavra": "Segunda",
+     "tempo": 12.1
+    },
+    {
+     "palavra": "30",
+     "tempo": 13.1
+    },
+    {
+     "palavra": "prazo",
+     "tempo": 13.5
+    },
+    {
+     "palavra": "parcela",
+     "tempo": 14.6
+    },
+    {
+     "palavra": "13º",
+     "tempo": 15.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 16,1",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo05",
+   "inicio": 16.1,
+   "fim": 19.5,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Etiqueta pequena 'EM REGRA' em 'regra'; dois chips: 'INSS' em 'INSS' e 'IMPOSTO DE RENDA' em 'imposto', cada um com o carimbo dourado 'SEM DESCONTO'",
+   "gatilhos": [
+    {
+     "palavra": "regra",
+     "tempo": 16.3
+    },
+    {
+     "palavra": "desconto",
+     "tempo": 17.0
+    },
+    {
+     "palavra": "INSS",
+     "tempo": 17.7
+    },
+    {
+     "palavra": "imposto",
+     "tempo": 18.7
+    }
+   ],
+   "saida": "chips caem no corte 19,5",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 19.5,
+   "fim": 23.3,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'AGORA,' e 'A PEGADINHA' gigante em vermelho de alerta com ⚠️; em 'segunda' troca para '2ª PARCELA' e '20 DE DEZEMBRO' em dourado",
+   "gatilhos": [
+    {
+     "palavra": "Agora",
+     "tempo": 19.6
+    },
+    {
+     "palavra": "pegadinha",
+     "tempo": 20.3
+    },
+    {
+     "palavra": "segunda",
+     "tempo": 21.1
+    },
+    {
+     "palavra": "20",
+     "tempo": 22.4
+    },
+    {
+     "palavra": "dezembro",
+     "tempo": 22.8
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 23,3",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo07",
+   "inicio": 23.3,
+   "fim": 29.533,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: calendário de dezembro; o 20 cai na coluna 'DOM' e fica vermelho em 'domingo'; uma seta dourada volta dois dias e crava 'SEXTA, 18' dourado em '18' com a etiqueta 'O DINHEIRO PRECISA SAIR ATÉ'",
+   "gatilhos": [
+    {
+     "palavra": "ano",
+     "tempo": 24.0
+    },
+    {
+     "palavra": "20",
+     "tempo": 24.8
+    },
+    {
+     "palavra": "domingo",
+     "tempo": 25.6
+    },
+    {
+     "palavra": "dinheiro",
+     "tempo": 26.7
+    },
+    {
+     "palavra": "sexta",
+     "tempo": 28.0
+    },
+    {
+     "palavra": "18",
+     "tempo": 29.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 29,533",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo08",
+   "inicio": 29.533,
+   "fim": 32.8,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Pino de mapa dourado 'FERIADO DA SUA CIDADE' cai em 'feriado'; em 'vale' aparece 'VALE IGUAL ✓'",
+   "gatilhos": [
+    {
+     "palavra": "feriado",
+     "tempo": 30.4
+    },
+    {
+     "palavra": "cidade",
+     "tempo": 31.2
+    },
+    {
+     "palavra": "vale",
+     "tempo": 31.9
+    },
+    {
+     "palavra": "jeito",
+     "tempo": 32.5
+    }
+   ],
+   "saida": "pino sobe e some no corte 32,8",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 32.8,
+   "fim": 38.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: caixa de comentário com a pergunta 'Qual data você ia deixar passar?'; em 'Comenta' o campo digita '20, 30 ou 18' (cada número dourado na hora em que é dito); em 'salva' o ícone de salvar pisca dourado e é tocado; logo Laquila nos últimos 0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "data",
+     "tempo": 33.1
+    },
+    {
+     "palavra": "Comenta",
+     "tempo": 34.4
+    },
+    {
+     "palavra": "20",
+     "tempo": 35.0
+    },
+    {
+     "palavra": "30",
+     "tempo": 35.4
+    },
+    {
+     "palavra": "18",
+     "tempo": 35.6
+    },
+    {
+     "palavra": "salva",
+     "tempo": 36.4
+    }
+   ],
+   "saida": "logo segura até o fim",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "Negra",
+   "tempo": 7.1,
+   "o_que": "(tela dividida: só enquadramento)"
+  },
+  {
+   "palavra": "dobro",
+   "tempo": 11.7,
+   "o_que": "punch seco 1,08×"
+  },
+  {
+   "palavra": "cidade",
+   "tempo": 31.2,
+   "o_que": "punch 1,08×"
+  }
+ ],
+ "assets": []
+}

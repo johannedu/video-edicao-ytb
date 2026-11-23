@@ -1,0 +1,629 @@
+[
+ {
+  "item": "mo01",
+  "tempo": 0.0,
+  "tipo": "kicker_crava",
+  "forca": "forte",
+  "descricao": "ADVOGADO azul crava no topo no frame 0, chegando de cima com desfoque",
+  "id": "ev001"
+ },
+ {
+  "item": "mo01",
+  "tempo": 0.0,
+  "tipo": "painel_tela_dividida_abre",
+  "forca": "media",
+  "descricao": "painel off-white ocupa a metade de cima; relógio entra deslizando da esquerda",
+  "id": "ev002"
+ },
+ {
+  "item": "mo01",
+  "tempo": 0.0,
+  "tipo": "relogio_tique_acelerando",
+  "forca": "media",
+  "descricao": "ponteiros girando rápido e acelerando até 2,4 s (tique-taque que acelera)",
+  "duracao": 2.4,
+  "id": "ev003"
+ },
+ {
+  "item": "mo01",
+  "tempo": 0.05,
+  "tipo": "cartoes_empilhando",
+  "forca": "leve",
+  "descricao": "7 cartões de tarefa caem um sobre o outro, um a cada 0,32 s (batidinhas de papel)",
+  "duracao": 2.0,
+  "id": "ev004"
+ },
+ {
+  "item": "mo01",
+  "tempo": 2.4,
+  "tipo": "relogio_bate_23h",
+  "forca": "forte",
+  "descricao": "relógio trava em 23:47, etiqueta vira preta e o card treme",
+  "id": "ev005"
+ },
+ {
+  "item": "mo01",
+  "tempo": 3.95,
+  "tipo": "pilha_desmorona",
+  "forca": "forte",
+  "descricao": "pilha de cartões desaba e se espalha",
+  "id": "ev006"
+ },
+ {
+  "item": "mo01",
+  "tempo": 4.45,
+  "tipo": "varrida_para_cima",
+  "forca": "media",
+  "descricao": "conteúdo do painel é varrido para cima com desfoque (whoosh)",
+  "id": "ev007"
+ },
+ {
+  "item": "mo02",
+  "tempo": 4.733,
+  "tipo": "corte_tela_cheia",
+  "forca": "media",
+  "descricao": "corte seco para tela off-white; frase começa a acender palavra a palavra",
+  "id": "ev008"
+ },
+ {
+  "item": "mo02",
+  "tempo": 5.3,
+  "tipo": "icone_cliente_pop",
+  "forca": "leve",
+  "descricao": "ícone azul do próximo cliente estala e começa a andar no caminho tracejado",
+  "id": "ev009"
+ },
+ {
+  "item": "mo02",
+  "tempo": 5.333,
+  "tipo": "caminho_tracejado_anda",
+  "forca": "leve",
+  "descricao": "cliente percorre o caminho em velocidade constante",
+  "duracao": 1.4,
+  "id": "ev010"
+ },
+ {
+  "item": "mo02",
+  "tempo": 6.7,
+  "tipo": "interrogacao_pop",
+  "forca": "forte",
+  "descricao": "\"?\" preto estala no fim do caminho com anel azul se expandindo; \"atendido\" entra em Garamond",
+  "id": "ev011"
+ },
+ {
+  "item": "mo03",
+  "tempo": 7.3,
+  "tipo": "painel_desce",
+  "forca": "media",
+  "descricao": "conteúdo da tela dividida azul desce do topo e assenta (fundo parado)",
+  "id": "ev012"
+ },
+ {
+  "item": "mo03",
+  "tempo": 9.2,
+  "tipo": "opcoes_cascata",
+  "forca": "leve",
+  "descricao": "três opções da enquete entram em cascata",
+  "id": "ev013"
+ },
+ {
+  "item": "mo03",
+  "tempo": 10.55,
+  "tipo": "toque_tela",
+  "forca": "media",
+  "descricao": "dedo toca a opção \"Eu, à noite\" (tap)",
+  "id": "ev014"
+ },
+ {
+  "item": "mo03",
+  "tempo": 10.63,
+  "tipo": "barra_enche",
+  "forca": "media",
+  "descricao": "barra enche até 100% e percentuais aparecem",
+  "duracao": 0.5,
+  "id": "ev015"
+ },
+ {
+  "item": "mo03",
+  "tempo": 12.65,
+  "tipo": "opcao_pulsa",
+  "forca": "leve",
+  "descricao": "opção escolhida pulsa e a lua gira",
+  "id": "ev016"
+ },
+ {
+  "item": "mo03",
+  "tempo": 12.8,
+  "tipo": "painel_sobe",
+  "forca": "media",
+  "descricao": "conteúdo sobe e sai no corte",
+  "id": "ev017"
+ },
+ {
+  "item": "mo04",
+  "tempo": 13.5,
+  "tipo": "sol_pop",
+  "forca": "leve",
+  "descricao": "sol azul estala sob a legenda",
+  "id": "ev018"
+ },
+ {
+  "item": "mo04",
+  "tempo": 14.3,
+  "tipo": "chip_pop",
+  "forca": "leve",
+  "descricao": "chip \"Atende\" estala; grupo desliza para recentralizar",
+  "id": "ev019"
+ },
+ {
+  "item": "mo04",
+  "tempo": 15.1,
+  "tipo": "chip_pop",
+  "forca": "leve",
+  "descricao": "chip \"Audiências\" estala",
+  "id": "ev020"
+ },
+ {
+  "item": "mo04",
+  "tempo": 16.3,
+  "tipo": "chip_pop",
+  "forca": "leve",
+  "descricao": "chip \"Prazos\" estala",
+  "id": "ev021"
+ },
+ {
+  "item": "mo04",
+  "tempo": 16.557,
+  "tipo": "chips_caem",
+  "forca": "leve",
+  "descricao": "chips caem e somem no corte",
+  "id": "ev022"
+ },
+ {
+  "item": "mo05",
+  "tempo": 16.833,
+  "tipo": "corte_noite",
+  "forca": "media",
+  "descricao": "corte para tela azul escura de noite; lua e \"DE NOITE 23:12\" entram",
+  "id": "ev023"
+ },
+ {
+  "item": "mo05",
+  "tempo": 17.033,
+  "tipo": "celular_sobe",
+  "forca": "media",
+  "descricao": "celular sobe e assenta no centro",
+  "id": "ev024"
+ },
+ {
+  "item": "mo05",
+  "tempo": 17.8,
+  "tipo": "botao_gravar",
+  "forca": "media",
+  "descricao": "botão de gravar é apertado; REC pisca",
+  "id": "ev025"
+ },
+ {
+  "item": "mo05",
+  "tempo": 19.033,
+  "tipo": "toque_impulsionar",
+  "forca": "media",
+  "descricao": "dedo toca \"Impulsionar publicação\"; anel se expande",
+  "id": "ev026"
+ },
+ {
+  "item": "mo05",
+  "tempo": 20.133,
+  "tipo": "troca_tela_celular",
+  "forca": "leve",
+  "descricao": "tela do celular desliza para a caixa de mensagens vazia",
+  "id": "ev027"
+ },
+ {
+  "item": "mo05",
+  "tempo": 20.583,
+  "tipo": "digitando",
+  "forca": "leve",
+  "descricao": "três pontinhos de \"digitando\" aparecem e pulam",
+  "duracao": 1.0,
+  "id": "ev028"
+ },
+ {
+  "item": "mo05",
+  "tempo": 21.6,
+  "tipo": "digitando_some",
+  "forca": "media",
+  "descricao": "pontinhos somem: ninguém chamou (silêncio, decepção)",
+  "id": "ev029"
+ },
+ {
+  "item": "mo05",
+  "tempo": 21.663,
+  "tipo": "speed_ramp_baixo",
+  "forca": "forte",
+  "descricao": "cena despenca para baixo com desfoque (whoosh)",
+  "id": "ev030"
+ },
+ {
+  "item": "mo06",
+  "tempo": 22.0,
+  "tipo": "painel_desce",
+  "forca": "media",
+  "descricao": "conteúdo da agenda desce do topo (fundo parado)",
+  "id": "ev031"
+ },
+ {
+  "item": "mo06",
+  "tempo": 22.12,
+  "tipo": "blocos_agenda_estalam",
+  "forca": "leve",
+  "descricao": "blocos da agenda estalam em cascata rápida",
+  "duracao": 0.4,
+  "id": "ev032"
+ },
+ {
+  "item": "mo06",
+  "tempo": 22.4,
+  "tipo": "bloco_divulgacao_aparece",
+  "forca": "media",
+  "descricao": "bloco azul \"Divulgação\" aparece flutuando",
+  "id": "ev033"
+ },
+ {
+  "item": "mo06",
+  "tempo": 23.95,
+  "tipo": "bloco_bate_e_volta",
+  "forca": "media",
+  "descricao": "bloco tenta entrar na terça, bate e é empurrado de volta",
+  "id": "ev034"
+ },
+ {
+  "item": "mo06",
+  "tempo": 24.95,
+  "tipo": "bloco_bate_e_volta",
+  "forca": "media",
+  "descricao": "bloco tenta a quinta e volta",
+  "id": "ev035"
+ },
+ {
+  "item": "mo06",
+  "tempo": 25.35,
+  "tipo": "bloco_espremido",
+  "forca": "forte",
+  "descricao": "bloco é espremido no cantinho do fim de sexta (squish)",
+  "id": "ev036"
+ },
+ {
+  "item": "mo06",
+  "tempo": 25.85,
+  "tipo": "bloquinho_pisca",
+  "forca": "leve",
+  "descricao": "bloquinho pisca 2 vezes",
+  "id": "ev037"
+ },
+ {
+  "item": "mo06",
+  "tempo": 26.06,
+  "tipo": "painel_sobe",
+  "forca": "media",
+  "descricao": "conteúdo sobe e sai no corte",
+  "id": "ev038"
+ },
+ {
+  "item": "mo07",
+  "tempo": 26.5,
+  "tipo": "card_logo_entra",
+  "forca": "forte",
+  "descricao": "card azul com logo da Laquila entra quicando; logo gira para o lugar",
+  "id": "ev039"
+ },
+ {
+  "item": "mo07",
+  "tempo": 26.833,
+  "tipo": "brilho_passa",
+  "forca": "leve",
+  "descricao": "reflexo de luz atravessa o card",
+  "id": "ev040"
+ },
+ {
+  "item": "mo07",
+  "tempo": 28.6,
+  "tipo": "avatares_cascata",
+  "forca": "media",
+  "descricao": "cinco avatares estalam em cascata",
+  "duracao": 0.35,
+  "id": "ev041"
+ },
+ {
+  "item": "mo07",
+  "tempo": 28.983,
+  "tipo": "fileira_pula",
+  "forca": "leve",
+  "descricao": "fileira dá um pulo junto em \"inteira\"",
+  "id": "ev042"
+ },
+ {
+  "item": "mo07",
+  "tempo": 29.7,
+  "tipo": "selo_entra",
+  "forca": "leve",
+  "descricao": "selo \"Marketing do escritório\" sobe",
+  "id": "ev043"
+ },
+ {
+  "item": "mo07",
+  "tempo": 30.663,
+  "tipo": "saida_encolhe",
+  "forca": "leve",
+  "descricao": "tudo encolhe e some no corte",
+  "id": "ev044"
+ },
+ {
+  "item": "mo08",
+  "tempo": 30.9,
+  "tipo": "corte_tela_azul",
+  "forca": "media",
+  "descricao": "corte para tela azul; conteúdo já chega andando",
+  "id": "ev045"
+ },
+ {
+  "item": "mo08",
+  "tempo": 31.3,
+  "tipo": "palavra_punch",
+  "forca": "forte",
+  "descricao": "\"método\" entra grande em Garamond com punch e sublinhado",
+  "id": "ev046"
+ },
+ {
+  "item": "mo08",
+  "tempo": 31.4,
+  "tipo": "losango_entra",
+  "forca": "leve",
+  "descricao": "item 1 Método desliza da esquerda",
+  "id": "ev047"
+ },
+ {
+  "item": "mo08",
+  "tempo": 32.6,
+  "tipo": "losango_entra",
+  "forca": "media",
+  "descricao": "item 2 Acompanhamento desliza da esquerda",
+  "id": "ev048"
+ },
+ {
+  "item": "mo08",
+  "tempo": 32.97,
+  "tipo": "speed_ramp_cima",
+  "forca": "forte",
+  "descricao": "tela acelera para cima com desfoque (whoosh)",
+  "id": "ev049"
+ },
+ {
+  "item": "mo09",
+  "tempo": 33.333,
+  "tipo": "desfoque_entra",
+  "forca": "media",
+  "descricao": "apresentador desfoca e escurece (respiro, tom solene)",
+  "id": "ev050"
+ },
+ {
+  "item": "mo09",
+  "tempo": 33.7,
+  "tipo": "icone_balanca",
+  "forca": "leve",
+  "descricao": "balança branca acende",
+  "id": "ev051"
+ },
+ {
+  "item": "mo09",
+  "tempo": 36.1,
+  "tipo": "palavra_solene",
+  "forca": "forte",
+  "descricao": "\"advocacia\" entra grande em Garamond itálica",
+  "id": "ev052"
+ },
+ {
+  "item": "mo09",
+  "tempo": 36.643,
+  "tipo": "desfoque_sai",
+  "forca": "leve",
+  "descricao": "texto sobe e some; desfoque sai",
+  "id": "ev053"
+ },
+ {
+  "item": "mo10",
+  "tempo": 36.867,
+  "tipo": "painel_desce",
+  "forca": "media",
+  "descricao": "conteúdo desce do topo (fundo parado); duas raias apagadas",
+  "id": "ev054"
+ },
+ {
+  "item": "mo10",
+  "tempo": 39.6,
+  "tipo": "raia_acende_checks",
+  "forca": "media",
+  "descricao": "raia \"Atender bem\" acende; 4 atendimentos entram com check em cascata",
+  "duracao": 0.6,
+  "id": "ev055"
+ },
+ {
+  "item": "mo10",
+  "tempo": 40.6,
+  "tipo": "raia_acende",
+  "forca": "media",
+  "descricao": "raia \"Desenvolver o escritório\" acende",
+  "id": "ev056"
+ },
+ {
+  "item": "mo10",
+  "tempo": 41.0,
+  "tipo": "grafico_sobe",
+  "forca": "media",
+  "descricao": "linha do gráfico sobe",
+  "duracao": 1.3,
+  "id": "ev057"
+ },
+ {
+  "item": "mo10",
+  "tempo": 42.3,
+  "tipo": "ponto_pop",
+  "forca": "leve",
+  "descricao": "ponto no topo do gráfico estala",
+  "id": "ev058"
+ },
+ {
+  "item": "mo10",
+  "tempo": 42.627,
+  "tipo": "painel_sobe",
+  "forca": "media",
+  "descricao": "conteúdo sobe e sai no corte",
+  "id": "ev059"
+ },
+ {
+  "item": "mo11",
+  "tempo": 43.8,
+  "tipo": "avatares_soltos",
+  "forca": "leve",
+  "descricao": "três pessoas aparecem soltas e desencontradas",
+  "id": "ev060"
+ },
+ {
+  "item": "mo11",
+  "tempo": 44.9,
+  "tipo": "card_entra",
+  "forca": "media",
+  "descricao": "card azul \"Gestão de tráfego\" entra quicando",
+  "id": "ev061"
+ },
+ {
+  "item": "mo11",
+  "tempo": 46.35,
+  "tipo": "organiza_encaixa",
+  "forca": "media",
+  "descricao": "pessoas vão cada uma para o seu lugar e as linhas ligam ao card",
+  "id": "ev062"
+ },
+ {
+  "item": "mo11",
+  "tempo": 47.9,
+  "tipo": "checks_pop",
+  "forca": "media",
+  "descricao": "check azul em cada pessoa, em cascata",
+  "id": "ev063"
+ },
+ {
+  "item": "mo11",
+  "tempo": 48.23,
+  "tipo": "saida_baixo",
+  "forca": "leve",
+  "descricao": "organograma desce e some no corte",
+  "id": "ev064"
+ },
+ {
+  "item": "mo12",
+  "tempo": 48.563,
+  "tipo": "botao_quica",
+  "forca": "forte",
+  "descricao": "botão \"Saiba Mais →\" quica de baixo",
+  "id": "ev065"
+ },
+ {
+  "item": "mo12",
+  "tempo": 48.893,
+  "tipo": "setas_pulsam",
+  "forca": "leve",
+  "descricao": "setas para baixo pulsam",
+  "id": "ev066"
+ },
+ {
+  "item": "mo12",
+  "tempo": 48.913,
+  "tipo": "clique",
+  "forca": "media",
+  "descricao": "cursor clica no botão (afunda e volta com mola)",
+  "id": "ev067"
+ },
+ {
+  "item": "mo12",
+  "tempo": 49.503,
+  "tipo": "botao_vira_formulario",
+  "forca": "media",
+  "descricao": "botão vira formulário",
+  "id": "ev068"
+ },
+ {
+  "item": "mo12",
+  "tempo": 49.653,
+  "tipo": "digitacao",
+  "forca": "leve",
+  "descricao": "campos se preenchem digitando",
+  "duracao": 0.6,
+  "id": "ev069"
+ },
+ {
+  "item": "mo12",
+  "tempo": 50.213,
+  "tipo": "enviado_check",
+  "forca": "media",
+  "descricao": "check de enviado estala",
+  "id": "ev070"
+ },
+ {
+  "item": "mo12",
+  "tempo": 50.503,
+  "tipo": "circulo_cresce",
+  "forca": "forte",
+  "descricao": "círculo azul cresce e toma a tela (transição para o CTA final)",
+  "id": "ev071"
+ },
+ {
+  "item": "mo13",
+  "tempo": 50.8,
+  "tipo": "tela_azul_toma",
+  "forca": "forte",
+  "descricao": "círculo azul cobre a tela inteira",
+  "id": "ev072"
+ },
+ {
+  "item": "mo13",
+  "tempo": 51.7,
+  "tipo": "palavra_punch",
+  "forca": "forte",
+  "descricao": "\"método\" entra grande com punch e sublinhado",
+  "id": "ev073"
+ },
+ {
+  "item": "mo13",
+  "tempo": 52.4,
+  "tipo": "tranco_frase",
+  "forca": "leve",
+  "descricao": "frase dá um tranco em \"revolucionando\"",
+  "id": "ev074"
+ },
+ {
+  "item": "mo13",
+  "tempo": 54.02,
+  "tipo": "speed_ramp_cima",
+  "forca": "media",
+  "descricao": "frase sobe rápido e sai",
+  "id": "ev075"
+ },
+ {
+  "item": "mo13",
+  "tempo": 54.22,
+  "tipo": "logo_revela",
+  "forca": "forte",
+  "descricao": "logo da Laquila sobe e assenta; LAQUILA e botão \"Saiba Mais\" entram (fechamento)",
+  "id": "ev076"
+ },
+ {
+  "item": "mo13",
+  "tempo": 55.0,
+  "tipo": "botao_pulsa",
+  "forca": "leve",
+  "descricao": "botão pulsa até o fim",
+  "duracao": 2.4,
+  "id": "ev077"
+ }
+]

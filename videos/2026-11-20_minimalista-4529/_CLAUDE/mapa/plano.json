@@ -1,0 +1,54 @@
+{
+ "gancho_fim": 6.267,
+ "tipo": "anúncio",
+ "fechamento_inicio": 31.233,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 11.8,
+   "fim": 22.567,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o escritório que atende sempre. Palavra a palavra 'O segundo já chega com a'; depois a pilha do que já chega pronto na segunda (entrevista, documento, contrato), fechando na causa (a IA pré-processual da Laquila)",
+   "fases": {
+    "palavra": {"texto": "O segundo já chega com a", "inicio": 11.8},
+    "cards": [
+     {"palavra": "entrevista", "tempo": 13.6, "titulo": "ENTREVISTA PRONTA", "descricao": "já na segunda-feira", "icone": "message-circle"},
+     {"palavra": "Documento", "tempo": 15.5, "titulo": "DOCUMENTO CONFERIDO", "descricao": "nada faltando", "icone": "file-search"},
+     {"palavra": "contrato", "tempo": 16.9, "titulo": "CONTRATO PREENCHIDO", "descricao": "pronto para assinar", "icone": "file-pen"},
+     {"palavra": "IA", "tempo": 20.4, "titulo": "IA PRÉ-PROCESSUAL", "descricao": "a diferença não é o tamanho da equipe", "icone": "bot"}
+    ],
+    "palavra_sob_pilha": "entrevista na segunda-feira… → …da Laquila (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 11.8},
+    {"palavra": "entrevista", "tempo": 13.6},
+    {"palavra": "Documento", "tempo": 15.5},
+    {"palavra": "contrato", "tempo": 16.9},
+    {"palavra": "IA", "tempo": 20.4}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 22,567 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'existe escritório que atende quando alguém está online, e existe escritório que atende sempre'"},
+  {"tempo": 6.267, "palavra": "O primeiro", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 11.8, "palavra": "O segundo", "o_que": "tela branca (mo01)"},
+  {"tempo": 22.567, "palavra": "A mesma", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 31.233, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clique em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado, existe escritório que atende quando alguém está online. E existe escritório que atende sempre.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'atende sempre' (6,3 s)"
+ }
+}

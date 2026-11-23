@@ -1,0 +1,146 @@
+{
+ "gancho_fim": 7.567,
+ "tipo": "anúncio",
+ "fechamento_inicio": 43.9,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 13.8,
+   "fim": 27.333,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a agenda dupla do advogado. Palavra a palavra 'Durante o dia, você'; os 3 cards do dia e os 3 da noite empilham (descrição 'durante o dia' / 'à noite'); a frase final 'Toda essa divulgação… agenda' corre embaixo da pilha completa",
+   "fases": {
+    "palavra": {
+     "texto": "Durante o dia, você",
+     "inicio": 13.8
+    },
+    "cards": [
+     {
+      "palavra": "atende",
+      "tempo": 15.0,
+      "titulo": "ATENDE",
+      "descricao": "durante o dia",
+      "icone": "users"
+     },
+     {
+      "palavra": "audiências",
+      "tempo": 15.9,
+      "titulo": "AUDIÊNCIAS",
+      "descricao": "durante o dia",
+      "icone": "gavel"
+     },
+     {
+      "palavra": "prazos",
+      "tempo": 17.1,
+      "titulo": "PRAZOS",
+      "descricao": "durante o dia",
+      "icone": "calendar-clock"
+     },
+     {
+      "palavra": "grava",
+      "tempo": 18.5,
+      "titulo": "GRAVA VÍDEO",
+      "descricao": "à noite",
+      "icone": "video"
+     },
+     {
+      "palavra": "impulsiona",
+      "tempo": 19.5,
+      "titulo": "IMPULSIONA",
+      "descricao": "à noite",
+      "icone": "trending-up"
+     },
+     {
+      "palavra": "torcida",
+      "tempo": 21.2,
+      "titulo": "NA TORCIDA",
+      "descricao": "pra alguém te chamar",
+      "icone": "hourglass"
+     }
+    ],
+    "palavra_sob_pilha": "De noite, você… → Toda essa divulgação acaba dependendo do tempo que sobrou na sua agenda"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 13.8
+    },
+    {
+     "palavra": "atende",
+     "tempo": 15.0
+    },
+    {
+     "palavra": "audiências",
+     "tempo": 15.9
+    },
+    {
+     "palavra": "prazos",
+     "tempo": 17.1
+    },
+    {
+     "palavra": "grava",
+     "tempo": 18.5
+    },
+    {
+     "palavra": "impulsiona",
+     "tempo": 19.5
+    },
+    {
+     "palavra": "torcida",
+     "tempo": 21.2
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 7.567,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash; pergunta 'Quem cuida do marketing…'"
+  },
+  {
+   "tempo": 13.8,
+   "palavra": "",
+   "o_que": "plano tela branca (corte seco, câmera parada) · mo01"
+  },
+  {
+   "tempo": 27.333,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 43.9,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca pequena no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, você pode tá trabalhando demais porque você ainda não organizou como o próximo cliente vai ser atendido.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até a primeira troca de bloco"
+ }
+}

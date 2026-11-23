@@ -1,0 +1,28 @@
+<style>
+#mo05-g { position: absolute; left: 0; right: 0; top: 1120px; display: flex; justify-content: center; align-items: center; gap: 26px; }
+#mo05-nbox { position: relative; width: 150px; height: 180px; }
+#mo05-um { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; font-size: 150px; text-shadow: 0 6px 24px rgba(0,0,0,0.6); }
+#mo05-risco { position: absolute; left: 10px; right: 10px; top: 86px; height: 14px; background: #FF2D2D; border-radius: 7px; transform: rotate(-18deg) scaleX(0); }
+#mo05-dois { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 190px; opacity: 0; }
+#mo05-dois span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo05-w { color: #fff; font-weight: 900; font-size: 70px; text-shadow: 0 6px 24px rgba(0,0,0,0.6); }
+#mo05-s { color: #E3B341; display: inline-block; opacity: 0; }
+</style>
+<markup>
+<div id="mo05-g">
+  <div id="mo05-nbox"><div id="mo05-um">1</div><div id="mo05-risco"></div><div id="mo05-dois"><span class="lq-dourado-grad">2</span></div></div>
+  <div id="mo05-w">DESCANSO<span id="mo05-s">S</span></div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo05-g", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.05);
+// "agora": o 1 é riscado
+tl.fromTo("#mo05-risco", { rotation: -18, scaleX: 0 }, { rotation: -18, scaleX: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.77);
+// "dois": o 2 dourado bate por cima
+tl.fromTo(["#mo05-um", "#mo05-risco"], { opacity: 1 }, { opacity: 0, duration: 0.08, immediateRender: false }, 1.37);
+tl.set("#mo05-dois", { transformOrigin: "50% 50%" }, 1.37);
+tl.fromTo("#mo05-dois", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, 1.37);
+tl.fromTo("#mo05-s", { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.15, ease: "expo.out" }, 1.57);
+// o 2 voa para cima no corte
+tl.fromTo("#mo05-g", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

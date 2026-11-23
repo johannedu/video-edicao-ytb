@@ -1,0 +1,477 @@
+{
+ "gancho_fim": 7.3,
+ "tipo": "anúncio",
+ "fechamento_inicio": 48.533,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Já no frame 0, painel com o relógio do escritório girando rápido e a lista de tarefas do dia crescendo sem parar (cartões empilhando); kicker ADVOGADO no topo; em 'trabalhando demais' o relógio passa das 23h; em 'ainda não organizou' a pilha de cartões desmorona e se espalha",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "trabalhando",
+     "tempo": 1.9
+    },
+    {
+     "palavra": "demais",
+     "tempo": 2.4
+    },
+    {
+     "palavra": "organizou",
+     "tempo": 4.1
+    }
+   ],
+   "saida": "cartões espalhados são varridos para a tela cheia do mo02",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "acelera para dentro do rosto nos 0,22 s antes de 4,733"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "trabalha muito, mas sem processo",
+    "camadas": "fundo off-white; meio: pilha de cartões de tarefa; frente: relógio e kicker",
+    "camera_virtual": "tudo já em movimento no frame 0; deriva lenta para dentro da pilha",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "kicker ADVOGADO crava; ponteiros já girando"
+     },
+     {
+      "tempo": 2.4,
+      "o_que": "relógio bate 23h e treme"
+     },
+     {
+      "tempo": 4.1,
+      "o_que": "pilha desmorona"
+     }
+    ],
+    "heroi": "a pilha desmoronando",
+    "vida": "ponteiros girando rápido o tempo todo",
+    "saida": "cartões varridos para o mo02"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.733,
+   "fim": 7.3,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela off-white: um ícone de 'Próximo cliente' chega pela esquerda num caminho tracejado que se perde; frase 'como o próximo cliente vai ser atendido' palavra a palavra, 'atendido' em Garamond itálica azul; em 'atendido' o caminho termina num '?' que pulsa",
+   "gatilhos": [
+    {
+     "palavra": "próximo",
+     "tempo": 5.3
+    },
+    {
+     "palavra": "cliente",
+     "tempo": 5.7
+    },
+    {
+     "palavra": "atendido",
+     "tempo": 6.7
+    }
+   ],
+   "saida": "corte seco com flash leve no elemento",
+   "camera": {},
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "o cliente chega e não tem caminho definido",
+    "camadas": "fundo off-white; meio: caminho tracejado; frente: tipografia",
+    "camera_virtual": "segue o ícone do cliente pelo caminho, em velocidade constante",
+    "batidas": [
+     {
+      "tempo": 5.3,
+      "o_que": "cliente entra"
+     },
+     {
+      "tempo": 6.7,
+      "o_que": "caminho termina no ? (herói)"
+     }
+    ],
+    "heroi": "o ponto de interrogação no fim do caminho",
+    "vida": "tracejado correndo",
+    "saida": "corte seco"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 7.3,
+   "fim": 13.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul com uma enquete estilo story: 'Quem cuida do marketing no seu escritório?' entra em 'Quem'; as opções 'Uma agência', 'Uma equipe' e 'Eu, à noite' entram em cascata; em 'Eu, à noite' um dedo toca a última opção e a barra enche até 100% com uma lua pequena; em 'pra você' a opção pulsa",
+   "gatilhos": [
+    {
+     "palavra": "Quem",
+     "tempo": 7.4
+    },
+    {
+     "palavra": "marketing",
+     "tempo": 7.9
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 8.8
+    },
+    {
+     "palavra": "Eu",
+     "tempo": 10.6
+    },
+    {
+     "palavra": "noite",
+     "tempo": 10.9
+    },
+    {
+     "palavra": "você",
+     "tempo": 12.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 13,067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 13.067,
+   "fim": 16.833,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: sol pequeno entra em 'dia'; chips em pílula entram cada um na sua palavra e o grupo recentraliza: 'Atende' · 'Audiências' · 'Prazos'",
+   "gatilhos": [
+    {
+     "palavra": "dia",
+     "tempo": 13.5
+    },
+    {
+     "palavra": "atende",
+     "tempo": 14.3
+    },
+    {
+     "palavra": "audiências",
+     "tempo": 15.1
+    },
+    {
+     "palavra": "prazos",
+     "tempo": 16.3
+    }
+   ],
+   "saida": "chips caem no corte 16,833",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa dos chips"
+   }
+  },
+  {
+   "id": "mo05",
+   "inicio": 16.833,
+   "fim": 22.0,
+   "palco": "3",
+   "legenda": "normal",
+   "ideia": "Tela azul escura (noite) com celular no centro: em 'grava vídeo' a câmera do celular grava (bolinha vermelha); em 'impulsiona' o botão 'Impulsionar publicação' é tocado; em 'torcida' a tela vira a caixa de mensagens vazia, com os três pontinhos de 'digitando' aparecendo e sumindo em 'chamar' (ninguém chama)",
+   "gatilhos": [
+    {
+     "palavra": "noite",
+     "tempo": 17.0
+    },
+    {
+     "palavra": "grava",
+     "tempo": 17.8
+    },
+    {
+     "palavra": "impulsiona",
+     "tempo": 18.5
+    },
+    {
+     "palavra": "torcida",
+     "tempo": 20.2
+    },
+    {
+     "palavra": "chamar",
+     "tempo": 21.6
+    }
+   ],
+   "saida": "celular desce e sai; speed ramp para baixo",
+   "camera": {
+    "depois": "Johann chega de cima e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo06",
+   "inicio": 22.0,
+   "fim": 26.333,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel off-white com a agenda da semana cheia de blocos ('Audiência', 'Prazo', 'Cliente'); em 'divulgação' um bloco azul 'Divulgação' tenta entrar e não cabe; em 'sobrou' ele é espremido num cantinho minúsculo do fim do dia",
+   "gatilhos": [
+    {
+     "palavra": "divulgação",
+     "tempo": 22.4
+    },
+    {
+     "palavra": "dependendo",
+     "tempo": 23.7
+    },
+    {
+     "palavra": "tempo",
+     "tempo": 24.9
+    },
+    {
+     "palavra": "sobrou",
+     "tempo": 25.4
+    },
+    {
+     "palavra": "agenda",
+     "tempo": 25.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 26,333",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 26.333,
+   "fim": 30.9,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Em 'Laquila' o logo entra num card azul com brilho; em 'equipe inteira' o card abre e uma fileira de avatares estala em cascata; em 'comandar essa frente' a fileira ganha um selo 'Marketing do escritório'",
+   "gatilhos": [
+    {
+     "palavra": "Laquila",
+     "tempo": 26.5
+    },
+    {
+     "palavra": "equipe",
+     "tempo": 28.6
+    },
+    {
+     "palavra": "inteira",
+     "tempo": 28.9
+    },
+    {
+     "palavra": "comandar",
+     "tempo": 29.7
+    }
+   ],
+   "saida": "encolhe e some no corte 30,9",
+   "camera": {
+    "durante": "punch seco em Laquila (26,5)"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo08",
+   "inicio": 30.9,
+   "fim": 33.333,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul quadriculada: 'Com método e todo o acompanhamento' palavra a palavra, 'método' em Garamond itálica; dois losangos entram: 1 Método · 2 Acompanhamento",
+   "gatilhos": [
+    {
+     "palavra": "método",
+     "tempo": 31.3
+    },
+    {
+     "palavra": "acompanhamento",
+     "tempo": 32.6
+    }
+   ],
+   "saida": "speed ramp para cima",
+   "camera": {
+    "depois": "Johann chega de baixo, rápido, e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo09",
+   "inicio": 33.333,
+   "fim": 36.867,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase forte: Johann desfocado com 'nasceu dentro da advocacia' por cima, 'advocacia' em Garamond itálica, e um ícone de balança pequeno acima",
+   "gatilhos": [
+    {
+     "palavra": "assessoria",
+     "tempo": 33.7
+    },
+    {
+     "palavra": "nasceu",
+     "tempo": 34.5
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 36.1
+    }
+   ],
+   "saida": "desfoque some e o texto encolhe no corte 36,867",
+   "camera": {
+    "antes": "aproximação lenta durante a frase"
+   },
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo10",
+   "inicio": 36.867,
+   "fim": 42.9,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel off-white com duas raias lado a lado: 'Atender bem' (fila de atendimentos com check) e 'Desenvolver o escritório' (gráfico subindo); a primeira enche em 'atender bem', a segunda sobe em 'desenvolvendo', e as duas seguem andando juntas",
+   "gatilhos": [
+    {
+     "palavra": "rotina",
+     "tempo": 38.3
+    },
+    {
+     "palavra": "atender",
+     "tempo": 39.6
+    },
+    {
+     "palavra": "seguir",
+     "tempo": 40.6
+    },
+    {
+     "palavra": "desenvolvendo",
+     "tempo": 41.0
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 42.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 42,9",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo11",
+   "inicio": 42.9,
+   "fim": 48.533,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: card 'Gestão de tráfego' entra em 'gestão'; em 'responsáveis' três avatares se ligam ao card por linhas; em 'definidos' cada avatar ganha um check azul",
+   "gatilhos": [
+    {
+     "palavra": "organizar",
+     "tempo": 43.8
+    },
+    {
+     "palavra": "gestão",
+     "tempo": 44.9
+    },
+    {
+     "palavra": "responsáveis",
+     "tempo": 46.4
+    },
+    {
+     "palavra": "definidos",
+     "tempo": 47.9
+    }
+   ],
+   "saida": "para baixo no corte 48,533",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa do organograma"
+   }
+  },
+  {
+   "id": "mo12",
+   "inicio": 48.533,
+   "fim": 50.8,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA 1: botão 'Saiba Mais →' quica na parte de baixo em 'Clica', seta para baixo em 'embaixo'; em 'preencha nossa aplicação' o botão abre um formulário curto que se preenche sozinho",
+   "gatilhos": [
+    {
+     "palavra": "Clica",
+     "tempo": 48.6
+    },
+    {
+     "palavra": "embaixo",
+     "tempo": 48.9
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 49.5
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 50.0
+    }
+   ],
+   "saida": "formulário sobe e vira o painel do mo13",
+   "camera": {
+    "durante": "punch seco em Clica (48,6)"
+   }
+  },
+  {
+   "id": "mo13",
+   "inicio": 50.8,
+   "fim": 54.4,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "CTA 2: tela azul; 'conheça o método que está revolucionando a advocacia', 'método' em Garamond itálica, palavra a palavra; fecha com o logo da Laquila pequeno no topo",
+   "gatilhos": [
+    {
+     "palavra": "conheça",
+     "tempo": 50.9
+    },
+    {
+     "palavra": "método",
+     "tempo": 51.7
+    },
+    {
+     "palavra": "revolucionando",
+     "tempo": 52.4
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 53.6
+    }
+   ],
+   "saida": "fica até o fim (herói: logo)",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes de 50,8"
+   },
+   "painel": "azul",
+   "assets": [
+    "a01"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 26.5,
+   "palavra": "Laquila",
+   "o_que": "punch seco"
+  },
+  {
+   "tempo": 48.6,
+   "palavra": "Clica",
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "logo",
+   "busca": "Laquila",
+   "atual": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png"
+  }
+ ]
+}

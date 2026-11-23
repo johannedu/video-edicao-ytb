@@ -1,0 +1,51 @@
+<style>
+#mo08-g { position: absolute; left: 0; right: 0; top: 1115px; height: 230px; }
+#mo08-row { position: absolute; left: 50%; top: 0; width: 920px; margin-left: -460px; display: flex; justify-content: center; gap: 16px; }
+.mo08-c { white-space: nowrap; display: flex; align-items: center; justify-content: center; height: 84px; border: 3px solid #E3B341; border-radius: 999px;
+  background: rgba(14,14,16,0.92); color: #fff; font-weight: 800; font-size: 38px; box-shadow: 0 12px 30px rgba(0,0,0,0.45); opacity: 0; }
+#mo08-c1 { width: 300px; }
+#mo08-c2 { width: 280px; }
+#mo08-c3 { width: 300px; }
+#mo08-mu { position: absolute; left: 0; right: 0; top: 112px; display: flex; justify-content: center; align-items: center; gap: 18px; opacity: 0; }
+#mo08-mu .t { color: #fff; font-weight: 900; font-size: 52px; white-space: nowrap; text-shadow: 0 4px 20px rgba(0,0,0,0.6); }
+.mo08-ar { width: 54px; height: 70px; display: inline-block; }
+#mo08-ref { position: absolute; left: 50%; top: 110px; width: 640px; margin-left: -320px; height: 100px; display: flex; align-items: center; justify-content: center; gap: 16px;
+  font-weight: 900; font-size: 52px; white-space: nowrap; opacity: 0; }
+#mo08-rw { display: inline-block; }
+</style>
+<markup>
+<div id="mo08-g">
+  <div id="mo08-row">
+    <div id="mo08-c1" class="mo08-c">HORA EXTRA</div>
+    <div id="mo08-c2" class="mo08-c">COMISSÃO</div>
+    <div id="mo08-c3" class="mo08-c">CONVENÇÃO</div>
+  </div>
+  <div id="mo08-mu">
+    <svg id="mo08-up" class="mo08-ar" viewBox="0 0 54 70"><path d="M27 6 L48 32 H35 V64 H19 V32 H6 Z" fill="#E3B341"/></svg>
+    <span class="t">MUDAM A CONTA</span>
+    <svg id="mo08-dn" class="mo08-ar" viewBox="0 0 54 70"><path d="M27 64 L48 38 H35 V6 H19 V38 H6 Z" fill="#E3B341"/></svg>
+  </div>
+  <div id="mo08-ref" class="lq-card-dourado"><span>É SÓ</span><span id="mo08-rw">REFERÊNCIA</span></div>
+</div>
+</markup>
+<script>
+// três chips em cascata; o grupo se recentraliza a cada chegada (larguras fixas: 300, 280, 300, vão 16)
+tl.fromTo("#mo08-row", { x: 306 }, { x: 306, duration: 0.01 }, 0);
+tl.fromTo("#mo08-c1", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.7)" }, 0.03);
+tl.fromTo("#mo08-row", { x: 306 }, { x: 158, duration: 0.28, ease: "expo.out", immediateRender: false }, 0.83);
+tl.fromTo("#mo08-c2", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.7)" }, 0.83);
+tl.fromTo("#mo08-row", { x: 158 }, { x: 0, duration: 0.28, ease: "expo.out", immediateRender: false }, 1.83);
+tl.fromTo("#mo08-c3", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.7)" }, 1.83);
+// "mudam": setas ↕ animam a conta
+tl.fromTo("#mo08-mu", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 2.73);
+tl.fromTo("#mo08-up", { y: 0 }, { y: -12, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.8);
+tl.fromTo("#mo08-dn", { y: 0 }, { y: 12, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 2.8);
+// "É só referência": as setas saem, os chips apagam para 0,5 e a etiqueta dourada bate
+tl.fromTo("#mo08-mu", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power3.in", immediateRender: false }, 3.55);
+tl.fromTo("#mo08-row", { opacity: 1 }, { opacity: 0.5, duration: 0.15, immediateRender: false }, 3.6);
+tl.fromTo("#mo08-ref", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 3.6);
+tl.set("#mo08-rw", { transformOrigin: "50% 50%" }, 3.93);
+tl.fromTo("#mo08-rw", { scale: 1.45 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 3.93);
+// saída no corte
+tl.fromTo("#mo08-g", { y: 0, opacity: 1 }, { y: -100, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

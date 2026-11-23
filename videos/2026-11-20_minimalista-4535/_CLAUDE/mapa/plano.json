@@ -1,0 +1,55 @@
+{
+ "gancho_fim": 4.867,
+ "tipo": "anúncio",
+ "fechamento_inicio": 26.267,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 4.867,
+   "fim": 18.9,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o que a IA faz sozinha. Palavra a palavra 'Existe uma IA que converte o seu cliente'; depois a pilha das etapas (entrevista, documentos, confere, contrato pronto) fechando no 'sozinha' (madrugada, fim de semana, audiência)",
+   "fases": {
+    "palavra": {"texto": "Existe uma IA que converte o seu cliente", "inicio": 4.867},
+    "cards": [
+     {"palavra": "entrevista", "tempo": 8.4, "titulo": "ENTREVISTA", "descricao": "conversa com o cliente", "icone": "message-circle"},
+     {"palavra": "Pede", "tempo": 9.4, "titulo": "PEDE DOCUMENTOS", "descricao": "tudo o que o caso precisa", "icone": "file-stack"},
+     {"palavra": "confere", "tempo": 10.5, "titulo": "CONFERE CADA UM", "descricao": "assim que chega", "icone": "file-search"},
+     {"palavra": "contrato", "tempo": 12.9, "titulo": "CONTRATO PRONTO", "descricao": "para assinatura", "icone": "file-signature"},
+     {"palavra": "Sozinha", "tempo": 15.4, "titulo": "SOZINHA", "descricao": "madrugada, fim de semana, audiência", "icone": "moon"}
+    ],
+    "palavra_sob_pilha": "que faz a entrevista… → …na audiência (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 4.867},
+    {"palavra": "entrevista", "tempo": 8.4},
+    {"palavra": "Pede", "tempo": 9.4},
+    {"palavra": "confere", "tempo": 10.5},
+    {"palavra": "contrato", "tempo": 12.9},
+    {"palavra": "Sozinha", "tempo": 15.4}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 18,9 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano fechado parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'presta atenção no que eu vou te falar, porque isso não é normal', segue no fechado até a tela branca"},
+  {"tempo": 4.867, "palavra": "Existe", "o_que": "tela branca (mo01)"},
+  {"tempo": 18.9, "palavra": "Não é promessa", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 26.267, "palavra": "E nessa Black Friday", "o_que": "plano fechado (corte seco, câmera parada) · oferta 40% de desconto + CTA até o fim · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado trabalhista, presta atenção no que eu vou te falar, porque isso não é normal.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até a tela branca (4,9 s)"
+ }
+}

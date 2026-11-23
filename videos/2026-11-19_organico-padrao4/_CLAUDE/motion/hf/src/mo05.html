@@ -1,0 +1,40 @@
+<style>
+#mo05-car { position: absolute; left: 360px; top: 1150px; width: 360px; height: 120px; display: flex; align-items: center; justify-content: center;
+  border: 8px solid #E3B341; border-radius: 22px; color: #E3B341; font-weight: 900; font-size: 62px; letter-spacing: 0.06em; background: rgba(11,11,13,0.9);
+  box-shadow: 0 14px 36px rgba(0,0,0,0.5); opacity: 0; }
+.mo05-slot { position: absolute; left: 440px; width: 600px; top: 1152px; height: 116px; display: flex; align-items: center; justify-content: center; }
+.mo05-ch { display: inline-flex; align-items: center; gap: 14px; white-space: nowrap; border: 3px solid #E3B341; border-radius: 999px; padding: 14px 32px;
+  background: rgba(12,12,14,0.9); color: #fff; font-weight: 900; font-size: 44px; box-shadow: 0 12px 30px rgba(0,0,0,0.45); }
+.mo05-ch .d { color: #E3B341; display: inline-block; }
+.mo05-ch svg { width: 44px; height: 44px; flex: none; }
+</style>
+<markup>
+<div id="mo05-car">LIMINAR</div>
+<div id="mo05-s1" class="mo05-slot"><div class="mo05-ch">JORNADA <span class="d" id="mo05-824">8h24</span><svg viewBox="0 0 24 24" fill="none" stroke="#E3B341" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div></div>
+<div id="mo05-s2" class="mo05-slot"><div class="mo05-ch">SEM HORA <span class="d" id="mo05-ex">EXTRA</span></div></div>
+<div id="mo05-s3" class="mo05-slot"><div class="mo05-ch">MESMO SEM <span class="d" id="mo05-ac">ACORDO</span></div></div>
+</markup>
+<script>
+// "liminar": carimbo bate no centro
+tl.set("#mo05-car", { transformOrigin: "50% 50%" }, 0.3);
+tl.fromTo("#mo05-car", { scale: 2.2, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: -7, duration: 0.18, ease: "power4.in" }, 0.3);
+// "08:24": o carimbo vai para a esquerda, apaga a coadjuvante, e o chip da jornada entra
+tl.fromTo("#mo05-car", { x: 0 }, { x: -320, duration: 0.3, ease: "expo.out", immediateRender: false }, 1.1);
+tl.fromTo("#mo05-car", { opacity: 1 }, { opacity: 0.6, duration: 0.25, immediateRender: false }, 1.2);
+tl.fromTo("#mo05-s1", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.2);
+tl.set("#mo05-824", { transformOrigin: "50% 50%" }, 1.2);
+tl.fromTo("#mo05-824", { scale: 1.5 }, { scale: 1, duration: 0.22, ease: "back.out(2)", immediateRender: false }, 1.25);
+// "hora extra": troca de chip
+tl.fromTo("#mo05-s1", { y: 0, opacity: 1 }, { y: -50, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 2.85);
+tl.fromTo("#mo05-s2", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 3.0);
+tl.set("#mo05-ex", { transformOrigin: "50% 50%" }, 3.4);
+tl.fromTo("#mo05-ex", { scale: 1.5 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 3.4);
+// "Mesmo sem acordo": troca de chip, ACORDO bate
+tl.fromTo("#mo05-s2", { y: 0, opacity: 1 }, { y: -50, opacity: 0, duration: 0.15, ease: "power3.in", immediateRender: false }, 3.75);
+tl.fromTo("#mo05-s3", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 3.85);
+tl.set("#mo05-ac", { transformOrigin: "50% 50%" }, 4.6);
+tl.fromTo("#mo05-ac", { scale: 1.6 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 4.6);
+// tudo cai no corte
+tl.fromTo("#mo05-car", { y: 0, opacity: 0.6 }, { y: 140, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+tl.fromTo("#mo05-s3", { y: 0, opacity: 1 }, { y: 140, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

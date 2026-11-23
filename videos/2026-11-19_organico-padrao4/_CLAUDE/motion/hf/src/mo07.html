@@ -1,0 +1,41 @@
+<style>
+#mo07-cont { position: absolute; inset: 0; }
+#mo07-k { position: absolute; left: 0; right: 0; top: 460px; text-align: center; font-weight: 900; font-size: 66px; letter-spacing: 0.12em; white-space: nowrap; }
+#mo07-certo { display: inline-block; }
+#mo07-ap { position: absolute; left: 0; right: 0; top: 580px; text-align: center; color: #fff; font-weight: 800; font-size: 52px; letter-spacing: 0.2em; opacity: 0; }
+#mo07-16b, #mo07-16 { position: absolute; left: 0; right: 0; top: 700px; text-align: center; font-weight: 900; font-size: 330px; line-height: 1; }
+#mo07-16b { color: #E3B341; filter: blur(40px); opacity: 0; }
+#mo07-16 { opacity: 0; }
+#mo07-16 span, #mo07-dez span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo07-dez { position: absolute; left: 0; right: 0; top: 1060px; text-align: center; font-weight: 900; font-size: 120px; line-height: 1; white-space: nowrap; opacity: 0; }
+</style>
+<markup>
+<div class="lq-fundo-escuro"></div>
+<div id="mo07-cont">
+  <div id="mo07-k" class="lq-dourado lq-brilho-dourado">O QUE JÁ É <span id="mo07-certo">CERTO</span></div>
+  <div id="mo07-ap">A PARTIR DE</div>
+  <div id="mo07-16b" data-layout-allow-occlusion data-layout-allow-overlap>16</div>
+  <div id="mo07-16" data-layout-allow-occlusion data-layout-allow-overlap><span class="lq-dourado-grad">16</span></div>
+  <div id="mo07-dez"><span class="lq-dourado-grad">DE DEZEMBRO</span></div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo07-cont", { y: -300, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+tl.fromTo("#mo07-k", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.1);
+// "certo": pop
+tl.set("#mo07-certo", { transformOrigin: "50% 50%" }, 0.67);
+tl.fromTo("#mo07-certo", { scale: 1.5 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 0.67);
+// "a partir"
+tl.fromTo("#mo07-ap", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 1.27);
+// "16": gigante com brilho (herói)
+tl.fromTo("#mo07-k", { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 2.17);
+tl.set("#mo07-16", { transformOrigin: "50% 50%" }, 2.17);
+tl.fromTo("#mo07-16", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(1.8)" }, 2.17);
+tl.fromTo("#mo07-16b", { opacity: 0 }, { opacity: 0.85, duration: 0.12, ease: "power2.out" }, 2.19);
+tl.fromTo("#mo07-16b", { opacity: 0.85 }, { opacity: 0.35, duration: 0.45, ease: "power1.out", immediateRender: false }, 2.31);
+// "dezembro"
+tl.set("#mo07-dez", { transformOrigin: "50% 50%" }, 2.87);
+tl.fromTo("#mo07-dez", { y: 30, scale: 1.3, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(1.8)" }, 2.87);
+// speed ramp para baixo no corte
+tl.fromTo("#mo07-cont", { y: 0 }, { y: 700, duration: 0.24, ease: "power4.in", immediateRender: false }, D - 0.25);
+</script>

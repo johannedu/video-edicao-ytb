@@ -1,0 +1,212 @@
+{
+ "gancho_fim": 4.467,
+ "tipo": "orgânico",
+ "fechamento_inicio": 35.5,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0,
+   "fim": 4.467,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline do gancho: o fato que mexe na folga de quem assiste",
+   "headline": {
+    "texto": "2027 TEM 3 FERIADOS NO *SÁBADO*!",
+    "linhas": [
+     "2027 TEM 3 FERIADOS",
+     "NO *SÁBADO*!"
+    ],
+    "emoji": "🚨",
+    "saida": "sobe",
+    "alternativa": [
+     "2027 VAI MEXER",
+     "NA SUA *FOLGA*!"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(quadro 0)",
+     "tempo": 0
+    }
+   ],
+   "saida": "sobe e some em 5 quadros no corte",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 9.667,
+   "fim": 21.6,
+   "palco": "branca",
+   "painel": "preto quadriculado iluminado #060606",
+   "legenda": "some",
+   "ideia": "Tela preta: 'Agora, a parte boa' palavra a palavra (BOA em dourado) e a pilha dos feriados que viram fim de semana longo",
+   "fases": {
+    "palavra": {
+     "texto": "Agora, a parte boa.",
+     "inicio": 9.667
+    },
+    "destaques": [
+     "boa"
+    ],
+    "cards": [
+     {
+      "palavra": "Ano",
+      "tempo": 11.2,
+      "titulo": "ANO NOVO",
+      "descricao": "cai na sexta-feira",
+      "icone": "party-popper"
+     },
+     {
+      "palavra": "Sexta-feira",
+      "tempo": 12.1,
+      "titulo": "SEXTA-FEIRA SANTA",
+      "descricao": "cai na sexta-feira",
+      "icone": "church"
+     },
+     {
+      "palavra": "15",
+      "tempo": 14.5,
+      "titulo": "15 DE NOVEMBRO",
+      "descricao": "cai na segunda-feira",
+      "icone": "flag"
+     },
+     {
+      "palavra": "7",
+      "tempo": 17.8,
+      "titulo": "7 DE SETEMBRO",
+      "descricao": "cai na terça-feira",
+      "icone": "flag"
+     },
+     {
+      "palavra": "12",
+      "tempo": 18.8,
+      "titulo": "12 DE OUTUBRO",
+      "descricao": "cai na terça-feira",
+      "icone": "heart"
+     },
+     {
+      "palavra": "Finados",
+      "tempo": 19.9,
+      "titulo": "FINADOS",
+      "descricao": "cai na terça-feira",
+      "icone": "flower-2"
+     }
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 9.667
+    },
+    {
+     "palavra": "Ano",
+     "tempo": 11.2
+    },
+    {
+     "palavra": "Sexta-feira",
+     "tempo": 12.1
+    },
+    {
+     "palavra": "15",
+     "tempo": 14.5
+    },
+    {
+     "palavra": "7",
+     "tempo": 17.8
+    },
+    {
+     "palavra": "12",
+     "tempo": 18.8
+    },
+    {
+     "palavra": "Finados",
+     "tempo": 19.9
+    }
+   ],
+   "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+   "camera": {
+    "antes": "corte seco para os 2 quadros pretos",
+    "depois": "volta no plano fechado com flash de negativo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 35.5,
+   "fim": 38.1,
+   "palco": "lista",
+   "painel": "preto quadriculado iluminado #060606",
+   "legenda": "some",
+   "ideia": "Tela da lista completa dos feriados nacionais 2027 (pedido de Johann 20/11: ele fala 'a lista completa está na tela' e não havia nada), para printar/salvar",
+   "gatilhos": [
+    {
+     "palavra": "A lista completa",
+     "tempo": 35.5
+    }
+   ],
+   "saida": "sai de uma vez no corte com flash de negativo",
+   "camera": {
+    "antes": "corte seco para 2 quadros pretos",
+    "depois": "volta com flash de negativo e a headline do CTA"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 38.1,
+   "fim": 40.333,
+   "palco": "headline",
+   "legenda": "normal",
+   "ideia": "Headline volta no CTA: a pergunta para comentar",
+   "headline": {
+    "texto": "QUAL FERIADO VOCÊ QUER *EMENDAR*?",
+    "linhas": [
+     "QUAL FERIADO VOCÊ",
+     "QUER *EMENDAR*?"
+    ],
+    "emoji": "🚨",
+    "saida": "fica",
+    "alternativa": [
+     "SALVA ESSA LISTA",
+     "DE *2027*!"
+    ]
+   },
+   "gatilhos": [
+    {
+     "palavra": "(entrada do CTA)",
+     "tempo": 38.1
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "plano fechado, rosto abaixo da caixa"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "sábado",
+   "tempo": 8.1,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "direito",
+   "tempo": 22.6,
+   "o_que": "punch seco"
+  },
+  {
+   "palavra": "facultativo",
+   "tempo": 29.6,
+   "o_que": "punch seco"
+  }
+ ],
+ "assets": []
+}

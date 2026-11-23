@@ -1,0 +1,1569 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 2
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#mo01-w22",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 499.95,
+          "y": 1339,
+          "width": 80.1,
+          "height": 48
+        },
+        "time": 28.667,
+        "rect": {
+          "left": 499.95,
+          "top": 1339,
+          "right": 580.05,
+          "bottom": 1387,
+          "width": 80.1,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "todo",
+        "message": "<div> \"todo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.667,
+        "lastSeen": 28.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.667
+        ]
+      },
+      {
+        "selector": "#mo01-w33",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 499.52,
+          "y": 1339,
+          "width": 80.96,
+          "height": 48
+        },
+        "time": 32.489,
+        "rect": {
+          "left": 499.52,
+          "top": 1339,
+          "right": 580.48,
+          "bottom": 1387,
+          "width": 80.96,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "mais",
+        "message": "<div> \"mais\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.489,
+        "lastSeen": 32.489,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.489
+        ]
+      }
+    ],
+    "duration": 34.4,
+    "samples": [
+      1.911,
+      5.733,
+      9.556,
+      13.378,
+      17.2,
+      21.022,
+      24.844,
+      28.667,
+      32.489
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.911,
+      9.556,
+      17.2,
+      24.844,
+      32.489
+    ],
+    "checked": 8,
+    "passed": 8
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 25,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 17.95 s (0.00–17.95 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "seconds": 17.948,
+        "floorSeconds": 3,
+        "until": 17.948
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 34 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"na\" (1 word) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "na",
+        "selector": "#mo01-w00",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 502.41,
+          "y": 917.41,
+          "width": 75.17000000000002,
+          "height": 85
+        },
+        "time": 18.072,
+        "words": 1,
+        "seconds": 0.133,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 17.699,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.823,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.948,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.072,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 18.197,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 18.322,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.446,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.571,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"nós\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "nós",
+        "selector": "#mo01-w02",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 483.69,
+          "y": 917.41,
+          "width": 112.60999999999996,
+          "height": 85
+        },
+        "time": 18.735,
+        "words": 1,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 18.446,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.571,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.696,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.82,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 18.945,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 19.07,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.194,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.319,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"podemos\" (1 word) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "podemos",
+        "selector": "#mo01-w03",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 395.2,
+          "y": 917.41,
+          "width": 289.59999999999997,
+          "height": 85
+        },
+        "time": 18.968,
+        "words": 1,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 18.696,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.82,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.945,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.07,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 19.194,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 19.319,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 19.443,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.568,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.693,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tudo\" (1 word) is on screen 0.33 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "tudo",
+        "selector": "#mo01-w05",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 469.5,
+          "y": 917.41,
+          "width": 140.98000000000002,
+          "height": 85
+        },
+        "time": 19.84,
+        "words": 1,
+        "seconds": 0.327,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 19.568,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.817,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.942,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 20.067,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 20.191,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.316,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.441,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"para\" (1 word) is on screen 0.14 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "para",
+        "selector": "#mo01-w08",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 470.52,
+          "y": 917.41,
+          "width": 138.96000000000004,
+          "height": 85
+        },
+        "time": 21.5,
+        "words": 1,
+        "seconds": 0.14,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 21.188,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.313,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.438,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.562,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 21.687,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.812,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.936,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"os\" (1 word) is on screen 0.09 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "os",
+        "selector": "#mo01-w09",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 502.48,
+          "y": 917.41,
+          "width": 75.03999999999996,
+          "height": 85
+        },
+        "time": 21.64,
+        "words": 1,
+        "seconds": 0.094,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 21.313,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.438,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.562,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.687,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 21.812,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.936,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.061,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"nós\" (1 word) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "nós",
+        "selector": "#mo01-w13",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 483.69,
+          "y": 917.41,
+          "width": 112.60999999999996,
+          "height": 85
+        },
+        "time": 23.37,
+        "words": 1,
+        "seconds": 0.203,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 23.058,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.183,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.307,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.432,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 23.557,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 23.681,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.806,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.93,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"em\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "em",
+        "selector": "#mo01-w16",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 492.72,
+          "y": 917.41,
+          "width": 94.54999999999995,
+          "height": 85
+        },
+        "time": 24.803,
+        "words": 1,
+        "seconds": 0.102,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 24.429,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.554,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.678,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.803,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 24.928,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.052,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.177,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e",
+        "selector": "#mo01-w20",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 529.05,
+          "y": 1339,
+          "width": 21.889999999999986,
+          "height": 48
+        },
+        "time": 27.506,
+        "words": 1,
+        "seconds": 0.102,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 27.171,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.296,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.42,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.545,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 27.67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.794,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.919,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"todo\" (1 word) is on screen 0.17 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "todo",
+        "selector": "#mo01-w22",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 499.95,
+          "y": 1339,
+          "width": 80.09999999999997,
+          "height": 48
+        },
+        "time": 28.636,
+        "words": 1,
+        "seconds": 0.171,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 28.293,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.417,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.542,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.667,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 28.791,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 28.916,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.041,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.165,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"uma\" (1 word) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "uma",
+        "selector": "#mo01-w25",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 503,
+          "y": 1339,
+          "width": 74,
+          "height": 48
+        },
+        "time": 29.539,
+        "words": 1,
+        "seconds": 0.164,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 29.165,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.29,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.414,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.539,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 29.664,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 29.788,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.913,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.038,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"dessas\" (1 word) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "dessas",
+        "selector": "#mo01-w26",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 476.86,
+          "y": 1339,
+          "width": 126.27999999999997,
+          "height": 48
+        },
+        "time": 29.703,
+        "words": 1,
+        "seconds": 0.304,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 29.414,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.539,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.664,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.788,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 29.913,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 30.038,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.162,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.287,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"todos\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "todos",
+        "selector": "#mo01-w29",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 489.89,
+          "y": 1339,
+          "width": 100.20000000000005,
+          "height": 48
+        },
+        "time": 31.206,
+        "words": 1,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 30.91,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.035,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.159,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.284,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 31.409,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 31.533,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.658,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.783,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"os\" (1 word) is on screen 0.19 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "os",
+        "selector": "#mo01-w30",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 518.75,
+          "y": 1339,
+          "width": 42.48000000000002,
+          "height": 48
+        },
+        "time": 31.44,
+        "words": 1,
+        "seconds": 0.195,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 31.159,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.284,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.409,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.533,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 31.658,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.783,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.907,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"de\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "de",
+        "selector": "#mo01-w32",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 517.67,
+          "y": 1339,
+          "width": 44.639999999999986,
+          "height": 48
+        },
+        "time": 32.336,
+        "words": 1,
+        "seconds": 0.101,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.032,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.157,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.281,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.406,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 32.53,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.655,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.78,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mais\" (1 word) is on screen 0.26 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "mais",
+        "selector": "#mo01-w33",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 499.52,
+          "y": 1339,
+          "width": 80.96000000000004,
+          "height": 48
+        },
+        "time": 32.437,
+        "words": 1,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.157,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.281,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.406,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.53,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 32.655,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 32.78,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.904,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.029,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"de\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "de",
+        "selector": "#mo01-w34",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 517.67,
+          "y": 1339,
+          "width": 44.639999999999986,
+          "height": 48
+        },
+        "time": 32.702,
+        "words": 1,
+        "seconds": 0.233,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.406,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.53,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.655,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.78,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 32.904,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 33.029,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.154,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.278,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mil\" (1 word) is on screen 0.27 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "mil",
+        "selector": "#mo01-w35",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 516.16,
+          "y": 1339,
+          "width": 47.67999999999995,
+          "height": 48
+        },
+        "time": 32.935,
+        "words": 1,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.655,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.78,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.904,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.029,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 33.154,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 33.278,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.403,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.528,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"+1.000 CONTRATOS\" (2 words) is on screen 1.43 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "+1.000 CONTRATOS",
+        "selector": "#mo01-c3 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 273,
+          "y": 1125.82,
+          "width": 492.4100000000001,
+          "height": 60
+        },
+        "time": 33.029,
+        "words": 2,
+        "seconds": 1.433,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 32.655,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.78,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.904,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.029,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 33.154,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 33.278,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 33.403,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 33.901,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 34.026,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 34.151,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 34.275,
+            "opacity": 1,
+            "heightPx": 60
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"por mês, numa só operação\" (5 words) is on screen 1.43 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "por mês, numa só operação",
+        "selector": "#mo01-c3 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 273,
+          "y": 1191.37,
+          "width": 409.88,
+          "height": 40
+        },
+        "time": 33.029,
+        "words": 5,
+        "seconds": 1.433,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 32.655,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.78,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.904,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.029,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 33.154,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 33.278,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 33.403,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 33.901,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 34.026,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 34.151,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 34.275,
+            "opacity": 0.6,
+            "heightPx": 40
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"de\" (1 word) is on screen 0.12 s (±0.06 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "de",
+        "selector": "#mo01-w37",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 517.67,
+          "y": 1339,
+          "width": 44.639999999999986,
+          "height": 48
+        },
+        "time": 33.777,
+        "words": 1,
+        "seconds": 0.124,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.403,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.528,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.652,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.777,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 33.901,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.026,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.151,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"contrato\" (1 word) is on screen 0.56 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "contrato",
+        "selector": "#mo01-w38",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 466.44,
+          "y": 1339,
+          "width": 147.11999999999995,
+          "height": 48
+        },
+        "time": 33.901,
+        "words": 1,
+        "seconds": 0.561,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 33.528,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.652,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.777,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.901,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 34.026,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 34.151,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 34.275,
+            "opacity": 1,
+            "heightPx": 48
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 276
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

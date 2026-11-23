@@ -1,0 +1,57 @@
+<style>
+#mo07-ic { position: absolute; left: 70px; top: 1120px; width: 140px; height: 140px; border-radius: 30px; background: #F4F2EC;
+  box-shadow: 0 14px 34px rgba(0,0,0,0.45); display: flex; align-items: center; justify-content: center; border: 0 solid #E3B341; }
+#mo07-cad { position: absolute; right: -24px; top: -24px; width: 68px; height: 68px; border-radius: 50%; background: linear-gradient(160deg, #F2CC5E, #C9952F);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45); border: 4px solid #111; display: flex; align-items: center; justify-content: center; }
+#mo07-tr { position: absolute; left: 240px; top: 1120px; width: 770px; height: 140px; border-radius: 28px; background: rgba(14,14,16,0.92); border: 3px solid rgba(227,179,65,0.4);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+#mo07-casa { position: absolute; left: 34px; top: 26px; }
+#mo07-pred { position: absolute; right: 34px; top: 22px; opacity: 0; }
+#mo07-rota { position: absolute; left: 150px; width: 470px; top: 66px; height: 8px; background-image: linear-gradient(90deg, #E3B341 0 26px, transparent 26px 44px);
+  background-size: 44px 8px; border-radius: 4px; clip-path: inset(0 100% 0 0); }
+#mo07-dot { position: absolute; left: 150px; top: 56px; width: 28px; height: 28px; margin-left: -14px; border-radius: 50%; background: #fff; box-shadow: 0 0 18px rgba(227,179,65,0.9); opacity: 0; }
+#mo07-eq { position: absolute; left: 0; right: 0; top: 1272px; display: flex; justify-content: center; align-items: center; gap: 14px;
+  font-weight: 900; font-size: 46px; color: #E3B341; white-space: nowrap; text-shadow: 0 4px 20px rgba(0,0,0,0.75); opacity: 0; }
+#mo07-ck { flex: none; width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(160deg, #F2CC5E, #C9952F); display: flex; align-items: center; justify-content: center; }
+</style>
+<markup>
+<div id="mo07-ic" data-layout-allow-occlusion data-layout-allow-overlap>
+  <svg width="92" height="92" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 6 v16 a13 13 0 0 0 26 0 V6" stroke="#1A1A1E" stroke-width="5"/>
+    <circle cx="16" cy="6" r="3" fill="#1A1A1E"/><circle cx="42" cy="6" r="3" fill="#1A1A1E"/>
+    <path d="M29 35 v9 a10 10 0 0 0 20 0 v-6" stroke="#1A1A1E" stroke-width="5"/>
+    <circle cx="49" cy="33" r="7" fill="#E3B341" stroke="#1A1A1E" stroke-width="4"/>
+  </svg>
+  <div id="mo07-cad" data-layout-allow-occlusion data-layout-allow-overlap>
+    <svg width="36" height="42" viewBox="0 0 64 78"><path d="M17 38 V24 a15 15 0 0 1 30 0 V38" stroke="#111" stroke-width="8" fill="none" stroke-linecap="round"/><rect x="6" y="34" width="52" height="42" rx="9" fill="#111"/><circle cx="32" cy="53" r="6" fill="#E3B341"/></svg>
+  </div>
+</div>
+<div id="mo07-tr">
+  <svg id="mo07-casa" width="88" height="88" viewBox="0 0 64 64" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 30 L32 9 L56 30"/><path d="M15 25 V55 H49 V25"/><path d="M27 55 V40 H37 V55"/></svg>
+  <div id="mo07-rota"></div>
+  <div id="mo07-dot"></div>
+  <svg id="mo07-pred" width="92" height="96" viewBox="0 0 64 66" fill="none" stroke="#E3B341" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="6" width="40" height="56" rx="3"/><path d="M22 18h6M36 18h6M22 30h6M36 30h6M22 42h6M36 42h6"/><path d="M28 62 V52 H36 V62"/></svg>
+</div>
+<div id="mo07-eq"><span>= ACIDENTE DE TRABALHO</span><div id="mo07-ck"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+</markup>
+<script>
+// o ícone da doença já está na fileira (veio do mo06); "acidente": o card do trajeto entra com a casinha
+tl.fromTo("#mo07-tr", { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.15);
+// "caminho": a rota tracejada anda da casa até o trabalho
+tl.fromTo("#mo07-rota", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.9, ease: "power1.inOut" }, 1.05);
+tl.fromTo("#mo07-dot", { x: 0, opacity: 0 }, { x: 470, opacity: 1, duration: 0.9, ease: "power1.inOut" }, 1.05);
+// "trabalho": o prédio da empresa bate
+tl.set("#mo07-pred", { transformOrigin: "50% 100%" }, 1.95);
+tl.fromTo("#mo07-pred", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.2)", immediateRender: false }, 1.95);
+tl.fromTo("#mo07-dot", { opacity: 1 }, { opacity: 0, duration: 0.15, immediateRender: false }, 1.98);
+// "contar": os dois ícones dão um pulso
+tl.set(["#mo07-ic", "#mo07-tr"], { transformOrigin: "50% 50%" }, 3.35);
+tl.fromTo(["#mo07-ic", "#mo07-tr"], { scale: 1 }, { scale: 1.05, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.08, immediateRender: false }, 3.35);
+// "acidente": = ACIDENTE DE TRABALHO ✓ em dourado, bordas acendem
+tl.fromTo("#mo07-eq", { y: 20, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 3.95);
+tl.fromTo("#mo07-ic", { borderWidth: 0 }, { borderWidth: 5, duration: 0.15, immediateRender: false }, 3.95);
+tl.fromTo("#mo07-tr", { borderColor: "rgba(227,179,65,0.4)" }, { borderColor: "rgba(227,179,65,1)", duration: 0.15, immediateRender: false }, 3.95);
+tl.set("#mo07-ck", { transformOrigin: "50% 50%" }, 4.15);
+tl.fromTo("#mo07-ck", { scale: 1.6 }, { scale: 1, duration: 0.2, ease: "back.out(2.4)", immediateRender: false }, 4.15);
+tl.fromTo(["#mo07-ic", "#mo07-tr", "#mo07-eq"], { opacity: 1 }, { opacity: 0, y: 70, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

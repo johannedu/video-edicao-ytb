@@ -1,0 +1,122 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+#mo06-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo06-cont { position: absolute; inset: 0; }
+#mo06-k { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-weight: 900; font-size: 48px; letter-spacing: 0.18em; }
+.mo06-l { position: absolute; left: 80px; right: 80px; height: 170px; border-radius: 28px; background: rgba(20,20,24,0.92); border: 3px solid rgba(255,255,255,0.18);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.5); display: flex; align-items: center; gap: 34px; padding: 0 40px; }
+#mo06-l1 { top: 380px; } #mo06-l2 { top: 600px; }
+#mo06-l1 { border-color: rgba(227,179,65,0.8); }
+.mo06-ic { width: 100px; height: 100px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.08); }
+.mo06-ic svg { width: 60px; height: 60px; }
+#mo06-l1 .mo06-ic { background: linear-gradient(160deg, #F2CC5E, #C9952F); }
+.mo06-tx { display: flex; flex-direction: column; gap: 6px; white-space: nowrap; }
+.mo06-lb { color: rgba(255,255,255,0.7); font-weight: 800; font-size: 36px; letter-spacing: 0.16em; }
+.mo06-st { color: #fff; font-weight: 900; font-size: 58px; line-height: 1.05; opacity: 0; display: inline-block; }
+#mo06-l1 .mo06-st { color: #E3B341; }
+  </style>
+  <div id="root" data-composition-id="mo06" data-width="1080" data-height="1920">
+    <div id="mo06-cena" class="clip" data-start="0" data-duration="3.8" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo06-painel">
+  <div class="lq-fundo-escuro"></div>
+  <div id="mo06-cont">
+    <div id="mo06-k" class="lq-dourado lq-brilho-dourado">ONDE ESTÁ HOJE</div>
+    <div id="mo06-l1" class="mo06-l">
+      <div class="mo06-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+      <div class="mo06-tx"><span class="mo06-lb">LIMINAR</span><span class="mo06-st">VALE HOJE</span></div>
+    </div>
+    <div id="mo06-l2" class="mo06-l">
+      <div class="mo06-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v4.5L12 12l5-5.5V2M7 22v-4.5L12 12l5 5.5V22"/><path d="M9.5 19.5h5" stroke="#E3B341"/></svg></div>
+      <div class="mo06-tx"><span class="mo06-lb">PLENÁRIO</span><span class="mo06-st">VAI JULGAR</span></div>
+    </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.8;
+tl.fromTo("#mo06-cont", { y: -500, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+tl.fromTo("#mo06-k", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.1);
+// linha 1: "liminar" / "hoje"
+tl.fromTo("#mo06-l1", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.3);
+tl.set("#mo06-l1 .mo06-st", { transformOrigin: "0% 50%" }, 1.3);
+tl.fromTo("#mo06-l1 .mo06-st", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2)" }, 1.3);
+tl.set("#mo06-l1 .mo06-ic", { transformOrigin: "50% 50%" }, 1.3);
+tl.fromTo("#mo06-l1 .mo06-ic", { scale: 1 }, { scale: 1.18, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 1.3);
+// linha 2: "plenário" / "julgar"
+tl.fromTo("#mo06-l1", { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 2.2);
+tl.fromTo("#mo06-l2", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 2.2);
+tl.set("#mo06-l2 .mo06-st", { transformOrigin: "0% 50%" }, 3.3);
+tl.fromTo("#mo06-l2 .mo06-st", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2)" }, 3.3);
+tl.set("#mo06-l2 .mo06-ic svg", { transformOrigin: "50% 50%" }, 3.3);
+tl.fromTo("#mo06-l2 .mo06-ic svg", { rotation: 0 }, { rotation: 180, duration: 0.4, ease: "power3.inOut", immediateRender: false }, 3.3);
+// linha 3 (governo/decreto) tirada em 20/11: o decreto saiu em 19/11 (Decreto 13.173/2026)
+// conteúdo sobe no corte (fundo parado)
+tl.fromTo("#mo06-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false }, D - 0.27);
+    window.__timelines["mo06"] = tl;
+  </script>
+</template>

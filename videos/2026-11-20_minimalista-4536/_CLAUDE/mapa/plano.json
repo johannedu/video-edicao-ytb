@@ -1,0 +1,55 @@
+{
+ "gancho_fim": 4.7,
+ "tipo": "anúncio",
+ "fechamento_inicio": 31.167,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 16.9,
+   "fim": 31.167,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: atender os cinco ao mesmo tempo. Palavra a palavra 'Aí a pré-processual da Laquila atende cinco ao mesmo tempo'; depois a pilha das etapas (entrevista, documento, confere, contrato pronto) fechando no número (+1.000 contratos/mês)",
+   "fases": {
+    "palavra": {"texto": "Aí a pré-processual da Laquila atende cinco ao mesmo tempo", "inicio": 16.9},
+    "cards": [
+     {"palavra": "Entrevista", "tempo": 21.1, "titulo": "ENTREVISTA", "descricao": "os cinco ao mesmo tempo", "icone": "message-circle"},
+     {"palavra": "pede", "tempo": 21.9, "titulo": "PEDE DOCUMENTO", "descricao": "sem 'já respondo'", "icone": "file-stack"},
+     {"palavra": "confere", "tempo": 22.8, "titulo": "CONFERE", "descricao": "cada arquivo que chega", "icone": "file-search"},
+     {"palavra": "contrato", "tempo": 24.5, "titulo": "CONTRATO PRONTO", "descricao": "só para assinatura", "icone": "file-signature"},
+     {"palavra": "mil", "tempo": 29.8, "titulo": "+1.000 CONTRATOS", "descricao": "por mês, na nossa própria advocacia", "icone": "file-check"}
+    ],
+    "palavra_sob_pilha": "Entrevista… → …contratos por mês (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 16.9},
+    {"palavra": "Entrevista", "tempo": 21.1},
+    {"palavra": "pede", "tempo": 21.9},
+    {"palavra": "confere", "tempo": 22.8},
+    {"palavra": "contrato", "tempo": 24.5},
+    {"palavra": "mil", "tempo": 29.8}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 31,167 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano fechado, parado, para a oferta"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'o problema não é ter poucos clientes, é quando eles chegam'"},
+  {"tempo": 4.7, "palavra": "Chegam", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 16.9, "palavra": "Aí", "o_que": "tela branca (mo01)"},
+  {"tempo": 31.167, "palavra": "E nessa Black Friday", "o_que": "plano fechado (câmera parada) · oferta 40% de desconto + CTA até o fim · flash de saída"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado, o problema não é ter poucos clientes, o problema é quando eles chegam.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'quando eles chegam' (4,7 s)"
+ }
+}

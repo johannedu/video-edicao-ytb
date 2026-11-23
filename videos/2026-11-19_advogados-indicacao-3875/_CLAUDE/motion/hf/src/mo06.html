@@ -1,0 +1,67 @@
+<style>
+#mo06-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo06-cont { position: absolute; inset: 0; }
+#mo06-ag { position: absolute; left: 60px; right: 60px; top: 200px; height: 720px; padding: 30px 34px; }
+.mo06-h { display: flex; justify-content: space-between; align-items: center; }
+.mo06-h b { font-weight: 800; font-size: 44px; }
+.mo06-h span { font-weight: 700; font-size: 28px; color: #245FDE; background: #DCE6FB; padding: 8px 18px; border-radius: 999px; }
+#mo06-grade { position: absolute; left: 34px; right: 34px; top: 110px; bottom: 30px; display: flex; gap: 12px; }
+.mo06-col { flex: 1; position: relative; }
+.mo06-dia { height: 44px; font-weight: 800; font-size: 28px; color: #8A93A6; text-align: center; }
+.mo06-b { position: absolute; left: 0; right: 0; border-radius: 14px; background: #EEF1F7; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 28px; opacity: 0; }
+.mo06-b.e { background: #111; color: #fff; }
+.mo06-b.m { background: #DCE6FB; color: #245FDE; }
+#mo06-slot { position: absolute; left: 0; right: 0; top: 532px; height: 34px; border-radius: 10px; border: 3px dashed #245FDE; opacity: 0; }
+#mo06-div { position: absolute; left: 390px; top: 236px; width: 300px; height: 96px; border-radius: 18px; background: #245FDE; color: #fff; font-weight: 800; font-size: 36px;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 16px 36px rgba(36,95,222,0.4); opacity: 0; z-index: 5; }
+</style>
+<markup>
+<div id="mo06-painel">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo06-cont">
+    <div id="mo06-ag" class="lq-card">
+      <div class="mo06-h"><b>Sua agenda</b><span>esta semana</span></div>
+      <div id="mo06-grade">
+        <div class="mo06-col"><div class="mo06-dia">SEG</div>
+          <div class="mo06-b e" style="top:44px;height:150px">Audiência</div><div class="mo06-b" style="top:204px;height:120px">Prazo</div><div class="mo06-b m" style="top:334px;height:232px">Cliente</div></div>
+        <div class="mo06-col"><div class="mo06-dia">TER</div>
+          <div class="mo06-b m" style="top:44px;height:120px">Cliente</div><div class="mo06-b e" style="top:174px;height:200px">Audiência</div><div class="mo06-b" style="top:384px;height:182px">Prazo</div></div>
+        <div class="mo06-col"><div class="mo06-dia">QUA</div>
+          <div class="mo06-b" style="top:44px;height:180px">Prazo</div><div class="mo06-b m" style="top:234px;height:140px">Cliente</div><div class="mo06-b e" style="top:384px;height:182px">Audiência</div></div>
+        <div class="mo06-col"><div class="mo06-dia">QUI</div>
+          <div class="mo06-b e" style="top:44px;height:220px">Audiência</div><div class="mo06-b m" style="top:274px;height:120px">Cliente</div><div class="mo06-b" style="top:404px;height:162px">Prazo</div></div>
+        <div class="mo06-col" id="mo06-sex"><div class="mo06-dia">SEX</div>
+          <div class="mo06-b" style="top:44px;height:140px">Prazo</div><div class="mo06-b e" style="top:194px;height:160px">Audiência</div><div class="mo06-b m" style="top:364px;height:158px">Cliente</div>
+          <div id="mo06-slot"></div></div>
+      </div>
+    </div>
+    <div id="mo06-div">Divulgação</div>
+  </div>
+</div>
+</markup>
+<script>
+// o fundo do painel fica parado; o conteúdo desce
+tl.fromTo("#mo06-cont", { y: -700, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out", lazy: false }, 0);
+// a agenda já vem cheia: blocos estalam em cascata rápida
+gsap.utils.toArray("#mo06-grade .mo06-b").forEach((el, i) => {
+  tl.fromTo(el, { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(1.8)", lazy: false }, 0.12 + i * 0.025);
+});
+// "divulgação": o bloco azul aparece por cima, procurando lugar
+tl.fromTo("#mo06-div", { y: -80, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)", lazy: false }, 0.4);
+// "dependendo": tenta entrar na terça e é empurrado de volta
+tl.fromTo("#mo06-div", { x: 0, y: 0 }, { x: -130, y: 140, duration: 0.35, ease: "power3.inOut", immediateRender: false, lazy: false }, 1.6);
+tl.fromTo("#mo06-div", { x: -130, y: 140 }, { x: -90, y: 70, duration: 0.25, ease: "back.out(3)", immediateRender: false, lazy: false }, 1.95);
+tl.fromTo("#mo06-div", { rotation: 0 }, { rotation: -4, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false, lazy: false }, 1.95);
+// "tempo": tenta a quinta, também não cabe
+tl.fromTo("#mo06-div", { x: -90, y: 70 }, { x: 250, y: 180, duration: 0.35, ease: "power3.inOut", immediateRender: false, lazy: false }, 2.6);
+tl.fromTo("#mo06-div", { x: 250, y: 180 }, { x: 280, y: 110, duration: 0.25, ease: "back.out(3)", immediateRender: false, lazy: false }, 2.95);
+// "sobrou": é espremido no cantinho do fim de sexta
+tl.fromTo("#mo06-slot", { opacity: 0 }, { opacity: 1, duration: 0.15, lazy: false }, 3.2);
+tl.set("#mo06-div", { transformOrigin: "50% 50%" }, 3.35);
+tl.fromTo("#mo06-div", { x: 280, y: 110, scaleX: 1, scaleY: 1 }, { x: 362, y: 571, scaleX: 0.56, scaleY: 0.33, duration: 0.4, ease: "power3.in", immediateRender: false, lazy: false }, 3.35);
+tl.fromTo("#mo06-div", { color: "#fff" }, { color: "rgba(255,255,255,0)", duration: 0.2, immediateRender: false, lazy: false }, 3.45);
+// "agenda": o bloquinho pisca
+tl.fromTo("#mo06-div", { opacity: 1 }, { opacity: 0.35, duration: 0.12, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false, lazy: false }, 3.85);
+// saída: o conteúdo sobe no corte
+tl.fromTo("#mo06-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false, lazy: false }, D - 0.27);
+</script>

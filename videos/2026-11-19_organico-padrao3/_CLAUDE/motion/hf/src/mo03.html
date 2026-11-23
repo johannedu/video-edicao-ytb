@@ -1,0 +1,45 @@
+<style>
+#mo03-chips { position: absolute; left: 0; right: 0; top: 1140px; display: flex; justify-content: center; gap: 26px; }
+.mo03-ch { position: relative; display: inline-flex; align-items: center; white-space: nowrap; border-radius: 999px; padding: 14px 36px; font-weight: 900; font-size: 48px;
+  background: rgba(12,12,14,0.9); }
+#mo03-trab { border: 3px solid rgba(255,255,255,0.85); color: #fff; }
+#mo03-folga { border: 3px solid #E3B341; color: #E3B341; }
+#mo03-r { position: absolute; left: 20px; right: 20px; top: 50%; height: 9px; margin-top: -4px; border-radius: 5px; background: #FF2D2D; transform: scaleX(0); transform-origin: 0 50%; }
+#mo03-g { position: absolute; left: 0; right: 0; top: 1110px; display: flex; justify-content: center; align-items: center; gap: 28px; }
+#mo03-x2w { position: relative; width: 250px; height: 210px; }
+.mo03-x2 { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 190px; line-height: 1; }
+.mo03-x2 span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo03-x2b { color: #E3B341; filter: blur(36px); opacity: 0; }
+#mo03-x2 { opacity: 0; }
+#mo03-lab { font-weight: 900; font-size: 58px; line-height: 1.05; color: #fff; text-shadow: 0 6px 24px rgba(0,0,0,0.6); white-space: nowrap; }
+#mo03-l1, #mo03-l2 { opacity: 0; }
+#mo03-l2 { color: #E3B341; }
+</style>
+<markup>
+<div id="mo03-chips">
+  <div id="mo03-trab" class="mo03-ch">TRABALHOU</div>
+  <div id="mo03-folga" class="mo03-ch">FOLGA<div id="mo03-r"></div></div>
+</div>
+<div id="mo03-g">
+  <div id="mo03-x2w"><div id="mo03-x2b" data-layout-ignore class="mo03-x2">x2</div><div id="mo03-x2" class="mo03-x2"><span class="lq-dourado-grad">x2</span></div></div>
+  <div id="mo03-lab"><div id="mo03-l1">PAGAMENTO</div><div id="mo03-l2">EM DOBRO</div></div>
+</div>
+</markup>
+<script>
+// "Trabalhou"
+tl.fromTo("#mo03-trab", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 0.06);
+// "não teve folga": FOLGA entra e é riscada
+tl.fromTo("#mo03-folga", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.2);
+tl.fromTo("#mo03-r", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out", immediateRender: false }, 1.55);
+tl.fromTo("#mo03-folga", { color: "#E3B341" }, { color: "rgba(227,179,65,0.55)", duration: 0.15, immediateRender: false }, 1.6);
+// "pagamento": os chips saem e o rótulo entra
+tl.fromTo("#mo03-chips", { y: 0, opacity: 1 }, { y: -60, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 2.45);
+tl.fromTo("#mo03-l1", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 2.633);
+// "dobro": x2 gigante bate (herói)
+tl.set("#mo03-x2", { transformOrigin: "50% 50%" }, 3.133);
+tl.fromTo("#mo03-x2", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2.2)" }, 3.133);
+tl.fromTo("#mo03-x2b", { opacity: 0 }, { opacity: 0.7, duration: 0.15, ease: "power2.out" }, 3.15);
+tl.fromTo("#mo03-l2", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 3.133);
+// sai no corte
+tl.fromTo("#mo03-g", { y: 0, opacity: 1 }, { y: -140, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.19);
+</script>

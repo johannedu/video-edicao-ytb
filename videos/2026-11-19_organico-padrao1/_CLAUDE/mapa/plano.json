@@ -1,0 +1,464 @@
+{
+ "gancho_fim": 6.0,
+ "tipo": "orgânico",
+ "fechamento_inicio": 45.3,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 6.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "HEADLINE no frame 0 (faixa preta acima da cabeça): '🚨 A PEGADINHA DA FALTA NA ESCALA 5x2!' com PEGADINHA em vermelho; segura até 3,9 s e sai seca para cima. Embaixo, sob a legenda: semana de 7 quadradinhos (5 brancos 'trabalho' + 2 dourados 'descanso') entra em cascata em 'cinco por dois'; em 'falta' um dia útil fica vermelho com X; em 'três dias' o X 'contamina' os 2 descansos e surge '-3 DIAS' em vermelho com pop",
+   "gatilhos": [
+    {
+     "palavra": "Escala",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "cinco",
+     "tempo": 0.5
+    },
+    {
+     "palavra": "pegadinha",
+     "tempo": 1.7
+    },
+    {
+     "palavra": "falta",
+     "tempo": 3.2
+    },
+    {
+     "palavra": "três",
+     "tempo": 5.2
+    },
+    {
+     "palavra": "dias",
+     "tempo": 5.5
+    }
+   ],
+   "saida": "semana encolhe e cai rápido no corte 6,0",
+   "camera": {
+    "durante": "rosto sobe ~50 px por causa da semana embaixo; punch 1,08× em 'pegadinha'",
+    "antes": "acelera nos 0,22 s antes do corte 6,0 (vem tela de troca)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "storyboard": {
+    "conceito": "uma falta que vira três: a semana 5x2 sendo 'comida' pelo X",
+    "camadas": "topo: headline preta; meio: Johann; baixo: faixa da semana (7 blocos) + legenda",
+    "camera_virtual": "nenhuma (palco 1); a peça respira com escala 1→1,03 lenta",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "headline crava no frame 0"
+     },
+     {
+      "tempo": 0.5,
+      "o_que": "7 blocos em cascata (2 f)"
+     },
+     {
+      "tempo": 1.7,
+      "o_que": "PEGADINHA vermelha bate"
+     },
+     {
+      "tempo": 3.2,
+      "o_que": "X vermelho no dia útil"
+     },
+     {
+      "tempo": 5.2,
+      "o_que": "X se espalha nos 2 descansos + '-3 DIAS' pop (herói)"
+     }
+    ],
+    "heroi": "o '-3 DIAS' vermelho",
+    "vida": "luz dourada passando nos blocos de descanso",
+    "saida": "cai e encolhe no corte"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 6.0,
+   "fim": 8.667,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca escura quadriculada: kicker 'CALMA' dourado; frase 'NO FIM EU TE MOSTRO COMO NÃO PERDER' palavra a palavra em branco e 'NENHUM' gigante em Garamond itálica dourada; o '-3' do item anterior vira '0 DIAS' dourado no 'nenhum'",
+   "gatilhos": [
+    {
+     "palavra": "Calma",
+     "tempo": 6.1
+    },
+    {
+     "palavra": "fim",
+     "tempo": 6.8
+    },
+    {
+     "palavra": "perder",
+     "tempo": 8.1
+    },
+    {
+     "palavra": "nenhum",
+     "tempo": 8.4
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 8,667",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo03",
+   "inicio": 8.667,
+   "fim": 13.4,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: folha de calendário 'DEZ' vira e crava '16' dourado em '16'; abaixo, a semana se monta conforme a fala: 5 blocos 'TRABALHO' brancos em 'Cinco dias de trabalho' e 2 blocos 'DESCANSO' dourados em 'dois de descanso'; selo '5x2' no canto",
+   "gatilhos": [
+    {
+     "palavra": "16",
+     "tempo": 8.9
+    },
+    {
+     "palavra": "dezembro",
+     "tempo": 9.3
+    },
+    {
+     "palavra": "cinco",
+     "tempo": 10.2
+    },
+    {
+     "palavra": "trabalho",
+     "tempo": 11.7
+    },
+    {
+     "palavra": "descanso",
+     "tempo": 12.8
+    }
+   ],
+   "saida": "painel sobe e sai no corte 13,4",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo04",
+   "inicio": 13.4,
+   "fim": 18.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chip vermelho 'FALTA SEM JUSTIFICATIVA' entra em 'Falta'; em 'dia' e 'descanso' dois blocos (DIA + DSR) caem da semana para dentro do chip; em '605' selo dourado 'LEI 605/49' bate e fica ≥0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "Falta",
+     "tempo": 13.5
+    },
+    {
+     "palavra": "dia",
+     "tempo": 15.9
+    },
+    {
+     "palavra": "descanso",
+     "tempo": 16.5
+    },
+    {
+     "palavra": "605",
+     "tempo": 18.3
+    }
+   ],
+   "saida": "selo some com o corte 18,933",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 18.933,
+   "fim": 21.133,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Número '1 DESCANSO' sob a legenda; em 'dois' o 1 é riscado e um '2' dourado gigante (gradiente) bate por cima: 'AGORA SÃO 2 DESCANSOS'",
+   "gatilhos": [
+    {
+     "palavra": "agora",
+     "tempo": 19.7
+    },
+    {
+     "palavra": "dois",
+     "tempo": 20.3
+    },
+    {
+     "palavra": "descansos",
+     "tempo": 20.5
+    }
+   ],
+   "saida": "o 2 voa para cima e vira o começo da conta do mo06",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 21.133,
+   "fim": 26.3,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'A CONTA QUE VIRALIZOU' (VIRALIZOU com ícone 🔥 pequeno); conta montada palavra a palavra: '1 DIA DE FALTA' + '2 DESCANSOS' = '3 DIAS' em número gigante dourado com gradiente que bate em 'três'",
+   "gatilhos": [
+    {
+     "palavra": "conta",
+     "tempo": 21.7
+    },
+    {
+     "palavra": "viralizou",
+     "tempo": 22.3
+    },
+    {
+     "palavra": "falta",
+     "tempo": 23.7
+    },
+    {
+     "palavra": "dois",
+     "tempo": 24.6
+    },
+    {
+     "palavra": "três",
+     "tempo": 25.5
+    }
+   ],
+   "saida": "corte seco para o desfocado do mo07",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo07",
+   "inicio": 26.3,
+   "fim": 28.867,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase: Johann desfocado, frase 'ISSO NÃO É UMA REGRA PRONTA' em branco com 'REGRA PRONTA' em Garamond itálica dourada; um carimbo vermelho 'NÃO' bate em 'não'",
+   "gatilhos": [
+    {
+     "palavra": "olha",
+     "tempo": 26.7
+    },
+    {
+     "palavra": "não",
+     "tempo": 27.4
+    },
+    {
+     "palavra": "regra",
+     "tempo": 28.0
+    },
+    {
+     "palavra": "pronta",
+     "tempo": 28.4
+    }
+   ],
+   "saida": "texto sai para cima e o foco volta no corte 28,867",
+   "camera": {
+    "durante": "câmera desfocada e parada, aproximação lenta por baixo do texto"
+   },
+   "assets": [],
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo08",
+   "inicio": 28.867,
+   "fim": 31.867,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Dois chips escuros entram em cascata sob a legenda: 'LEI NOVA' em 'lei' e 'DECISÃO DO TST' em 'decisão'; cada um é riscado por um traço vermelho na hora",
+   "gatilhos": [
+    {
+     "palavra": "lei",
+     "tempo": 29.6
+    },
+    {
+     "palavra": "nova",
+     "tempo": 29.9
+    },
+    {
+     "palavra": "decisão",
+     "tempo": 30.6
+    },
+    {
+     "palavra": "TST",
+     "tempo": 31.3
+    }
+   ],
+   "saida": "chips caem no corte 31,867",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 31.867,
+   "fim": 35.6,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: contracheque (holerite) escuro com uma linha 'Desconto: falta + 2 DSR … -3 dias' piscando vermelho; em 'automático' um carimbo dourado 'NÃO É AUTOMÁTICO' bate inclinado sobre a linha",
+   "gatilhos": [
+    {
+     "palavra": "aceite",
+     "tempo": 32.8
+    },
+    {
+     "palavra": "desconto",
+     "tempo": 33.8
+    },
+    {
+     "palavra": "automático",
+     "tempo": 34.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 35,6",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo10",
+   "inicio": 35.6,
+   "fim": 38.5,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca (ápice): kicker 'O JEITO DE NÃO PERDER NADA:' palavra a palavra; em 'justificar' a palavra 'JUSTIFICAR' entra gigante em Creato Black dourada com gradiente e flash curto no próprio texto",
+   "gatilhos": [
+    {
+     "palavra": "jeito",
+     "tempo": 35.9
+    },
+    {
+     "palavra": "perder",
+     "tempo": 37.0
+    },
+    {
+     "palavra": "justificar",
+     "tempo": 37.8
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 38,5",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo11",
+   "inicio": 38.5,
+   "fim": 45.3,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Dois documentos pequenos entram sob a legenda: 'ATESTADO' em 'Atestado' e 'ART. 473 · CLT' em '473'; em 'Protegem' um escudo dourado envolve os dois e aparecem 'DIA ✓' em 'dia' e 'DESCANSO ✓' em 'descanso'",
+   "gatilhos": [
+    {
+     "palavra": "Atestado",
+     "tempo": 38.6
+    },
+    {
+     "palavra": "473",
+     "tempo": 41.0
+    },
+    {
+     "palavra": "CLT",
+     "tempo": 42.4
+    },
+    {
+     "palavra": "Protegem",
+     "tempo": 43.0
+    },
+    {
+     "palavra": "dia",
+     "tempo": 44.1
+    },
+    {
+     "palavra": "descanso",
+     "tempo": 44.7
+    }
+   ],
+   "saida": "escudo encolhe e some no corte 45,3",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo12",
+   "inicio": 45.3,
+   "fim": 49.1,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: caixa de comentário escura entra em 'empresa' com a pergunta 'Sua empresa já avisou?'; em 'Comente' o campo digita 'SIM' e depois 'NÃO' (botões dourados que piscam um de cada vez); logo Laquila branco entra no topo nos últimos 0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "empresa",
+     "tempo": 45.5
+    },
+    {
+     "palavra": "avisou",
+     "tempo": 46.3
+    },
+    {
+     "palavra": "Comente",
+     "tempo": 47.9
+    },
+    {
+     "palavra": "sim",
+     "tempo": 48.5
+    },
+    {
+     "palavra": "não",
+     "tempo": 48.8
+    }
+   ],
+   "saida": "logo segura até o fim",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "viralizou",
+   "tempo": 22.3,
+   "o_que": "(sob tela cheia: nada)"
+  },
+  {
+   "palavra": "justificativa",
+   "tempo": 13.9,
+   "o_que": "punch seco 1,08×"
+  },
+  {
+   "palavra": "Protegem",
+   "tempo": 43.0,
+   "o_que": "punch 1,08×"
+  }
+ ],
+ "assets": []
+}

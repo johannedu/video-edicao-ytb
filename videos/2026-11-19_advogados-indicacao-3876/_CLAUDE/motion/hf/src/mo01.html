@@ -1,0 +1,22 @@
+<style>
+#mo01-wrap { position: absolute; left: 0; right: 0; top: 200px; text-align: center; }
+#mo01-k { display: inline-block; font-weight: 900; font-size: 142px; letter-spacing: -0.01em; color: #245FDE;
+  text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+#mo01-bar { position: absolute; left: 50%; top: 178px; width: 360px; height: 12px; margin-left: -180px; border-radius: 8px; background: #245FDE; box-shadow: 0 0 22px rgba(36,95,222,0.6); }
+</style>
+<markup>
+<div id="mo01-wrap">
+  <div id="mo01-k">ADVOGADO</div>
+  <div id="mo01-bar"></div>
+</div>
+</markup>
+<script>
+// já entra em movimento no frame 0 (é o gancho e a miniatura)
+tl.fromTo("#mo01-k", { y: -70, scale: 1.1, opacity: 0.25, filter: "blur(10px)" },
+  { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 0);
+tl.fromTo("#mo01-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power3.out" }, 0.18);
+// vida: cresce devagar
+tl.fromTo("#mo01-wrap", { scale: 1 }, { scale: 1.035, duration: 1.4, ease: "none" }, 0.3);
+// saída para cima, no corte
+tl.fromTo("#mo01-wrap", { y: 0, opacity: 1 }, { y: -150, opacity: 0, duration: 0.22, ease: "power3.in", immediateRender: false }, D - 0.26);
+</script>

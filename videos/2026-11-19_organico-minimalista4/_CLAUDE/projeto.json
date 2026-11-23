@@ -1,0 +1,1063 @@
+{
+  "projeto": "2026-11-19_organico-minimalista4",
+  "perfil": "organico",
+  "criado_em": "2026-11-19",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Normalização interrompida em 19/11 (lenta em 4K). Recomeçar em 1440×2560 quando Johann pedir; arquivo incompleto em _CLAUDE/_lixo.",
+      "aberta": false,
+      "criada": "2026-11-19T17:17"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "0ce137ec4bba"
+    },
+    "mapa": {
+      "cortes": "341a3d549d3b"
+    },
+    "motion": {
+      "cortes": "341a3d549d3b",
+      "motions.plano": "931a2dd7b5c4"
+    },
+    "camera": {
+      "cortes": "341a3d549d3b",
+      "motions.itens": "670343f9e734"
+    },
+    "legendas": {
+      "cortes": "341a3d549d3b",
+      "motions.itens": "670343f9e734"
+    },
+    "som": {
+      "cortes": "341a3d549d3b",
+      "motions.itens": "670343f9e734",
+      "camera": "4ed1902dc738"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "../../videos-brutos/organico-minimalista4.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/organico-minimalista4_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/organico-minimalista4_16k.wav",
+    "info": {
+      "duracao": 215.267,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, 4K→1080, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -23.3,
+      "speaker_0": -41.2
+    },
+    "n_palavras": 469,
+    "n_frases": 86,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)"
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 3,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 13.8667,
+        "fim": 15.5,
+        "texto": "A empresa pode recusar",
+        "de": "w0020",
+        "ate": "w0023"
+      },
+      {
+        "id": "s002",
+        "inicio": 15.6667,
+        "fim": 17.5667,
+        "texto": "atestado sem CID?",
+        "de": "w0024",
+        "ate": "w0026"
+      },
+      {
+        "id": "s003",
+        "inicio": 22.2333,
+        "fim": 26.4667,
+        "texto": "10 pontos rápidos e o décimo é o que mais salva a gente.",
+        "de": "w0039",
+        "ate": "w0051"
+      },
+      {
+        "id": "s004",
+        "inicio": 33.4333,
+        "fim": 33.7333,
+        "texto": "Um:",
+        "de": "w0069",
+        "ate": "w0069"
+      },
+      {
+        "id": "s005",
+        "inicio": 34.1,
+        "fim": 37.7,
+        "texto": "justifica a falta e protege o descanso da semana.",
+        "de": "w0070",
+        "ate": "w0078"
+      },
+      {
+        "id": "s006",
+        "inicio": 40.3667,
+        "fim": 40.9333,
+        "texto": "Dois:",
+        "de": "w0084",
+        "ate": "w0084"
+      },
+      {
+        "id": "s007",
+        "inicio": 41.2,
+        "fim": 41.8,
+        "texto": "CID",
+        "de": "w0085",
+        "ate": "w0085"
+      },
+      {
+        "id": "s008",
+        "inicio": 42.3333,
+        "fim": 43.4667,
+        "texto": "não é obrigatório.",
+        "de": "w0086",
+        "ate": "w0088"
+      },
+      {
+        "id": "s009",
+        "inicio": 51.0333,
+        "fim": 51.6,
+        "texto": "Três:",
+        "de": "w0102",
+        "ate": "w0102"
+      },
+      {
+        "id": "s010",
+        "inicio": 51.9,
+        "fim": 55.6333,
+        "texto": "diagnóstico só entra com a sua autorização.",
+        "de": "w0103",
+        "ate": "w0109"
+      },
+      {
+        "id": "s011",
+        "inicio": 60.5667,
+        "fim": 61.1,
+        "texto": "Quatro:",
+        "de": "w0121",
+        "ate": "w0121"
+      },
+      {
+        "id": "s012",
+        "inicio": 61.3333,
+        "fim": 62.0,
+        "texto": "você",
+        "de": "w0122",
+        "ate": "w0122"
+      },
+      {
+        "id": "s013",
+        "inicio": 62.2333,
+        "fim": 64.5667,
+        "texto": "pode pedir para o médico não colocar.",
+        "de": "w0123",
+        "ate": "w0129"
+      },
+      {
+        "id": "s014",
+        "inicio": 71.0333,
+        "fim": 71.6333,
+        "texto": "Cinco:",
+        "de": "w0150",
+        "ate": "w0150"
+      },
+      {
+        "id": "s015",
+        "inicio": 71.8333,
+        "fim": 76.7667,
+        "texto": "em regra, a empresa não pode recusar somente pela falta do CID.",
+        "de": "w0151",
+        "ate": "w0162"
+      },
+      {
+        "id": "s016",
+        "inicio": 85.7667,
+        "fim": 86.3333,
+        "texto": "Seis:",
+        "de": "w0183",
+        "ate": "w0183"
+      },
+      {
+        "id": "s017",
+        "inicio": 86.6,
+        "fim": 90.5,
+        "texto": "precisa ter o nome do médico, registro e data do afastamento.",
+        "de": "w0184",
+        "ate": "w0194"
+      },
+      {
+        "id": "s018",
+        "inicio": 95.9667,
+        "fim": 96.5,
+        "texto": "Sete:",
+        "de": "w0203",
+        "ate": "w0203"
+      },
+      {
+        "id": "s019",
+        "inicio": 96.8333,
+        "fim": 99.9333,
+        "texto": "entregue no prazo e guarde uma cópia.",
+        "de": "w0204",
+        "ate": "w0210"
+      },
+      {
+        "id": "s020",
+        "inicio": 140.4333,
+        "fim": 143.0667,
+        "texto": "Oito: atestado falso é crime.",
+        "de": "w0321",
+        "ate": "w0325"
+      },
+      {
+        "id": "s021",
+        "inicio": 174.1,
+        "fim": 174.7667,
+        "texto": "10:",
+        "de": "w0393",
+        "ate": "w0393"
+      },
+      {
+        "id": "s022",
+        "inicio": 175.0333,
+        "fim": 177.1,
+        "texto": "recusaram um atestado",
+        "de": "w0394",
+        "ate": "w0396"
+      },
+      {
+        "id": "s023",
+        "inicio": 177.3333,
+        "fim": 177.9667,
+        "texto": "válido.",
+        "de": "w0397",
+        "ate": "w0397"
+      },
+      {
+        "id": "s024",
+        "inicio": 198.5,
+        "fim": 200.9333,
+        "texto": "peça essa recusa por escrito,",
+        "de": "w0435",
+        "ate": "w0439"
+      },
+      {
+        "id": "s025",
+        "inicio": 201.2667,
+        "fim": 202.5,
+        "texto": "guarde tudo",
+        "de": "w0440",
+        "ate": "w0441"
+      },
+      {
+        "id": "s026",
+        "inicio": 202.6667,
+        "fim": 204.5667,
+        "texto": "e procure orientação.",
+        "de": "w0442",
+        "ate": "w0444"
+      },
+      {
+        "id": "s027",
+        "inicio": 208.9,
+        "fim": 209.4667,
+        "texto": "Agora,",
+        "de": "w0456",
+        "ate": "w0456"
+      },
+      {
+        "id": "s028",
+        "inicio": 209.8333,
+        "fim": 211.9333,
+        "texto": "me diga: qual você não sabia?",
+        "de": "w0457",
+        "ate": "w0462"
+      },
+      {
+        "id": "s029",
+        "inicio": 211.9667,
+        "fim": 214.1667,
+        "texto": "Comenta o número e guarde se precisar",
+        "de": "w0463",
+        "ate": "w0469"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -40.6
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "hesitacao",
+      "tempo": 15.42,
+      "texto": "som sem palavra entre 'recusar' e 'atestado' (cortado): conferir",
+      "id": "m001"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 51.54,
+      "texto": "som sem palavra entre 'Três:' e 'diagnóstico' (cortado): conferir",
+      "id": "m002"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 61.02,
+      "texto": "som sem palavra entre 'Quatro:' e 'você' (cortado): conferir",
+      "id": "m003"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 177.04,
+      "texto": "som sem palavra entre 'atestado' e 'válido.' (cortado): conferir",
+      "id": "m004"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 202.42,
+      "texto": "som sem palavra entre 'tudo' e 'e' (cortado): conferir",
+      "id": "m005"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 7.767,
+      "tipo": "orgânico",
+      "fechamento_inicio": 47.0,
+      "versao_cortes": 3
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0,
+        "fim": 7.767,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline do gancho: a pergunta do vídeo",
+        "headline": {
+          "texto": "A EMPRESA PODE RECUSAR ATESTADO *SEM CID*?",
+          "linhas": [
+            "A EMPRESA PODE RECUSAR",
+            "ATESTADO *SEM CID*?"
+          ],
+          "emoji": "🚨",
+          "saida": "sobe",
+          "alternativa": [
+            "ATESTADO SEM CID:",
+            "PODE *RECUSAR*?"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(quadro 0)",
+            "tempo": 0
+          }
+        ],
+        "saida": "sobe e some em 5 quadros no corte",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 38.067,
+        "fim": 47.0,
+        "palco": "branca",
+        "painel": "preto quadriculado iluminado #060606",
+        "legenda": "some",
+        "ideia": "Tela preta só no ponto 10 (o que 'mais salva'): a situação palavra a palavra (RECUSARAM em dourado) e os 3 passos em cards. Pontos 1 a 9 ficam no apresentador, com o número em dourado grande na legenda",
+        "fases": {
+          "palavra": {
+            "texto": "10: recusaram um atestado válido.",
+            "inicio": 41.7
+          },
+          "destaques": [
+            "recusaram"
+          ],
+          "cards": [
+            {
+              "palavra": "peça",
+              "tempo": 41.47,
+              "titulo": "PEÇA POR ESCRITO",
+              "descricao": "a recusa da empresa",
+              "icone": "file-text"
+            },
+            {
+              "palavra": "guarde",
+              "tempo": 43.97,
+              "titulo": "GUARDE TUDO",
+              "descricao": "atestado, cópia e recusa",
+              "icone": "archive"
+            },
+            {
+              "palavra": "procure",
+              "tempo": 45.47,
+              "titulo": "PROCURE ORIENTAÇÃO",
+              "descricao": "antes de aceitar o desconto",
+              "icone": "scale"
+            }
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 38.067
+          },
+          {
+            "palavra": "peça",
+            "tempo": 41.47
+          },
+          {
+            "palavra": "guarde",
+            "tempo": 43.97
+          },
+          {
+            "palavra": "procure",
+            "tempo": 45.47
+          }
+        ],
+        "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+        "camera": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 47.0,
+        "fim": 51.867,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline volta no CTA: a pergunta para comentar",
+        "headline": {
+          "texto": "QUAL DESSES VOCÊ *NÃO SABIA*?",
+          "linhas": [
+            "QUAL DESSES VOCÊ",
+            "*NÃO SABIA*?"
+          ],
+          "emoji": "🚨",
+          "saida": "fica",
+          "alternativa": [
+            "COMENTA O NÚMERO",
+            "E *SALVA*!"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(entrada do CTA)",
+            "tempo": 50.633
+          }
+        ],
+        "saida": "fica até o fim",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 1557,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "mo02": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "mo03": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "obrigatório",
+          "tempo": 13.5,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "crime",
+          "tempo": 37.6,
+          "o_que": "punch seco"
+        }
+      ]
+    },
+    "flashes": [
+      [
+        46.967,
+        47.033
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v02.mp4",
+      "versao": 2,
+      "quadros": 1556
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "punch",
+        "tempo": 13.3,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 37.6,
+        "alvo": 1.07
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.25,
+      "push": 0.02,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "comeca": "fechado"
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "sfx": {
+    "itens": [
+      {
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico de Johann",
+        "id": "sfx01",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "tempo": 0.03,
+        "arquivo": "extras/extras_83_notification-alert.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "headline entra com sirene: alerta curto",
+        "id": "sfx02",
+        "inicio": 0.03,
+        "ganho_db": -17.4,
+        "dur": 2.096
+      },
+      {
+        "tempo": 3.047,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l07 palavra-chave 'CID?': pop",
+        "id": "sfx03",
+        "inicio": 3.047,
+        "ganho_db": -22.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 5.7,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l13 palavra-chave 'décimo': pop",
+        "id": "sfx04",
+        "inicio": 5.7,
+        "ganho_db": -2.7,
+        "dur": 0.081
+      },
+      {
+        "tempo": 7.02,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l18 palavra-chave 'salva': pop",
+        "id": "sfx05",
+        "inicio": 7.02,
+        "ganho_db": -22.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 7.667,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -3,
+        "evento": "mo01 headline sobe e some: swish",
+        "id": "sfx06",
+        "inicio": 7.297,
+        "ganho_db": -7.1,
+        "dur": 1.098
+      },
+      {
+        "tempo": 7.853,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l21 palavra-chave 'Um:': pop",
+        "id": "sfx07",
+        "inicio": 7.853,
+        "ganho_db": -5.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 11.76,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l31 palavra-chave 'Dois:': pop",
+        "id": "sfx08",
+        "inicio": 11.76,
+        "ganho_db": -16.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 13.3,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 13.3s: whoosh curto",
+        "id": "sfx09",
+        "inicio": 12.97,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 13.3,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 13.3s: batida leve",
+        "id": "sfx10",
+        "inicio": 13.3,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 14.013,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l36 palavra-chave 'Três:': pop",
+        "id": "sfx11",
+        "inicio": 14.013,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      },
+      {
+        "tempo": 18.32,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l44 palavra-chave 'Quatro:': pop",
+        "id": "sfx12",
+        "inicio": 18.32,
+        "ganho_db": -20.5,
+        "dur": 1.057
+      },
+      {
+        "tempo": 21.967,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l53 palavra-chave 'Cinco:': pop",
+        "id": "sfx13",
+        "inicio": 21.967,
+        "ganho_db": -6.7,
+        "dur": 1.308
+      },
+      {
+        "tempo": 27.467,
+        "arquivo": "click/click_44_ui-pack2.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l66 palavra-chave 'Seis:': pop",
+        "id": "sfx14",
+        "inicio": 27.467,
+        "ganho_db": -13.4,
+        "dur": 1.864
+      },
+      {
+        "tempo": 31.893,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l78 palavra-chave 'Sete:': pop",
+        "id": "sfx15",
+        "inicio": 31.893,
+        "ganho_db": -16.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 35.5,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l86 palavra-chave 'Oito:': pop",
+        "id": "sfx16",
+        "inicio": 35.5,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      },
+      {
+        "tempo": 37.6,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 37.6s: whoosh curto",
+        "id": "sfx17",
+        "inicio": 37.27,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 37.6,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 37.6s: batida leve",
+        "id": "sfx18",
+        "inicio": 37.6,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 38.067,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: riser que corta seco na entrada",
+        "max": 1.7,
+        "id": "sfx19",
+        "inicio": 36.367,
+        "ganho_db": -21.9,
+        "dur": 1.7
+      },
+      {
+        "tempo": 38.067,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela preta: whoosh",
+        "id": "sfx20",
+        "inicio": 37.447,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "tempo": 38.087,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: estalo seco",
+        "id": "sfx21",
+        "inicio": 38.087,
+        "ganho_db": -18.7,
+        "dur": 6.814
+      },
+      {
+        "tempo": 38.087,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "tela preta: grave",
+        "id": "sfx22",
+        "inicio": 38.087,
+        "ganho_db": -7.8,
+        "dur": 3.317
+      },
+      {
+        "tempo": 41.493,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card: swish da subida",
+        "id": "sfx23",
+        "inicio": 41.493,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "tempo": 41.543,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card: clique na trava",
+        "id": "sfx24",
+        "inicio": 41.543,
+        "ganho_db": 1.3,
+        "dur": 0.081
+      },
+      {
+        "tempo": 43.92,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev005 card: swish da subida",
+        "id": "sfx25",
+        "inicio": 43.92,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "tempo": 43.97,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev005 card: clique na trava",
+        "id": "sfx26",
+        "inicio": 43.97,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 45.493,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev006 card: swish da subida",
+        "id": "sfx27",
+        "inicio": 45.493,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "tempo": 45.543,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev006 card: clique na trava",
+        "id": "sfx28",
+        "inicio": 45.543,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 47.0,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "id": "sfx29",
+        "inicio": 46.52,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "tempo": 47.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "id": "sfx30",
+        "inicio": 46.44,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "tempo": 47.0,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "id": "sfx31",
+        "inicio": 47.0,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "tempo": 47.0,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "id": "sfx32",
+        "inicio": 47.0,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "tempo": 47.2,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "mo03 headline volta (junto da saída da tela preta): pop",
+        "id": "sfx33",
+        "inicio": 47.2,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 49.133,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l97 palavra-chave 'sabia?': pop",
+        "id": "sfx34",
+        "inicio": 49.133,
+        "ganho_db": -20.5,
+        "dur": 1.057
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v04.wav",
+      "versao": 4
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/johan/Documents/edicao-video-ytb/musicas/ES_Mississippi Lullaby (Instrumental Version) - Roy Edwin Williams.mp3",
+    "inicio": 2.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "escolhida no briefing (variando entre as músicas); -18 dB como no minimalista"
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-17.84",
+      "input_tp": "0.09",
+      "input_lra": "4.20",
+      "input_thresh": "-27.97",
+      "output_i": "-15.54",
+      "output_tp": "-1.00",
+      "output_lra": "3.70",
+      "output_thresh": "-25.64",
+      "normalization_type": "dynamic",
+      "target_offset": "1.54"
+    }
+  }
+}

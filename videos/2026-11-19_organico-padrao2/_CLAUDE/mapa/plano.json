@@ -1,0 +1,399 @@
+{
+ "gancho_fim": 9.0,
+ "tipo": "orgânico",
+ "fechamento_inicio": 48.7,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 9.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "HEADLINE no frame 0: '🚨 VOLTOU DO AFASTAMENTO? A EMPRESA NÃO PODE TE DEMITIR!' com NÃO PODE em vermelho; segura até 3,9 s e sai seca para cima. Embaixo: chip '⚠️ ACIDENTE DE TRABALHO' em 'acidente'; em 'não pode' um cadeado dourado fecha sobre a palavra 'DEMISSÃO'; em 'um ano' o número '12 MESES' bate gigante em dourado com gradiente",
+   "gatilhos": [
+    {
+     "palavra": "Voltou",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "acidente",
+     "tempo": 1.5
+    },
+    {
+     "palavra": "empresa",
+     "tempo": 3.6
+    },
+    {
+     "palavra": "não",
+     "tempo": 4.4
+    },
+    {
+     "palavra": "embora",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "um",
+     "tempo": 8.2
+    },
+    {
+     "palavra": "ano",
+     "tempo": 8.6
+    }
+   ],
+   "saida": "12 MESES vira selo pequeno e sai no corte 9,0",
+   "camera": {
+    "durante": "rosto sobe ~50 px pela peça embaixo; punch 1,08× em 'não pode'"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "storyboard": {
+    "conceito": "o cadeado da estabilidade: a demissão fica trancada por 12 meses",
+    "camadas": "topo: headline; meio: Johann; baixo: chip, cadeado, número",
+    "camera_virtual": "cadeado entra de cima com leve mola",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "headline crava"
+     },
+     {
+      "tempo": 1.5,
+      "o_que": "chip acidente"
+     },
+     {
+      "tempo": 4.4,
+      "o_que": "cadeado fecha (clique)"
+     },
+     {
+      "tempo": 8.2,
+      "o_que": "12 MESES bate (herói)"
+     }
+    ],
+    "heroi": "o 12 MESES dourado",
+    "vida": "brilho correndo no cadeado",
+    "saida": "encolhe em selo"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 9.0,
+   "fim": 12.5,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Selo jurídico escuro com borda dourada se monta: 'ART. 118' em 'artigo' e '· LEI 8.213' em '8213', com o número batendo em dourado",
+   "gatilhos": [
+    {
+     "palavra": "artigo",
+     "tempo": 9.2
+    },
+    {
+     "palavra": "dezoito",
+     "tempo": 10.0
+    },
+    {
+     "palavra": "Lei",
+     "tempo": 10.8
+    },
+    {
+     "palavra": "8213",
+     "tempo": 11.3
+    }
+   ],
+   "saida": "selo sai no corte 12,5",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 12.5,
+   "fim": 19.9,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: kicker '2 CONDIÇÕES' dourado em 'duas'; checklist: '① AFASTAMENTO +15 DIAS' com '15' dourado grande em 'quinze' e check; '② BENEFÍCIO B91 · INSS' com check em 'B91'",
+   "gatilhos": [
+    {
+     "palavra": "duas",
+     "tempo": 13.3
+    },
+    {
+     "palavra": "condições",
+     "tempo": 13.6
+    },
+    {
+     "palavra": "quinze",
+     "tempo": 15.8
+    },
+    {
+     "palavra": "benefício",
+     "tempo": 16.9
+    },
+    {
+     "palavra": "B91",
+     "tempo": 19.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 19,9",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo04",
+   "inicio": 19.9,
+   "fim": 23.9,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Linha do tempo curta sob a legenda: ponto 'ACIDENTE' cinza à esquerda e ponto 'VOLTA' dourado; em 'volta' a barra '12 MESES' cresce a partir da volta; em 'acidente' o ponto do acidente é riscado",
+   "gatilhos": [
+    {
+     "palavra": "doze",
+     "tempo": 20.2
+    },
+    {
+     "palavra": "volta",
+     "tempo": 22.0
+    },
+    {
+     "palavra": "acidente",
+     "tempo": 23.3
+    }
+   ],
+   "saida": "linha do tempo sai rápido no corte 23,9",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 23.9,
+   "fim": 29.333,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela de troca: kicker 'O QUE POUCA GENTE SABE' (POUCA GENTE dourado); depois 'VALE ATÉ NO CONTRATO DE' palavra a palavra e 'EXPERIÊNCIA' gigante em Garamond itálica dourada",
+   "gatilhos": [
+    {
+     "palavra": "pouca",
+     "tempo": 25.0
+    },
+    {
+     "palavra": "sabe",
+     "tempo": 25.6
+    },
+    {
+     "palavra": "Vale",
+     "tempo": 26.1
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 27.6
+    },
+    {
+     "palavra": "experiência",
+     "tempo": 28.5
+    }
+   ],
+   "saida": "speed ramp para baixo no corte 29,333",
+   "camera": {
+    "antes": "acelera para dentro do rosto nos 0,22 s antes do corte",
+    "depois": "chega de baixo e freia (0,5 s)"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo06",
+   "inicio": 29.333,
+   "fim": 34.833,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Ícone 'DOENÇA DO TRABALHO' (estetoscópio simples) entra em 'Doença'; em 'estabilidade' ganha o cadeado dourado do gancho; em 'depois' etiqueta pequena 'mesmo reconhecida depois'",
+   "gatilhos": [
+    {
+     "palavra": "Doença",
+     "tempo": 29.4
+    },
+    {
+     "palavra": "estabilidade",
+     "tempo": 31.9
+    },
+    {
+     "palavra": "reconhecida",
+     "tempo": 33.7
+    },
+    {
+     "palavra": "depois",
+     "tempo": 34.3
+    }
+   ],
+   "saida": "desliza para a esquerda e vira o 1º ícone da fileira do mo07",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo07",
+   "inicio": 34.833,
+   "fim": 39.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Rota desenhada: casinha → prédio da empresa com linha tracejada que anda em 'caminho'; em 'acidente do trabalho' os dois ícones (doença + trajeto) ganham '= ACIDENTE DE TRABALHO ✓' em dourado",
+   "gatilhos": [
+    {
+     "palavra": "acidente",
+     "tempo": 35.0
+    },
+    {
+     "palavra": "caminho",
+     "tempo": 35.9
+    },
+    {
+     "palavra": "trabalho",
+     "tempo": 36.8
+    },
+    {
+     "palavra": "contar",
+     "tempo": 38.2
+    },
+    {
+     "palavra": "acidente",
+     "tempo": 38.8
+    }
+   ],
+   "saida": "fileira some no corte 39,933",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 39.933,
+   "fim": 44.7,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase (ápice): Johann desfocado; 'FOI DEMITIDO NESSE PERÍODO?' com DEMITIDO em vermelho; em 'prevê' troca para 'VOLTAR AO EMPREGO' / 'OU' / 'INDENIZAÇÃO' com INDENIZAÇÃO gigante dourada",
+   "gatilhos": [
+    {
+     "palavra": "demitido",
+     "tempo": 40.1
+    },
+    {
+     "palavra": "período",
+     "tempo": 40.9
+    },
+    {
+     "palavra": "voltar",
+     "tempo": 42.3
+    },
+    {
+     "palavra": "emprego",
+     "tempo": 42.9
+    },
+    {
+     "palavra": "indenização",
+     "tempo": 43.9
+    }
+   ],
+   "saida": "texto sai para cima e o foco volta no corte 44,7",
+   "camera": {
+    "durante": "câmera desfocada e parada, aproximação lenta por baixo do texto"
+   },
+   "assets": [],
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo09",
+   "inicio": 44.7,
+   "fim": 48.7,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Tela dividida: pasta escura com etiqueta 'GUARDE' dourada; três documentos caem dentro em cascata: 'CAT' em 'CAT', 'LAUDOS' em 'laudos', 'CARTA DO INSS' em 'carta'",
+   "gatilhos": [
+    {
+     "palavra": "Guarde",
+     "tempo": 44.8
+    },
+    {
+     "palavra": "CAT",
+     "tempo": 45.6
+    },
+    {
+     "palavra": "laudos",
+     "tempo": 46.5
+    },
+    {
+     "palavra": "carta",
+     "tempo": 47.4
+    },
+    {
+     "palavra": "INSS",
+     "tempo": 47.8
+    }
+   ],
+   "saida": "pasta fecha e o painel sobe no corte 48,7",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "escuro-quadriculado"
+  },
+  {
+   "id": "mo10",
+   "inicio": 48.7,
+   "fim": 50.9,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA de envio: botão escuro 'Enviar ➤' com borda dourada e um contato 'quem voltou de afastamento'; o dedo toca em 'Manda' e o avião de papel sai; logo Laquila nos últimos 0,8 s",
+   "gatilhos": [
+    {
+     "palavra": "Manda",
+     "tempo": 48.8
+    },
+    {
+     "palavra": "vídeo",
+     "tempo": 49.2
+    },
+    {
+     "palavra": "afastamento",
+     "tempo": 50.2
+    }
+   ],
+   "saida": "logo segura até o fim",
+   "camera": {
+    "durante": "rosto sobe ~50 px enquanto a peça está embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "condições",
+   "tempo": 13.6,
+   "o_que": "(tela dividida: só enquadramento)"
+  },
+  {
+   "palavra": "estabilidade",
+   "tempo": 31.9,
+   "o_que": "punch seco 1,08×"
+  },
+  {
+   "palavra": "8213",
+   "tempo": 11.3,
+   "o_que": "punch 1,08×"
+  }
+ ],
+ "assets": []
+}

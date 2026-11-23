@@ -1,0 +1,33 @@
+<style>
+/* larguras fixas: o grupo recentraliza a cada chip com contas exatas (70 + 250 + 20 + 230 + 20 + 420 = 1010) */
+#mo08-g { position: absolute; left: 0; top: 1150px; width: 1080px; height: 100px; }
+.mo08-ch { position: absolute; top: 0; height: 96px; display: flex; align-items: center; justify-content: center; white-space: nowrap;
+  border: 3px solid #E3B341; border-radius: 999px; background: rgba(17,17,17,0.88); color: #E3B341; font-weight: 900; font-size: 42px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45); opacity: 0; }
+#mo08-c1 { left: 70px; width: 250px; } #mo08-c2 { left: 340px; width: 230px; } #mo08-c3 { left: 590px; width: 420px; }
+</style>
+<markup>
+<div id="mo08-g">
+  <div id="mo08-c1" class="mo08-ch">2 FOLGAS</div>
+  <div id="mo08-c2" class="mo08-ch">ATÉ 42h</div>
+  <div id="mo08-c3" class="mo08-ch">MESMO SALÁRIO</div>
+</div>
+</markup>
+<script>
+// "Duas folgas": chip 1 no centro
+tl.fromTo("#mo08-g", { x: 345 }, { x: 345, duration: 0.01 }, 0);
+tl.fromTo("#mo08-c1", { y: 40, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 0.07);
+// "42": o grupo recentraliza, chip 2 entra, chip 1 apaga para coadjuvante
+tl.fromTo("#mo08-g", { x: 345 }, { x: 220, duration: 0.3, ease: "expo.out", immediateRender: false }, 1.57);
+tl.fromTo("#mo08-c1", { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 1.57);
+tl.fromTo("#mo08-c2", { y: 40, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 1.57);
+// "mesmo salário": recentraliza de novo e o chip 3 entra; pop em "salário"
+tl.fromTo("#mo08-g", { x: 220 }, { x: 0, duration: 0.3, ease: "expo.out", immediateRender: false }, 2.67);
+tl.fromTo("#mo08-c2", { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 2.67);
+tl.fromTo("#mo08-c3", { y: 40, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(1.8)" }, 2.67);
+tl.set("#mo08-c3", { transformOrigin: "50% 50%" }, 2.97);
+tl.fromTo("#mo08-c3", { scale: 1 }, { scale: 1.12, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.97);
+// chips caem no corte
+tl.fromTo(["#mo08-c1", "#mo08-c2"], { y: 0, opacity: 0.5 }, { y: 160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.24);
+tl.fromTo("#mo08-c3", { y: 0, opacity: 1 }, { y: 160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

@@ -1,0 +1,39 @@
+<style>
+#mo05-card { position: absolute; left: 50%; top: 1190px; width: 600px; margin-left: -300px; height: 160px; padding: 0 30px; display: flex; align-items: center; gap: 26px; overflow: hidden; }
+#mo05-logo { width: 110px; height: 110px; flex: none; }
+#mo05-nome { font-weight: 900; font-size: 60px; line-height: 1; }
+#mo05-brilho { position: absolute; top: -20px; bottom: -20px; left: -200px; width: 140px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent); transform: skewX(-20deg); }
+#mo05-fila { position: absolute; left: 50%; top: 1200px; width: 420px; margin-left: -210px; display: flex; justify-content: space-between; }
+.mo05-q { width: 120px; height: 120px; border-radius: 28px; display: flex; align-items: center; justify-content: center; position: relative; }
+.mo05-q span { font-weight: 900; font-size: 48px; color: #245FDE; }
+.mo05-ck { position: absolute; inset: 0; border-radius: 28px; background: #245FDE; color: #fff; font-weight: 900; font-size: 64px; display: flex; align-items: center; justify-content: center; }
+</style>
+<markup>
+<div id="mo05-card" class="lq-card-azul">
+  <img id="mo05-logo" src="assets/img/a01_laquila.png" alt="">
+  <div id="mo05-nome">Laquila</div>
+  <div id="mo05-brilho"></div>
+</div>
+<div id="mo05-fila" data-layout-allow-overlap>
+  <div class="mo05-q lq-card"><span>1</span><div class="mo05-ck">✓</div></div>
+  <div class="mo05-q lq-card"><span>2</span><div class="mo05-ck">✓</div></div>
+  <div class="mo05-q lq-card"><span>3</span><div class="mo05-ck">✓</div></div>
+</div>
+</markup>
+<script>
+// "Laquila": card com o logo
+tl.fromTo("#mo05-card", { y: 50, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.32, ease: "back.out(1.7)" }, 0.12);
+tl.fromTo("#mo05-logo", { rotation: -25, scale: 0.4 }, { rotation: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.18);
+tl.fromTo("#mo05-brilho", { x: 0 }, { x: 1000, duration: 0.6, ease: "power2.inOut" }, 0.35);
+// "responder": o card sai e as três perguntas voltam pequenas
+tl.fromTo("#mo05-card", { scale: 1, opacity: 1 }, { scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 1.35);
+gsap.utils.toArray("#mo05-fila .mo05-q").forEach((el, i) => {
+  tl.fromTo(el, { y: 50, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 1.45 + i * 0.07);
+});
+// "tudo isso": cada uma ganha check em cascata
+gsap.utils.toArray("#mo05-fila .mo05-ck").forEach((el, i) => {
+  tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.6)" }, 1.87 + i * 0.1);
+});
+// saída para cima no corte
+tl.fromTo("#mo05-fila", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

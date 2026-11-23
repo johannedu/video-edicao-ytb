@@ -1,0 +1,135 @@
+{
+ "gancho_fim": 7.333,
+ "tipo": "anúncio",
+ "fechamento_inicio": 46.233,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 25.8,
+   "fim": 41.967,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o que os escritórios próprios precisaram ganhar. Palavra a palavra 'Nos nossos escritórios, a geração de clientes precisou ganhar'; cards MÉTODO, EQUIPE, ACOMPANHAMENTO; a frase sobre a Laquila corre embaixo da pilha e fecha com GOOGLE e META (META entra 0,37 s antes do corte)",
+   "fases": {
+    "palavra": {
+     "texto": "Nos nossos escritórios, a geração de clientes precisou ganhar",
+     "inicio": 25.8
+    },
+    "cards": [
+     {
+      "palavra": "método",
+      "tempo": 30.2,
+      "titulo": "MÉTODO",
+      "descricao": "processo claro pra gerar clientes",
+      "icone": "list-checks"
+     },
+     {
+      "palavra": "Equipe",
+      "tempo": 30.7,
+      "titulo": "EQUIPE",
+      "descricao": "gente dedicada a isso",
+      "icone": "users"
+     },
+     {
+      "palavra": "acompanhamento",
+      "tempo": 32.8,
+      "titulo": "ACOMPANHAMENTO",
+      "descricao": "de perto, todos os dias",
+      "icone": "eye"
+     },
+     {
+      "palavra": "Google",
+      "tempo": 40.7,
+      "titulo": "GOOGLE",
+      "descricao": "anúncios na busca",
+      "icone": "search"
+     },
+     {
+      "palavra": "Meta",
+      "tempo": 41.6,
+      "titulo": "META",
+      "descricao": "Instagram e Facebook",
+      "icone": "infinity"
+     }
+    ],
+    "palavra_sob_pilha": "Nos dias de hoje, a Laquila também compartilha essa experiência com operações que também querem estruturar tanto o… (palavra embaixo da pilha)"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 25.8
+    },
+    {
+     "palavra": "método",
+     "tempo": 30.2
+    },
+    {
+     "palavra": "Equipe",
+     "tempo": 30.7
+    },
+    {
+     "palavra": "acompanhamento",
+     "tempo": 32.8
+    },
+    {
+     "palavra": "Google",
+     "tempo": 40.7
+    },
+    {
+     "palavra": "Meta",
+     "tempo": 41.6
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho + 'agenda enche… pra depois'"
+  },
+  {
+   "tempo": 13.533,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash; 'Até o movimento cair…'"
+  },
+  {
+   "tempo": 25.8,
+   "palavra": "",
+   "o_que": "plano tela branca (corte seco, câmera parada) · mo01"
+  },
+  {
+   "tempo": 41.967,
+   "palavra": "",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 46.233,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca pequena no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, um mês bom pode estar adiando uma decisão que o mês ruim vai acabar cobrando de você",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até a primeira troca de bloco"
+ }
+}

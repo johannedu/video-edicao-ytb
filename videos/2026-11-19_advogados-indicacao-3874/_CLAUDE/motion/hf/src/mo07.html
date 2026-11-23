@@ -1,0 +1,83 @@
+<style>
+#mo07-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo07-cont { position: absolute; inset: 0; }
+#mo07-trilho { position: absolute; left: 140px; right: 140px; top: 556px; height: 10px; border-radius: 6px; background: rgba(36,95,222,0.18); overflow: hidden; }
+#mo07-trilho-f { position: absolute; inset: 0; background: #245FDE; transform-origin: 0 50%; }
+#mo07-pulso { position: absolute; top: -10px; left: -120px; width: 120px; height: 30px; background: radial-gradient(ellipse at center, rgba(255,255,255,0.95), rgba(255,255,255,0) 70%); }
+.mo07-veu { position: absolute; inset: 0; border-radius: 28px; background: #F5F3EE; opacity: 0.62; z-index: 3; }
+.mo07-n { opacity: 0; position: absolute; top: 300px; width: 300px; height: 520px; padding: 30px 24px; display: flex; flex-direction: column; align-items: center; }
+#mo07-n1 { left: 45px; } #mo07-n2 { left: 390px; } #mo07-n3 { left: 735px; }
+.mo07-ic { width: 104px; height: 104px; border-radius: 28px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+.mo07-t { font-weight: 800; font-size: 40px; margin-top: 22px; letter-spacing: -0.01em; }
+.mo07-s { font-size: 30px; opacity: 0.6; margin-top: 4px; }
+.mo07-box { margin-top: 26px; width: 252px; height: 190px; position: relative; }
+/* 1: campanha */
+#mo07-camp { position: absolute; left: 0; right: 0; top: 0; height: 170px; border-radius: 18px; background: #F3F5FA; padding: 18px; }
+#mo07-camp .b { height: 70px; border-radius: 12px; background: linear-gradient(135deg, #7FA6F5, #245FDE); }
+#mo07-camp .r { margin-top: 14px; height: 18px; width: 70%; border-radius: 8px; background: #DCE2EE; }
+#mo07-moeda { position: absolute; right: 14px; top: 96px; width: 64px; height: 64px; border-radius: 50%; background: #111; color: #fff; font-weight: 900; font-size: 30px; display: flex; align-items: center; justify-content: center; }
+/* 2: notificações */
+.mo07-not { position: absolute; left: 0; right: 0; height: 56px; border-radius: 14px; background: #fff; border: 2px solid #DCE6FB; display: flex; align-items: center; gap: 8px; padding: 0 10px; font-weight: 700; font-size: 28px; white-space: nowrap; letter-spacing: -0.02em; }
+.mo07-not i { width: 16px; height: 16px; border-radius: 50%; background: #245FDE; display: block; flex: none; }
+/* 3: conversa */
+.mo07-bal { position: absolute; height: 54px; border-radius: 22px; }
+#mo07-b1 { left: 0; top: 10px; width: 190px; background: #EEF1F7; border-bottom-left-radius: 6px; }
+#mo07-b2 { right: 0; top: 78px; width: 170px; background: #245FDE; border-bottom-right-radius: 6px; }
+#mo07-b3 { left: 0; top: 146px; width: 120px; background: #EEF1F7; border-bottom-left-radius: 6px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+#mo07-b3 i { width: 12px; height: 12px; border-radius: 50%; background: #9AA3B5; display: block; }
+</style>
+<markup>
+<div id="mo07-painel">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo07-cont">
+    <div id="mo07-trilho"><div id="mo07-trilho-f"></div><div id="mo07-pulso"></div></div>
+    <div id="mo07-n1" class="mo07-n lq-card"><div class="mo07-veu"></div>
+      <div class="mo07-ic"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 9a4 4 0 0 1 0 6"/></svg></div>
+      <div class="mo07-t">Investimos</div><div class="mo07-s">em campanhas</div>
+      <div class="mo07-box"><div id="mo07-camp"><div class="b"></div><div class="r"></div><div class="r" style="width:45%"></div></div><div id="mo07-moeda">R$</div></div>
+    </div>
+    <div id="mo07-n2" class="mo07-n lq-card"><div class="mo07-veu"></div>
+      <div class="mo07-ic"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></div>
+      <div class="mo07-t">Recebemos</div><div class="mo07-s">oportunidades</div>
+      <div class="mo07-box">
+        <div id="mo07-o1" class="mo07-not" style="top:0"><i></i>Oportunidade</div>
+        <div id="mo07-o2" class="mo07-not" style="top:66px"><i></i>Oportunidade</div>
+        <div id="mo07-o3" class="mo07-not" style="top:132px"><i></i>Oportunidade</div>
+      </div>
+    </div>
+    <div id="mo07-n3" class="mo07-n lq-card"><div class="mo07-veu"></div>
+      <div class="mo07-ic"><svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+      <div class="mo07-t">Acompanhamos</div><div class="mo07-s">o atendimento</div>
+      <div class="mo07-box"><div id="mo07-b1" class="mo07-bal"></div><div id="mo07-b2" class="mo07-bal"></div><div id="mo07-b3" class="mo07-bal"><i></i><i></i><i></i></div></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// conteúdo desce no corte; o fundo off-white fica parado
+tl.fromTo("#mo07-cont", { y: -700, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// "investimos": etapa 1
+["#mo07-n1", "#mo07-n2", "#mo07-n3"].forEach((s, i) => tl.fromTo(s, { y: 80, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 0.94, duration: 0.35, ease: "expo.out" }, 0.08 + i * 0.05));
+tl.fromTo("#mo07-n1", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 0.85);
+tl.fromTo("#mo07-n1 .mo07-veu", { opacity: 0.62 }, { opacity: 0, duration: 0.2, ease: "power2.out" }, 0.85);
+tl.fromTo("#mo07-camp", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 1.0);
+// "campanhas": moeda cai na campanha
+tl.fromTo("#mo07-moeda", { y: -120, opacity: 0, rotation: -90 }, { y: 0, opacity: 1, rotation: 0, duration: 0.3, ease: "back.out(2.2)" }, 1.55);
+tl.fromTo("#mo07-trilho-f", { scaleX: 0 }, { scaleX: 0.5, duration: 0.6, ease: "power2.inOut" }, 1.75);
+// "recebemos": etapa 2, e em "oportunidades" as notificações empilham
+tl.fromTo("#mo07-n2", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 2.25);
+tl.fromTo("#mo07-n2 .mo07-veu", { opacity: 0.62 }, { opacity: 0, duration: 0.2, ease: "power2.out" }, 2.25);
+["#mo07-o1", "#mo07-o2", "#mo07-o3"].forEach((s, i) => tl.fromTo(s, { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.24, ease: "expo.out" }, 2.95 + i * 0.12));
+tl.fromTo("#mo07-trilho-f", { scaleX: 0.5 }, { scaleX: 1, duration: 0.6, ease: "power2.inOut", immediateRender: false }, 3.5);
+// "acompanhamos": etapa 3, a conversa acontece até "atendimento"
+tl.fromTo("#mo07-n3", { scale: 0.94 }, { scale: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 4.05);
+tl.fromTo("#mo07-n3 .mo07-veu", { opacity: 0.62 }, { opacity: 0, duration: 0.2, ease: "power2.out" }, 4.05);
+tl.fromTo("#mo07-b1", { scale: 0.3, opacity: 0, transformOrigin: "0% 100%" }, { scale: 1, opacity: 1, duration: 0.24, ease: "back.out(2)" }, 4.4);
+tl.fromTo("#mo07-b2", { scale: 0.3, opacity: 0, transformOrigin: "100% 100%" }, { scale: 1, opacity: 1, duration: 0.24, ease: "back.out(2)" }, 4.8);
+tl.fromTo("#mo07-b3", { scale: 0.3, opacity: 0, transformOrigin: "0% 100%" }, { scale: 1, opacity: 1, duration: 0.24, ease: "back.out(2)" }, 5.15);
+tl.fromTo("#mo07-b3 i", { y: 0 }, { y: -8, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 1, stagger: 0.07 }, 5.3);
+// vida: pulso de luz correndo pelo trilho por trás dos nós
+tl.fromTo("#mo07-pulso", { x: 0 }, { x: 920, duration: 1.1, ease: "none", repeat: 3 }, 1.8);
+// saída para cima no corte
+tl.fromTo("#mo07-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false }, D - 0.27);
+</script>

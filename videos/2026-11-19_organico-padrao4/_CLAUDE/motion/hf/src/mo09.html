@@ -1,0 +1,53 @@
+<style>
+#mo09-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo09-cont { position: absolute; inset: 0; }
+#mo09-trilho { position: absolute; left: 200px; width: 680px; top: 377px; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.22); }
+#mo09-prog { position: absolute; left: 200px; width: 680px; top: 377px; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #C9952F, #F2CC5E); transform-origin: 0% 50%; transform: scaleX(0); }
+.mo09-no { position: absolute; top: 350px; width: 64px; height: 64px; margin-left: -32px; border-radius: 50%; border: 6px solid #E3B341; background: #111; }
+#mo09-n1 { left: 200px; background: #E3B341; } #mo09-n2 { left: 880px; opacity: 0; }
+.mo09-dt { position: absolute; top: 250px; width: 320px; margin-left: -160px; text-align: center; color: #fff; font-weight: 900; font-size: 54px; white-space: nowrap; }
+#mo09-d1 { left: 200px; } #mo09-d2 { left: 880px; opacity: 0; }
+.mo09-h { position: absolute; top: 450px; width: 320px; margin-left: -160px; text-align: center; font-weight: 900; font-size: 64px; white-space: nowrap; }
+#mo09-h1 { left: 200px; color: #E3B341; }
+#mo09-40b, #mo09-40 { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font-weight: 900; font-size: 260px; line-height: 1; }
+#mo09-40b { color: #E3B341; filter: blur(40px); opacity: 0; }
+#mo09-40 { opacity: 0; }
+#mo09-40 span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+</style>
+<markup>
+<div id="mo09-painel">
+  <div class="lq-fundo-escuro"></div>
+  <div id="mo09-cont">
+    <div id="mo09-trilho"></div>
+    <div id="mo09-prog"></div>
+    <div id="mo09-n1" class="mo09-no"></div>
+    <div id="mo09-n2" class="mo09-no"></div>
+    <div id="mo09-d1" class="mo09-dt">DEZ/2026</div>
+    <div id="mo09-h1" class="mo09-h">42h</div>
+    <div id="mo09-d2" class="mo09-dt">DEZ/2027</div>
+    <div id="mo09-40b">40h</div>
+    <div id="mo09-40"><span class="lq-dourado-grad">40h</span></div>
+  </div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo09-cont", { y: -500, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// "dezembro": o primeiro marco (DEZ/2026 · 42h)
+tl.set(["#mo09-n1", "#mo09-h1"], { transformOrigin: "50% 50%" }, 0.27);
+tl.fromTo("#mo09-n1", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, 0.27);
+tl.fromTo("#mo09-d1", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0.27);
+tl.fromTo("#mo09-h1", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 0.37);
+// "2027": a linha do tempo anda até DEZ/2027
+tl.fromTo("#mo09-prog", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.inOut" }, 0.7);
+tl.set("#mo09-n2", { transformOrigin: "50% 50%" }, 1.07);
+tl.fromTo("#mo09-n2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 1.07);
+tl.fromTo("#mo09-d2", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 1.07);
+tl.fromTo(["#mo09-d1", "#mo09-h1"], { opacity: 1 }, { opacity: 0.5, duration: 0.25, immediateRender: false }, 1.07);
+// "40": 40h bate gigante
+tl.set("#mo09-40", { transformOrigin: "50% 50%" }, 2.07);
+tl.fromTo("#mo09-40", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 2.07);
+tl.fromTo("#mo09-40b", { opacity: 0 }, { opacity: 0.8, duration: 0.12, ease: "power2.out" }, 2.09);
+tl.fromTo("#mo09-40b", { opacity: 0.8 }, { opacity: 0.4, duration: 0.25, ease: "power1.out", immediateRender: false }, 2.21);
+// conteúdo sobe no corte (fundo parado)
+tl.fromTo("#mo09-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false }, D - 0.27);
+</script>

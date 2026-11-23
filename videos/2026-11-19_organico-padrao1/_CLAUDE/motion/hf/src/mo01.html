@@ -1,0 +1,43 @@
+<style>
+
+#mo01-sem { position: absolute; left: 50%; top: 1130px; width: 866px; margin-left: -433px; display: flex; gap: 16px; }
+.mo01-b { position: relative; width: 110px; height: 110px; border-radius: 22px; display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 46px; box-shadow: 0 10px 26px rgba(0,0,0,0.35); overflow: hidden; }
+.mo01-t { background: #F4F2EC; color: #111; }
+.mo01-d { background: linear-gradient(160deg, #F2CC5E, #C9952F); color: #111; }
+.mo01-x { position: absolute; inset: 0; background: #FF2D2D; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#mo01-menos { position: absolute; left: 0; right: 0; top: 1252px; text-align: center; font-weight: 900; font-size: 64px; color: #FF2D2D;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.55); opacity: 0; }
+</style>
+<markup>
+<div id="mo01-hl" class="lq-headline"><svg class="sir" width="62" height="62" viewBox="0 0 64 64" style="vertical-align:-8px"><path d="M14 50 V34 a18 18 0 0 1 36 0 V50 Z" fill="#FF2D2D"/><path d="M22 34 a10 10 0 0 1 10-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="8" y="50" width="48" height="8" rx="3" fill="#fff"/><path d="M32 4v8M6 16l6 5M58 16l-6 5" stroke="#FFD23F" stroke-width="4" stroke-linecap="round"/></svg> A <span id="mo01-peg" class="lq-vermelho" style="display:inline-block">PEGADINHA</span> DA FALTA NA ESCALA 5x2!</div>
+<div id="mo01-sem">
+  <div class="mo01-b mo01-t">S<div class="mo01-x"></div></div>
+  <div class="mo01-b mo01-t">T<div class="mo01-x"></div></div>
+  <div class="mo01-b mo01-t" id="mo01-falta">Q<div class="mo01-x"><svg width="70" height="70" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></div></div>
+  <div class="mo01-b mo01-t">Q<div class="mo01-x"></div></div>
+  <div class="mo01-b mo01-t">S<div class="mo01-x"></div></div>
+  <div class="mo01-b mo01-d" id="mo01-d1">S<div class="mo01-x"><svg width="70" height="70" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></div></div>
+  <div class="mo01-b mo01-d" id="mo01-d2">D<div class="mo01-x"><svg width="70" height="70" viewBox="0 0 24 24" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></div></div>
+</div>
+<div id="mo01-menos">−3 DIAS</div>
+</markup>
+<script>
+// headline crava no frame 0 e sai seca para cima em 3,9 s
+tl.fromTo("#mo01-hl", { y: -20, scale: 0.96, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 0);
+tl.set("#mo01-peg", { transformOrigin: "50% 50%" }, 1.7);
+tl.fromTo("#mo01-peg", { scale: 1.25 }, { scale: 1, duration: 0.18, ease: "back.out(2)", immediateRender: false }, 1.7);
+tl.fromTo("#mo01-hl", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 3.9);
+// "cinco por dois": a semana entra em cascata
+tl.fromTo(".mo01-b", { y: 50, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)", stagger: 0.067 }, 0.5);
+// "falta": um dia útil vira X vermelho
+tl.fromTo("#mo01-falta .mo01-x", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.15, ease: "expo.out", immediateRender: false }, 3.2);
+tl.fromTo("#mo01-falta", { scale: 1 }, { scale: 1.15, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 3.2);
+// luz dourada passa nos descansos (vida)
+tl.fromTo(["#mo01-d1", "#mo01-d2"], { filter: "brightness(1)" }, { filter: "brightness(1.25)", duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 1.0);
+// "três dias": o X contamina os dois descansos e bate o −3 DIAS
+tl.fromTo(["#mo01-d1 .mo01-x", "#mo01-d2 .mo01-x"], { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.15, ease: "expo.out", stagger: 0.1, immediateRender: false }, 5.2);
+tl.fromTo("#mo01-menos", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2.2)" }, 5.3);
+// saída: encolhe e cai no corte
+tl.fromTo(["#mo01-sem", "#mo01-menos"], { y: 0, scale: 1, opacity: 1 }, { y: 120, scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

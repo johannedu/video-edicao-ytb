@@ -1,0 +1,2 @@
+- [x] preparar · bruto em 4K: normalizar em 1080×1920 como os demais (4K HDR levava ~1h; em 1080 foram 5 min) · 19/11 → normalizar.py
+- [ ] som · Johann pediu SFX "bem caprichados" e o riser no início; aprovou ~100–125 sons por vídeo em camadas (grave nos fortes, brilho nas palavras douradas, sons de objeto: carimbo, cadeado, papel, moeda) e as músicas Spectral/Sparsio (Christoffer Moe Ditlevsen) a −18 dB · 19/11

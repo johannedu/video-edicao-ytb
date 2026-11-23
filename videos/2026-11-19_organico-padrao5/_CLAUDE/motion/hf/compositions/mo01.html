@@ -1,0 +1,150 @@
+<template>
+  <style>
+/* Peças-base do perfil organico-padrao (cópia do padrao, destaque dourado; 19/11) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+/* ===== organico-padrao (19/11): destaque dourado, telas de troca escuras quadriculadas iluminadas, headline preta com vermelho ===== */
+.lq-dourado { color: #E3B341; }
+.lq-vermelho { color: #FF2D2D; }
+.lq-brilho-dourado { text-shadow: 0 0 34px rgba(227,179,65,0.55), 0 6px 22px rgba(160,110,20,0.45); }
+.lq-dourado-grad { background: linear-gradient(180deg, #F7D774 0%, #E3B341 45%, #B8862A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lq-card-dourado { background: linear-gradient(160deg, #F2CC5E, #C9952F); border-radius: 28px; color: #111; box-shadow: 0 18px 44px rgba(150,100,20,0.45); }
+.lq-chip-dourado { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #E3B341; border-radius: 999px;
+  padding: 14px 30px; color: #E3B341; background: rgba(17,17,17,0.85); font-weight: 700; font-size: 40px; }
+/* tela de troca: fundo escuro quadriculado com luz no centro (substitui o off-white) */
+.lq-fundo-escuro { position: absolute; inset: 0; background-color: #0B0B0D;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 38%, rgba(227,179,65,0.22), rgba(36,95,222,0.08) 55%, transparent 78%),
+    linear-gradient(rgba(255,255,255,0.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 2px, transparent 2px),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #1A1A1F 0%, #070708 100%);
+  background-size: 100% 100%, 76px 76px, 76px 76px, 100% 100%; }
+/* headline do primeiro segundo: faixa preta acima do especialista, caixa alta branca, palavras em .lq-vermelho, 🚨/⚠️ */
+.lq-headline { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); width: 960px;
+  background: #000; color: #fff; border-radius: 22px; padding: 26px 34px; text-align: center;
+  font-family: "Creato", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.08; text-transform: uppercase;
+  letter-spacing: -0.01em; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+.lq-headline .ic { font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+/* palavra de impacto na legenda/tela: troca de fonte + tamanho + cor */
+.lq-impacto { font-family: "Creato", sans-serif; font-weight: 900; text-transform: uppercase; color: #E3B341; }
+
+#mo01-hl { font-size: 62px; }
+#mo01-ics { display: inline-flex; gap: 6px; vertical-align: -8px; }
+/* card do trabalhador (frente) e app do banco (verso), sob a legenda */
+#mo01-wrap { position: absolute; left: 50%; top: 1120px; width: 860px; height: 210px; margin-left: -430px; }
+.mo01-face { position: absolute; inset: 0; border-radius: 30px; background: rgba(14,14,16,0.93); border: 3px solid rgba(227,179,65,0.6);
+  box-shadow: 0 18px 44px rgba(0,0,0,0.5); display: flex; align-items: center; padding: 0 40px; gap: 30px; }
+#mo01-av { width: 120px; height: 120px; border-radius: 50%; background: linear-gradient(160deg, #F2CC5E, #C9952F); flex: none; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.mo01-st { flex: 1; text-align: center; }
+.mo01-st .v { font-weight: 900; font-size: 66px; line-height: 1.05; color: #fff; white-space: nowrap; display: inline-block; }
+.mo01-st .l { font-weight: 700; font-size: 30px; letter-spacing: 0.12em; color: rgba(255,255,255,0.7); margin-top: 6px; white-space: nowrap; }
+.mo01-gd { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo01-s2 { opacity: 0; }
+#mo01-sep { width: 3px; height: 120px; background: rgba(255,255,255,0.15); flex: none; }
+#mo01-carimbo { position: absolute; left: 50%; top: 1170px; width: 560px; margin-left: -280px; padding: 10px 0; text-align: center; border: 8px solid #FF2D2D; border-radius: 20px;
+  color: #FF2D2D; font-weight: 900; font-size: 72px; letter-spacing: 0.06em; background: rgba(11,11,13,0.9); transform: rotate(-8deg); opacity: 0; }
+/* verso: app do banco */
+#mo01-back { justify-content: space-between; }
+#mo01-bk-ic { width: 110px; height: 110px; border-radius: 26px; background: #245FDE; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo01-bk-t { flex: 1; }
+#mo01-bk-l { font-weight: 700; font-size: 30px; letter-spacing: 0.12em; color: rgba(255,255,255,0.7); white-space: nowrap; }
+#mo01-bk-v { font-weight: 900; font-size: 70px; color: #fff; white-space: nowrap; filter: blur(12px); }
+#mo01-q { font-family: "Creato", sans-serif; font-weight: 900; font-size: 150px; line-height: 1; flex: none; display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; opacity: 0; }
+#mo01-qb { position: absolute; right: 40px; top: 20px; font-weight: 900; font-size: 150px; line-height: 1; color: #E3B341; filter: blur(36px); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="5.333" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo01-hl" class="lq-headline"><span id="mo01-ics"><svg class="sir" width="62" height="62" viewBox="0 0 64 64"><path d="M14 50 V34 a18 18 0 0 1 36 0 V50 Z" fill="#FF2D2D"/><path d="M22 34 a10 10 0 0 1 10-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="8" y="50" width="48" height="8" rx="3" fill="#fff"/><path d="M32 4v8M6 16l6 5M58 16l-6 5" stroke="#FFD23F" stroke-width="4" stroke-linecap="round"/></svg><svg class="moeda" width="62" height="62" viewBox="0 0 64 64"><defs><linearGradient id="mo01-cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D774"/><stop offset="0.5" stop-color="#E3B341"/><stop offset="1" stop-color="#B8862A"/></linearGradient></defs><circle cx="32" cy="32" r="27" fill="url(#mo01-cg)" stroke="#8A6418" stroke-width="3"/><circle cx="32" cy="32" r="19" fill="none" stroke="#FFF2C2" stroke-width="2" opacity="0.7"/><path d="M39 23c-2-3-5-4-8-4-4 0-7 2-7 6 0 8 16 5 16 13 0 4-4 6-8 6-4 0-7-2-9-5M32 14v6M32 44v6" stroke="#6B4A0E" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg></span> DEMITIDO SEM JUSTA CAUSA: <span id="mo01-qt" class="lq-vermelho" style="display:inline-block">QUANTO</span> CAI NA CONTA?</div>
+<div id="mo01-wrap">
+  <div id="mo01-front" class="mo01-face" data-layout-allow-occlusion data-layout-allow-overlap>
+    <div id="mo01-av"><svg width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="38" r="20" fill="#111"/><path d="M12 100 a38 34 0 0 1 76 0 Z" fill="#111"/></svg></div>
+    <div class="mo01-st" id="mo01-s1"><div class="v" id="mo01-4a">4 ANOS</div><div class="l">NA EMPRESA</div></div>
+    <div id="mo01-sep"></div>
+    <div class="mo01-st" id="mo01-s2"><div class="v" id="mo01-3m"><span class="mo01-gd lq-dourado-grad" data-layout-allow-overflow>R$ 3 MIL</span></div><div class="l">DE SALÁRIO</div></div>
+  </div>
+  <div id="mo01-back" class="mo01-face" style="opacity:0">
+    <div id="mo01-bk-ic"><svg width="66" height="66" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M6 24 L32 8 L58 24 Z"/><path d="M14 28v20M26 28v20M38 28v20M50 28v20M6 56h52"/></svg></div>
+    <div id="mo01-bk-t"><div id="mo01-bk-l">SALDO NA CONTA</div><div id="mo01-bk-v">R$ 00.000,00</div></div>
+    <span id="mo01-q" data-layout-allow-overflow class="lq-dourado-grad">?</span>
+  </div>
+  <div id="mo01-qb" data-layout-ignore>?</div>
+</div>
+<div id="mo01-carimbo" data-layout-allow-occlusion data-layout-allow-overlap>DEMITIDO</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.333;
+// headline crava no frame 0 e sai seca para cima em 3,9 s
+tl.fromTo("#mo01-hl", { y: -20, scale: 0.96, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 0);
+tl.set("#mo01-qt", { transformOrigin: "50% 50%" }, 0.35);
+tl.fromTo("#mo01-qt", { scale: 1.25 }, { scale: 1, duration: 0.18, ease: "back.out(2)", immediateRender: false }, 0.35);
+tl.fromTo("#mo01-hl", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 3.9);
+// "Quatro anos": o card do trabalhador sobe com 4 ANOS
+tl.fromTo("#mo01-wrap", { y: 60, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.1);
+tl.set("#mo01-4a", { transformOrigin: "50% 50%" }, 0.5);
+tl.fromTo("#mo01-4a", { scale: 1.45 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 0.5);
+// "R$3 mil": o salário dourado entra
+tl.set("#mo01-3m", { transformOrigin: "50% 50%" }, 2.0);
+tl.fromTo("#mo01-s2", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 2.0);
+tl.fromTo("#mo01-3m", { scale: 1.6 }, { scale: 1, duration: 0.22, ease: "back.out(2)", immediateRender: false }, 2.0);
+tl.fromTo("#mo01-s1", { opacity: 1 }, { opacity: 0.5, duration: 0.15, immediateRender: false }, 2.0);
+// "Demitido": carimbo vermelho bate e o card treme
+tl.set("#mo01-carimbo", { transformOrigin: "50% 50%" }, 2.8);
+tl.fromTo("#mo01-carimbo", { scale: 2.2, opacity: 0, rotation: -16 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.18, ease: "power4.in", immediateRender: false }, 2.8);
+tl.fromTo("#mo01-wrap", { x: 0 }, { x: 8, duration: 0.04, yoyo: true, repeat: 3, ease: "none", immediateRender: false }, 2.98);
+// "quanto cai na conta": o card vira e mostra o app do banco
+tl.fromTo("#mo01-carimbo", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.8, duration: 0.12, ease: "power3.in", immediateRender: false }, 4.45);
+tl.set("#mo01-front", { transformOrigin: "50% 50%" }, 4.5);
+tl.fromTo("#mo01-front", { scaleX: 1 }, { scaleX: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 4.5);
+tl.set("#mo01-front", { opacity: 0 }, 4.62);
+tl.set("#mo01-back", { transformOrigin: "50% 50%" }, 4.62);
+tl.fromTo("#mo01-back", { scaleX: 0, opacity: 1 }, { scaleX: 1, opacity: 1, duration: 0.16, ease: "back.out(1.6)", immediateRender: false }, 4.62);
+// vida: o saldo borrado cintila
+tl.fromTo("#mo01-bk-v", { opacity: 1 }, { opacity: 0.55, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 4.8);
+// "conta": o ? dourado bate (herói)
+tl.set("#mo01-q", { transformOrigin: "50% 60%" }, 5.0);
+tl.fromTo("#mo01-q", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.11, ease: "back.out(2.2)", immediateRender: false }, 5.0);
+tl.fromTo("#mo01-qb", { opacity: 0 }, { opacity: 0.7, duration: 0.12, ease: "power2.out" }, 5.02);
+// saída: o ? cresce e o card some no corte
+tl.fromTo("#mo01-q", { scale: 1 }, { scale: 1.5, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+tl.fromTo("#mo01-wrap", { y: 0, opacity: 1 }, { y: -60, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

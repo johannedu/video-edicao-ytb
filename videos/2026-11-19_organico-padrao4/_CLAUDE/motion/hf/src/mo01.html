@@ -1,0 +1,66 @@
+<style>
+#mo01-hl .nt { text-transform: none; }
+/* parte A: a conta "42h ÷ 5 DIAS" */
+.mo01-a { position: absolute; left: 0; right: 0; top: 1135px; text-align: center; font-weight: 900; white-space: nowrap; }
+#mo01-42 { font-size: 120px; line-height: 1; }
+#mo01-42 span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo01-div { top: 1160px; font-size: 82px; line-height: 1; color: #fff; text-shadow: 0 6px 24px rgba(0,0,0,0.6); opacity: 0; }
+/* parte B: calculadora */
+#mo01-calc { position: absolute; left: 50%; top: 1112px; width: 860px; margin-left: -430px; height: 220px; border-radius: 30px; background: rgba(14,14,16,0.94);
+  border: 3px solid rgba(227,179,65,0.6); box-shadow: 0 18px 44px rgba(0,0,0,0.5); overflow: hidden; opacity: 0; }
+#mo01-expr { position: absolute; left: 56px; top: 50px; height: 120px; display: flex; align-items: center; gap: 22px; color: #fff; font-weight: 900; font-size: 104px; line-height: 1; white-space: nowrap; }
+#mo01-expr .op { color: #E3B341; }
+#mo01-cur { width: 8px; height: 96px; background: #E3B341; border-radius: 4px; }
+#mo01-res { position: absolute; left: 56px; top: 82px; height: 120px; display: flex; align-items: center; gap: 22px; font-weight: 900; line-height: 1; white-space: nowrap; }
+#mo01-res .eq { color: #fff; font-size: 104px; }
+#mo01-res .h { font-size: 120px; display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+#mo01-res .pd { color: #fff; font-size: 60px; margin-left: 10px; }
+.mo01-r { opacity: 0; display: inline-block; }
+</style>
+<markup>
+<div id="mo01-hl" class="lq-headline"><svg class="sir" width="62" height="62" viewBox="0 0 64 64" style="vertical-align:-8px"><path d="M14 50 V34 a18 18 0 0 1 36 0 V50 Z" fill="#FF2D2D"/><path d="M22 34 a10 10 0 0 1 10-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="8" y="50" width="48" height="8" rx="3" fill="#fff"/><path d="M32 4v8M6 16l6 5M58 16l-6 5" stroke="#FFD23F" stroke-width="4" stroke-linecap="round"/></svg> ESCALA <span class="nt">5x2</span>:<br><span id="mo01-824" class="lq-vermelho nt" style="display:inline-block">8h24</span> POR DIA?</div>
+<div id="mo01-42" class="mo01-a"><span class="lq-dourado-grad">42h</span></div>
+<div id="mo01-div" class="mo01-a">÷ 5 DIAS</div>
+<div id="mo01-calc">
+  <div id="mo01-expr"><span id="mo01-e1">42</span><span id="mo01-e2" class="op">÷</span><span id="mo01-e3">5</span><div id="mo01-cur"></div></div>
+  <div id="mo01-res">
+    <span class="eq mo01-r" id="mo01-r1">= 8h</span><span class="h lq-dourado-grad mo01-r" id="mo01-r2">24</span><span class="pd mo01-r" id="mo01-r3">POR DIA</span>
+  </div>
+</div>
+</markup>
+<script>
+// headline crava no frame 0 e sai seca para cima em 3,4 s
+tl.fromTo("#mo01-hl", { y: -20, scale: 0.96, opacity: 1 }, { y: 0, scale: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 0);
+tl.set("#mo01-824", { transformOrigin: "50% 50%" }, 0.5);
+tl.fromTo("#mo01-824", { scale: 1.3 }, { scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 0.5);
+tl.fromTo("#mo01-hl", { y: 0, opacity: 1 }, { y: -120, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 3.4);
+// "42 horas": 42h dourado bate no centro
+tl.set("#mo01-42", { transformOrigin: "50% 50%" }, 0.2);
+tl.fromTo("#mo01-42", { scale: 1.6, opacity: 0, x: 0 }, { scale: 1, opacity: 1, x: 0, duration: 0.22, ease: "back.out(2)" }, 0.2);
+// "cinco dias": o 42h abre espaço e o ÷ 5 DIAS entra ao lado (grupo recentraliza)
+tl.fromTo("#mo01-42", { x: 0 }, { x: -200, duration: 0.3, ease: "expo.out", immediateRender: false }, 1.3);
+tl.fromTo("#mo01-div", { x: 260, opacity: 0 }, { x: 150, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.3);
+// "conta": a conta pulsa
+tl.set(["#mo01-42", "#mo01-div"], { transformOrigin: "50% 50%" }, 2.6);
+tl.fromTo(["#mo01-42", "#mo01-div"], { scale: 1 }, { scale: 1.08, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 2.6);
+// corte 3,367: a conta vira calculadora
+tl.fromTo(["#mo01-42", "#mo01-div"], { opacity: 1 }, { opacity: 0, duration: 0.08, immediateRender: false }, 3.367);
+tl.fromTo("#mo01-calc", { y: 40, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(1.6)" }, 3.367);
+tl.fromTo("#mo01-e1", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.15, ease: "expo.out" }, 3.5);
+tl.fromTo(["#mo01-e2", "#mo01-e3"], { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.15, ease: "expo.out", stagger: 0.15 }, 4.35);
+// cursor piscando (vida)
+[3.367, 3.867, 4.367, 4.867].forEach((t, i) => tl.fromTo("#mo01-cur", { opacity: 1 }, { opacity: 0, duration: 0.05, immediateRender: false }, t + 0.25));
+[3.867, 4.367, 4.867].forEach((t) => tl.fromTo("#mo01-cur", { opacity: 0 }, { opacity: 1, duration: 0.05, immediateRender: false }, t));
+// "Oito": a conta sobe para a linha de cima e aparece "= 8h"
+tl.set("#mo01-expr", { transformOrigin: "0% 0%" }, 5.0);
+tl.fromTo("#mo01-expr", { y: 0, scale: 1, opacity: 1 }, { y: -40, scale: 0.4, opacity: 0.55, duration: 0.2, ease: "expo.out", immediateRender: false }, 5.0);
+tl.fromTo("#mo01-r1", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.18, ease: "expo.out" }, 5.0);
+// "24": o 24 bate gigante (herói) + POR DIA
+tl.set("#mo01-r2", { transformOrigin: "50% 60%" }, 5.8);
+tl.fromTo("#mo01-r2", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, 5.8);
+tl.fromTo("#mo01-r3", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.18, ease: "expo.out" }, 5.95);
+// resultado vira etiqueta e cai no corte
+tl.set("#mo01-calc", { transformOrigin: "50% 50%" }, 6.55);
+tl.fromTo("#mo01-calc", { scale: 1 }, { scale: 0.86, duration: 0.25, ease: "power3.out", immediateRender: false }, 6.55);
+tl.fromTo("#mo01-calc", { y: 0, opacity: 1 }, { y: 140, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.22);
+</script>

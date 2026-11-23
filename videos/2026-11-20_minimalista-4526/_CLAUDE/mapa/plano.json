@@ -1,0 +1,54 @@
+{
+ "gancho_fim": 8.0,
+ "tipo": "anúncio",
+ "fechamento_inicio": 34.9,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 14.267,
+   "fim": 29.267,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a solução sem contratar mais gente. Palavra a palavra 'Aí a pré-processual da Laquila faz isso em todos os atendimentos e ao mesmo tempo'; depois a pilha dos 'sem' (fila, pendência, horário) fechando no número (+1.000 contratos/mês)",
+   "fases": {
+    "palavra": {"texto": "Aí a pré-processual da Laquila faz isso em todos os atendimentos e ao mesmo tempo", "inicio": 14.267},
+    "cards": [
+     {"palavra": "fila", "tempo": 19.2, "titulo": "SEM FILA", "descricao": "todos os atendimentos ao mesmo tempo", "icone": "users"},
+     {"palavra": "pendência", "tempo": 20.5, "titulo": "SEM PENDÊNCIA", "descricao": "nenhum documento esquecido", "icone": "list-checks"},
+     {"palavra": "horário", "tempo": 21.5, "titulo": "SEM HORÁRIO", "descricao": "atende fora do comercial", "icone": "clock"},
+     {"palavra": "mil", "tempo": 28.2, "titulo": "+1.000 CONTRATOS", "descricao": "por mês, na nossa própria operação", "icone": "file-check"}
+    ],
+    "palavra_sob_pilha": "Sem fila… → …contratos por mês (palavra falada embaixo da pilha)"
+   },
+   "gatilhos": [
+    {"palavra": "(2 quadros pretos)", "tempo": 14.267},
+    {"palavra": "fila", "tempo": 19.2},
+    {"palavra": "pendência", "tempo": 20.5},
+    {"palavra": "horário", "tempo": 21.5},
+    {"palavra": "mil", "tempo": 28.2}
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 29,267 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {"antes": "plano aberto parado até o corte (2 quadros pretos na entrada)", "depois": "volta no plano aberto, parado"},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {"tempo": 0.0, "palavra": "Advogado", "o_que": "plano fechado (corte seco, câmera parada) · gancho 'não contrata mais uma pessoa pra atender no WhatsApp'"},
+  {"tempo": 8.0, "palavra": "Mas", "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"},
+  {"tempo": 14.267, "palavra": "Aí", "o_que": "tela branca (mo01)"},
+  {"tempo": 29.267, "palavra": "sua", "o_que": "plano aberto (câmera parada) · flash de saída"},
+  {"tempo": 34.9, "palavra": "Então", "o_que": "plano fechado (corte seco, câmera parada) · CTA 'clica em saiba mais' · flash de negativo nos 2 quadros antes"}
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [{"tempo": 0.8, "o_que": "som de abertura baixo"}],
+  "heroi": "Advogado, não contrata mais uma pessoa pra atender no WhatsApp antes de escutar isso.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 'o volume de hoje' (8,0 s)"
+ }
+}

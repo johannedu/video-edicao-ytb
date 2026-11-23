@@ -1,0 +1,62 @@
+<style>
+#mo06-cont { position: absolute; inset: 0; }
+#mo06-a { position: absolute; left: 0; right: 0; top: 0; height: 1920px; }
+#mo06-k { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font-weight: 900; font-size: 68px; letter-spacing: 0.16em; opacity: 0; }
+#mo06-tri { position: absolute; left: 50%; top: 680px; width: 200px; height: 200px; margin-left: -100px; opacity: 0; }
+#mo06-peg { position: absolute; left: 0; right: 0; top: 910px; text-align: center; color: #FF2D2D; font-weight: 900; line-height: 1; opacity: 0;
+  text-shadow: 0 0 40px rgba(255,45,45,0.45); }
+#mo06-peg .a { font-size: 72px; display: block; margin-bottom: 6px; }
+#mo06-peg .p { font-size: 136px; display: block; letter-spacing: -0.01em; }
+#mo06-b { position: absolute; left: 0; right: 0; top: 0; height: 1920px; }
+#mo06-parc { position: absolute; left: 0; right: 0; top: 560px; text-align: center; color: #fff; font-weight: 900; font-size: 104px; opacity: 0; }
+#mo06-vence { position: absolute; left: 0; right: 0; top: 700px; text-align: center; font-weight: 900; font-size: 50px; letter-spacing: 0.16em; opacity: 0; }
+#mo06-20w { position: absolute; left: 0; right: 0; top: 790px; height: 300px; }
+.mo06-20 { position: absolute; inset: 0; text-align: center; font-weight: 900; font-size: 290px; line-height: 300px; }
+.mo06-20 span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; line-height: 1; }
+#mo06-20b { color: #E3B341; filter: blur(40px); opacity: 0; }
+#mo06-20 { opacity: 0; }
+#mo06-dez { position: absolute; left: 0; right: 0; top: 1110px; text-align: center; font-weight: 900; font-size: 96px; letter-spacing: 0.02em; opacity: 0; }
+#mo06-dez span { display: inline-block; padding: 0.1em 0.14em; margin: -0.1em -0.14em; }
+</style>
+<markup>
+<div class="lq-fundo-escuro"></div>
+<div id="mo06-cont">
+  <div id="mo06-a">
+    <div id="mo06-k" class="lq-dourado lq-brilho-dourado">AGORA,</div>
+    <svg id="mo06-tri" viewBox="0 0 64 64"><path d="M32 5 L61 57 H3 Z" fill="#FF2D2D" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 22 v18" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="48" r="3.6" fill="#fff"/></svg>
+    <div id="mo06-peg"><span class="a">A</span><span class="p">PEGADINHA</span></div>
+  </div>
+  <div id="mo06-b">
+    <div id="mo06-parc">2ª PARCELA</div>
+    <div id="mo06-vence" class="lq-dourado">VENCE EM</div>
+    <div id="mo06-20w"><div id="mo06-20b" data-layout-ignore class="mo06-20">20</div><div id="mo06-20" class="mo06-20"><span class="lq-dourado-grad">20</span></div></div>
+    <div id="mo06-dez"><span class="lq-dourado-grad">DE DEZEMBRO</span></div>
+  </div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo06-cont", { y: -300, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// "Agora,"
+tl.fromTo("#mo06-k", { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)" }, 0.1);
+// "a pegadinha": alerta e palavra vermelha batem
+tl.set("#mo06-tri", { transformOrigin: "50% 60%" }, 0.75);
+tl.fromTo("#mo06-tri", { scale: 1.8, rotation: -14, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, 0.75);
+tl.set("#mo06-peg", { transformOrigin: "50% 50%" }, 0.8);
+tl.fromTo("#mo06-peg", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, 0.8);
+tl.fromTo("#mo06-cont", { x: 0 }, { x: 14, duration: 0.04, ease: "power1.inOut", yoyo: true, repeat: 3, immediateRender: false }, 0.85);
+// "segunda": troca para 2ª PARCELA
+tl.fromTo("#mo06-a", { y: 0, opacity: 1 }, { y: -140, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 1.5);
+tl.set("#mo06-parc", { transformOrigin: "50% 50%" }, 1.62);
+tl.fromTo("#mo06-parc", { y: 60, scale: 1.2, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "expo.out" }, 1.62);
+tl.fromTo("#mo06-vence", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 2.4);
+// "20": número gigante dourado bate
+tl.set("#mo06-20", { transformOrigin: "50% 50%" }, 2.9);
+tl.fromTo("#mo06-20", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.2)" }, 2.9);
+tl.fromTo("#mo06-20b", { opacity: 0 }, { opacity: 0.6, duration: 0.15, ease: "power2.out" }, 2.92);
+tl.fromTo("#mo06-parc", { opacity: 1 }, { opacity: 0.5, duration: 0.2, immediateRender: false }, 2.9);
+// "dezembro"
+tl.set("#mo06-dez", { transformOrigin: "50% 50%" }, 3.25);
+tl.fromTo("#mo06-dez", { scale: 1.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "back.out(2)" }, 3.25);
+// speed ramp para baixo no corte
+tl.fromTo("#mo06-cont", { y: 0 }, { y: 700, duration: 0.24, ease: "power4.in", immediateRender: false }, D - 0.25);
+</script>

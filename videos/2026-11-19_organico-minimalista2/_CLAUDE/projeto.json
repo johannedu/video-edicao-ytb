@@ -1,0 +1,994 @@
+{
+  "projeto": "2026-11-19_organico-minimalista2",
+  "perfil": "organico",
+  "criado_em": "2026-11-19",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Normalização interrompida em 19/11 (lenta em 4K). Recomeçar em 1440×2560 quando Johann pedir; arquivo incompleto em _CLAUDE/_lixo.",
+      "aberta": false,
+      "criada": "2026-11-19T17:17"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "f4d0ec966878"
+    },
+    "mapa": {
+      "cortes": "c8655392952a"
+    },
+    "motion": {
+      "cortes": "c8655392952a",
+      "motions.plano": "4f2b34edfc07"
+    },
+    "camera": {
+      "cortes": "c8655392952a",
+      "motions.itens": "b0c0e0bbf067"
+    },
+    "legendas": {
+      "cortes": "c8655392952a",
+      "motions.itens": "b0c0e0bbf067"
+    },
+    "som": {
+      "cortes": "c8655392952a",
+      "motions.itens": "b0c0e0bbf067",
+      "camera": "dd03abc8be3d"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "../../videos-brutos/organico-minimalista2.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/organico-minimalista2_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/organico-minimalista2_16k.wav",
+    "info": {
+      "duracao": 203.033,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, 4K→1080, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -22.1,
+      "speaker_0": -43.3
+    },
+    "n_palavras": 487,
+    "n_frases": 80,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)"
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 10.0333,
+        "fim": 12.9,
+        "texto": "Feriado e ponto facultativo",
+        "de": "w0017",
+        "ate": "w0020"
+      },
+      {
+        "id": "s002",
+        "inicio": 13.1,
+        "fim": 14.6667,
+        "texto": "não são a mesma coisa",
+        "de": "w0021",
+        "ate": "w0025"
+      },
+      {
+        "id": "s003",
+        "inicio": 19.2667,
+        "fim": 20.6667,
+        "texto": "E confundir os dois",
+        "de": "w0038",
+        "ate": "w0041"
+      },
+      {
+        "id": "s004",
+        "inicio": 20.9667,
+        "fim": 22.4667,
+        "texto": "pode te custar dinheiro",
+        "de": "w0042",
+        "ate": "w0045"
+      },
+      {
+        "id": "s005",
+        "inicio": 25.4667,
+        "fim": 27.5667,
+        "texto": "E tem um ponto que quase todo mundo erra",
+        "de": "w0055",
+        "ate": "w0063"
+      },
+      {
+        "id": "s006",
+        "inicio": 67.1333,
+        "fim": 69.4,
+        "texto": "Feriado obriga, em regra,",
+        "de": "w0148",
+        "ate": "w0151"
+      },
+      {
+        "id": "s007",
+        "inicio": 69.6,
+        "fim": 71.5333,
+        "texto": "é dia de descanso pago",
+        "de": "w0152",
+        "ate": "w0156"
+      },
+      {
+        "id": "s008",
+        "inicio": 78.1,
+        "fim": 79.5,
+        "texto": "Ponto facultativo",
+        "de": "w0168",
+        "ate": "w0169"
+      },
+      {
+        "id": "s009",
+        "inicio": 79.9333,
+        "fim": 81.6333,
+        "texto": "não obriga a empresa privada",
+        "de": "w0170",
+        "ate": "w0174"
+      },
+      {
+        "id": "s010",
+        "inicio": 115.5333,
+        "fim": 119.9,
+        "texto": "Carnaval, por exemplo, só é folga se a lei da cidade, convenção",
+        "de": "w0253",
+        "ate": "w0264"
+      },
+      {
+        "id": "s011",
+        "inicio": 120.2,
+        "fim": 121.3,
+        "texto": "ou a empresa",
+        "de": "w0265",
+        "ate": "w0267"
+      },
+      {
+        "id": "s012",
+        "inicio": 121.5,
+        "fim": 122.0,
+        "texto": "liberar",
+        "de": "w0268",
+        "ate": "w0268"
+      },
+      {
+        "id": "s013",
+        "inicio": 125.9333,
+        "fim": 127.5333,
+        "texto": "Agora, trabalhou no feriado",
+        "de": "w0274",
+        "ate": "w0277"
+      },
+      {
+        "id": "s014",
+        "inicio": 131.5333,
+        "fim": 133.5667,
+        "texto": "Tem dois caminhos: folga no outro dia",
+        "de": "w0289",
+        "ate": "w0295"
+      },
+      {
+        "id": "s015",
+        "inicio": 133.9,
+        "fim": 134.9667,
+        "texto": "ou pagamento em dobro",
+        "de": "w0296",
+        "ate": "w0299"
+      },
+      {
+        "id": "s016",
+        "inicio": 138.8333,
+        "fim": 139.9333,
+        "texto": "Se te derem folga,",
+        "de": "w0311",
+        "ate": "w0314"
+      },
+      {
+        "id": "s017",
+        "inicio": 140.3333,
+        "fim": 141.1,
+        "texto": "não tem dobra",
+        "de": "w0315",
+        "ate": "w0317"
+      },
+      {
+        "id": "s018",
+        "inicio": 163.7333,
+        "fim": 165.5333,
+        "texto": "O ponto que todo mundo erra",
+        "de": "w0394",
+        "ate": "w0399"
+      },
+      {
+        "id": "s019",
+        "inicio": 170.8667,
+        "fim": 174.0333,
+        "texto": "Feriado que cai no seu dia de folga,",
+        "de": "w0414",
+        "ate": "w0421"
+      },
+      {
+        "id": "s020",
+        "inicio": 174.6333,
+        "fim": 175.7333,
+        "texto": "não gera dia a mais",
+        "de": "w0422",
+        "ate": "w0426"
+      },
+      {
+        "id": "s021",
+        "inicio": 180.1,
+        "fim": 181.4333,
+        "texto": "Não dá pra cobrar o outro",
+        "de": "w0437",
+        "ate": "w0442"
+      },
+      {
+        "id": "s022",
+        "inicio": 191.9333,
+        "fim": 193.4333,
+        "texto": "O próximo é dia 20,",
+        "de": "w0453",
+        "ate": "w0457"
+      },
+      {
+        "id": "s023",
+        "inicio": 193.6333,
+        "fim": 194.1,
+        "texto": "sexta,",
+        "de": "w0458",
+        "ate": "w0458"
+      },
+      {
+        "id": "s024",
+        "inicio": 194.3,
+        "fim": 195.2,
+        "texto": "consciência negra",
+        "de": "w0459",
+        "ate": "w0460"
+      },
+      {
+        "id": "s025",
+        "inicio": 198.7333,
+        "fim": 200.1667,
+        "texto": "Na sua cidade, dia 20",
+        "de": "w0474",
+        "ate": "w0478"
+      },
+      {
+        "id": "s026",
+        "inicio": 200.3667,
+        "fim": 201.3667,
+        "texto": "é folga pra você?",
+        "de": "w0479",
+        "ate": "w0482"
+      },
+      {
+        "id": "s027",
+        "inicio": 201.4667,
+        "fim": 202.6667,
+        "texto": "Comenta aí, sim ou não",
+        "de": "w0483",
+        "ate": "w0487"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -40.0
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "hesitacao",
+      "tempo": 12.82,
+      "texto": "som sem palavra entre 'facultativo' e 'não' (cortado): conferir",
+      "id": "m001"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 69.32,
+      "texto": "som sem palavra entre 'regra,' e 'é' (cortado): conferir",
+      "id": "m002"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 193.36,
+      "texto": "som sem palavra entre '20,' e 'sexta,' (cortado): conferir",
+      "id": "m003"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 7.333,
+      "tipo": "orgânico",
+      "fechamento_inicio": 36.667,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0,
+        "fim": 7.333,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline do gancho: a confusão que custa dinheiro",
+        "headline": {
+          "texto": "FERIADO E PONTO FACULTATIVO *NÃO* SÃO A MESMA COISA!",
+          "linhas": [
+            "FERIADO E PONTO FACULTATIVO",
+            "*NÃO* SÃO A MESMA COISA!"
+          ],
+          "emoji": "🚨",
+          "saida": "sobe",
+          "alternativa": [
+            "CONFUNDIR ISSO PODE TE",
+            "CUSTAR *DINHEIRO*!"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(quadro 0)",
+            "tempo": 0
+          }
+        ],
+        "saida": "sobe e some em 5 quadros no corte",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 7.333,
+        "fim": 22.7,
+        "palco": "branca",
+        "painel": "preto quadriculado iluminado #060606",
+        "legenda": "some",
+        "ideia": "Tela preta: a frase do erro (ERRA em dourado) e a comparação em 3 cards: feriado × ponto facultativo × Carnaval",
+        "fases": {
+          "palavra": {
+            "texto": "E tem um ponto que quase todo mundo erra",
+            "inicio": 7.333
+          },
+          "destaques": [
+            "erra"
+          ],
+          "cards": [
+            {
+              "palavra": "Feriado",
+              "tempo": 9.5,
+              "titulo": "FERIADO",
+              "descricao": "obriga · descanso pago",
+              "icone": "calendar-check"
+            },
+            {
+              "palavra": "Ponto",
+              "tempo": 13.7,
+              "titulo": "PONTO FACULTATIVO",
+              "descricao": "não obriga a empresa privada",
+              "icone": "calendar-x"
+            },
+            {
+              "palavra": "Carnaval",
+              "tempo": 16.8,
+              "titulo": "CARNAVAL",
+              "descricao": "só se a lei, a convenção ou a empresa liberar",
+              "icone": "party-popper"
+            }
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 7.333
+          },
+          {
+            "palavra": "Feriado",
+            "tempo": 9.5
+          },
+          {
+            "palavra": "Ponto",
+            "tempo": 13.7
+          },
+          {
+            "palavra": "Carnaval",
+            "tempo": 16.8
+          }
+        ],
+        "saida": "sai de uma vez com a pilha no corte, flash de negativo",
+        "camera": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 36.667,
+        "fim": 43.167,
+        "palco": "headline",
+        "legenda": "normal",
+        "ideia": "Headline volta no CTA: o próximo feriado e a pergunta",
+        "headline": {
+          "texto": "DIA 20 É FOLGA NA SUA *CIDADE*?",
+          "linhas": [
+            "DIA 20 É FOLGA",
+            "NA SUA *CIDADE*?"
+          ],
+          "emoji": "🚨",
+          "saida": "fica",
+          "alternativa": [
+            "CONSCIÊNCIA NEGRA:",
+            "VOCÊ *FOLGA*?"
+          ]
+        },
+        "gatilhos": [
+          {
+            "palavra": "(entrada do CTA)",
+            "tempo": 36.667
+          }
+        ],
+        "saida": "fica até o fim",
+        "camera": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v01.mov",
+      "versao": 1,
+      "frames": 1296,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        },
+        "mo02": {
+          "antes": "corte seco para os 2 quadros pretos",
+          "depois": "volta no plano fechado com flash de negativo"
+        },
+        "mo03": {
+          "durante": "plano fechado, rosto abaixo da caixa"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "dinheiro",
+          "tempo": 6.8,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "dobro",
+          "tempo": 26.9,
+          "o_que": "punch seco"
+        },
+        {
+          "palavra": "erra",
+          "tempo": 30.6,
+          "o_que": "punch seco"
+        }
+      ]
+    },
+    "flashes": [
+      [
+        22.667,
+        22.733
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1295
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "punch",
+        "tempo": 6.8,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 27.0,
+        "alvo": 1.07
+      },
+      {
+        "id": "cam03",
+        "tipo": "punch",
+        "tempo": 30.8,
+        "alvo": 1.07
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.25,
+      "push": 0.02,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "comeca": "fechado"
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "sfx": {
+    "itens": [
+      {
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico de Johann",
+        "id": "sfx01",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "tempo": 0.03,
+        "arquivo": "extras/extras_83_notification-alert.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "headline entra com sirene: alerta curto",
+        "id": "sfx02",
+        "inicio": 0.03,
+        "ganho_db": -17.4,
+        "dur": 2.096
+      },
+      {
+        "tempo": 1.667,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l04 palavra-chave 'facultativo': pop",
+        "id": "sfx03",
+        "inicio": 1.667,
+        "ganho_db": -22.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 6.8,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 6.8s: whoosh curto",
+        "id": "sfx04",
+        "inicio": 6.47,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 6.8,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 6.8s: batida leve",
+        "id": "sfx05",
+        "inicio": 6.8,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 7.333,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: riser que corta seco na entrada",
+        "max": 1.7,
+        "id": "sfx06",
+        "inicio": 5.633,
+        "ganho_db": -21.9,
+        "dur": 1.7
+      },
+      {
+        "tempo": 7.333,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela preta: whoosh",
+        "id": "sfx07",
+        "inicio": 6.713,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "tempo": 7.353,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela preta: estalo seco",
+        "id": "sfx08",
+        "inicio": 7.353,
+        "ganho_db": -18.7,
+        "dur": 6.814
+      },
+      {
+        "tempo": 7.353,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "tela preta: grave",
+        "id": "sfx09",
+        "inicio": 7.353,
+        "ganho_db": -7.8,
+        "dur": 3.317
+      },
+      {
+        "tempo": 9.5,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card: swish da subida",
+        "id": "sfx10",
+        "inicio": 9.5,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "tempo": 9.55,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card: clique na trava",
+        "id": "sfx11",
+        "inicio": 9.55,
+        "ganho_db": 1.3,
+        "dur": 0.081
+      },
+      {
+        "tempo": 13.693,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev005 card: swish da subida",
+        "id": "sfx12",
+        "inicio": 13.693,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "tempo": 13.743,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev005 card: clique na trava",
+        "id": "sfx13",
+        "inicio": 13.743,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 16.78,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev006 card: swish da subida",
+        "id": "sfx14",
+        "inicio": 16.78,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "tempo": 16.83,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev006 card: clique na trava",
+        "id": "sfx15",
+        "inicio": 16.83,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 22.7,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "id": "sfx16",
+        "inicio": 22.22,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "tempo": 22.7,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "id": "sfx17",
+        "inicio": 22.14,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "tempo": 22.7,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "id": "sfx18",
+        "inicio": 22.7,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "tempo": 22.7,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "id": "sfx19",
+        "inicio": 22.7,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "tempo": 23.787,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l21 palavra-chave 'feriado': pop",
+        "id": "sfx20",
+        "inicio": 23.787,
+        "ganho_db": -16.1,
+        "dur": 0.501
+      },
+      {
+        "tempo": 27.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 27.0s: whoosh curto",
+        "id": "sfx21",
+        "inicio": 26.67,
+        "ganho_db": -15.8,
+        "dur": 0.909
+      },
+      {
+        "tempo": 27.0,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 27.0s: batida leve",
+        "id": "sfx22",
+        "inicio": 27.0,
+        "ganho_db": -14.9,
+        "dur": 0.823
+      },
+      {
+        "tempo": 30.8,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -2,
+        "evento": "punch de câmera em 30.8s: whoosh curto",
+        "id": "sfx23",
+        "inicio": 30.18,
+        "ganho_db": -13.2,
+        "dur": 2.302
+      },
+      {
+        "tempo": 30.8,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -3,
+        "evento": "punch em 30.8s: batida leve",
+        "id": "sfx24",
+        "inicio": 30.8,
+        "ganho_db": -10.7,
+        "dur": 0.542
+      },
+      {
+        "tempo": 33.76,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l53 palavra-chave 'folga,': pop",
+        "id": "sfx25",
+        "inicio": 33.76,
+        "ganho_db": -2.7,
+        "dur": 0.081
+      },
+      {
+        "tempo": 35.873,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l62 palavra-chave 'cobrar': pop",
+        "id": "sfx26",
+        "inicio": 35.873,
+        "ganho_db": -22.5,
+        "dur": 0.436
+      },
+      {
+        "tempo": 36.667,
+        "arquivo": "extras/ES_User Interface, Alert, Notification, Message, Text - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "mo03 headline volta no CTA: alerta",
+        "id": "sfx27",
+        "inicio": 36.667,
+        "ganho_db": -11.6,
+        "dur": 1.144
+      },
+      {
+        "tempo": 36.697,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "mo03 headline volta: pop",
+        "id": "sfx28",
+        "inicio": 36.697,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "tempo": 38.693,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l71 palavra-chave 'consciência': pop",
+        "id": "sfx29",
+        "inicio": 38.693,
+        "ganho_db": -5.4,
+        "dur": 0.163
+      },
+      {
+        "tempo": 41.2,
+        "arquivo": "pop/ES_User Interface, Click, Pops, Glass, UI, Pops - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -4,
+        "evento": "l79 palavra-chave 'folga': pop",
+        "id": "sfx30",
+        "inicio": 41.2,
+        "ganho_db": -9.1,
+        "dur": 0.663
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v02.wav",
+      "versao": 2
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/johan/Documents/edicao-video-ytb/musicas/ES_Easy Breezy - Megan Wofford.mp3",
+    "inicio": 2.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "escolhida no briefing (variando entre as músicas); -18 dB como no minimalista"
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v01.mov",
+      "versao": 1
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-17.54",
+      "input_tp": "0.10",
+      "input_lra": "4.70",
+      "input_thresh": "-27.73",
+      "output_i": "-15.07",
+      "output_tp": "-1.00",
+      "output_lra": "3.60",
+      "output_thresh": "-25.23",
+      "normalization_type": "dynamic",
+      "target_offset": "1.07"
+    }
+  }
+}

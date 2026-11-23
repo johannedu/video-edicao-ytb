@@ -1,0 +1,98 @@
+<style>
+/* tela cheia azul de noite; a legenda continua (faixa 980–1100 livre) */
+#mo05-palco { position: absolute; inset: 0; }
+#mo05-noite { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,22,70,0.62) 0%, rgba(8,22,70,0.35) 55%, rgba(8,22,70,0.55) 100%); }
+#mo05-lua { position: absolute; left: 820px; top: 210px; width: 120px; height: 120px; }
+.mo05-est { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: #fff; }
+#mo05-k { position: absolute; left: 110px; top: 236px; font-weight: 800; font-size: 40px; letter-spacing: 0.16em; color: #fff; }
+#mo05-hora { position: absolute; left: 110px; top: 290px; font-weight: 900; font-size: 64px; color: #fff; }
+#mo05-cel { position: absolute; left: 50%; top: 380px; width: 400px; height: 560px; margin-left: -200px; border-radius: 52px; background: #0E1730;
+  border: 10px solid #1B2440; box-shadow: 0 30px 70px rgba(0,0,0,0.45); overflow: hidden; }
+#mo05-notch { position: absolute; left: 50%; top: 12px; width: 120px; height: 28px; margin-left: -60px; border-radius: 16px; background: #000; z-index: 9; }
+.mo05-tela { position: absolute; inset: 0; opacity: 0; }
+/* tela 1: gravando */
+#mo05-t1 { background: linear-gradient(180deg, #3B4A6E, #1E2742); }
+#mo05-pessoa { position: absolute; left: 50%; top: 150px; width: 170px; height: 300px; margin-left: -85px; }
+#mo05-rec { position: absolute; left: 30px; top: 60px; display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 28px; }
+#mo05-dot { width: 22px; height: 22px; border-radius: 50%; background: #E5484D; }
+#mo05-bt { position: absolute; left: 50%; bottom: 34px; width: 86px; height: 86px; margin-left: -43px; border-radius: 50%; border: 6px solid #fff; }
+#mo05-bt::after { content: ""; position: absolute; left: 11px; top: 11px; width: 52px; height: 52px; border-radius: 50%; background: #E5484D; }
+/* tela 2: impulsionar */
+#mo05-t2 { background: #F5F3EE; }
+#mo05-post { position: absolute; left: 26px; right: 26px; top: 64px; height: 260px; border-radius: 20px; background: linear-gradient(135deg, #DCE6FB, #9EB9F2); }
+#mo05-post::after { content: ""; position: absolute; left: 50%; top: 50%; margin: -30px 0 0 -22px; border-left: 52px solid #fff; border-top: 30px solid transparent; border-bottom: 30px solid transparent; }
+#mo05-imp { position: absolute; left: 26px; right: 26px; top: 350px; height: 96px; border-radius: 22px; background: #245FDE; color: #fff; font-weight: 800; font-size: 30px; line-height: 1.05; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#mo05-ring { position: absolute; left: 26px; right: 26px; top: 350px; height: 96px; border-radius: 22px; border: 5px solid #245FDE; opacity: 0; }
+#mo05-dedo { position: absolute; left: 230px; top: 360px; width: 78px; height: 78px; border-radius: 50%; background: rgba(255,255,255,0.55); border: 5px solid #fff; box-shadow: 0 8px 22px rgba(0,0,0,0.3); opacity: 0; }
+/* tela 3: mensagens vazias */
+#mo05-t3 { background: #fff; }
+#mo05-mh { position: absolute; left: 30px; top: 62px; font-weight: 900; font-size: 40px; }
+.mo05-vazio { position: absolute; left: 30px; right: 30px; height: 74px; border-radius: 16px; background: #F3F5FA; }
+#mo05-dig { position: absolute; left: 30px; top: 400px; width: 130px; height: 70px; border-radius: 35px; background: #E8ECF5; display: flex; align-items: center; justify-content: center; gap: 12px; opacity: 0; }
+.mo05-p { width: 16px; height: 16px; border-radius: 50%; background: #8A93A6; }
+#mo05-nada { position: absolute; left: 0; right: 0; top: 420px; text-align: center; font-weight: 700; font-size: 30px; color: #8A93A6; opacity: 0; }
+</style>
+<markup>
+<div class="lq-fundo-azul"></div>
+<div id="mo05-noite"></div>
+<div id="mo05-palco">
+  <div class="mo05-est" style="left:180px;top:420px;opacity:.5"></div>
+  <div class="mo05-est" style="left:930px;top:520px;opacity:.7"></div>
+  <div class="mo05-est" style="left:120px;top:760px;opacity:.4"></div>
+  <div class="mo05-est" style="left:960px;top:840px;opacity:.5"></div>
+  <div class="mo05-est" style="left:700px;top:180px;opacity:.6"></div>
+  <svg id="mo05-lua" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="#fff"/></svg>
+  <div id="mo05-k">DE NOITE</div>
+  <div id="mo05-hora">23:12</div>
+  <div id="mo05-cel">
+    <div id="mo05-notch"></div>
+    <div id="mo05-t1" class="mo05-tela">
+      <svg id="mo05-pessoa" viewBox="0 0 170 300"><circle cx="85" cy="70" r="56" fill="#9EB9F2"/><path d="M5 300 C 5 190, 165 190, 165 300 Z" fill="#9EB9F2"/></svg>
+      <div id="mo05-rec"><div id="mo05-dot"></div>REC</div>
+      <div id="mo05-bt"></div>
+    </div>
+    <div id="mo05-t2" class="mo05-tela">
+      <div id="mo05-post"></div>
+      <div id="mo05-ring"></div>
+      <div id="mo05-imp"><span>Impulsionar</span><span>publicação</span></div>
+      <div id="mo05-dedo"></div>
+    </div>
+    <div id="mo05-t3" class="mo05-tela">
+      <div id="mo05-mh">Mensagens</div>
+      <div class="mo05-vazio" style="top:140px;opacity:.6"></div>
+      <div class="mo05-vazio" style="top:230px;opacity:.4"></div>
+      <div class="mo05-vazio" style="top:320px;opacity:.25"></div>
+      <div id="mo05-dig"><div class="mo05-p"></div><div class="mo05-p"></div><div class="mo05-p"></div></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// corte seco para a noite: a cena assenta
+tl.fromTo("#mo05-palco", { scale: 1.06 }, { scale: 1, duration: 0.3, ease: "expo.out", lazy: false }, 0);
+tl.fromTo(["#mo05-k", "#mo05-hora"], { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out", stagger: 0.06, lazy: false }, 0.0);
+tl.fromTo("#mo05-lua", { scale: 0.5, rotation: -40, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.4, ease: "back.out(1.8)", lazy: false }, 0.03);
+tl.fromTo("#mo05-cel", { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.38, ease: "expo.out", lazy: false }, 0.05);
+// "grava vídeo"
+tl.fromTo("#mo05-t1", { opacity: 0 }, { opacity: 1, duration: 0.15, lazy: false }, 0.9);
+tl.fromTo("#mo05-dot", { opacity: 1 }, { opacity: 0.2, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false, lazy: false }, 1.1);
+tl.fromTo("#mo05-bt", { scale: 1 }, { scale: 0.86, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.inOut", immediateRender: false, lazy: false }, 0.967);
+// "impulsiona publicação"
+tl.fromTo("#mo05-t2", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.22, ease: "expo.out", lazy: false }, 1.6);
+tl.fromTo("#mo05-dedo", { x: 120, y: 160, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.35, ease: "power2.out", lazy: false }, 1.7);
+tl.fromTo("#mo05-imp", { scale: 1 }, { scale: 0.93, duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false, lazy: false }, 2.2);
+tl.fromTo("#mo05-ring", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.18, duration: 0.45, ease: "power2.out", lazy: false }, 2.27);
+tl.fromTo("#mo05-dedo", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false, lazy: false }, 2.6);
+tl.fromTo("#mo05-t1", { opacity: 1 }, { opacity: 0, duration: 0.1, immediateRender: false, lazy: false }, 1.85);
+tl.fromTo("#mo05-t2", { opacity: 1 }, { opacity: 0, duration: 0.1, immediateRender: false, lazy: false }, 3.55);
+// "fica na torcida": caixa de mensagens vazia
+tl.fromTo("#mo05-t3", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.22, ease: "expo.out", lazy: false }, 3.3);
+tl.fromTo("#mo05-dig", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(2)", lazy: false }, 3.75);
+tl.fromTo(".mo05-p", { y: 0 }, { y: -10, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 5, stagger: 0.08, immediateRender: false, lazy: false }, 3.85);
+// "chamar": os pontinhos somem — ninguém chamou
+tl.fromTo("#mo05-dig", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.7, duration: 0.18, ease: "power3.in", immediateRender: false, lazy: false }, 4.767);
+// vida: lua respira
+tl.fromTo("#mo05-lua", { y: 0 }, { y: 10, duration: 2.2, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false, lazy: false }, 0.6);
+// saída: o celular desce rápido (speed ramp para baixo)
+tl.fromTo("#mo05-palco", { y: 0, filter: "blur(0px)" }, { y: 900, filter: "blur(6px)", duration: 0.32, ease: "power4.in", immediateRender: false, lazy: false }, D - 0.34);
+</script>

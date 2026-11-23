@@ -1,0 +1,51 @@
+<style>
+/* organograma abaixo da legenda: card 1130–1226, avatares 1300–1396 */
+#mo11-card { position: absolute; left: 50%; top: 1128px; width: 470px; height: 98px; margin-left: -235px; display: flex; align-items: center; justify-content: center; gap: 16px;
+  font-weight: 800; font-size: 40px; opacity: 0; }
+#mo11-ic { width: 46px; height: 46px; }
+#mo11-svg { position: absolute; left: 0; top: 1226px; width: 1080px; height: 80px; }
+.mo11-ln { stroke: #fff; stroke-width: 6; stroke-linecap: round; fill: none; filter: drop-shadow(0 2px 6px rgba(12,32,90,0.5)); }
+.mo11-av { position: absolute; top: 1302px; width: 96px; height: 96px; margin-left: -48px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 10px 26px rgba(17,17,17,0.25); opacity: 0; }
+.mo11-av::before { content: ""; position: absolute; left: 29px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: #fff; }
+.mo11-av::after { content: ""; position: absolute; left: 18px; top: 50px; width: 50px; height: 36px; border-radius: 26px 26px 6px 6px; background: #fff; }
+.mo11-ck { position: absolute; right: -10px; bottom: -8px; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #245FDE; font-weight: 900; font-size: 28px;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 14px rgba(0,0,0,0.2); opacity: 0; z-index: 2; }
+</style>
+<markup>
+<div id="mo11-card" class="lq-card-azul">
+  <svg id="mo11-ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+  Gestão de tráfego
+</div>
+<svg id="mo11-svg" viewBox="0 0 1080 80">
+  <path class="mo11-ln" id="mo11-l1" d="M540 0 V 30 H 300 V 76"/>
+  <path class="mo11-ln" id="mo11-l2" d="M540 0 V 76"/>
+  <path class="mo11-ln" id="mo11-l3" d="M540 0 V 30 H 780 V 76"/>
+</svg>
+<div class="mo11-av" id="mo11-a1" style="left:300px;background:#245FDE"><div class="mo11-ck">✓</div></div>
+<div class="mo11-av" id="mo11-a2" style="left:540px;background:#4F82F0"><div class="mo11-ck">✓</div></div>
+<div class="mo11-av" id="mo11-a3" style="left:780px;background:#1D4FC4"><div class="mo11-ck">✓</div></div>
+</markup>
+<script>
+const avs = ["#mo11-a1", "#mo11-a2", "#mo11-a3"];
+// "organizar": três pessoas soltas, desencontradas (meio apagadas)
+const solto = [[-90, -70, -14], [130, 40, 10], [-40, 60, 18]];
+avs.forEach((s, i) => {
+  const [dx, dy, r] = solto[i];
+  tl.fromTo(s, { x: dx, y: dy + 40, rotation: r, opacity: 0, scale: 0.6 }, { x: dx, y: dy, rotation: r, opacity: 0.55, scale: 0.85, duration: 0.3, ease: "back.out(1.6)", lazy: false }, 0.9 + i * 0.08);
+});
+// "gestão de tráfego": o card entra
+tl.fromTo("#mo11-card", { y: 50, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.32, ease: "back.out(1.7)", lazy: false }, 2.0);
+// "responsáveis": cada pessoa vai para o seu lugar e as linhas ligam ao card
+avs.forEach((s, i) => {
+  const [dx, dy, r] = solto[i];
+  tl.fromTo(s, { x: dx, y: dy, rotation: r, opacity: 0.55, scale: 0.85 }, { x: 0, y: 0, rotation: 0, opacity: 1, scale: 1, duration: 0.42, ease: "power3.out", immediateRender: false, lazy: false }, 3.45 + i * 0.06);
+});
+["#mo11-l1", "#mo11-l2", "#mo11-l3"].forEach((s, i) => {
+  const L = document.querySelector(s).getTotalLength();
+  tl.fromTo(s, { strokeDasharray: L, strokeDashoffset: L }, { strokeDasharray: L, strokeDashoffset: 0, duration: 0.35, ease: "power2.out", lazy: false }, 3.6 + i * 0.05);
+});
+// "definidos": check em cada um
+avs.forEach((s, i) => tl.fromTo(s + " .mo11-ck", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.24, ease: "back.out(2.6)", lazy: false }, 5.0 + i * 0.08));
+// saída para baixo no corte
+tl.fromTo(["#mo11-card", "#mo11-svg", ...avs], { y: 0, opacity: 1 }, { y: 90, opacity: 0, duration: 0.2, ease: "power3.in", stagger: 0.02, immediateRender: false, lazy: false }, D - 0.3);
+</script>

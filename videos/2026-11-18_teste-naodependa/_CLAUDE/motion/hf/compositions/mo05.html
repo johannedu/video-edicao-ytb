@@ -1,0 +1,105 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo05-painel { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo05-graf { position: absolute; left: 80px; right: 80px; top: 250px; height: 370px; padding: 30px 36px; }
+.mo05-h { font-weight: 800; font-size: 38px; }
+.mo05-h span { font-size: 30px; opacity: 0.55; font-weight: 500; margin-left: 10px; }
+#mo05-svg { position: absolute; left: 36px; right: 36px; bottom: 30px; height: 220px; }
+#mo05-prox { position: absolute; left: 160px; right: 160px; top: 650px; height: 220px; padding: 28px 34px; display: flex; align-items: center; gap: 30px; }
+#mo05-av { width: 130px; height: 130px; border-radius: 50%; border: 5px dashed #9DB6EE; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo05-q { font-family: "Garamond", serif; font-style: italic; font-size: 110px; color: #245FDE; line-height: 1; margin-top: 10px; }
+.mo05-pt1 { font-weight: 800; font-size: 44px; }
+.mo05-pt2 { font-size: 28px; opacity: 0.55; margin-top: 6px; }
+#mo05-cur { position: absolute; left: 640px; top: 760px; width: 52px; height: 52px; }
+  </style>
+  <div id="root" data-composition-id="mo05" data-width="1080" data-height="1920">
+    <div id="mo05-cena" class="clip" data-start="0" data-duration="5.434" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo05-painel">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo05-cont" style="position:absolute;inset:0">
+  <div id="mo05-graf" class="lq-card">
+    <div class="mo05-h">Movimento do escritório <span>clientes por mês</span></div>
+    <svg id="mo05-svg" viewBox="0 0 800 320" preserveAspectRatio="none">
+      <line x1="0" y1="300" x2="800" y2="300" stroke="#E6E8EE" stroke-width="3"/>
+      <line x1="0" y1="200" x2="800" y2="200" stroke="#F0F1F5" stroke-width="2"/>
+      <line x1="0" y1="100" x2="800" y2="100" stroke="#F0F1F5" stroke-width="2"/>
+      <path id="mo05-linha" d="M0 150 C 80 120, 140 90, 220 80 S 380 50, 470 60 L 520 70 C 560 120, 590 250, 640 285 L 800 292" fill="none" stroke="#245FDE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle id="mo05-ponto" cx="640" cy="285" r="15" fill="#111"/>
+    </svg>
+  </div>
+  <div id="mo05-prox" class="lq-card">
+    <div id="mo05-av"><div id="mo05-q">?</div></div>
+    <div><div class="mo05-pt1">Próximo cliente</div><div class="mo05-pt2">de onde ele vem?</div></div>
+  </div>
+  <svg id="mo05-cur" viewBox="0 0 24 24"><path d="M4 2l15 9-7 1.5L8.5 20z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.434;
+tl.fromTo("#mo05-cont", { y: -700, opacity: 0.4 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+tl.fromTo("#mo05-graf", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "expo.out" }, 0.08);
+// a linha vem alta (até "movimento") e despenca em "cair"
+const L = document.querySelector("#mo05-linha").getTotalLength();
+tl.set("#mo05-linha", { strokeDasharray: L }, 0);
+tl.fromTo("#mo05-linha", { strokeDashoffset: L }, { strokeDashoffset: L * 0.42, duration: 0.55, ease: "power2.out" }, 0.25);
+tl.fromTo("#mo05-linha", { strokeDashoffset: L * 0.42 }, { strokeDashoffset: L * 0.1, duration: 0.3, ease: "power4.in", immediateRender: false }, 0.84);
+tl.fromTo("#mo05-linha", { strokeDashoffset: L * 0.1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, 1.14);
+tl.fromTo("#mo05-ponto", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.2, ease: "back.out(3)" }, 1.12);
+tl.fromTo("#mo05-graf", { y: 0 }, { y: 12, duration: 0.07, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 1.13);
+// "saber": card do próximo cliente com "?"
+tl.fromTo("#mo05-prox", { y: 60, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.35, ease: "expo.out" }, 2.1);
+tl.fromTo("#mo05-q", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 2.25);
+// cursor perdido: anda em arcos sem saber onde clicar
+tl.fromTo("#mo05-cur", { x: 200, y: 160, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, 2.4);
+tl.fromTo("#mo05-cur", { x: 0, y: 0 }, { x: -380, y: -40, duration: 0.8, ease: "sine.inOut", immediateRender: false }, 2.95);
+tl.fromTo("#mo05-cur", { x: -380, y: -40 }, { x: -120, y: 60, duration: 0.7, ease: "sine.inOut", immediateRender: false }, 3.8);
+// "próximo": o "?" pulsa forte
+tl.fromTo("#mo05-av", { scale: 1 }, { scale: 1.16, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 4.62);
+tl.fromTo("#mo05-cur", { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, 4.6);
+// saída para cima
+tl.fromTo("#mo05-cont", { y: 0 }, { y: -960, duration: 0.24, ease: "power3.in", immediateRender: false }, D - 0.27);
+    window.__timelines["mo05"] = tl;
+  </script>
+</template>

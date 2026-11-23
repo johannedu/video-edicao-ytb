@@ -1,0 +1,452 @@
+{
+  "gancho_fim": 6.9,
+  "tipo": "anúncio",
+  "fechamento_inicio": 44.433,
+  "itens": [
+    {
+      "id": "mo01",
+      "inicio": 0.0,
+      "fim": 1.9,
+      "palco": "1",
+      "legenda": "normal",
+      "ideia": "Kicker ADVOGADO em caixa alta azul entra no topo, grande, na primeira palavra; já no frame 0, em movimento",
+      "gatilhos": [
+        {
+          "palavra": "Advogado",
+          "tempo": 0.0
+        }
+      ],
+      "storyboard": {
+        "conceito": "chamar o público pelo nome antes de tudo",
+        "camadas": "frente: kicker azul #245FDE Creato Black; meio: Johann",
+        "camera_virtual": "kicker chega de cima com leve escala 108%→100%",
+        "batidas": [
+          {
+            "tempo": 0.0,
+            "o_que": "kicker crava"
+          }
+        ],
+        "heroi": "ADVOGADO",
+        "vida": "brilho suave correndo no kicker",
+        "saida": "sobe e some no corte 1,9 (para cima)"
+      },
+      "saida": "para cima",
+      "camera": {
+        "durante": "plano aberto, rosto centrado",
+        "depois": "acelera para dentro do rosto nos últimos frames antes do corte 1,9 (entrada da tela dividida)"
+      }
+    },
+    {
+      "id": "mo02",
+      "inicio": 1.9,
+      "fim": 6.9,
+      "palco": "2",
+      "painel": "off-white",
+      "legenda": "faixa_apresentador",
+      "ideia": "Dois cartões de mês lado a lado: 'mês bom' (agenda cheia, barra azul alta) e 'mês ruim' (vazio, barra baixa, preto). Entre eles, um botão 'Decidir' que é empurrado para frente ('adiando'); no fim, um aviso de cobrança desce e trava sobre o mês ruim",
+      "gatilhos": [
+        {
+          "palavra": "pode",
+          "tempo": 2.0
+        },
+        {
+          "palavra": "adiando",
+          "tempo": 2.5
+        },
+        {
+          "palavra": "decisão",
+          "tempo": 3.7
+        },
+        {
+          "palavra": "ruim",
+          "tempo": 4.8
+        },
+        {
+          "palavra": "cobrando",
+          "tempo": 5.9
+        }
+      ],
+      "storyboard": {
+        "conceito": "o mês bom empurra a decisão para depois, e o mês ruim manda a conta",
+        "camadas": "fundo: off-white com grade sutil; meio: os dois cartões de mês; frente: botão 'Decidir' e o aviso 'Cobrança'",
+        "camera_virtual": "abre no cartão do mês bom (110%) e recua revelando o mês ruim; deriva lenta",
+        "batidas": [
+          {
+            "tempo": 2.5,
+            "o_que": "botão 'Decidir' desliza para a direita (adiado)"
+          },
+          {
+            "tempo": 4.8,
+            "o_que": "mês ruim acende em preto, barra cai"
+          },
+          {
+            "tempo": 5.9,
+            "o_que": "aviso 'Cobrança' desce e trava com tranco"
+          }
+        ],
+        "heroi": "o aviso de cobrança",
+        "vida": "ponteiro de relógio girando devagar no botão adiado",
+        "saida": "painel sobe e sai no corte 6,9 (para cima)"
+      },
+      "saida": "para cima",
+      "camera": {
+        "durante": "tela dividida: rosto centrado na metade de baixo",
+        "depois": "Johann volta à tela cheia chegando de baixo e freando"
+      }
+    },
+    {
+      "id": "mo03",
+      "inicio": 6.9,
+      "fim": 9.6,
+      "palco": "1",
+      "legenda": "normal",
+      "ideia": "Notificações 'Nova indicação' (pílulas com ícone de pessoa) empilham sob a legenda; em 'agenda enche', um mini calendário preenche os dias em cascata até lotar",
+      "gatilhos": [
+        {
+          "palavra": "indicações",
+          "tempo": 7.3
+        },
+        {
+          "palavra": "agenda",
+          "tempo": 8.7
+        },
+        {
+          "palavra": "enche",
+          "tempo": 9.2
+        }
+      ],
+      "saida": "lateral esquerda",
+      "camera": {
+        "durante": "rosto sobe um pouco por causa do calendário embaixo"
+      }
+    },
+    {
+      "id": "mo04",
+      "inicio": 9.6,
+      "fim": 12.733,
+      "palco": "3",
+      "painel": "off-white",
+      "legenda": "some",
+      "ideia": "Tela branca: lista de tarefas do escritório ('Audiência ✓', 'Atender cliente ✓', 'Divulgação'); em 'pra depois' o item Divulgação é arrastado para uma coluna 'Depois' (em Garamond itálica azul)",
+      "gatilhos": [
+        {
+          "palavra": "Organizar",
+          "tempo": 9.7
+        },
+        {
+          "palavra": "divulgação",
+          "tempo": 10.2
+        },
+        {
+          "palavra": "depois",
+          "tempo": 12.2
+        }
+      ],
+      "saida": "corte seco com flash leve",
+      "camera": {}
+    },
+    {
+      "id": "mo05",
+      "inicio": 12.733,
+      "fim": 18.167,
+      "palco": "2",
+      "painel": "azul",
+      "legenda": "faixa_apresentador",
+      "ideia": "Gráfico de movimento do escritório: a linha vinha alta e despenca em 'cair'; depois um card 'Próximo cliente' vazio com um '?' pulsando e um cursor que não sabe onde clicar",
+      "gatilhos": [
+        {
+          "palavra": "movimento",
+          "tempo": 13.1
+        },
+        {
+          "palavra": "cair",
+          "tempo": 13.6
+        },
+        {
+          "palavra": "saber",
+          "tempo": 14.9
+        },
+        {
+          "palavra": "próximo",
+          "tempo": 17.4
+        }
+      ],
+      "saida": "para baixo",
+      "camera": {
+        "durante": "tela dividida: rosto centrado na metade de baixo",
+        "depois": "chega de cima, na direção da saída, e freia"
+      }
+    },
+    {
+      "id": "mo06",
+      "inicio": 19.3,
+      "fim": 21.3,
+      "palco": "enfase",
+      "desfocar_camera": true,
+      "legenda": "some",
+      "ideia": "Ênfase forte: Johann desfocado e a frase 'essa responsabilidade' por cima, com 'responsabilidade' em Garamond itálica",
+      "gatilhos": [
+        {
+          "palavra": "justamente",
+          "tempo": 19.3
+        },
+        {
+          "palavra": "responsabilidade",
+          "tempo": 20.2
+        }
+      ],
+      "saida": "desfoque some e o texto encolhe",
+      "camera": {
+        "antes": "aproximação lenta durante 'Nós conhecemos'"
+      }
+    },
+    {
+      "id": "mo07",
+      "inicio": 21.3,
+      "fim": 24.733,
+      "palco": "1",
+      "legenda": "normal",
+      "ideia": "Selo 'Advogados também' com ícone de balança entra sob a legenda em 'atuamos'; em 'todos os dias' um contador de dias corre rápido",
+      "gatilhos": [
+        {
+          "palavra": "atuamos",
+          "tempo": 21.9
+        },
+        {
+          "palavra": "todos",
+          "tempo": 22.6
+        },
+        {
+          "palavra": "advocacia",
+          "tempo": 24.0
+        }
+      ],
+      "saida": "para cima",
+      "camera": {
+        "durante": "punch seco em 'advocacia' (24,0)"
+      }
+    },
+    {
+      "id": "mo08",
+      "inicio": 24.733,
+      "fim": 32.233,
+      "palco": "3",
+      "painel": "azul",
+      "legenda": "some",
+      "ideia": "Tela azul quadriculada: kicker 'NOS NOSSOS ESCRITÓRIOS'; a frase 'a geração de clientes precisou ganhar método' é escrita palavra a palavra com 'método' em Garamond itálica; em seguida três losangos numerados entram em cascata: 1 Método · 2 Equipe · 3 Acompanhamento",
+      "gatilhos": [
+        {
+          "palavra": "escritórios",
+          "tempo": 25.5
+        },
+        {
+          "palavra": "geração",
+          "tempo": 26.6
+        },
+        {
+          "palavra": "método",
+          "tempo": 28.8
+        },
+        {
+          "palavra": "Equipe",
+          "tempo": 29.4
+        },
+        {
+          "palavra": "acompanhamento",
+          "tempo": 31.5
+        }
+      ],
+      "saida": "speed ramp para cima",
+      "camera": {
+        "depois": "Johann chega de baixo, rápido, e freia (casar com o speed ramp)"
+      }
+    },
+    {
+      "id": "mo09",
+      "inicio": 32.233,
+      "fim": 36.067,
+      "palco": "1",
+      "legenda": "normal",
+      "ideia": "Em 'Laquila', o logo da Laquila entra num card azul com brilho e 'experiência' acende embaixo",
+      "gatilhos": [
+        {
+          "palavra": "Laquila",
+          "tempo": 33.6
+        },
+        {
+          "palavra": "experiência",
+          "tempo": 35.4
+        }
+      ],
+      "saida": "encolhe e some",
+      "assets": [
+        "a01"
+      ],
+      "camera": {
+        "durante": "punch seco em 'Laquila' (33,6)"
+      }
+    },
+    {
+      "id": "mo10",
+      "inicio": 36.067,
+      "fim": 41.233,
+      "palco": "2",
+      "painel": "off-white",
+      "legenda": "faixa_apresentador",
+      "ideia": "Painel de campanhas sendo montado: blocos se encaixam em 'estruturar'; logos do Google e da Meta entram cada um na sua palavra, com barras de resultado subindo (Google em cima, Meta embaixo — pedido 18/11)",
+      "gatilhos": [
+        {
+          "palavra": "operações",
+          "tempo": 36.2
+        },
+        {
+          "palavra": "estruturar",
+          "tempo": 38.0
+        },
+        {
+          "palavra": "Google",
+          "tempo": 39.2
+        },
+        {
+          "palavra": "Meta",
+          "tempo": 40.0
+        }
+      ],
+      "saida": "lateral esquerda",
+      "assets": [
+        "a02",
+        "a03"
+      ],
+      "camera": {
+        "durante": "tela dividida: rosto centrado na metade de baixo",
+        "depois": "chega da direita e freia"
+      }
+    },
+    {
+      "id": "mo11",
+      "inicio": 41.233,
+      "fim": 44.433,
+      "palco": "enfase",
+      "desfocar_camera": true,
+      "legenda": "some",
+      "ideia": "Ênfase forte: Johann desfocado, 'aproveite esse momento' por cima, 'momento' em Garamond itálica, com um anel de relógio fechando em volta e 'se planejar' entrando embaixo",
+      "gatilhos": [
+        {
+          "palavra": "momento",
+          "tempo": 42.3
+        },
+        {
+          "palavra": "planejar",
+          "tempo": 44.0
+        }
+      ],
+      "saida": "corte seco no começo do CTA",
+      "camera": {
+        "antes": "aproximação lenta",
+        "depois": "acelera para dentro do rosto nos últimos frames antes do corte 44,4"
+      }
+    },
+    {
+      "id": "mo12",
+      "inicio": 44.433,
+      "fim": 47.0,
+      "palco": "1",
+      "legenda": "normal",
+      "ideia": "CTA 1: botão 'Saiba Mais →' azul quica na parte de baixo em 'clica', um cursor clica nele (afunda e volta), seta apontando para baixo em 'embaixo'; em 'preencha nossa aplicação' um formulário pequeno se preenche sozinho",
+      "gatilhos": [
+        {
+          "palavra": "clica",
+          "tempo": 44.7
+        },
+        {
+          "palavra": "embaixo",
+          "tempo": 44.9
+        },
+        {
+          "palavra": "preencha",
+          "tempo": 45.6
+        },
+        {
+          "palavra": "aplicação",
+          "tempo": 46.3
+        }
+      ],
+      "saida": "o botão cresce e vira a próxima tela",
+      "camera": {
+        "durante": "rosto sobe um pouco por causa do botão embaixo; punch em 'clica'"
+      }
+    },
+    {
+      "id": "mo13",
+      "inicio": 47.0,
+      "fim": 51.933,
+      "palco": "3",
+      "painel": "azul",
+      "legenda": "some",
+      "ideia": "CTA 2, forte e dinâmico: tela azul; chips 'Gestão' e 'Organização' estalam em sequência; um gráfico do escritório sobe até o topo em 'crescer'; fecha com logo Laquila + botão 'Saiba Mais →' pulsando",
+      "gatilhos": [
+        {
+          "palavra": "conheça",
+          "tempo": 47.2
+        },
+        {
+          "palavra": "gestão",
+          "tempo": 48.5
+        },
+        {
+          "palavra": "organização",
+          "tempo": 49.0
+        },
+        {
+          "palavra": "escritório",
+          "tempo": 50.2
+        },
+        {
+          "palavra": "crescer",
+          "tempo": 51.5
+        }
+      ],
+      "saida": "fim do vídeo (segurar o logo ~1 s depois da fala)",
+      "assets": [
+        "a01"
+      ],
+      "camera": {}
+    }
+  ],
+  "batidas_camera": [
+    {
+      "tempo": 24.0,
+      "palavra": "advocacia",
+      "o_que": "punch seco"
+    },
+    {
+      "tempo": 33.6,
+      "palavra": "Laquila",
+      "o_que": "punch seco"
+    },
+    {
+      "tempo": 44.7,
+      "palavra": "clica",
+      "o_que": "punch seco"
+    }
+  ],
+  "assets": [
+    {
+      "id": "a01",
+      "tipo": "logo",
+      "busca": "Laquila (logo da pessoa, PNG sem fundo ou SVG)",
+      "quem": "Johann",
+      "atual": "perfis/padrao/marca/logo.jpg (150×150, provisório)"
+    },
+    {
+      "id": "a02",
+      "tipo": "logo",
+      "busca": "Google"
+    },
+    {
+      "id": "a03",
+      "tipo": "logo",
+      "busca": "Meta"
+    }
+  ]
+}
