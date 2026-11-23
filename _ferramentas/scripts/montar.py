@@ -107,7 +107,16 @@ for k, (x, y) in enumerate(des):
 if render_motion:
     km = len(entradas) // 2
     entradas += ["-i", os.path.join(a.pasta, render_motion)]
-    fl.append(f"{cur}[{km}:v]overlay=0:0:format=auto:eof_action=pass[cm]")
+    # corta a camada no quadro exato do fim (o render arredonda a duração para cima e pode ter 1 quadro a mais)
+    # e põe +1 quadro transparente: com eof_action=pass o overlay às vezes larga o último quadro da camada
+    # (item no fim do render mostrava 1 quadro da câmera antes do corte; 4622/4625, 23/11)
+    fim_mot = s2f(max(it["fim"] for it in itens) + segurar) if itens else None
+    corta = f"trim=end_frame={fim_mot}," if fim_mot else ""
+    # os dois lados com o mesmo relógio (quadro N em N/30 s): senão a câmera chega uma fração antes e o
+    # overlay pega o quadro anterior do motion (branco 1 quadro depois do corte no 4620, 23/11)
+    fl.append(f"[{km}:v]{corta}format=yuva444p,tpad=stop=1:stop_mode=add:color=black@0,settb=1/{FPS},setpts=N[mpad]")
+    fl.append(f"{cur}settb=1/{FPS},setpts=N[mbase]")
+    fl.append(f"[mbase][mpad]overlay=0:0:format=auto:eof_action=pass[cm]")
     cur = "[cm]"
 # legendas (camada com transparência, por cima do motion; some sozinha sob as telas cheias)
 render_leg = d.get("legendas", {}).get("render", {}).get("arquivo") if not a.sem_camadas else None
