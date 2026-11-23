@@ -80,6 +80,14 @@ for i, (k, f, u) in enumerate(qs):
         else:
             plano_atual = lo if ult >= (lo + hi) / 2 else hi
     s = plano_atual * (1 + cfg["push"] * (0.5 if div else 1) * u)
+    if cfg.get("deriva"):
+        # câmera sempre viva (pedido 23/11): zoom lento por take, alternando aproxima/afasta a cada corte;
+        # quantidade = vel × duração do take, limitada a "max"; curva suave nas pontas
+        dv = cfg["deriva"]
+        dur = (s2f(segs[k]["fim"]) - s2f(segs[k]["inicio"])) / FPS
+        amp = min(dv["max"], dv["vel"] * dur)
+        p = smooth(u) if dv.get("suave", True) else u
+        s *= 1 + amp * (p if k % 2 == 0 else 1 - p)
     alvo_y = cfg["split_alvo_y"] if div else cfg["olhos_y"] * H
     dy = 0.0
     for m in cfg["movs"]:

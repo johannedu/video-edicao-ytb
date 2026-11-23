@@ -18,7 +18,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 ## Perfil
 `estilo-camera.md` do perfil do vídeo (`perfis\<perfil>\`): escala do plano fechado, força do punch, aproximação lenta, zoom no rosto. Valores iniciais a calibrar no primeiro vídeo (anotar o que Johann aprovar). **O ofício abaixo é o do `padrao`; quando o perfil disser outra coisa, vale o perfil.**
-- **Perfil que troca plano por bloco** (ex.: `minimalista`, câmera parada): em `movimentos.json`, `"push": 0`, `"movs": []` e `"planos": [{"de": 0, "plano": "fechado"}, {"de": <tempo de um corte>, "plano": "aberto"}, …]`. O `camera_calc.py` troca de plano só nesses tempos (escolha tempos de corte) e não avisa "corte sem mudança de plano". Sem punch, sem acelerar para dentro, sem casar com as animações.
+- **Perfil que troca plano por bloco** (ex.: `minimalista`): em `movimentos.json`, `"push": 0`, `"movs": []` e `"planos": [{"de": 0, "plano": "fechado"}, {"de": <tempo de um corte>, "plano": "aberto"}, …]`. O `camera_calc.py` troca de plano só nesses tempos (escolha tempos de corte) e não avisa "corte sem mudança de plano". Sem punch, sem acelerar para dentro, sem casar com as animações. Zoom lento contínuo por take (opcional, se o perfil pedir): `"deriva": {"vel": 0.025, "max": 0.08}` — aproxima/afasta alternando a cada corte, quantidade = vel × duração do take, limitada a `max`.
 - **Flash de negativo** (se o perfil pedir): grave os trechos com `estado.py <pasta> --set camera.flashes '[[ini, fim], …]'` (segundos da sequência; 1 quadro = 1/30 s). O `montar.py` inverte o quadro final inteiro (câmera, motion e legenda) nesses trechos.
 
 ## Ofício
