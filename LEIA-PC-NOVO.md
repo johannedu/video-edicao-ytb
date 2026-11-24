@@ -7,7 +7,7 @@ O GitHub (repositório privado) guarda as ferramentas e o estado leve de cada v�
 2. Clone em `C:\Users\<você>\Documents\`:
    `git clone <link do repositório privado> edicao-video-ytb`
 3. Dentro da pasta: `powershell -ExecutionPolicy Bypass -File .\instalar-no-pc-novo.ps1`
-   (copia as skills `edit*`, `reel`, `reels-de-teste`, `modelo-maquete` e `modelo-narrador` para `~\.claude\skills` e a memória do projeto).
+   (copia as skills `edit*`, `reel`, `reels-de-teste`, `modelo-maquete`, `modelo-narrador` e `modelo-animacao-3d` para `~\.claude\skills` e a memória do projeto).
 4. Crie a variável de ambiente `ELEVENLABS_API_KEY` (a chave nunca fica em arquivo).
 5. Plugins e skills de terceiros (HyperFrames, Remotion, Higgsfield, superpowers…): instalar de novo pelo Claude Code.
 
