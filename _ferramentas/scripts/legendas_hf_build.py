@@ -53,7 +53,12 @@ total = round((n_frames - 0.5) / 30, 3)
 POP = L.get("animacao") == "pop"  # palavra inteira com pop de escala (0 → ~1,15 → 1), sem fade; saída seca no fim do clip
 
 
-ESTILOS = {k: v for k, v in L.get("estilos", {}).items() if isinstance(v, dict)}  # blocos com "estilo": "<nome>" no legendas.json (ex.: hook, oferta) mudam y, tamanho, cor,
+ESTILOS = {k: dict(v) for k, v in L.get("estilos", {}).items() if isinstance(v, dict)}  # blocos
+# ajuste só deste vídeo (24/11, hooks do 4x4x4: destaque mais alto por causa do plano fechado):
+# "estilos": {"hook": {"y": 230}} no topo do legendas.json, mesclado por cima do perfil
+for _n, _v in json.load(open(os.path.join(ld, "legendas.json"), encoding="utf-8")).get("estilos", {}).items():
+    ESTILOS.setdefault(_n, {}).update(_v)
+# com "estilo": "<nome>" no legendas.json (ex.: hook, oferta) mudam y, tamanho, cor,
 # caixa e sombra (pedido 23/11, minimalista: hook verde maiúsculo acima da cabeça; "40% OFF" verde grande abaixo do peito).
 # Opcional: "fonte"/"peso" próprios (ex.: Creato Black, "mais gordinha") e "linhas": [1, 0.55] → cada palavra do texto
 # numa linha, com a escala de cada uma ("40%" grande em cima, "OFF" menor embaixo).

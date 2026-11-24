@@ -104,6 +104,12 @@ for i, (k, f, u) in enumerate(qs):
                 p = 1 - ease_out_expo((t - m["desde"]) / m["dur"])
                 s *= 1 + 0.06 * p
                 dy += (90 if m["dir"] == "baixo" else -90) * p
+        elif m["tipo"] == "zoom_entrada":
+            # zoom brusco de abertura (pedido 24/11, hooks do 4x4x4): começa em escala absoluta "de" (aberto)
+            # e chega rápido no plano do momento, expo.out em "dur" s
+            t0 = m.get("tempo", 0.0)
+            if t0 <= t < t0 + m["dur"]:
+                s = m["de"] + (s - m["de"]) * ease_out_expo((t - t0) / m["dur"])
         elif m["tipo"] == "sobe":
             if m["de"] <= t < m["ate"]:
                 r = 0.35
@@ -128,10 +134,11 @@ json.dump({"fps": FPS, "quadros": out}, open(os.path.join(cd, "quadros.json"), "
 ev = []
 for m in cfg["movs"]:
     t = m.get("tempo", m.get("ate", m.get("desde", m.get("de"))))
-    if m["tipo"] in ("punch", "acelera", "chega"):
-        ev.append({"id": m["id"], "tipo": m["tipo"], "tempo": t, "forca": "media" if m["tipo"] != "chega" else "forte",
+    if m["tipo"] in ("punch", "acelera", "chega", "zoom_entrada"):
+        ev.append({"id": m["id"], "tipo": m["tipo"], "tempo": t, "forca": "media" if m["tipo"] not in ("chega", "zoom_entrada") else "forte",
                    "descricao": {"punch": "punch seco na palavra", "acelera": "câmera acelera para dentro até o corte",
-                                 "chega": f"câmera chega de {m.get('dir', '')} e freia"}[m["tipo"]]})
+                                 "chega": f"câmera chega de {m.get('dir', '')} e freia",
+                                 "zoom_entrada": "zoom brusco de abertura, de longe até o rosto"}[m["tipo"]]})
 json.dump(ev, open(os.path.join(cd, "eventos_camera.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{N} quadros calculados · {len(cfg['movs'])} movimentos · escala {min(o[0] for o in out):.3f}–{max(o[0] for o in out):.3f}")
 print("Avisos: " + ("\n  " + "\n  ".join(avisos) if avisos else "nenhum"))
