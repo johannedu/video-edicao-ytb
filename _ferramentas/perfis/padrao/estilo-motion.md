@@ -26,8 +26,8 @@ Origem: refs 1–4 analisadas em 18/11/2026 (`analises/sintese.md`). Tendência,
 - Telas de tipografia: frase em Creato com a palavra-chave em Garamond itálica azul; kicker em caixa alta bold azul no topo (ref 4: "CAPACIDADE PARA ATENDER" → "NINGUÉM").
 
 ## §9 Sobre o apresentador
-- Legenda pequena, no meio-baixo (~60–65% da altura), sans branca montada palavra a palavra, palavra-chave em Garamond itálica (refs 1–4).
+- **Legenda (regra para todos os estilos, 24/11):** a do minimalista — Helvetica Neue Bold branca, minúscula, uma palavra por tela com pop, sem pontuação; hook (1ª frase) e oferta ("40% off") em Playfair SemiBold Italic azul #0150F0 (`pecas/legenda.json`). No padrao fica em y 1000 (a tela dividida termina em 960).
 - Peças de interface logo abaixo da legenda, sem cobrir o rosto.
-- Legenda (aprovada de primeira em 18/11): Creato Display Bold 60 px em y≈1040, palavra por palavra (a linha aparece a 45% e cada palavra acende quando é dita), **brilho azul-escuro** em vez de sombra preta (`0 0 26px rgba(12,32,90,.8)`) — lê bem sobre janela clara; palavra-chave em Garamond itálica ~1 a cada 2 blocos.
+- (Até 23/11) legenda aprovada em 18/11: Creato Display Bold 60 px em y≈1040, palavra por palavra (a linha aparece a 45% e cada palavra acende quando é dita), **brilho azul-escuro** em vez de sombra preta (`0 0 26px rgba(12,32,90,.8)`) — lê bem sobre janela clara; palavra-chave em Garamond itálica ~1 a cada 2 blocos.
 - **Assets reais:** onde a fala citar marca, ferramenta ou página, usar o logo, ícone ou print real (Johann gostou do logo do WhatsApp no isca-playbook-4773, 23/11): mais assets reais, menos ícone genérico.
 - Nome ou logo que entra numa palavra fica ≥ 0,8 s na tela antes de sair; se o corte vem logo depois, esticar o item até o corte seguinte (18/11).

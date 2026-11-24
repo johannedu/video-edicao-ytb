@@ -4,13 +4,14 @@ Origem: pedido de Johann em 19/11/2026. Cópia do `padrao` com o destaque trocad
 
 ## Cores
 - **Dourado #E3B341** é o destaque: palavra-chave, kicker, números e o brilho do texto. Para as variações, usar o gradiente #F7D774 → #E3B341 → #B8862A (`.lq-dourado-grad`).
-- **Azul da marca #245FDE** como apoio: detalhes, luz de fundo, ícones. Nunca disputa com o dourado na mesma palavra.
+- **Azul da marca #0150F0** (era #245FDE até 23/11) como apoio: detalhes, luz de fundo, ícones. Nunca disputa com o dourado na mesma palavra.
 - **Preto** (#0B0B0D a #000) é o fundo das telas de troca, dos cards e da headline. **Branco** é o texto base.
 - **Vermelho #FF2D2D** só na headline do primeiro segundo e em palavras de alerta ("pegadinha", "cuidado", "perde").
 - Paleta: **azul, dourado e preto** (mais branco e o vermelho de alerta).
 
-## Fontes (`C:\Users\johan\Documents\edicao-video-ytb\fontes\`)
-- As mesmas do `padrao`: **Creato Display** (legenda, interface, Black para impacto) e **Apple Garamond Italic** (palavra-chave elegante).
+## Fontes (`C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\fontes\`)
+- **Legenda (regra para todos os estilos, 24/11):** a do minimalista — Helvetica Neue Bold branca, minúscula, uma palavra por tela com pop, sem pontuação; hook (1ª frase) e oferta ("40% off") em Playfair SemiBold Italic azul #0150F0 (`pecas/legenda.json`). Aqui a palavra-chave continua **dourada** (Creato Black caixa alta).
+- As mesmas do `padrao`: **Creato Display** (interface, Black para impacto) e **Apple Garamond Italic** (palavra-chave elegante).
 - No orgânico a tipografia faz o trabalho da animação: a palavra que interessa ao público **troca de fonte, de tamanho e de cor** (Creato Black caixa alta dourada, Garamond itálica dourada grande ou vermelho de alerta).
 
 ## Material

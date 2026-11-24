@@ -33,6 +33,6 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 
 ## Nunca
 - Peça de interface, card ou ícone **sobre o apresentador**: todo o motion fica na tela branca.
-- Azul vivo #245FDE, off-white, brilho em texto, serifada itálica, tela dividida, apresentador desfocado: isso é do `padrao`.
-  - **Exceção (23/11, aprovada por Johann):** o hook (1ª frase) e o "40% off" da oferta usam Playfair Display SemiBold Italic, minúscula, no azul #245FDE (`pecas/legenda.json` → `estilos`). Fora desses dois pontos, vale a regra.
+- Azul vivo #0150F0, off-white, brilho em texto, serifada itálica, tela dividida, apresentador desfocado: isso é do `padrao`.
+  - **Exceção (23/11, aprovada por Johann):** o hook (1ª frase) e o "40% off" da oferta usam Playfair Display SemiBold Italic, minúscula, no azul #0150F0 (era #245FDE até 23/11; `pecas/legenda.json` → `estilos`). Fora desses dois pontos, vale a regra. Desde 24/11 esta legenda é a regra de todos os estilos.
 - Mais de uma cor de destaque. Animação que enfeita sem explicar.

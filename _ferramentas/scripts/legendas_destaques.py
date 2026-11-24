@@ -9,7 +9,7 @@ _CLAUDE/legendas/legendas.json:
 Pode rodar de novo: o que já está marcado fica como está. Ids renumerados (l01…).
 Criado em 23/11 no lote minimalista 4620-4628.
 """
-import sys, os, json, argparse
+import sys, os, re, json, argparse
 
 ap = argparse.ArgumentParser()
 ap.add_argument("pasta")
@@ -55,8 +55,20 @@ if not a.sem_oferta:
     B = out
 
 if not a.sem_hook:
-    for b in B:
-        if b.get("estilo") == "oferta":
+    # 24/11: a transcrição nem sempre traz ponto (lote isca-playbook): a frase também acaba quando o bloco seguinte
+    # começa com maiúscula (nome próprio e sigla não contam) e o hook nunca passa do fim do gancho do mapa
+    PROPRIOS = {"laquila", "whatsapp", "meta", "google", "instagram", "facebook", "youtube"}
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import estado
+        gancho_fim = float(estado.ler(a.pasta).get("motions", {}).get("plano", {}).get("gancho_fim") or 1e9)
+    except Exception:
+        gancho_fim = 1e9
+    def abre_frase(b):
+        w = re.sub(r"[^\wà-úÀ-Ú%]", "", txt(b).split(" ")[0]) if txt(b) else ""
+        return bool(w) and w[0].isupper() and not (w.isupper() and len(w) > 1) and w.lower() not in PROPRIOS
+    for k, b in enumerate(B):
+        if b.get("estilo") == "oferta" or b["inicio"] >= gancho_fim - 0.01 or (k > 0 and abre_frase(b)):
             break
         b["estilo"] = "hook"
         if txt(b).endswith((".", "?", "!", ":")):

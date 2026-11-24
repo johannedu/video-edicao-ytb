@@ -32,6 +32,6 @@ Em uma linha: **headline de notícia no primeiro quadro, legenda de uma palavra 
 - `marca/logo_500_branco_sem_fundo.png`: só se o briefing pedir.
 
 ## Nunca
-- Azul vivo #245FDE, tela branca, off-white, serifada itálica.
+- Azul vivo, tela branca, off-white, serifada itálica — **exceção (24/11):** a legenda segue a regra de todos os estilos, com hook e oferta em Playfair SemiBold Italic #0150F0; a palavra-chave continua dourada.
 - Mais de duas cores de destaque na mesma tela (dourado + vermelho só na headline).
 - Animação longa ou enfeitada: o efeito é na **palavra** (fonte, tamanho, cor), no **corte** e no **som**.

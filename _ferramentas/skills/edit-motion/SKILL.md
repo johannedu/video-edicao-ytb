@@ -18,9 +18,9 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 ## Perfil
 O perfil é o do campo `perfil` do `projeto.json` (`_ferramentas\perfis\<perfil>\`). Leia dele, antes de construir:
-- `identidade.md`: cores, fontes (carregar com `@font-face` a partir de `C:\Users\johan\Documents\edicao-video-ytb\fontes\`, copiando os arquivos usados para a pasta do projeto HyperFrames), material, logo, o que nunca usar.
+- `identidade.md`: cores, fontes (carregar com `@font-face` a partir de `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\fontes\`, copiando os arquivos usados para a pasta do projeto HyperFrames), material, logo, o que nunca usar.
 - `estilo-motion.md`: velocidades, curvas, palcos permitidos, densidade.
-- Exemplo (`padrao`): #245FDE, Creato Display + Apple Garamond Italic, entradas secas de 5–10 frames, três palcos. **Não use esses valores em outro perfil.**
+- Exemplo (`padrao`): #0150F0 (azul da marca desde 24/11; era #245FDE), Creato Display + Apple Garamond Italic, entradas secas de 5–10 frames, três palcos. **Não use esses valores em outro perfil.**
 
 ## Formatos por palco (o `montar.py` compõe)
 | Palco | Render | Como entra no vídeo |

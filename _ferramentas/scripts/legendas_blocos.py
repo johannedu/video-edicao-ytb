@@ -1,6 +1,6 @@
 """Gera os blocos de legenda (palavra por palavra) no tempo da sequência, respeitando o motion.
 
-Uso: python legendas_blocos.py <pasta do vídeo> [--max_palavras 4] [--max_chars 22] [--termos "Laquila;Meta"]
+Uso: python legendas_blocos.py <pasta do vídeo> [--max_palavras N (padrão: o do perfil)] [--max_chars 22] [--termos "Laquila;Meta"]
 Lê:  estado (cortes, motions.itens com 'legenda': normal | faixa_apresentador | some), palavras.json, briefing (termos)
 Grava: _CLAUDE/legendas/legendas.json  {blocos:[{id,inicio,fim,modo,palavras:[{t,ini,fim}],chave:null}]}
        e imprime os blocos numerados para o Claude escolher as palavras-chave (campo "chave": índice da palavra).
@@ -18,10 +18,13 @@ FRACAS = {"a", "o", "as", "os", "um", "uma", "de", "do", "da", "dos", "das", "e"
           "pra", "para", "por", "com", "se", "seu", "sua", "nosso", "nossa", "ao", "à", "como", "tanto"}
 ap = argparse.ArgumentParser()
 ap.add_argument("pasta")
-ap.add_argument("--max_palavras", type=int, default=4)
+ap.add_argument("--max_palavras", type=int, default=None, help="padrão: max_palavras do pecas/legenda.json do perfil, senão 4")
 ap.add_argument("--max_chars", type=int, default=22)
 a = ap.parse_args()
 d = estado.ler(a.pasta)
+if a.max_palavras is None:  # 24/11: palavras por tela vêm do perfil (legenda do minimalista = 1, regra de todos os estilos)
+    _lj = os.path.join(os.path.dirname(__file__), "..", "perfis", d.get("perfil", "padrao"), "pecas", "legenda.json")
+    a.max_palavras = (json.load(open(_lj, encoding="utf-8")).get("max_palavras") if os.path.exists(_lj) else None) or 4
 pal = json.load(open(os.path.join(a.pasta, "_CLAUDE", "transcricao", "palavras.json"), encoding="utf-8"))
 
 # palavras no tempo da sequência
@@ -62,7 +65,7 @@ for i, w in enumerate(seq):
         nf = novafrase(i)
         # fim de frase logo depois desta palavra: aceita 1 palavra a mais para não sobrar palavra solta (23/11)
         fim_frase_w = i + 1 >= len(seq) or novafrase(i + 1) or re.search(r"[.!?;:]$", w["t"]) or seq[i + 1]["ini"] - w["fim"] >= 0.25
-        cabe_mais = fim_frase_w and len(cur) < a.max_palavras + 1 and chars <= a.max_chars + 6
+        cabe_mais = a.max_palavras >= 3 and fim_frase_w and len(cur) < a.max_palavras + 1 and chars <= a.max_chars + 6
         quebra = (re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25 or nf
                   or ((len(cur) >= a.max_palavras or chars > a.max_chars) and not cabe_mais))
         pausa = re.search(r"[.,!?;:]$", ant["t"]) or w["ini"] - ant["fim"] >= 0.25 or nf

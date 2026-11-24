@@ -29,6 +29,6 @@ Origem: pedido de Johann em 19/11/2026. Parte do `padrao` (refs 1–4, `analises
 - Nunca mais de uma palavra de impacto por bloco de legenda.
 
 ## §9 Sobre o apresentador
-- A legenda segue o `padrao` (Creato Bold 60 px em y≈1040, palavra por palavra), mas a **palavra-chave vira dourada** (Garamond itálica ou Creato Black caixa alta, maior), com brilho dourado. O resto fica branco, com brilho escuro.
+- **Legenda (regra para todos os estilos, 24/11):** a do minimalista — Helvetica Neue Bold branca, minúscula, uma palavra por tela com pop, sem pontuação; hook (1ª frase) e oferta ("40% off") em Playfair SemiBold Italic azul #0150F0 (`pecas/legenda.json`). Em y 1000 (tela dividida). A **palavra-chave continua dourada** (pedido 24/11); até 23/11 a base era a legenda do `padrao` (Creato Bold 60 px em y≈1040) e a palavra-chave dourada (Garamond itálica ou Creato Black caixa alta, maior), com brilho dourado. O resto fica branco, com brilho escuro.
 - A headline fica acima da cabeça (topo, y≈250), sem cobrir o rosto.
 - Nome ou logo que entra numa palavra fica ≥ 0,8 s na tela (como no `padrao`).

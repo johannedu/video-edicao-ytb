@@ -1,0 +1,46 @@
+{
+  "_origem": "24/11/2026: Johann pediu a legenda do minimalista como regra para todos os estilos (Helvetica Neue Bold branca, minúscula, uma palavra por tela com pop, sem pontuação; hook e oferta em Playfair SemiBold Italic #0150F0). No padrao, y 1000 (não 940) porque a tela dividida termina em 960 e a palavra cairia na borda do painel. Substitui a legenda Creato Bold 60 px com palavra-chave em Garamond (18/11).",
+  "fonte": "HelveticaNeue Bold.ttf",
+  "peso": 700,
+  "tamanho": 64,
+  "y": 1000,
+  "cor": "#FFFFFF",
+  "espacamento": "-0.035em",
+  "altura_linha": 1,
+  "apagada": 1,
+  "sombra": "0 4px 15px rgba(0,0,0,0.6)",
+  "fonte_chave": null,
+  "animacao": "pop",
+  "caixa": "minuscula",
+  "sem_pontuacao": true,
+  "max_palavras": 1,
+  "estilos": {
+    "_origem": "Aprovado por Johann em 23/11 (lote 4620-4628), pela ref dele: os pontos marcantes em Playfair Display SemiBold Italic, minúscula, azul #245FDE (o azul vivo do padrao; medido ~#3A69CD na imagem comprimida). hook = a 1ª frase, uma palavra por tela com pop, acima da cabeça (y 310). oferta = '40% off' quando ele fala da oferta, abaixo do peito, '40%' grande e 'off' a 50% embaixo, subindo de baixo até o lugar em 0,4 s. Testados antes e recusados: verde, Helvetica/Creato Black maiúscula, Apple Garamond, Playfair Black. 24/11: azul trocado para #0150F0 (pedido de Johann) e esta legenda virou regra para todos os estilos.",
+    "hook": {
+      "y": 310,
+      "tamanho": 130,
+      "cor": "#0150F0",
+      "caixa": "minuscula",
+      "sombra": "0 3px 0 rgba(8,24,70,0.30), 0 6px 22px rgba(0,0,0,0.45)",
+      "fonte": "static/PlayfairDisplay-SemiBoldItalic.ttf",
+      "peso": 600,
+      "espacamento": "0"
+    },
+    "oferta": {
+      "y": 930,
+      "tamanho": 220,
+      "cor": "#0150F0",
+      "caixa": "minuscula",
+      "sombra": "0 3px 0 rgba(8,24,70,0.30), 0 6px 22px rgba(0,0,0,0.45)",
+      "fonte": "static/PlayfairDisplay-SemiBoldItalic.ttf",
+      "peso": 600,
+      "linhas": [
+        1,
+        0.5
+      ],
+      "altura_linha": 0.92,
+      "espacamento": "0",
+      "entrada": "sobe"
+    }
+  }
+}
