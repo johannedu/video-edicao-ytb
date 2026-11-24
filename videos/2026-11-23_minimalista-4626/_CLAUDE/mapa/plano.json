@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 4.967,
+ "tipo": "anúncio",
+ "fechamento_inicio": 36.0,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 4.967,
+   "fim": 19.233,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a fila do WhatsApp na segunda de manhã. Palavra a palavra 'A sua equipe abre a primeira. E é uma'; depois a pilha das mensagens (1ª dúvida, 2ª consulta de graça, 5ª bom caso) e os 2 escritórios",
+   "fases": {
+    "palavra": {
+     "texto": "A sua equipe abre a primeira. E é uma",
+     "inicio": 4.967
+    },
+    "cards": [
+     {
+      "palavra": "dúvida",
+      "tempo": 7.2,
+      "titulo": "1ª MENSAGEM",
+      "descricao": "uma dúvida que vocês nem atendem",
+      "icone": "message-circle-question"
+     },
+     {
+      "palavra": "segunda",
+      "tempo": 9.0,
+      "titulo": "2ª MENSAGEM",
+      "descricao": "alguém querendo consulta de graça",
+      "icone": "gift"
+     },
+     {
+      "palavra": "quinta",
+      "tempo": 12.1,
+      "titulo": "5ª MENSAGEM",
+      "descricao": "enfim, um bom caso",
+      "icone": "star"
+     },
+     {
+      "palavra": "escritórios",
+      "tempo": 16.1,
+      "titulo": "2 ESCRITÓRIOS",
+      "descricao": "e um deles já respondeu",
+      "icone": "check-check"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 4.967
+    },
+    {
+     "palavra": "dúvida",
+     "tempo": 7.2
+    },
+    {
+     "palavra": "segunda",
+     "tempo": 9.0
+    },
+    {
+     "palavra": "quinta",
+     "tempo": 12.1
+    },
+    {
+     "palavra": "escritórios",
+     "tempo": 16.1
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 19.233 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 4.967,
+   "palavra": "A",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 19.233,
+   "palavra": "Advogado",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 36.0,
+   "palavra": "Quer",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Segunda-feira, 8:47. O WhatsApp do seu escritório tem dezenas de mensagens não lidas.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 4.967 s"
+ }
+}

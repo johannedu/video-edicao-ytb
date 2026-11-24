@@ -1,0 +1,67 @@
+{
+  "projeto": "2026-11-23_isca-playbook-4771",
+  "perfil": "padrao",
+  "criado_em": "2026-11-23",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "nao_precisa",
+    "mapa": "nao_precisa",
+    "assets": "nao_precisa",
+    "motion": "nao_precisa",
+    "legendas": "nao_precisa",
+    "camera": "nao_precisa",
+    "som": "nao_precisa"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Este bruto é só o gancho de outro vídeo do lote (Johann, 23/11): achar pelo roteiro qual e levar para o projeto dele; este projeto não é editado sozinho",
+      "aberta": true,
+      "criada": "2026-11-23T16:35"
+    }
+  ],
+  "assinaturas": {},
+  "midia": {
+    "brutos": [
+      "Brutos/IMG_4771.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/IMG_4771_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/IMG_4771_16k.wav",
+    "info": {
+      "duracao": 5.267,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md",
+    "roteiro": "Docs/roteiro.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -25.8
+    },
+    "n_palavras": 12,
+    "n_frases": 2,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)",
+    "roteiro": "#3 (regravação da última frase)",
+    "custo_usd_aprox": 0.0
+  },
+  "notas_edicao": [],
+  "projeto_absorvido_por": "2026-11-23_isca-playbook-4770 (#3): emendado no fim do normalizado, em 1:50,7"
+}

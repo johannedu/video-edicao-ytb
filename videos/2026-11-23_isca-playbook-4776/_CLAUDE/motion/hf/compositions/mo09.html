@@ -1,0 +1,119 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo09-logo { position: absolute; left: 50%; top: 190px; width: 120px; height: 120px; margin-left: -60px; filter: drop-shadow(0 0 18px rgba(12,32,90,.7)); }
+#mo09-btnw { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo09-btn { position: absolute; left: -250px; top: 0; width: 500px; height: 120px; border-radius: 999px; background: #245FDE; box-shadow: 0 18px 40px rgba(22,62,153,.5); display: flex; align-items: center; justify-content: center; gap: 18px; color: #fff; font-weight: 800; font-size: 50px; }
+#mo09-btn svg { width: 48px; height: 48px; }
+#mo09-seta { position: absolute; left: -26px; top: 140px; width: 52px; height: 52px; }
+#mo09-dedo { position: absolute; left: 60px; top: 40px; width: 120px; height: 120px; z-index: 4; }
+#mo09-form { position: absolute; left: 50%; top: 1085px; width: 600px; height: 230px; margin-left: -300px; padding: 24px 30px; }
+#mo09-fh { font-weight: 800; font-size: 34px; color: #111; display: flex; align-items: center; gap: 12px; }
+#mo09-fh i { width: 16px; height: 16px; border-radius: 50%; background: #245FDE; display: inline-block; }
+.mo09-campo { position: absolute; left: 30px; width: 360px; height: 26px; border-radius: 13px; background: #E6EAF2; overflow: hidden; }
+.mo09-campo b { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #245FDE; border-radius: 13px; }
+#mo09-f1 { top: 88px; } #mo09-f2 { top: 132px; width: 300px; } #mo09-f3 { top: 176px; width: 330px; }
+#mo09-env { position: absolute; right: 30px; bottom: 26px; height: 70px; padding: 0 28px; border-radius: 999px; background: #111; color: #fff; font-weight: 800; font-size: 32px; display: flex; align-items: center; gap: 10px; }
+#mo09-env svg { width: 30px; height: 30px; }
+#mo09-row { position: absolute; left: 50%; top: 1080px; width: 620px; height: 240px; margin-left: -310px; }
+#mo09-capa { position: absolute; left: 0; top: 0; width: 170px; height: 240px; border-radius: 8px; overflow: hidden; box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo09-capa img { width: 100%; height: 100%; display: block; }
+.mo09-c { position: absolute; left: 200px; white-space: nowrap; font-size: 36px; padding: 12px 28px; }
+#mo09-c1 { top: 40px; } #mo09-c2 { top: 130px; background: #245FDE; color: #fff; font-size: 44px; }
+#mo09-c1 .lq-g { font-size: 44px; }
+  </style>
+  <div id="root" data-composition-id="mo09" data-width="1080" data-height="1920">
+    <div id="mo09-cena" class="clip" data-start="0" data-duration="4.566" data-track-index="0" style="position:absolute;inset:0">
+<img id="mo09-logo" src="assets/img/a02_laquila.png">
+<div id="mo09-btnw">
+  <div id="mo09-btn">Saiba Mais <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <svg id="mo09-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(12,32,90,.8))"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  <svg id="mo09-dedo" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo09-form" class="lq-card">
+  <div id="mo09-fh"><i></i>Aplicação</div>
+  <div class="mo09-campo" id="mo09-f1"><b></b></div>
+  <div class="mo09-campo" id="mo09-f2"><b></b></div>
+  <div class="mo09-campo" id="mo09-f3"><b></b></div>
+  <div id="mo09-env">Enviar <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</div>
+<div id="mo09-row">
+  <div id="mo09-capa"><img src="assets/img/a01_capa.png"></div>
+  <div class="lq-chip mo09-c" id="mo09-c1">Playbook <span class="lq-g">trabalhista</span></div>
+  <div class="lq-chip mo09-c" id="mo09-c2">GRATUITO</div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.566;
+// "clica aqui embaixo": botão entra e a seta aponta para baixo
+tl.fromTo("#mo09-btn", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.6)" }, 0.3);
+tl.fromTo("#mo09-seta", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.6);
+tl.fromTo("#mo09-seta", { y: 0 }, { y: 14, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 0.8);
+// "preencha": o dedo chega em arco e toca (afunda e volta com mola)
+tl.fromTo("#mo09-dedo", { x: 200, y: 160, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.65);
+tl.fromTo("#mo09-dedo", { scale: 1 }, { scale: 0.86, duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 1.0);
+tl.fromTo("#mo09-btn", { scale: 1 }, { scale: 0.92, duration: 0.08, ease: "power2.in", immediateRender: false }, 1.02);
+tl.fromTo("#mo09-btn", { scale: 0.92 }, { scale: 1, duration: 0.4, ease: "elastic.out(1, 0.45)", immediateRender: false }, 1.1);
+tl.fromTo("#mo09-seta", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 1.2);
+// "aplicação": o botão sobe e sai; a aplicação mini chega e os campos se preenchem
+tl.fromTo("#mo09-btnw", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 1.52);
+tl.fromTo("#mo09-form", { y: 60, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.68);
+[["#mo09-f1 b", 1.95], ["#mo09-f2 b", 2.2], ["#mo09-f3 b", 2.42]].forEach(([s, t]) => {
+  tl.set(s, { transformOrigin: "0% 50%" }, t);
+  tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "power2.out" }, t);
+});
+// "receba": o Enviar é tocado
+tl.fromTo("#mo09-env", { scale: 1 }, { scale: 0.88, duration: 0.08, ease: "power2.in", immediateRender: false }, 2.62);
+tl.fromTo("#mo09-env", { scale: 0.88, backgroundColor: "#111111" }, { scale: 1, backgroundColor: "#245FDE", duration: 0.4, ease: "elastic.out(1, 0.45)", immediateRender: false }, 2.7);
+// "material": a aplicação sai e o playbook chega com os chips
+tl.fromTo("#mo09-form", { y: 0, scale: 1, opacity: 1 }, { y: -60, scale: 0.85, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 3.33);
+tl.fromTo("#mo09-capa", { y: 60, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 3.5);
+tl.fromTo("#mo09-c1", { x: 40, opacity: 0, scale: 0.8 }, { x: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.6);
+// "gratuito": o chip crava com punch
+tl.fromTo("#mo09-c2", { x: 40, opacity: 0, scale: 1.4 }, { x: 0, opacity: 1, scale: 1, duration: 0.25, ease: "expo.out" }, 4.0);
+tl.fromTo("#mo09-c2", { scale: 1 }, { scale: 1.1, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.25);
+// logo Laquila pequeno no topo no fim
+tl.fromTo("#mo09-logo", { y: -20, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 3.6);
+    window.__timelines["mo09"] = tl;
+  </script>
+</template>

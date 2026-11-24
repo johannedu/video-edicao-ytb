@@ -1,0 +1,108 @@
+{
+ "gancho_fim": 11.8,
+ "tipo": "anúncio",
+ "fechamento_inicio": 37.067,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 11.8,
+   "fim": 27.567,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: as duas opções depois da Black. Palavra a palavra 'E aí sobram duas opções'; depois a pilha (valor cheio, o mesmo jeito) e o resultado da metodologia",
+   "fases": {
+    "palavra": {
+     "texto": "E aí sobram duas opções:",
+     "inicio": 11.8
+    },
+    "cards": [
+     {
+      "palavra": "valor",
+      "tempo": 13.9,
+      "titulo": "VALOR CHEIO",
+      "descricao": "pagar depois da Black",
+      "icone": "receipt"
+     },
+     {
+      "palavra": "continuar",
+      "tempo": 16.3,
+      "titulo": "O MESMO JEITO",
+      "descricao": "que não estava funcionando",
+      "icone": "repeat"
+     },
+     {
+      "palavra": "mil",
+      "tempo": 25.5,
+      "titulo": "+1.000 CONTRATOS",
+      "descricao": "por mês, com a mesma metodologia",
+      "icone": "trending-up"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 11.8
+    },
+    {
+     "palavra": "valor",
+     "tempo": 13.9
+    },
+    {
+     "palavra": "continuar",
+     "tempo": 16.3
+    },
+    {
+     "palavra": "mil",
+     "tempo": 25.5
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 27.567 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 11.8,
+   "palavra": "E",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 27.567,
+   "palavra": "Ela",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 37.067,
+   "palavra": "Clique",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, esta é a última vez que você vai ver esta condição esse ano.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 11.8 s"
+ }
+}

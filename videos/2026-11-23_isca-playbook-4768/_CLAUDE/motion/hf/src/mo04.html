@@ -1,0 +1,24 @@
+<style>
+#mo04-card { position: absolute; left: 50%; top: 1130px; width: 820px; margin-left: -410px; padding: 26px 30px; display: flex; align-items: center; gap: 24px; }
+#mo04-box { position: relative; width: 64px; height: 64px; flex: none; border-radius: 18px; border: 4px solid #245FDE; }
+#mo04-ok { position: absolute; inset: -4px; border-radius: 18px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo04-ok svg { width: 46px; height: 46px; }
+#mo04-ok path { stroke-dasharray: 30; stroke-dashoffset: 30; }
+#mo04-tx { font-weight: 700; font-size: 38px; line-height: 1.15; color: #111; }
+#mo04-tx .lq-g { color: #245FDE; font-size: 46px; }
+</style>
+<markup>
+<div id="mo04-card" class="lq-card">
+  <div id="mo04-box"><div id="mo04-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div id="mo04-tx">Gera contato, mas o <span class="lq-g">contrato</span> não vem</div>
+</div>
+</markup>
+<script>
+// "contato": o card de sintoma entra sob a legenda
+tl.fromTo("#mo04-card", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.93);
+tl.fromTo("#mo04-ok", { scale: 0 }, { scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 3.43);
+tl.fromTo("#mo04-ok path", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 3.47);
+tl.fromTo("#mo04-card", { scale: 1 }, { scale: 1.04, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.43);
+// saída: sobe (vira o topo do painel do mo05)
+tl.fromTo("#mo04-card", { y: 0, opacity: 1 }, { y: -260, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

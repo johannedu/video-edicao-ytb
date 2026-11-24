@@ -1,0 +1,80 @@
+<style>
+#mo08-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo08-c { position: absolute; inset: 0; }
+#mo08-pap { position: absolute; left: 130px; top: 330px; width: 820px; height: 500px; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 24px 50px rgba(17,17,17,.18); }
+#mo08-pap img { position: absolute; left: 0; top: -600px; width: 820px; height: 1160px; display: block; }
+#mo08-t { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 800; font-size: 60px; color: #111; }
+#mo08-t .lq-g { font-size: 86px; color: #245FDE; padding: 0 0.1em; }
+#mo08-tr { position: absolute; left: 70px; width: 940px; top: 450px; height: 220px; }
+#mo08-linha { position: absolute; left: 100px; right: 100px; top: 70px; height: 6px; border-radius: 3px; background: #D9DEE8; }
+#mo08-linhaA { position: absolute; left: 100px; top: 70px; height: 6px; width: 740px; border-radius: 3px; background: #245FDE; }
+.mo08-n { position: absolute; top: 0; width: 220px; margin-left: -110px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.mo08-n .b { width: 146px; height: 146px; border-radius: 40px; background: #fff; box-shadow: 0 14px 34px rgba(17,17,17,.16); display: flex; align-items: center; justify-content: center; }
+.mo08-n .b svg { width: 70px; height: 70px; }
+.mo08-n span { font-weight: 700; font-size: 34px; color: #111; background: rgba(245,243,238,.92); padding: 2px 14px; border-radius: 999px; }
+#mo08-anel { position: absolute; left: 346px; top: 0; width: 146px; height: 146px; margin-left: -73px; border-radius: 40px; box-shadow: 0 0 0 7px #245FDE, 0 0 40px 8px rgba(36,95,222,.6); opacity: 0; }
+#mo08-cad { position: absolute; left: 418px; top: -30px; width: 84px; height: 84px; margin-left: -42px; border-radius: 26px; background: #111; display: flex; align-items: center; justify-content: center; z-index: 6; box-shadow: 0 0 0 8px rgba(36,95,222,.25), 0 14px 30px rgba(17,17,17,.3); }
+#mo08-fer { position: absolute; left: 346px; top: -6px; width: 158px; height: 158px; margin-left: -79px; border-radius: 44px; background: #245FDE; display: flex; align-items: center; justify-content: center; z-index: 7; box-shadow: 0 18px 40px rgba(22,62,153,.5); }
+#mo08-fer svg { width: 84px; height: 84px; }
+#mo08-ch { position: absolute; left: 0; right: 0; top: 740px; height: 90px; }
+#mo08-trava, #mo08-ferc { position: absolute; left: 0; right: 0; top: 0; text-align: center; }
+#mo08-trava .lq-chip { font-size: 38px; background: #111; border-color: #111; color: #fff; }
+#mo08-ferc .lq-chip { font-size: 38px; background: #245FDE; color: #fff; }
+#mo08-ferc .lq-g { font-size: 46px; }
+</style>
+<markup>
+<div id="mo08-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo08-c">
+    <div id="mo08-pap"><img src="assets/img/a03_playbook_pag11.png"></div>
+    <div id="mo08-t"><span class="lq-w" id="mo08-w1">qual</span> <span class="lq-w" id="mo08-w2">etapa</span> <span class="lq-w lq-g" id="mo08-w3">trava?</span></div>
+    <div id="mo08-tr">
+      <div id="mo08-linha"></div><div id="mo08-linhaA"></div>
+      <div class="mo08-n" id="mo08-n1" style="left:100px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><span>Contato</span></div>
+      <div class="mo08-n" id="mo08-n2" style="left:346px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></div><span>Resposta</span></div>
+      <div class="mo08-n" id="mo08-n3" style="left:593px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><span>Reunião</span></div>
+      <div class="mo08-n" id="mo08-n4" style="left:840px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 14h8M9 18h5"/></svg></div><span>Contrato</span></div>
+      <div id="mo08-anel"></div>
+      <div id="mo08-cad"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+      <div id="mo08-fer"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></div>
+    </div>
+    <div id="mo08-ch">
+      <div id="mo08-trava"><span class="lq-chip">trava aqui</span></div>
+      <div id="mo08-ferc"><span class="lq-chip">Ferramenta 03: <span class="lq-g">diagnóstico</span></span></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// a página real do diagnóstico dos gargalos fica ao fundo, discreta, como papel
+tl.set("#mo08-pap", { transformOrigin: "50% 50%" }, 0);
+tl.fromTo("#mo08-pap", { y: 90, rotation: -4, opacity: 0 }, { y: 0, rotation: -2, opacity: 0.32, duration: 0.45, ease: "expo.out" }, 0);
+tl.fromTo("#mo08-pap img", { y: 0 }, { y: -40, duration: D, ease: "none" }, 0);
+// título acende palavra a palavra; a trilha chega em cascata
+tl.fromTo("#mo08-t", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo08-w1", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.03);
+tl.fromTo("#mo08-w2", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.23);
+tl.fromTo(".mo08-n", { y: 50, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)", stagger: 0.06 }, 0.08);
+tl.set("#mo08-linhaA", { transformOrigin: "0% 50%" }, 0.15);
+tl.fromTo("#mo08-linhaA", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.15);
+// "trava": a etapa Resposta acende como o ponto de trava; a linha para nela e o resto apaga
+tl.fromTo("#mo08-w3", { opacity: 0.16, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 0.83);
+tl.fromTo("#mo08-anel", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out" }, 0.83);
+tl.fromTo("#mo08-cad", { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 0.85);
+tl.fromTo("#mo08-linhaA", { scaleX: 1 }, { scaleX: 0.333, duration: 0.25, ease: "power3.out", immediateRender: false }, 0.88);
+tl.fromTo(["#mo08-n3", "#mo08-n4"], { opacity: 1 }, { opacity: 0.35, duration: 0.25, ease: "power2.out", immediateRender: false }, 0.88);
+tl.fromTo("#mo08-trava", { y: 30, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 0.9);
+tl.fromTo("#mo08-anel", { scale: 1 }, { scale: 1.06, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 1.1);
+// "faz": a ferramenta cai sobre a etapa, gira, e o cadeado sai
+tl.set("#mo08-fer", { transformOrigin: "50% 50%" }, 2.5);
+tl.fromTo("#mo08-fer", { y: -260, rotation: -50, scale: 1.3, opacity: 0 }, { y: 0, rotation: 0, scale: 1, opacity: 1, duration: 0.32, ease: "expo.out" }, 2.5);
+tl.fromTo("#mo08-fer svg", { rotation: 0 }, { rotation: -35, duration: 0.18, ease: "power2.inOut", yoyo: true, repeat: 1 }, 2.85);
+tl.fromTo("#mo08-cad", { scale: 1, y: 0, opacity: 1 }, { scale: 0.5, y: -60, rotation: 40, opacity: 0, duration: 0.22, ease: "power3.in", immediateRender: false }, 2.62);
+tl.fromTo("#mo08-trava", { y: 0, opacity: 1 }, { y: 30, opacity: 0, duration: 0.14, ease: "power3.in", immediateRender: false }, 2.55);
+tl.fromTo("#mo08-ferc", { y: 30, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 2.68);
+tl.fromTo("#mo08-linhaA", { scaleX: 0.333 }, { scaleX: 1, duration: 0.4, ease: "power3.out", immediateRender: false }, 2.85);
+tl.fromTo(["#mo08-n3", "#mo08-n4"], { opacity: 0.35 }, { opacity: 1, duration: 0.25, ease: "power2.out", immediateRender: false }, 2.9);
+tl.fromTo("#mo08-pap", { opacity: 0.32 }, { opacity: 0.5, duration: 0.3, ease: "power2.out", immediateRender: false }, 2.7);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo08-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

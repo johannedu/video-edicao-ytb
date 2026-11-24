@@ -1,0 +1,122 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo12-logo { position: absolute; left: 50%; top: 190px; width: 120px; height: 120px; margin-left: -60px; filter: drop-shadow(0 0 18px rgba(12,32,90,.7)); }
+#mo12-btnw { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo12-btn { position: absolute; left: -250px; top: 0; width: 500px; height: 120px; border-radius: 999px; background: #245FDE; box-shadow: 0 18px 40px rgba(22,62,153,.5); display: flex; align-items: center; justify-content: center; gap: 18px; color: #fff; font-weight: 800; font-size: 50px; }
+#mo12-btn svg { width: 48px; height: 48px; }
+#mo12-seta { position: absolute; left: -26px; top: 140px; width: 52px; height: 52px; }
+#mo12-dedo { position: absolute; left: 60px; top: 40px; width: 120px; height: 120px; z-index: 4; }
+#mo12-form { position: absolute; left: 50%; top: 1085px; width: 620px; height: 225px; margin-left: -310px; }
+#mo12-fh { position: absolute; left: 34px; top: 22px; font-weight: 800; font-size: 34px; color: #245FDE; }
+#mo12-fh .lq-g { font-size: 40px; }
+#mo12-ok { position: absolute; right: 26px; top: 16px; width: 56px; height: 56px; border-radius: 50%; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo12-ok svg { width: 36px; height: 36px; }
+#mo12-okp { stroke-dasharray: 30; stroke-dashoffset: 30; }
+.mo12-f { position: absolute; left: 34px; right: 34px; height: 42px; display: flex; align-items: center; gap: 16px; }
+.mo12-f span { width: 170px; flex: none; font-weight: 700; font-size: 28px; color: rgba(17,17,17,.6); }
+.mo12-f .cx { position: relative; flex: 1; height: 40px; border-radius: 12px; background: #EEF1F7; overflow: hidden; }
+.mo12-f .cx i { position: absolute; left: 14px; top: 14px; height: 12px; border-radius: 6px; background: #111; opacity: .75; }
+#mo12-f1 { top: 80px; } #mo12-f2 { top: 128px; } #mo12-f3 { top: 176px; }
+#mo12-row { position: absolute; left: 50%; top: 1080px; width: 510px; height: 240px; margin-left: -255px; }
+#mo12-capa { position: absolute; left: 0; top: 0; width: 170px; height: 240px; border-radius: 8px; overflow: hidden; outline: 3px solid rgba(255,255,255,.9); box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo12-capa img { width: 100%; height: 100%; display: block; }
+.mo12-c { position: absolute; left: 200px; white-space: nowrap; font-size: 34px; padding: 12px 26px; }
+#mo12-c1 { top: 40px; } #mo12-c2 { top: 130px; background: #245FDE; color: #fff; }
+#mo12-c1 .lq-g { font-size: 40px; }
+  </style>
+  <div id="root" data-composition-id="mo12" data-width="1080" data-height="1920">
+    <div id="mo12-cena" class="clip" data-start="0" data-duration="4.6" data-track-index="0" style="position:absolute;inset:0">
+<img id="mo12-logo" src="assets/img/a02_laquila.png">
+<div id="mo12-btnw">
+  <div id="mo12-btn">Saiba Mais <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <svg id="mo12-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(12,32,90,.8))"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  <svg id="mo12-dedo" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo12-form" class="lq-card">
+  <div id="mo12-fh">Sua <span class="lq-g">aplicação</span></div>
+  <div id="mo12-ok"><svg viewBox="0 0 24 24"><path id="mo12-okp" d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="mo12-f" id="mo12-f1"><span>Nome</span><div class="cx"><i id="mo12-i1" style="width:220px"></i></div></div>
+  <div class="mo12-f" id="mo12-f2"><span>WhatsApp</span><div class="cx"><i id="mo12-i2" style="width:180px"></i></div></div>
+  <div class="mo12-f" id="mo12-f3"><span>Escritório</span><div class="cx"><i id="mo12-i3" style="width:250px"></i></div></div>
+</div>
+<div id="mo12-row">
+  <div id="mo12-capa"><img src="assets/img/a01_capa.png"></div>
+  <div class="lq-chip mo12-c" id="mo12-c1">Playbook <span class="lq-g">30 dias</span></div>
+  <div class="lq-chip mo12-c" id="mo12-c2">GRATUITO</div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.6;
+// "clica aqui embaixo": botão entra e a seta aponta para baixo
+tl.fromTo("#mo12-btn", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 0.2);
+tl.fromTo("#mo12-seta", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "expo.out" }, 0.45);
+tl.fromTo("#mo12-seta", { y: 0 }, { y: 12, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 0.63);
+// o dedo chega em arco e toca (afunda e volta com mola)
+tl.fromTo("#mo12-dedo", { x: 200, y: 160, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.3);
+tl.fromTo("#mo12-dedo", { scale: 1 }, { scale: 0.86, duration: 0.07, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 0.57);
+tl.fromTo("#mo12-btn", { scale: 1 }, { scale: 0.92, duration: 0.07, ease: "power2.in", immediateRender: false }, 0.59);
+tl.fromTo("#mo12-btn", { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.45)", immediateRender: false }, 0.66);
+// "preencha": o botão sai para cima e a aplicação mini entra
+tl.fromTo("#mo12-btnw", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.16, ease: "power3.in", immediateRender: false }, 0.86);
+tl.fromTo("#mo12-form", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 0.97);
+// "aplicação": os campos se preenchem; "receba": ✓ enviada
+[["#mo12-i1", 1.6], ["#mo12-i2", 1.95], ["#mo12-i3", 2.25]].forEach(([s, t]) => {
+  tl.set(s, { transformOrigin: "0% 50%" }, t);
+  tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "steps(8)" }, t);
+});
+tl.fromTo("#mo12-ok", { scale: 0 }, { scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 2.57);
+tl.fromTo("#mo12-okp", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 2.6);
+tl.fromTo("#mo12-form", { scale: 1 }, { scale: 1.03, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.57);
+// "material": a aplicação sai e entra a capa do playbook com os chips
+tl.fromTo("#mo12-form", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 3.3);
+tl.fromTo("#mo12-capa", { y: 60, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 3.47);
+tl.fromTo("#mo12-c1", { x: 40, opacity: 0, scale: 0.8 }, { x: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.6);
+// "gratuito": o chip crava com punch
+tl.fromTo("#mo12-c2", { x: 40, opacity: 0, scale: 1.4 }, { x: 0, opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }, 4.07);
+tl.fromTo("#mo12-c2", { scale: 1 }, { scale: 1.1, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.3);
+// logo Laquila pequeno no topo no fim
+tl.fromTo("#mo12-logo", { y: -20, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 3.6);
+    window.__timelines["mo12"] = tl;
+  </script>
+</template>

@@ -1,0 +1,60 @@
+<style>
+#mo08-g { position: absolute; left: 50%; top: 1060px; width: 0; height: 0; }
+.mo08-pg { position: absolute; left: -70px; top: 20px; width: 140px; height: 198px; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 14px 30px rgba(12,32,90,.42); }
+.mo08-pg img { width: 100%; height: 100%; display: block; }
+.mo08-ch { position: absolute; top: 0; left: 0; white-space: nowrap; font-size: 38px; padding: 12px 26px; z-index: 5; box-shadow: 0 12px 26px rgba(12,32,90,.35); }
+.mo08-ch b { font-weight: 900; }
+.mo08-ch .lq-g { font-size: 46px; }
+#mo08-c4 { background: #245FDE; color: #fff; padding-left: 14px; }
+#mo08-c4 svg { width: 44px; height: 44px; }
+</style>
+<markup>
+<div id="mo08-g">
+  <div class="mo08-pg" id="mo08-p1"><img src="assets/img/a04_playbook_pag02.png"></div>
+  <div class="mo08-pg" id="mo08-p2"><img src="assets/img/a05_playbook_pag03.png"></div>
+  <div class="mo08-pg" id="mo08-p3"><img src="assets/img/a06_playbook_pag04.png"></div>
+  <div class="mo08-pg" id="mo08-p4"><img src="assets/img/a07_playbook_pag06.png"></div>
+  <div class="mo08-pg" id="mo08-p5"><img src="assets/img/a08_playbook_pag11.png"></div>
+  <div class="mo08-pg" id="mo08-p6"><img src="assets/img/a09_playbook_pag12.png"></div>
+  <div class="mo08-pg" id="mo08-p7"><img src="assets/img/a10_playbook_pag18.png"></div>
+  <div class="mo08-pg" id="mo08-p8"><img src="assets/img/a11_playbook_pag20.png"></div>
+  <div class="lq-chip mo08-ch" id="mo08-c1"><b>22</b> <span class="lq-g">páginas</span></div>
+  <div class="lq-chip mo08-ch" id="mo08-c2"><b>30</b> dias</div>
+  <div class="lq-chip mo08-ch" id="mo08-c3"><b>1</b> tarefa por dia</div>
+  <div class="lq-chip mo08-ch" id="mo08-c4"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#fff"/><path d="M8 12l3 3 5-6" stroke="#245FDE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>sem <span class="lq-g">pegadinha</span></div>
+</div>
+</markup>
+<script>
+document.fonts.ready.then(() => {
+  // medidas reais dos chips para manter cada linha centrada como um grupo só
+  const w = (s) => document.querySelector(s).offsetWidth;
+  const gap = 18, h = 84;
+  const w1 = w("#mo08-c1"), w2 = w("#mo08-c2"), w3 = w("#mo08-c3"), w4 = w("#mo08-c4");
+  const r1a = -w1 / 2, r1b1 = -(w1 + gap + w2) / 2, r1b2 = r1b1 + w1 + gap;
+  const r2a = -w3 / 2, r2b1 = -(w3 + gap + w4) / 2, r2b2 = r2b1 + w3 + gap;
+  const yA = 40, yB1 = 0, yB2 = 96;
+  // "vinte e duas páginas": o chip crava e as páginas reais caem em cascata atrás
+  tl.fromTo("#mo08-c1", { x: r1a, y: yA + 40, scale: 0.6, opacity: 0 }, { x: r1a, y: yA, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, 0.5);
+  const leque = [-430, -310, -190, -70, 70, 190, 310, 430];
+  leque.forEach((x, i) => {
+    const s = "#mo08-p" + (i + 1), r = (i - 3.5) * 4;
+    tl.set(s, { transformOrigin: "50% 100%" }, 0.8);
+    tl.fromTo(s, { x: x * 0.6, y: -260, rotation: r * 3, opacity: 0, scale: 0.8 }, { x: x, y: Math.abs(i - 3.5) * 8, rotation: r, opacity: 1, scale: 1, duration: 0.45, ease: "expo.out" }, 0.8 + i * 0.06);
+  });
+  tl.fromTo("#mo08-c1", { scale: 1 }, { scale: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.83);
+  // as páginas recuam (ficam atrás, mais apagadas) quando o grupo de chips cresce
+  tl.fromTo(".mo08-pg", { opacity: 1 }, { opacity: 0.55, duration: 0.4, ease: "power2.out", immediateRender: false }, 1.6);
+  // "Trinta dias": o segundo chip chega e a linha recentra
+  tl.fromTo("#mo08-c1", { x: r1a, y: yA }, { x: r1b1, y: yA, duration: 0.4, ease: "power3.out", immediateRender: false }, 1.63);
+  tl.fromTo("#mo08-c2", { x: r1b2 + 60, y: yA, scale: 0.6, opacity: 0 }, { x: r1b2, y: yA, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, 1.63);
+  // "tarefa": segunda linha; o grupo inteiro sobe para continuar centrado
+  tl.fromTo(["#mo08-c1", "#mo08-c2"], { y: yA }, { y: yB1, duration: 0.4, ease: "power3.out", immediateRender: false }, 2.93);
+  tl.fromTo("#mo08-c3", { x: r2a, y: yB2 + 40, scale: 0.6, opacity: 0 }, { x: r2a, y: yB2, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, 2.93);
+  // "pegadinha": o escudo ✓ chega e a linha recentra
+  tl.fromTo("#mo08-c3", { x: r2a }, { x: r2b1, duration: 0.4, ease: "power3.out", immediateRender: false }, 4.53);
+  tl.fromTo("#mo08-c4", { x: r2b2 + 60, y: yB2, scale: 0.6, opacity: 0, rotation: 8 }, { x: r2b2, y: yB2, scale: 1, opacity: 1, rotation: 0, duration: 0.32, ease: "back.out(2)" }, 4.53);
+  tl.fromTo("#mo08-c4 svg", { scale: 0.4, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.35, ease: "elastic.out(1, 0.5)" }, 4.6);
+  // saída: encolhe e some no corte
+  tl.fromTo("#mo08-g", { scale: 1, opacity: 1 }, { scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+});
+</script>

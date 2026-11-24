@@ -1,0 +1,1660 @@
+{
+  "projeto": "2026-11-23_isca-playbook-4770",
+  "perfil": "padrao",
+  "criado_em": "2026-11-23",
+  "ferramentas": {
+    "hyperframes": "0.9.86"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "concluido",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "motion",
+      "texto": "Johann gostou de assets reais: antes de montar, propor mais logos/ícones/prints reais onde a fala citar marca, ferramenta ou página (folha numerada)",
+      "aberta": false,
+      "criada": "2026-11-23T17:25"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "b083456060c7"
+    },
+    "mapa": {
+      "cortes": "2da304fae8a6"
+    },
+    "motion": {
+      "cortes": "2da304fae8a6",
+      "motions.plano": "6fad6d41013d"
+    },
+    "legendas": {
+      "cortes": "2da304fae8a6",
+      "motions.itens": "6fb3483424b4"
+    },
+    "camera": {
+      "cortes": "2da304fae8a6",
+      "motions.itens": "6fb3483424b4"
+    },
+    "som": {
+      "cortes": "2da304fae8a6",
+      "motions.itens": "6fb3483424b4",
+      "camera": "e62106388cdc"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/IMG_4770.MOV",
+      "Brutos/IMG_4771.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/IMG_4770+4771_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/IMG_4770+4771_16k.wav",
+    "info": {
+      "duracao": 115.967,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    },
+    "emenda": {
+      "IMG_4771": {
+        "inicio_s": 110.7,
+        "frame": 3321,
+        "motivo": "regravação da última frase do #3 (fechamentos de contrato do seu escritório)"
+      }
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md",
+    "roteiro": "Docs/roteiro.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -22.6,
+      "speaker_0": -40.2
+    },
+    "n_palavras": 295,
+    "n_frases": 34,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)",
+    "roteiro": "#3",
+    "custo_usd_aprox": 0.007
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 17.3,
+        "fim": 19.7333,
+        "texto": "Advogado trabalhista, eu vou te cobrar",
+        "de": "w0044",
+        "ate": "w0049"
+      },
+      {
+        "id": "s002",
+        "inicio": 19.9333,
+        "fim": 21.0667,
+        "texto": "zero reais por isso",
+        "de": "w0050",
+        "ate": "w0053"
+      },
+      {
+        "id": "s003",
+        "inicio": 21.2333,
+        "fim": 24.8333,
+        "texto": "e mesmo assim, a grande maioria dos profissionais vão passar.",
+        "de": "w0054",
+        "ate": "w0063"
+      },
+      {
+        "id": "s004",
+        "inicio": 33.5,
+        "fim": 37.9333,
+        "texto": "É o material que nós utilizamos pra achar o ponto exato.",
+        "de": "w0090",
+        "ate": "w0100"
+      },
+      {
+        "id": "s005",
+        "inicio": 46.6667,
+        "fim": 50.1333,
+        "texto": "Em que o contato se perde entre o clique e o contrato.",
+        "de": "w0121",
+        "ate": "w0132"
+      },
+      {
+        "id": "s006",
+        "inicio": 53.5667,
+        "fim": 55.8333,
+        "texto": "Nós não aprendemos com curso.",
+        "de": "w0139",
+        "ate": "w0143"
+      },
+      {
+        "id": "s007",
+        "inicio": 59.6333,
+        "fim": 62.3333,
+        "texto": "Aprendemos com a nossa própria advocacia.",
+        "de": "w0154",
+        "ate": "w0159"
+      },
+      {
+        "id": "s008",
+        "inicio": 64.7667,
+        "fim": 67.2667,
+        "texto": "Errando com o nosso próprio dinheiro.",
+        "de": "w0165",
+        "ate": "w0170"
+      },
+      {
+        "id": "s009",
+        "inicio": 70.9667,
+        "fim": 71.5,
+        "texto": "Hoje,",
+        "de": "w0183",
+        "ate": "w0183"
+      },
+      {
+        "id": "s010",
+        "inicio": 71.7333,
+        "fim": 75.7333,
+        "texto": "uma das nossas operações fecha mais de mil contratos todos os meses.",
+        "de": "w0184",
+        "ate": "w0195"
+      },
+      {
+        "id": "s011",
+        "inicio": 80.4667,
+        "fim": 82.1,
+        "texto": "São vinte e duas páginas.",
+        "de": "w0210",
+        "ate": "w0214"
+      },
+      {
+        "id": "s012",
+        "inicio": 84.7333,
+        "fim": 88.2,
+        "texto": "Trinta dias, uma tarefa por dia e sem pegadinha.",
+        "de": "w0217",
+        "ate": "w0225"
+      },
+      {
+        "id": "s013",
+        "inicio": 93.2,
+        "fim": 97.1333,
+        "texto": "Se você faz parte da minoria que não passou o vídeo e tá aqui comigo.",
+        "de": "w0242",
+        "ate": "w0256"
+      },
+      {
+        "id": "s014",
+        "inicio": 98.5333,
+        "fim": 103.4333,
+        "texto": "Você precisa preencher aqui embaixo nossa aplicação e receber o nosso playbook gratuito.",
+        "de": "w0259",
+        "ate": "w0271"
+      },
+      {
+        "id": "s015",
+        "inicio": 112.3333,
+        "fim": 115.3667,
+        "texto": "Pra alavancar os fechamentos de contrato do seu escritório",
+        "de": "w0287",
+        "ate": "w0295"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -40.7
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "duvida_take",
+      "tempo": 7.46,
+      "texto": "Outro take do gancho em 0:07,5–0:14,5: 'eu vou te cobrar zero reais por esse vídeo e a grande maioria ainda vai passar' (usei o último, f006)",
+      "id": "m001"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 19.66,
+      "texto": "som sem palavra entre 'cobrar' e 'zero' (cortado): conferir",
+      "id": "m002"
+    },
+    {
+      "tipo": "nota",
+      "tempo": 112.38,
+      "texto": "Última frase vem da regravação IMG_4771 (emendada no fim do bruto)",
+      "id": "m003"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 3.567,
+      "tipo": "anúncio",
+      "fechamento_inicio": 36.1,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0.0,
+        "fim": 3.567,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Desde o frame 0: chip 'Advogado trabalhista'; em 'cobrar' entra uma maquininha de cartão com o visor girando valores; em 'zero' o visor crava 'R$ 0,00' e o número cresce gigante sob o rosto (briefing); cara séria, corte seco",
+        "gatilhos": [
+          {
+            "palavra": "Advogado",
+            "tempo": 0.1
+          },
+          {
+            "palavra": "cobrar",
+            "tempo": 2.0
+          },
+          {
+            "palavra": "zero",
+            "tempo": 2.5
+          },
+          {
+            "palavra": "reais",
+            "tempo": 2.8
+          }
+        ],
+        "saida": "corte seco no 3,567 (some junto com o corte)",
+        "camera": {
+          "durante": "rosto sobe por causa do número grande embaixo; sem punch (cara séria)"
+        },
+        "storyboard": {
+          "conceito": "o preço é zero, dito sério",
+          "camadas": "fundo: Johann; meio: maquininha; frente: R$ 0,00 gigante",
+          "camera_virtual": "a maquininha chega de baixo já em movimento",
+          "batidas": [
+            {
+              "tempo": 0.1,
+              "o_que": "chip crava"
+            },
+            {
+              "tempo": 2.0,
+              "o_que": "maquininha entra, visor girando"
+            },
+            {
+              "tempo": 2.5,
+              "o_que": "R$ 0,00 crava e cresce"
+            }
+          ],
+          "heroi": "R$ 0,00",
+          "vida": "visor piscando",
+          "saida": "corte seco"
+        },
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 3.567,
+        "fim": 7.167,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: feed de vídeos rolando com o polegar passando; em 'maioria' vários polegares deslizam ao mesmo tempo; em 'passar' o feed dispara para cima",
+        "gatilhos": [
+          {
+            "palavra": "mesmo",
+            "tempo": 3.9
+          },
+          {
+            "palavra": "maioria",
+            "tempo": 5.3
+          },
+          {
+            "palavra": "profissionais",
+            "tempo": 5.9
+          },
+          {
+            "palavra": "passar",
+            "tempo": 6.7
+          }
+        ],
+        "saida": "o feed dispara e o painel sai junto (speed ramp para cima) no corte 7,167",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 7.167,
+        "fim": 11.6,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Sob a legenda: mira de precisão entra em 'achar' e trava com clique em 'ponto exato'",
+        "gatilhos": [
+          {
+            "palavra": "material",
+            "tempo": 7.4
+          },
+          {
+            "palavra": "achar",
+            "tempo": 9.8
+          },
+          {
+            "palavra": "ponto",
+            "tempo": 10.7
+          },
+          {
+            "palavra": "exato",
+            "tempo": 11.0
+          }
+        ],
+        "saida": "encolhe e some no corte 11.6",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 11.6,
+        "fim": 15.067,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: trilha com dois nós, 'Clique' e 'Contrato'; uma bolinha (o contato) sai do clique e some no meio do caminho em 'se perde', deixando um '?'",
+        "gatilhos": [
+          {
+            "palavra": "contato",
+            "tempo": 12.0
+          },
+          {
+            "palavra": "perde",
+            "tempo": 12.7
+          },
+          {
+            "palavra": "clique",
+            "tempo": 13.8
+          },
+          {
+            "palavra": "contrato",
+            "tempo": 14.4
+          }
+        ],
+        "saida": "painel sobe e sai no corte 15.067",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 15.067,
+        "fim": 17.333,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Certificado de curso entra e leva um carimbo ✗ em 'curso'",
+        "gatilhos": [
+          {
+            "palavra": "não",
+            "tempo": 15.5
+          },
+          {
+            "palavra": "curso",
+            "tempo": 16.8
+          }
+        ],
+        "saida": "encolhe e some no corte 17.333",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 17.333,
+        "fim": 22.533,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela clara: 'Aprendemos na *própria advocacia*' palavra a palavra; no corte, 'errando com o *nosso dinheiro*': uma carteira se esvazia, cédula por cédula",
+        "gatilhos": [
+          {
+            "palavra": "Aprendemos",
+            "tempo": 17.4
+          },
+          {
+            "palavra": "própria",
+            "tempo": 18.6
+          },
+          {
+            "palavra": "advocacia",
+            "tempo": 19.1
+          },
+          {
+            "palavra": "Errando",
+            "tempo": 20.1
+          },
+          {
+            "palavra": "dinheiro",
+            "tempo": 22.0
+          }
+        ],
+        "saida": "speed ramp para cima no corte 22.533",
+        "camera": {
+          "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+          "depois": "chega na direção da saída e freia"
+        },
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 22.533,
+        "fim": 27.067,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: gráfico de linha que começa baixo (os erros) e sobe a partir de 'Hoje', travando em '+1.000 contratos/mês'",
+        "gatilhos": [
+          {
+            "palavra": "Hoje",
+            "tempo": 22.6
+          },
+          {
+            "palavra": "operações",
+            "tempo": 23.9
+          },
+          {
+            "palavra": "mil",
+            "tempo": 25.3
+          },
+          {
+            "palavra": "meses",
+            "tempo": 26.7
+          }
+        ],
+        "saida": "painel sobe e sai no corte 27.067",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 27.067,
+        "fim": 32.167,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Chips em pílula em cascata: '22 páginas' · '30 dias' · '1 tarefa por dia' · 'sem pegadinha' (este com escudo ✓), o grupo sempre centralizado",
+        "gatilhos": [
+          {
+            "palavra": "duas",
+            "tempo": 27.6
+          },
+          {
+            "palavra": "Trinta",
+            "tempo": 28.7
+          },
+          {
+            "palavra": "tarefa",
+            "tempo": 30.0
+          },
+          {
+            "palavra": "pegadinha",
+            "tempo": 31.6
+          }
+        ],
+        "saida": "encolhe e some no corte 32.167",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "status": "construido"
+      },
+      {
+        "id": "mo09",
+        "inicio": 32.167,
+        "fim": 36.1,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela clara: grade de bonecos cinza (a maioria); em 'minoria' quase todos somem para cima e sobram poucos, acesos em azul; título 'VOCÊ É DA *MINORIA*?' (briefing)",
+        "gatilhos": [
+          {
+            "palavra": "minoria",
+            "tempo": 33.4
+          },
+          {
+            "palavra": "passou",
+            "tempo": 34.5
+          },
+          {
+            "palavra": "comigo",
+            "tempo": 35.6
+          }
+        ],
+        "saida": "speed ramp para cima no corte 36.1",
+        "camera": {
+          "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+          "depois": "chega na direção da saída e freia"
+        },
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo10",
+        "inicio": 36.1,
+        "fim": 41.0,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "CTA: seta para baixo em 'aqui embaixo', botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); ficha de aplicação mini em 'aplicação'; capa do playbook + chip GRATUITO",
+        "gatilhos": [
+          {
+            "palavra": "preencher",
+            "tempo": 36.8
+          },
+          {
+            "palavra": "embaixo",
+            "tempo": 37.4
+          },
+          {
+            "palavra": "aplicação",
+            "tempo": 38.0
+          },
+          {
+            "palavra": "playbook",
+            "tempo": 39.8
+          },
+          {
+            "palavra": "gratuito",
+            "tempo": 40.3
+          }
+        ],
+        "saida": "encolhe e some no corte 41.0",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [
+          "a01"
+        ],
+        "status": "construido"
+      },
+      {
+        "id": "mo11",
+        "inicio": 41.0,
+        "fim": 44.033,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: barras de contratos fechados sobem como alavanca em 'alavancar'; 'seu escritório' com ícone de prédio; logo Laquila pequeno no topo no fim",
+        "gatilhos": [
+          {
+            "palavra": "alavancar",
+            "tempo": 41.3
+          },
+          {
+            "palavra": "contrato",
+            "tempo": 42.8
+          },
+          {
+            "palavra": "escritório",
+            "tempo": 43.5
+          }
+        ],
+        "saida": "segura até o fim",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "painel": "azul",
+        "assets": [
+          "a02"
+        ],
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v01.mov",
+      "versao": 1,
+      "frames": 1321,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "rosto sobe por causa do número grande embaixo; sem punch (cara séria)"
+        },
+        "mo02": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "mo03": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo04": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "mo05": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo06": {
+          "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+          "depois": "chega na direção da saída e freia"
+        },
+        "mo07": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        },
+        "mo08": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo09": {
+          "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+          "depois": "chega na direção da saída e freia"
+        },
+        "mo10": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo11": {
+          "durante": "tela dividida: rosto centrado na metade de baixo",
+          "depois": "chega de baixo e freia"
+        }
+      },
+      "batidas": [
+        {
+          "palavra": "zero",
+          "tempo": 2.5,
+          "o_que": "sem movimento: câmera parada e corte seco (cara séria)"
+        }
+      ]
+    },
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1321
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "sobe",
+        "de": 0.0,
+        "ate": 3.567,
+        "dy": -50,
+        "nota": "peça embaixo (mo01)"
+      },
+      {
+        "id": "cam02",
+        "tipo": "punch",
+        "tempo": 2.5,
+        "alvo": 1.1,
+        "nota": "zero"
+      },
+      {
+        "id": "cam03",
+        "tipo": "chega",
+        "desde": 7.167,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo02 saiu (o feed dispara e o painel sai junto (spe)"
+      },
+      {
+        "id": "cam04",
+        "tipo": "sobe",
+        "de": 7.167,
+        "ate": 11.6,
+        "dy": -50,
+        "nota": "peça embaixo (mo03)"
+      },
+      {
+        "id": "cam05",
+        "tipo": "chega",
+        "desde": 15.067,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo04 saiu (painel sobe e sai no corte 15.067)"
+      },
+      {
+        "id": "cam06",
+        "tipo": "sobe",
+        "de": 15.067,
+        "ate": 17.333,
+        "dy": -50,
+        "nota": "peça embaixo (mo05)"
+      },
+      {
+        "id": "cam07",
+        "tipo": "acelera",
+        "ate": 17.333,
+        "dur": 0.22,
+        "forca": 0.1,
+        "nota": "entra na tela cheia (mo06)"
+      },
+      {
+        "id": "cam08",
+        "tipo": "chega",
+        "desde": 22.533,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo06 saiu (speed ramp para cima no corte 22.533)"
+      },
+      {
+        "id": "cam09",
+        "tipo": "chega",
+        "desde": 27.067,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo07 saiu (painel sobe e sai no corte 27.067)"
+      },
+      {
+        "id": "cam10",
+        "tipo": "sobe",
+        "de": 27.067,
+        "ate": 32.167,
+        "dy": -50,
+        "nota": "peça embaixo (mo08)"
+      },
+      {
+        "id": "cam11",
+        "tipo": "acelera",
+        "ate": 32.167,
+        "dur": 0.22,
+        "forca": 0.1,
+        "nota": "entra na tela cheia (mo09)"
+      },
+      {
+        "id": "cam12",
+        "tipo": "chega",
+        "desde": 36.1,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo09 saiu (speed ramp para cima no corte 36.1)"
+      },
+      {
+        "id": "cam13",
+        "tipo": "sobe",
+        "de": 36.1,
+        "ate": 41.0,
+        "dy": -50,
+        "nota": "peça embaixo (mo10)"
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.2,
+      "push": 0.04,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680
+    }
+  },
+  "assets": {
+    "itens": [
+      {
+        "id": "a01",
+        "tipo": "pdf",
+        "o_que": "capa do playbook (renderizar do PDF)",
+        "fonte": "Assets/playbook.pdf",
+        "status": "ok",
+        "arquivo": "Assets/a01_capa.png"
+      },
+      {
+        "id": "a02",
+        "tipo": "logo",
+        "o_que": "logo Laquila",
+        "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+        "status": "tem"
+      },
+      {
+        "id": "a03",
+        "tipo": "logo",
+        "o_que": "logo do Instagram",
+        "fonte": "iconify logos:instagram-icon",
+        "licenca": "CC0-1.0",
+        "arquivo": "Assets/a03_instagram.svg",
+        "status": "ok"
+      },
+      {
+        "id": "a04",
+        "tipo": "pdf",
+        "o_que": "página 2 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.2",
+        "arquivo": "Assets/a04_playbook_pag02.png",
+        "status": "ok"
+      },
+      {
+        "id": "a05",
+        "tipo": "pdf",
+        "o_que": "página 3 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.3",
+        "arquivo": "Assets/a05_playbook_pag03.png",
+        "status": "ok"
+      },
+      {
+        "id": "a06",
+        "tipo": "pdf",
+        "o_que": "página 4 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.4",
+        "arquivo": "Assets/a06_playbook_pag04.png",
+        "status": "ok"
+      },
+      {
+        "id": "a07",
+        "tipo": "pdf",
+        "o_que": "página 6 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.6",
+        "arquivo": "Assets/a07_playbook_pag06.png",
+        "status": "ok"
+      },
+      {
+        "id": "a08",
+        "tipo": "pdf",
+        "o_que": "página 11 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.11",
+        "arquivo": "Assets/a08_playbook_pag11.png",
+        "status": "ok"
+      },
+      {
+        "id": "a09",
+        "tipo": "pdf",
+        "o_que": "página 12 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.12",
+        "arquivo": "Assets/a09_playbook_pag12.png",
+        "status": "ok"
+      },
+      {
+        "id": "a10",
+        "tipo": "pdf",
+        "o_que": "página 18 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.18",
+        "arquivo": "Assets/a10_playbook_pag18.png",
+        "status": "ok"
+      },
+      {
+        "id": "a11",
+        "tipo": "pdf",
+        "o_que": "página 20 do playbook (real)",
+        "fonte": "Assets/playbook.pdf p.20",
+        "arquivo": "Assets/a11_playbook_pag20.png",
+        "status": "ok"
+      }
+    ]
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "y": 980,
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v01.mov",
+      "versao": 1
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "abertura (riser de início)",
+        "antecipa": 0,
+        "inicio": 0.0,
+        "ganho_db": -19.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx02",
+        "tempo": 1.95,
+        "arquivo": "extras/ES_Cash Register, Kaching, Money - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 maquininha_sobe: maquininha de cartão sobe de baixo já em movimento",
+        "inicio": 1.9167,
+        "ganho_db": -14.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx03",
+        "tempo": 2.5,
+        "arquivo": "extras/extras_01_cash.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 visor_trava_bip: visor trava em R$ 0,00 com flash (bip de maquininha)",
+        "inicio": 2.4667,
+        "ganho_db": -18.5,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx04",
+        "tempo": 3.567,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 celular_sobe: celular com feed de Reels chega de baixo no painel",
+        "inicio": 3.5337,
+        "ganho_db": -11.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx05",
+        "tempo": 4.617,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo02 swipe_feed: polegar passa outro vídeo",
+        "inicio": 4.5837,
+        "ganho_db": -24.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx06",
+        "tempo": 5.297,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 celulares_entram_lados: mais dois celulares deslizam dos lados",
+        "inicio": 5.2637,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx07",
+        "tempo": 5.967,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 swipe_varios: os três passam de novo, juntos",
+        "inicio": 5.9337,
+        "ganho_db": -21.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx08",
+        "tempo": 6.697,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo02 feed_dispara_whoosh: os feeds disparam para cima acelerando (speed ramp até o corte)",
+        "inicio": 6.077,
+        "ganho_db": -7.0,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx09",
+        "tempo": 7.397,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 capa_entra: capa do playbook entra sob a legenda girando leve",
+        "inicio": 7.3637,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx10",
+        "tempo": 9.717,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo03 troca_card: capa sai e card \"do clique ao contrato\" abre no lugar",
+        "inicio": 9.6837,
+        "ganho_db": -4.7,
+        "dur": 0.081
+      },
+      {
+        "id": "sfx11",
+        "tempo": 10.717,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 mira_trava: mira trava no nó do meio",
+        "inicio": 10.6837,
+        "ganho_db": -5.7,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx12",
+        "tempo": 11.6,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo04 painel_monta: painel azul monta: kicker, título e os nós Clique e Contrato",
+        "inicio": 11.04,
+        "ganho_db": -20.1,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx13",
+        "tempo": 13.02,
+        "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -7,
+        "max": 0.8,
+        "evento": "mo04 bolinha_some_puf: a bolinha some no meio do caminho com desfoque (puf)",
+        "inicio": 11.82,
+        "ganho_db": -17.2,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx14",
+        "tempo": 13.8,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo04 no_pulsa: nó Clique pulsa",
+        "inicio": 13.7667,
+        "ganho_db": -28.3,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx15",
+        "tempo": 15.067,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "cam05 câmera chega",
+        "inicio": 14.737,
+        "ganho_db": -17.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx16",
+        "tempo": 15.467,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo05 certificado_entra: certificado de curso entra sob a legenda",
+        "inicio": 15.4337,
+        "ganho_db": -19.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx17",
+        "tempo": 16.687,
+        "arquivo": "extras/ES_Objects, Office, Office Supplies, Rubber Stamp, Document - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.0,
+        "evento": "mo05 carimbo_bate: carimbo ✗ desce com tranco sobre o certificado",
+        "inicio": 16.6537,
+        "ganho_db": -10.4,
+        "dur": 0.215
+      },
+      {
+        "id": "sfx18",
+        "tempo": 16.687,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo05 grave sob carimbo_bate",
+        "inicio": 16.6537,
+        "ganho_db": -17.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx19",
+        "tempo": 17.333,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Tech, Data Transition 02 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo06 tela_clara_entra: tela clara com a frase acendendo palavra a palavra",
+        "inicio": 16.993,
+        "ganho_db": -6.7,
+        "dur": 1.39
+      },
+      {
+        "id": "sfx20",
+        "tempo": 18.603,
+        "arquivo": "extras/extras_35_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo06 palavra_acende: \"própria advocacia\" em Garamond acende com punch",
+        "inicio": 18.5697,
+        "ganho_db": -24.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx21",
+        "tempo": 19.103,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo06 icone_pop: ícone da balança da justiça entra com mola e balança",
+        "inicio": 19.0697,
+        "ganho_db": -15.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx22",
+        "tempo": 19.953,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo06 frase_troca: frase sobe e sai; carteira cheia chega de baixo",
+        "inicio": 19.783,
+        "ganho_db": -15.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx23",
+        "tempo": 20.783,
+        "arquivo": "extras/ES_Objects, Coin, Money, Drop Coins - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo06 cedula_sai: segunda cédula voa",
+        "inicio": 20.7497,
+        "ganho_db": -22.9,
+        "dur": 0.282
+      },
+      {
+        "id": "sfx24",
+        "tempo": 21.583,
+        "arquivo": "extras/extras_02_money.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo06 cedula_sai: quarta cédula voa",
+        "inicio": 21.5497,
+        "ganho_db": -25.3,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx25",
+        "tempo": 22.003,
+        "arquivo": "extras/ES_Cash Register, Kaching, Money - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo06 cedula_sai_ultima: última cédula sai em \"dinheiro\" e a carteira murcha",
+        "inicio": 21.9697,
+        "ganho_db": -14.6,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx26",
+        "tempo": 22.533,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo06 speed_ramp_sobe: tela inteira acelera para cima no corte",
+        "inicio": 22.163,
+        "ganho_db": -0.1,
+        "dur": 1.098
+      },
+      {
+        "id": "sfx27",
+        "tempo": 22.603,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Normal - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo07 painel_monta: painel azul: kicker, card do contador e a linha baixa (os erros) se de",
+        "inicio": 20.883,
+        "ganho_db": -19.3,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx28",
+        "tempo": 22.703,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo06 volta para o especialista (chegada)",
+        "inicio": 22.463,
+        "ganho_db": -14.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx29",
+        "tempo": 23.903,
+        "arquivo": "extras/ES_Clocks, Tick, Designed, Ticking Clock, Speed, Fast, Loop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo07 linha_decola_contador: a linha decola e o contador acelera de +0 a +1.000",
+        "inicio": 23.8697,
+        "ganho_db": -10.3,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx30",
+        "tempo": 25.303,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo07 contador_trava: +1.000 trava com punch, ponto acende no topo e brilho passa no card",
+        "inicio": 25.2697,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx31",
+        "tempo": 25.303,
+        "arquivo": "impact/impact_10_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo07 grave sob contador_trava",
+        "inicio": 25.2697,
+        "ganho_db": -16.3,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx32",
+        "tempo": 26.703,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo07 rotulo_pulsa: \"todo mês\" pulsa",
+        "inicio": 26.6697,
+        "ganho_db": -32.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx33",
+        "tempo": 27.067,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "cam09 câmera chega",
+        "inicio": 26.447,
+        "ganho_db": -15.2,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx34",
+        "tempo": 27.567,
+        "arquivo": "extras/ES_Objects, Book, Flip Page - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "mo08 chip_crava: chip \"22 páginas\" crava",
+        "inicio": 27.5337,
+        "ganho_db": -11.0,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx35",
+        "tempo": 27.867,
+        "arquivo": "extras/ES_Paper, Handle, Notepad, Several Pages, Flick Through, Flip Over - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "mo08 paginas_caem_cascata: 8 páginas reais do playbook caem em cascata em leque atrás dos chips",
+        "inicio": 27.8337,
+        "ganho_db": -23.0,
+        "dur": 0.89
+      },
+      {
+        "id": "sfx36",
+        "tempo": 28.697,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo08 chip_crava: chip \"30 dias\" chega e a linha recentra",
+        "inicio": 28.6637,
+        "ganho_db": -11.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx37",
+        "tempo": 29.997,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo08 chip_crava: chip \"1 tarefa por dia\" entra na segunda linha e o grupo sobe",
+        "inicio": 29.9637,
+        "ganho_db": -21.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx38",
+        "tempo": 31.597,
+        "arquivo": "extras/extras_57_success-confirm.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo08 escudo_crava: chip \"sem pegadinha\" com escudo ✓ chega com mola",
+        "inicio": 31.5637,
+        "ganho_db": -16.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx39",
+        "tempo": 32.167,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo09 grade_aparece: tela clara: grade de 40 bonecos cinza surge em cascata do centro",
+        "inicio": 32.1337,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx40",
+        "tempo": 33.997,
+        "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -7,
+        "max": 0.8,
+        "evento": "mo09 maioria_some_whoosh: em \"minoria\" quase todos os bonecos somem para cima; 4 acendem em azul",
+        "inicio": 32.797,
+        "ganho_db": -17.2,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx41",
+        "tempo": 34.497,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo09 bonecos_se_juntam: os 4 restantes se juntam numa fileira centrada e crescem",
+        "inicio": 34.4637,
+        "ganho_db": -21.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx42",
+        "tempo": 35.417,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo09 chip_crava: chip \"ficou até aqui\" crava e os bonecos pulam",
+        "inicio": 35.3837,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx43",
+        "tempo": 36.097,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.6,
+        "evento": "mo09 speed_ramp_sobe: tela inteira acelera para cima no corte",
+        "inicio": 35.477,
+        "ganho_db": -7.0,
+        "dur": 1.6
+      },
+      {
+        "id": "sfx44",
+        "tempo": 36.27,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo09 volta para o especialista (chegada)",
+        "inicio": 35.94,
+        "ganho_db": -13.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx45",
+        "tempo": 36.8,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 botao_entra: botão \"Saiba Mais →\" entra sob a legenda",
+        "inicio": 36.7667,
+        "ganho_db": -1.7,
+        "dur": 0.081
+      },
+      {
+        "id": "sfx46",
+        "tempo": 37.57,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Glassy, Touch - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 dedo_toca_botao: dedo toca o botão: afunda e volta com mola (clique)",
+        "inicio": 37.5367,
+        "ganho_db": -4.2,
+        "dur": 0.176
+      },
+      {
+        "id": "sfx47",
+        "tempo": 38.02,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 ficha_abre: ficha de aplicação abre no lugar do botão",
+        "inicio": 37.9867,
+        "ganho_db": -4.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx48",
+        "tempo": 39.45,
+        "arquivo": "extras/extras_49_ding.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo10 check_marca: ✓ de enviado aparece",
+        "inicio": 39.4167,
+        "ganho_db": -10.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx49",
+        "tempo": 39.82,
+        "arquivo": "extras/ES_Paper, Handle, Notepad, Several Pages, Flip Over, Together 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "mo10 capa_entra: capa do playbook entra com chips GRATUITO, 22 PÁGINAS, 30 DIAS em casc",
+        "inicio": 39.7867,
+        "ganho_db": -23.0,
+        "dur": 0.484
+      },
+      {
+        "id": "sfx50",
+        "tempo": 40.4,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 chip_punch: punch no chip GRATUITO",
+        "inicio": 40.3667,
+        "ganho_db": -5.7,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx51",
+        "tempo": 41.0,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo11 alavanca_aparece: base inclinada (alavanca) e apoio aparecem",
+        "inicio": 40.9667,
+        "ganho_db": -22.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx52",
+        "tempo": 41.7,
+        "arquivo": "extras/extras_91_lapis.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 1.0,
+        "evento": "mo11 linha_tendencia: linha de tendência se desenha sobre as barras",
+        "inicio": 41.6667,
+        "ganho_db": -9.1,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx53",
+        "tempo": 42.8,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo11 chip_crava: barra maior pulsa e chip \"+ contratos\" crava acima",
+        "inicio": 42.7667,
+        "ganho_db": -25.3,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx54",
+        "tempo": 43.1,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo11 logo_aparece: logo Laquila pequeno aparece no topo (fica até o fim)",
+        "inicio": 43.0667,
+        "ganho_db": -15.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx55",
+        "tempo": 43.45,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Option - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo11 icone_pop: ícone de prédio e \"seu escritório\" entram embaixo",
+        "inicio": 43.4167,
+        "ganho_db": 2.0,
+        "dur": 0.263
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v03.wav",
+      "versao": 3
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/deuse/OneDrive/Documentos/edicao-video-ytb/musicas/YTSave.to_YouTube_Media_RfP3x4QyaPQ_Deer-Immaterial_009_vbr.mp3",
+    "inicio": 2.0,
+    "volume_db": -18,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "pedido de Johann (23/11): Deer - Immaterial em 5 vídeos do lote"
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-19.30",
+      "input_tp": "-0.49",
+      "input_lra": "4.10",
+      "input_thresh": "-29.36",
+      "output_i": "-14.87",
+      "output_tp": "-1.00",
+      "output_lra": "3.20",
+      "output_thresh": "-24.92",
+      "normalization_type": "dynamic",
+      "target_offset": "0.87"
+    }
+  }
+}

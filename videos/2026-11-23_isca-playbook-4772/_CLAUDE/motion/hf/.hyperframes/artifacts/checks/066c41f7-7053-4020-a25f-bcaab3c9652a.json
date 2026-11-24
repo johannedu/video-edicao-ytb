@@ -1,0 +1,3575 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo03-cur\" for scale between 0.78s and 0.90s.",
+        "selector": "#mo03-cur",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4772\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo03-rp\" for scale, opacity between 0.82s and 1.12s.",
+        "selector": "#mo03-rp",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4772\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 12
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 37,
+    "infoCount": 10,
+    "findings": [
+      {
+        "selector": "#mo01-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 259.3,
+          "y": 184.22,
+          "width": 561.38,
+          "height": 41.18
+        },
+        "time": 2.996,
+        "rect": {
+          "left": 259.3,
+          "top": 184.22,
+          "right": 820.68,
+          "bottom": 225.4,
+          "width": 561.38,
+          "height": 41.18
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ADVOGADO TRABALHISTA",
+        "message": "<div> \"ADVOGADO TRABALHISTA\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.996,
+        "lastSeen": 2.996,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.996
+        ]
+      },
+      {
+        "selector": "#mo01-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 233.85,
+          "y": 245.91,
+          "width": 603.18,
+          "height": 105.17
+        },
+        "time": 2.996,
+        "rect": {
+          "left": 233.85,
+          "top": 245.91,
+          "right": 837.03,
+          "bottom": 351.08,
+          "width": 603.18,
+          "height": 105.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "qual desses cinco?",
+        "message": "<div> \"qual desses cinco?\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.996,
+        "lastSeen": 2.996,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.996
+        ]
+      },
+      {
+        "selector": "#mo03-cnt > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 78,
+          "y": 198.5,
+          "width": 21.53,
+          "height": 61
+        },
+        "time": 8.989,
+        "rect": {
+          "left": 78,
+          "top": 198.5,
+          "right": 99.53,
+          "bottom": 259.5,
+          "width": 21.53,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1",
+        "message": "<b> \"1\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.989,
+        "lastSeen": 8.989,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.989
+        ]
+      },
+      {
+        "selector": "#mo03-cnt > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 101.53,
+          "y": 207.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "time": 8.989,
+        "rect": {
+          "left": 101.53,
+          "top": 207.5,
+          "right": 136.45,
+          "bottom": 250.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/5",
+        "message": "<span> \"/5\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.989,
+        "lastSeen": 8.989,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.989
+        ]
+      },
+      {
+        "selector": "#mo03-r2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 556.21,
+          "y": 1106.5,
+          "width": 236.75,
+          "height": 43
+        },
+        "time": 8.989,
+        "rect": {
+          "left": 556.21,
+          "top": 1106.5,
+          "right": 792.96,
+          "bottom": 1149.5,
+          "width": 236.75,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "pouco contato",
+        "message": "<span> \"pouco contato\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.989,
+        "lastSeen": 8.989,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.989
+        ]
+      },
+      {
+        "selector": "#mo04-cc > b:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 78.39,
+          "y": 198,
+          "width": 31.2,
+          "height": 61
+        },
+        "time": 14.981,
+        "rect": {
+          "left": 78.39,
+          "top": 198,
+          "right": 109.59,
+          "bottom": 259,
+          "width": 31.2,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<b> \"2\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.981,
+        "lastSeen": 14.981,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.981
+        ]
+      },
+      {
+        "selector": "#mo04-cnt > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 112,
+          "y": 207.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "time": 14.981,
+        "rect": {
+          "left": 112,
+          "top": 207.5,
+          "right": 146.92,
+          "bottom": 250.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/5",
+        "message": "<span> \"/5\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.981,
+        "lastSeen": 14.981,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.981
+        ]
+      },
+      {
+        "selector": "#mo04-i1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 359,
+          "y": 210,
+          "width": 298.22,
+          "height": 38
+        },
+        "time": 14.981,
+        "rect": {
+          "left": 359,
+          "top": 210,
+          "right": 657.22,
+          "bottom": 248,
+          "width": 298.22,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Página ou formulário",
+        "message": "<div> \"Página ou formulário\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 14.981,
+        "lastSeen": 14.981,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.981
+        ]
+      },
+      {
+        "selector": "#mo05-cc > b:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 78,
+          "y": 198,
+          "width": 32.45,
+          "height": 61
+        },
+        "time": 20.974,
+        "rect": {
+          "left": 78,
+          "top": 198,
+          "right": 110.45,
+          "bottom": 259,
+          "width": 32.45,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3",
+        "message": "<b> \"3\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.974,
+        "lastSeen": 20.974,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.974
+        ]
+      },
+      {
+        "selector": "#mo05-cnt > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 112,
+          "y": 207.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "time": 20.974,
+        "rect": {
+          "left": 112,
+          "top": 207.5,
+          "right": 146.92,
+          "bottom": 250.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/5",
+        "message": "<span> \"/5\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.974,
+        "lastSeen": 20.974,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.974
+        ]
+      },
+      {
+        "selector": "span.m",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 306.67,
+          "y": 1250,
+          "width": 463.27,
+          "height": 36
+        },
+        "time": 20.974,
+        "rect": {
+          "left": 306.67,
+          "top": 1250,
+          "right": 769.94,
+          "bottom": 1286,
+          "width": 463.27,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Oi! Preciso falar com um advogado",
+        "message": "<span> \"Oi! Preciso falar com um advogado\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.974,
+        "lastSeen": 20.974,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.974
+        ]
+      },
+      {
+        "selector": "span.h",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 783.94,
+          "y": 1251,
+          "width": 66.56,
+          "height": 34
+        },
+        "time": 20.974,
+        "rect": {
+          "left": 783.94,
+          "top": 1251,
+          "right": 850.5,
+          "bottom": 1285,
+          "width": 66.56,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "14:02",
+        "message": "<span> \"14:02\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.974,
+        "lastSeen": 20.974,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.974
+        ]
+      },
+      {
+        "selector": "#mo06-cc > b:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 82,
+          "y": 198,
+          "width": 33.28,
+          "height": 61
+        },
+        "time": 26.967,
+        "rect": {
+          "left": 82,
+          "top": 198,
+          "right": 115.28,
+          "bottom": 259,
+          "width": 33.28,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4",
+        "message": "<b> \"4\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.967,
+        "lastSeen": 26.967,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "selector": "#mo06-cnt > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 116,
+          "y": 207.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "time": 26.967,
+        "rect": {
+          "left": 116,
+          "top": 207.5,
+          "right": 150.92,
+          "bottom": 250.5,
+          "width": 34.92,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/5",
+        "message": "<span> \"/5\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.967,
+        "lastSeen": 26.967,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "selector": "#mo06-agh > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 777.91,
+          "y": 420,
+          "width": 144.09,
+          "height": 36
+        },
+        "time": 26.967,
+        "rect": {
+          "left": 777.91,
+          "top": 420,
+          "right": 922,
+          "bottom": 456,
+          "width": 144.09,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Terça · 15h",
+        "message": "<span> \"Terça · 15h\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.967,
+        "lastSeen": 26.967,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "selector": "#mo07-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 524.45,
+          "y": 1154.05,
+          "width": 460.55,
+          "height": 34
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 524.45,
+          "top": 1154.05,
+          "right": 985,
+          "bottom": 1188.05,
+          "width": 460.55,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Playbook · diagnóstico dos gargalos",
+        "message": "<div> \"Playbook · diagnóstico dos gargalos\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-cc > b:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 78,
+          "y": 105.05,
+          "width": 32.05,
+          "height": 61
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 78,
+          "top": 105.05,
+          "right": 110.05,
+          "bottom": 166.05,
+          "width": 32.05,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5",
+        "message": "<b> \"5\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-cnt > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 112,
+          "y": 114.55,
+          "width": 34.92,
+          "height": 43
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 112,
+          "top": 114.55,
+          "right": 146.92,
+          "bottom": 157.55,
+          "width": 34.92,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/5",
+        "message": "<span> \"/5\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 676.73,
+          "y": 117.05,
+          "width": 343.27,
+          "height": 40
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 676.73,
+          "top": 117.05,
+          "right": 1020,
+          "bottom": 157.05,
+          "width": 343.27,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "OS 5 GARGALOS",
+        "message": "<div> \"OS 5 GARGALOS\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 105.55,
+          "y": 244.55,
+          "width": 14.9,
+          "height": 43
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 105.55,
+          "top": 244.55,
+          "right": 120.45,
+          "bottom": 287.55,
+          "width": 14.9,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1",
+        "message": "<div> \"1\" is outside the safe area: TikTok (left edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l1 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 162,
+          "y": 246.45,
+          "width": 280.55,
+          "height": 38
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 162,
+          "top": 246.45,
+          "right": 442.55,
+          "bottom": 284.45,
+          "width": 280.55,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Clique sem contato",
+        "message": "<div> \"Clique sem contato\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l1 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 641,
+          "y": 247.05,
+          "width": 281.61,
+          "height": 38
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 641,
+          "top": 247.05,
+          "right": 922.61,
+          "bottom": 285.05,
+          "width": 281.61,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Página / formulário",
+        "message": "<div> \"Página / formulário\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 102.19,
+          "y": 380.55,
+          "width": 21.61,
+          "height": 43
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 102.19,
+          "top": 380.55,
+          "right": 123.8,
+          "bottom": 423.55,
+          "width": 21.61,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<div> \"2\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l2 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 641,
+          "y": 383.05,
+          "width": 259.84,
+          "height": 38
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 641,
+          "top": 383.05,
+          "right": 900.84,
+          "bottom": 421.05,
+          "width": 259.84,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ajustar o anúncio",
+        "message": "<div> \"Ajustar o anúncio\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 101.77,
+          "y": 516.55,
+          "width": 22.46,
+          "height": 43
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 101.77,
+          "top": 516.55,
+          "right": 124.23,
+          "bottom": 559.55,
+          "width": 22.46,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3",
+        "message": "<div> \"3\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l3 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 641,
+          "y": 519.05,
+          "width": 286.34,
+          "height": 38
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 641,
+          "top": 519.05,
+          "right": 927.34,
+          "bottom": 557.05,
+          "width": 286.34,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tempo de resposta",
+        "message": "<div> \"Tempo de resposta\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l4 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 101.47,
+          "y": 652.55,
+          "width": 23.05,
+          "height": 43
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 101.47,
+          "top": 652.55,
+          "right": 124.52,
+          "bottom": 695.55,
+          "width": 23.05,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4",
+        "message": "<div> \"4\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-l5 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 110.44,
+          "y": 812.05,
+          "width": 27.11,
+          "height": 52
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 110.44,
+          "top": 812.05,
+          "right": 137.55,
+          "bottom": 864.05,
+          "width": 27.11,
+          "height": 52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5",
+        "message": "<div> \"5\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-v5 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 660,
+          "y": 809.55,
+          "width": 154.91,
+          "height": 57
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 660,
+          "top": 809.55,
+          "right": 814.91,
+          "bottom": 866.55,
+          "width": 154.91,
+          "height": 57
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Proposta",
+        "message": "<span> \"Proposta\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo07-fr",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 88.61,
+          "y": 987.05,
+          "width": 892.37,
+          "height": 119
+        },
+        "time": 32.959,
+        "rect": {
+          "left": 88.61,
+          "top": 987.05,
+          "right": 980.98,
+          "bottom": 1106.05,
+          "width": 892.37,
+          "height": 119
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "o problema tá na proposta",
+        "message": "<div> \"o problema tá na proposta\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "selector": "#mo08-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 169.23,
+          "y": 186,
+          "width": 733.52,
+          "height": 91
+        },
+        "time": 38.952,
+        "rect": {
+          "left": 169.23,
+          "top": 186,
+          "right": 902.75,
+          "bottom": 277,
+          "width": 733.52,
+          "height": 91
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "o problema é atendimento",
+        "message": "<div> \"o problema é atendimento\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "selector": "#mo08-hl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 691.96,
+          "y": 533,
+          "width": 196.08,
+          "height": 40
+        },
+        "time": 38.952,
+        "rect": {
+          "left": 691.96,
+          "top": 533,
+          "right": 888.04,
+          "bottom": 573,
+          "width": 196.08,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Atendimento",
+        "message": "<div> \"Atendimento\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "selector": "#mo08-rsn",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 705.75,
+          "y": 654.5,
+          "width": 204.8,
+          "height": 55
+        },
+        "time": 38.952,
+        "rect": {
+          "left": 705.75,
+          "top": 654.5,
+          "right": 910.55,
+          "bottom": 709.5,
+          "width": 204.8,
+          "height": 55
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "R$ 4.800",
+        "message": "<span> \"R$ 4.800\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "selector": "#mo08-rsm",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 922.55,
+          "y": 665,
+          "width": 63.7,
+          "height": 34
+        },
+        "time": 38.952,
+        "rect": {
+          "left": 922.55,
+          "top": 665,
+          "right": 986.25,
+          "bottom": 699,
+          "width": 63.7,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "/mês",
+        "message": "<span> \"/mês\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "selector": "#mo09-num",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 609.38,
+          "y": 1115,
+          "width": 265.23,
+          "height": 105
+        },
+        "time": 44.944,
+        "rect": {
+          "left": 609.38,
+          "top": 1115,
+          "right": 874.61,
+          "bottom": 1220,
+          "width": 265.23,
+          "height": 105
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "+1.000",
+        "message": "<div> \"+1.000\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 44.944,
+        "lastSeen": 44.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.944
+        ]
+      },
+      {
+        "selector": "#mo09-lab",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 639.19,
+          "y": 1230,
+          "width": 205.62,
+          "height": 45
+        },
+        "time": 44.944,
+        "rect": {
+          "left": 639.19,
+          "top": 1230,
+          "right": 844.81,
+          "bottom": 1275,
+          "width": 205.62,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "contratos /mês",
+        "message": "<div> \"contratos /mês\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 44.944,
+        "lastSeen": 44.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.944
+        ]
+      },
+      {
+        "selector": "#mo11-env",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 509.98,
+          "y": 1242,
+          "width": 280.04,
+          "height": 36
+        },
+        "time": 50.937,
+        "rect": {
+          "left": 509.98,
+          "top": 1242,
+          "right": 790.02,
+          "bottom": 1278,
+          "width": 280.04,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Receber o playbook",
+        "message": "<div> \"Receber o playbook\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 50.937,
+        "lastSeen": 50.937,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          50.937
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.821,
+        "selector": "#mo01-c3 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 504.69,
+          "top": 557.02,
+          "right": 575.31,
+          "bottom": 692.17,
+          "width": 70.62,
+          "height": 135.15
+        },
+        "containerSelector": "#mo01-q > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "text": "3",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 504.69,
+          "y": 557.02,
+          "width": 70.62,
+          "height": 135.15
+        },
+        "firstSeen": 4.821,
+        "lastSeen": 4.821,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.821
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 14.981,
+        "selector": "#mo04-cc",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 78,
+          "top": 139,
+          "right": 110,
+          "bottom": 259,
+          "width": 32,
+          "height": 120
+        },
+        "containerSelector": "#mo04-cnt > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 78,
+          "top": 199,
+          "right": 110,
+          "bottom": 259,
+          "width": 32,
+          "height": 60
+        },
+        "overflow": {
+          "top": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 78,
+          "y": 139,
+          "width": 32,
+          "height": 120
+        },
+        "firstSeen": 14.981,
+        "lastSeen": 14.981,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.981
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.974,
+        "selector": "#mo05-cc",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 78,
+          "top": 139,
+          "right": 110,
+          "bottom": 259,
+          "width": 32,
+          "height": 120
+        },
+        "containerSelector": "#mo05-cnt > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 78,
+          "top": 199,
+          "right": 110,
+          "bottom": 259,
+          "width": 32,
+          "height": 60
+        },
+        "overflow": {
+          "top": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 78,
+          "y": 139,
+          "width": 32,
+          "height": 120
+        },
+        "firstSeen": 20.974,
+        "lastSeen": 20.974,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.974
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 26.967,
+        "selector": "#mo06-cc",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 82,
+          "top": 139,
+          "right": 114,
+          "bottom": 259,
+          "width": 32,
+          "height": 120
+        },
+        "containerSelector": "#mo06-cnt > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 82,
+          "top": 199,
+          "right": 114,
+          "bottom": 259,
+          "width": 32,
+          "height": 60
+        },
+        "overflow": {
+          "top": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 82,
+          "y": 139,
+          "width": 32,
+          "height": 120
+        },
+        "firstSeen": 26.967,
+        "lastSeen": 26.967,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 32.959,
+        "selector": "#mo07-cc",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 78,
+          "top": 46.05,
+          "right": 110,
+          "bottom": 166.05,
+          "width": 32,
+          "height": 120
+        },
+        "containerSelector": "#mo07-cnt > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 78,
+          "top": 106.05,
+          "right": 110,
+          "bottom": 166.05,
+          "width": 32,
+          "height": 60
+        },
+        "overflow": {
+          "top": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 78,
+          "y": 46.05,
+          "width": 32,
+          "height": 120
+        },
+        "firstSeen": 32.959,
+        "lastSeen": 32.959,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.959
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 38.952,
+        "selector": "#mo08-trs",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -652.6,
+          "top": 876,
+          "right": 1027.4,
+          "bottom": 884,
+          "width": 1680,
+          "height": 8
+        },
+        "containerSelector": "#mo08-tr",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 120,
+          "top": 872,
+          "right": 960,
+          "bottom": 888,
+          "width": 840,
+          "height": 16
+        },
+        "overflow": {
+          "left": 772.6,
+          "right": 67.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": -652.6,
+          "y": 876,
+          "width": 1680,
+          "height": 8
+        },
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 38.952,
+        "selector": "#mo08-trs",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -652.6,
+          "top": 876,
+          "right": 1027.4,
+          "bottom": 884,
+          "width": 1680,
+          "height": 8
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 652.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": -652.6,
+          "y": 876,
+          "width": 1680,
+          "height": 8
+        },
+        "firstSeen": 38.952,
+        "lastSeen": 38.952,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          38.952
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 44.944,
+        "selector": "#mo09-mcol",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 210,
+          "top": 1022.02,
+          "right": 395.7,
+          "bottom": 1142.02,
+          "width": 185.7,
+          "height": 120
+        },
+        "containerSelector": "#mo09-mes",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 210,
+          "top": 1102,
+          "right": 430,
+          "bottom": 1142,
+          "width": 220,
+          "height": 40
+        },
+        "overflow": {
+          "top": 79.98
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 210,
+          "y": 1022.02,
+          "width": 185.7,
+          "height": 120
+        },
+        "firstSeen": 44.944,
+        "lastSeen": 44.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.944
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 44.944,
+        "selector": "div.mo09-luz",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1029.89,
+          "top": 1066.41,
+          "right": 1204.11,
+          "bottom": 1325.59,
+          "width": 174.22,
+          "height": 259.19
+        },
+        "containerSelector": "#mo09-tot",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 592,
+          "top": 1088,
+          "right": 892,
+          "bottom": 1304,
+          "width": 300,
+          "height": 216
+        },
+        "overflow": {
+          "right": 312.11,
+          "top": 21.59,
+          "bottom": 21.59
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 1029.89,
+          "y": 1066.41,
+          "width": 174.22,
+          "height": 259.19
+        },
+        "firstSeen": 44.944,
+        "lastSeen": 44.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.944
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 44.944,
+        "selector": "div.mo09-luz",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1029.89,
+          "top": 1066.41,
+          "right": 1204.11,
+          "bottom": 1325.59,
+          "width": 174.22,
+          "height": 259.19
+        },
+        "containerSelector": "#mo09-tot",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 592,
+          "top": 1088,
+          "right": 892,
+          "bottom": 1304,
+          "width": 300,
+          "height": 216
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 1029.89,
+          "y": 1066.41,
+          "width": 174.22,
+          "height": 259.19
+        },
+        "firstSeen": 44.944,
+        "lastSeen": 44.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.944
+        ]
+      }
+    ],
+    "duration": 53.933,
+    "samples": [
+      2.996,
+      8.989,
+      14.981,
+      20.974,
+      26.967,
+      32.959,
+      38.952,
+      44.944,
+      50.937
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 47,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.58:1; WCAG AA requires 3:1.",
+        "text": "15h",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.58,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(140,149,165)",
+        "large": true,
+        "selector": "#mo06-hr",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 158,
+          "y": 512,
+          "width": 45.609375,
+          "height": 36
+        },
+        "time": 26.967,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.85:1; WCAG AA requires 3:1.",
+        "text": "Reunião com cliente",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(167,191,242)",
+        "ratio": 1.85,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(104,104,104)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(3) > b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 274,
+          "y": 524,
+          "width": 352,
+          "height": 40
+        },
+        "time": 26.967,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.85:1; WCAG AA requires 3:1.",
+        "text": "15:00 – 16:00",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(167,191,242)",
+        "ratio": 1.85,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(104,104,104)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(3) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 274,
+          "y": 572,
+          "width": 352,
+          "height": 34
+        },
+        "time": 26.967,
+        "times": [
+          26.967
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.13:1; WCAG AA requires 3:1.",
+        "text": "Patrocinado",
+        "fg": "rgb(102,112,133)",
+        "bg": "rgb(139,169,235)",
+        "ratio": 2.13,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(81,89,106)",
+        "large": true,
+        "selector": "div > div:nth-of-type(8) > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(6) > svg > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 230.8000030517578,
+          "y": 398.1999816894531,
+          "width": 108.96763610839844,
+          "height": 24.480010986328125
+        },
+        "time": 38.952,
+        "times": [
+          38.952
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.996,
+      14.981,
+      26.967,
+      38.952,
+      50.937
+    ],
+    "checked": 35,
+    "passed": 31
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 26,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 54 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ajustar o anúncio\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "ajustar o anúncio",
+        "selector": "#mo04-v2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 590.28,
+          "y": 836.97,
+          "width": 277.6700000000001,
+          "height": 50.059999999999945
+        },
+        "time": 17.237,
+        "words": 3,
+        "seconds": 0.765,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 16.979,
+            "opacity": 0.16,
+            "heightPx": 50
+          },
+          {
+            "time": 17.104,
+            "opacity": 0.16,
+            "heightPx": 50
+          },
+          {
+            "time": 17.229,
+            "opacity": 0.24,
+            "heightPx": 57
+          },
+          {
+            "time": 17.353,
+            "opacity": 0.99,
+            "heightPx": 50
+          },
+          {
+            "time": 17.478,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.603,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.728,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.853,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 17.978,
+            "opacity": 0.52,
+            "heightPx": 50
+          },
+          {
+            "time": 18.103,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.227,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.352,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Oi! Preciso falar com um advogado\" (6 words) is on screen 1.63 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Oi! Preciso falar com um advogado",
+        "selector": "span.m",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 291.26,
+          "y": 1250.22,
+          "width": 473.27,
+          "height": 36.77999999999997
+        },
+        "time": 20.17,
+        "words": 6,
+        "seconds": 1.631,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 19.85,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.975,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.1,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.225,
+            "opacity": 1,
+            "heightPx": 37
+          },
+          {
+            "time": 20.35,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 20.475,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 20.599,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 21.348,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 21.473,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 21.598,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 21.723,
+            "opacity": 0.96,
+            "heightPx": 36
+          },
+          {
+            "time": 21.848,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.973,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.098,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"visto por último há 3 h\" (6 words) is on screen 0.97 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "visto por último há 3 h",
+        "selector": "#mo05-visto",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 366.34,
+          "y": 1187,
+          "width": 273.63000000000005,
+          "height": 34
+        },
+        "time": 20.833,
+        "words": 6,
+        "seconds": 0.968,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 20.475,
+            "opacity": 0.4,
+            "heightPx": 34
+          },
+          {
+            "time": 20.599,
+            "opacity": 0.4,
+            "heightPx": 34
+          },
+          {
+            "time": 20.724,
+            "opacity": 0.4,
+            "heightPx": 34
+          },
+          {
+            "time": 20.849,
+            "opacity": 0.65,
+            "heightPx": 34
+          },
+          {
+            "time": 20.974,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.099,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.224,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.348,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.473,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.598,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 21.723,
+            "opacity": 0.96,
+            "heightPx": 34
+          },
+          {
+            "time": 21.848,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.973,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.098,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"3\" (1 word) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "3",
+        "selector": "#mo06-cc > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 82,
+          "y": 199,
+          "width": 32,
+          "height": 60
+        },
+        "time": 23.135,
+        "words": 1,
+        "seconds": 0.133,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 22.847,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.971,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.096,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.221,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 23.346,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.471,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.596,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Reunião amanhã, 15h · responda SIM\" (5 words) is on screen 1.29 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Reunião amanhã, 15h · responda SIM",
+        "selector": "span.sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 304.17,
+          "y": 805.22,
+          "width": 450.25000000000006,
+          "height": 33.75
+        },
+        "time": 26.639,
+        "words": 5,
+        "seconds": 1.295,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 26.342,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.467,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.717,
+            "opacity": 0.93,
+            "heightPx": 34
+          },
+          {
+            "time": 26.842,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 26.967,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 27.091,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 27.466,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 27.591,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 27.716,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 27.84,
+            "opacity": 0.94,
+            "heightPx": 34
+          },
+          {
+            "time": 27.965,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.09,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.215,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"4\" (1 word) is on screen 0.14 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "4",
+        "selector": "#mo07-cc > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 78,
+          "y": 199,
+          "width": 32,
+          "height": 60
+        },
+        "time": 27.934,
+        "words": 1,
+        "seconds": 0.141,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 27.591,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.716,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.84,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.965,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 28.09,
+            "opacity": 1,
+            "heightPx": 19
+          },
+          {
+            "time": 28.215,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.34,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"seu escritório\" (2 words) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo08-a1 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 561.07,
+          "y": 321.62,
+          "width": 169.18999999999994,
+          "height": 41.889999999999986
+        },
+        "time": 33.334,
+        "words": 2,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.959,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.084,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.209,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.334,
+            "opacity": 0.57,
+            "heightPx": 42
+          },
+          {
+            "time": 33.458,
+            "opacity": 0.98,
+            "heightPx": 34
+          },
+          {
+            "time": 33.583,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.4,
+            "heightPx": 56
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo08-a1 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 559.25,
+          "y": 351.48,
+          "width": 142.18000000000006,
+          "height": 40.25
+        },
+        "time": 33.334,
+        "words": 1,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.959,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.084,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.209,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.334,
+            "opacity": 0.57,
+            "heightPx": 40
+          },
+          {
+            "time": 33.458,
+            "opacity": 0.98,
+            "heightPx": 34
+          },
+          {
+            "time": 33.583,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.4,
+            "heightPx": 53
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anúncio 1\" (2 words) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anúncio 1",
+        "selector": "#mo08-a1 > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 513.85,
+          "y": 494.96,
+          "width": 277.92999999999995,
+          "height": 87.54000000000002
+        },
+        "time": 33.334,
+        "words": 2,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 32.959,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.084,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.209,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.334,
+            "opacity": 0.57,
+            "heightPx": 88
+          },
+          {
+            "time": 33.458,
+            "opacity": 0.98,
+            "heightPx": 77
+          },
+          {
+            "time": 33.583,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.4,
+            "heightPx": 112
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"seu escritório\" (2 words) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo08-a2 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 435.78,
+          "y": 313.06,
+          "width": 179.05999999999995,
+          "height": 34.45999999999998
+        },
+        "time": 33.739,
+        "words": 2,
+        "seconds": 0.297,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.458,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.21,
+            "heightPx": 54
+          },
+          {
+            "time": 33.833,
+            "opacity": 0.98,
+            "heightPx": 34
+          },
+          {
+            "time": 33.958,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo08-a2 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 435.69,
+          "y": 345,
+          "width": 150.15000000000003,
+          "height": 34.379999999999995
+        },
+        "time": 33.739,
+        "words": 1,
+        "seconds": 0.297,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.458,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.21,
+            "heightPx": 50
+          },
+          {
+            "time": 33.833,
+            "opacity": 0.98,
+            "heightPx": 34
+          },
+          {
+            "time": 33.958,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anúncio 2\" (2 words) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anúncio 2",
+        "selector": "#mo08-a2 > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 392.6,
+          "y": 500.61,
+          "width": 304.86,
+          "height": 76.76999999999998
+        },
+        "time": 33.739,
+        "words": 2,
+        "seconds": 0.297,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.458,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.708,
+            "opacity": 0.21,
+            "heightPx": 108
+          },
+          {
+            "time": 33.833,
+            "opacity": 0.98,
+            "heightPx": 77
+          },
+          {
+            "time": 33.958,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"seu escritório\" (2 words) is on screen 0.26 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo08-a3 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 466.76,
+          "y": 313.38,
+          "width": 177.95000000000005,
+          "height": 36.94
+        },
+        "time": 34.036,
+        "words": 2,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.708,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": 0.89,
+            "heightPx": 37
+          },
+          {
+            "time": 34.208,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.26 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo08-a3 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 466.17,
+          "y": 345.03,
+          "width": 149.31,
+          "height": 36.40999999999997
+        },
+        "time": 34.036,
+        "words": 1,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.708,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": 0.89,
+            "heightPx": 36
+          },
+          {
+            "time": 34.208,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anúncio 3\" (2 words) is on screen 0.26 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anúncio 3",
+        "selector": "#mo08-a3 > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 419.63,
+          "y": 498.54,
+          "width": 304.78,
+          "height": 80.83999999999997
+        },
+        "time": 34.036,
+        "words": 2,
+        "seconds": 0.265,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.708,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.833,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": 0.89,
+            "heightPx": 81
+          },
+          {
+            "time": 34.208,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"seu escritório\" (2 words) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo08-a4 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 565.84,
+          "y": 315.01,
+          "width": 174.01,
+          "height": 44.45999999999998
+        },
+        "time": 34.301,
+        "words": 2,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": 0.6,
+            "heightPx": 44
+          },
+          {
+            "time": 34.457,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.707,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo08-a4 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 563.72,
+          "y": 345.67,
+          "width": 146.26999999999998,
+          "height": 42.54000000000002
+        },
+        "time": 34.301,
+        "words": 1,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": 0.6,
+            "heightPx": 43
+          },
+          {
+            "time": 34.457,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.707,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anúncio 4\" (2 words) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anúncio 4",
+        "selector": "#mo08-a4 > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 508.57,
+          "y": 492.22,
+          "width": 299.86000000000007,
+          "height": 93.22000000000003
+        },
+        "time": 34.301,
+        "words": 2,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 33.958,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.083,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": 0.6,
+            "heightPx": 93
+          },
+          {
+            "time": 34.457,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 34.582,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.707,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"seu escritório\" (2 words) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo08-a5 > svg:nth-of-type(1) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 506.21,
+          "y": 313.93,
+          "width": 176.44,
+          "height": 40
+        },
+        "time": 34.574,
+        "words": 2,
+        "seconds": 0.195,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": 0.78,
+            "heightPx": 40
+          },
+          {
+            "time": 34.707,
+            "opacity": 0.97,
+            "heightPx": 35
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.957,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.081,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo08-a5 > svg:nth-of-type(1) > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 505,
+          "y": 345.19,
+          "width": 148.14999999999998,
+          "height": 38.910000000000025
+        },
+        "time": 34.574,
+        "words": 1,
+        "seconds": 0.195,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": 0.78,
+            "heightPx": 39
+          },
+          {
+            "time": 34.707,
+            "opacity": 0.97,
+            "heightPx": 35
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.957,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.081,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Anúncio 5\" (2 words) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Anúncio 5",
+        "selector": "#mo08-a5 > svg:nth-of-type(1) > text:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 455.4,
+          "y": 495.98,
+          "width": 302.0400000000001,
+          "height": 85.85000000000002
+        },
+        "time": 34.574,
+        "words": 2,
+        "seconds": 0.195,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 34.208,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.457,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.582,
+            "opacity": 0.78,
+            "heightPx": 86
+          },
+          {
+            "time": 34.707,
+            "opacity": 0.97,
+            "heightPx": 78
+          },
+          {
+            "time": 34.832,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.957,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.081,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"JANEIRO\" (1 word) is on screen 0.25 s (±0.06 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "JANEIRO",
+        "selector": "#mo09-mcol > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 210,
+          "y": 1105.02,
+          "width": 140.88,
+          "height": 34
+        },
+        "time": 44.944,
+        "words": 1,
+        "seconds": 0.25,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 44.57,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 44.694,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 44.819,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 44.944,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 45.069,
+            "opacity": 0.8,
+            "heightPx": 33
+          },
+          {
+            "time": 45.194,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.319,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 45.444,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tá aqui no playbook\" (4 words) is on screen 1.00 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "tá aqui no playbook",
+        "selector": "#mo10-chip",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 385.95,
+          "y": 1301.78,
+          "width": 308.09999999999997,
+          "height": 41.309999999999945
+        },
+        "time": 46.692,
+        "words": 4,
+        "seconds": 0.999,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 46.317,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.442,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.567,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.692,
+            "opacity": 0.87,
+            "heightPx": 41
+          },
+          {
+            "time": 46.817,
+            "opacity": 1,
+            "heightPx": 44
+          },
+          {
+            "time": 46.942,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.067,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.191,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.316,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.441,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.566,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.691,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.816,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.94,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"100%\" (1 word) is on screen 1.31 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "100%",
+        "selector": "#mo11-selo > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 123.11,
+          "y": 1058.59,
+          "width": 143.31,
+          "height": 86.93000000000006
+        },
+        "time": 52.685,
+        "words": 1,
+        "seconds": 1.31,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 52.31,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.435,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.56,
+            "opacity": 0.49,
+            "heightPx": 172
+          },
+          {
+            "time": 52.685,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 52.809,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 52.934,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 53.059,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 53.434,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 53.558,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 53.683,
+            "opacity": 1,
+            "heightPx": 87
+          },
+          {
+            "time": 53.808,
+            "opacity": 1,
+            "heightPx": 87
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"GRATUITO\" (1 word) is on screen 1.31 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "GRATUITO",
+        "selector": "#mo11-selo > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 131.81,
+          "y": 1114.29,
+          "width": 144.32,
+          "height": 62.190000000000055
+        },
+        "time": 52.685,
+        "words": 1,
+        "seconds": 1.31,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 52.31,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.435,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.56,
+            "opacity": 0.49,
+            "heightPx": 140
+          },
+          {
+            "time": 52.685,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 52.809,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 52.934,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 53.059,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 53.434,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 53.558,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 53.683,
+            "opacity": 1,
+            "heightPx": 62
+          },
+          {
+            "time": 53.808,
+            "opacity": 1,
+            "heightPx": 62
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 432
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,440 @@
+{
+ "gancho_fim": 4.067,
+ "tipo": "anúncio",
+ "fechamento_inicio": 44.067,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 1.8,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Desde o frame 0: carrossel de criativos (posts de anúncio) passando rápido sob a legenda, trocando a cada poucos frames",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "trabalhista",
+     "tempo": 0.8
+    }
+   ],
+   "saida": "o carrossel segue para a tela do mo02 (sem parar)",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "storyboard": {
+    "conceito": "a troca sem fim de criativo, e o freio",
+    "camadas": "fundo: Johann; meio: carrossel de criativos; frente: legenda",
+    "camera_virtual": "carrossel em movimento no frame 0",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "carrossel já girando"
+     }
+    ],
+    "heroi": "o carrossel",
+    "vida": "cards trocando",
+    "saida": "vai para a tela azul"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 1.8,
+   "fim": 4.067,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: o carrossel de criativos continua girando; 'PARA DE TROCAR O *CRIATIVO*' palavra a palavra (briefing); em 'criativo' o carrossel freia seco e para",
+   "gatilhos": [
+    {
+     "palavra": "pare",
+     "tempo": 1.9
+    },
+    {
+     "palavra": "mudando",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "criativo",
+     "tempo": 3.5
+    }
+   ],
+   "saida": "speed ramp para cima no corte 4.067",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "azul",
+   "storyboard": {
+    "conceito": "PARA DE TROCAR O CRIATIVO",
+    "camadas": "fundo azul texturizado; meio: carrossel; frente: frase",
+    "camera_virtual": "aproximação contínua no card que para",
+    "batidas": [
+     {
+      "tempo": 1.9,
+      "o_que": "PARA crava"
+     },
+     {
+      "tempo": 3.5,
+      "o_que": "carrossel freia, CRIATIVO em Garamond"
+     }
+    ],
+    "heroi": "o card que para",
+    "vida": "carrossel desacelerando",
+    "saida": "speed ramp para cima no corte 4,067"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 4.067,
+   "fim": 8.133,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Card 'Campanha' com contrato ✗ em 'não fecha'; em 'mudar o anúncio' um cursor clica 'Trocar anúncio'",
+   "gatilhos": [
+    {
+     "palavra": "campanha",
+     "tempo": 4.8
+    },
+    {
+     "palavra": "fecha",
+     "tempo": 5.5
+    },
+    {
+     "palavra": "mudar",
+     "tempo": 7.3
+    },
+    {
+     "palavra": "anúncio",
+     "tempo": 7.7
+    }
+   ],
+   "saida": "encolhe e some no corte 8.133",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 8.133,
+   "fim": 10.9,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: três janelas tipo caça-níquel girando e travando uma por palavra: 'Vídeo novo' · 'Copy nova' · 'Público novo'",
+   "gatilhos": [
+    {
+     "palavra": "Vídeo",
+     "tempo": 8.2
+    },
+    {
+     "palavra": "copy",
+     "tempo": 8.9
+    },
+    {
+     "palavra": "público",
+     "tempo": 10.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 10.9",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo05",
+   "inicio": 10.9,
+   "fim": 14.033,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Notificação 'Novo contato ⭐' chega em 'chega'; fica sem resposta, com um relógio contando 'sem resposta há 3h' em 'ninguém atende'",
+   "gatilhos": [
+    {
+     "palavra": "contato",
+     "tempo": 11.3
+    },
+    {
+     "palavra": "bom",
+     "tempo": 11.8
+    },
+    {
+     "palavra": "chega",
+     "tempo": 12.2
+    },
+    {
+     "palavra": "ninguém",
+     "tempo": 13.1
+    },
+    {
+     "palavra": "atende",
+     "tempo": 13.5
+    }
+   ],
+   "saida": "encolhe e some no corte 14.033",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 14.033,
+   "fim": 16.433,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase: Johann desfoca; 'Criativo *nenhum* resolve isso' palavra a palavra",
+   "gatilhos": [
+    {
+     "palavra": "Criativo",
+     "tempo": 14.1
+    },
+    {
+     "palavra": "nenhum",
+     "tempo": 14.7
+    },
+    {
+     "palavra": "resolver",
+     "tempo": 15.5
+    },
+    {
+     "palavra": "problema",
+     "tempo": 16.0
+    }
+   ],
+   "saida": "texto cai e o desfoque abre no corte 16.433",
+   "camera": {
+    "durante": "apresentador desfocado (desfoque na pós, com marcador)"
+   },
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo07",
+   "inicio": 19.467,
+   "fim": 26.2,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: linha do tempo com meses virando e criativos trocando a cada mês; em 'descobrir' entra uma lupa; em 'script comercial' a lupa para sobre um documento 'Script comercial' que acende",
+   "gatilhos": [
+    {
+     "palavra": "Meses",
+     "tempo": 19.6
+    },
+    {
+     "palavra": "trocando",
+     "tempo": 20.1
+    },
+    {
+     "palavra": "criativos",
+     "tempo": 20.7
+    },
+    {
+     "palavra": "descobrir",
+     "tempo": 22.1
+    },
+    {
+     "palavra": "script",
+     "tempo": 25.2
+    },
+    {
+     "palavra": "comercial",
+     "tempo": 25.6
+    }
+   ],
+   "saida": "painel sobe e sai no corte 26.2",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo08",
+   "inicio": 26.2,
+   "fim": 32.0,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: chave aperta o script em 'Ajustamos'; duas barras lado a lado: 'CUSTO POR LEAD: IGUAL' (a barra fica igual) e 'CONTRATOS: QUASE 2X' (a barra dobra) (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "Ajustamos",
+     "tempo": 26.2
+    },
+    {
+     "palavra": "custo",
+     "tempo": 27.5
+    },
+    {
+     "palavra": "igual",
+     "tempo": 29.5
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 30.9
+    },
+    {
+     "palavra": "dobrou",
+     "tempo": 31.6
+    }
+   ],
+   "saida": "speed ramp para cima no corte 32.0",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo09",
+   "inicio": 32.0,
+   "fim": 35.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Carimbo '+1.000 contratos/mês' batendo sobre um contrato em 'mil'",
+   "gatilhos": [
+    {
+     "palavra": "Hoje",
+     "tempo": 32.0
+    },
+    {
+     "palavra": "operação",
+     "tempo": 32.5
+    },
+    {
+     "palavra": "mil",
+     "tempo": 33.9
+    },
+    {
+     "palavra": "meses",
+     "tempo": 35.1
+    }
+   ],
+   "saida": "encolhe e some no corte 35.567",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo10",
+   "inicio": 35.567,
+   "fim": 37.6,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Capa do playbook pequena com chip '30 dias'",
+   "gatilhos": [
+    {
+     "palavra": "playbook",
+     "tempo": 36.1
+    },
+    {
+     "palavra": "dias",
+     "tempo": 37.1
+    }
+   ],
+   "saida": "a capa se abre e vira o calendário do mo11",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 37.6,
+   "fim": 44.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: calendário de 30 dias em 4 semanas; em 'semana' uma semana inteira acende azul com o rótulo 'Atendimento'; em 'primeiro contato' a semana vira uma trilha '1º contato → … → Contrato' que se completa em 'fechamento de contrato'",
+   "gatilhos": [
+    {
+     "palavra": "semana",
+     "tempo": 37.9
+    },
+    {
+     "palavra": "roteiro",
+     "tempo": 39.7
+    },
+    {
+     "palavra": "primeiro",
+     "tempo": 40.6
+    },
+    {
+     "palavra": "fechamento",
+     "tempo": 42.3
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 43.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 44.067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo12",
+   "inicio": 44.067,
+   "fim": 49.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); aplicação que se preenche rápido; capa do playbook + selo 'Totalmente gratuito'; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 44.3
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 45.0
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 46.5
+    },
+    {
+     "palavra": "material",
+     "tempo": 48.2
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 49.4
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "exatamente",
+   "tempo": 17.2,
+   "o_que": "punch seco (trecho sem peça, 16,4–19,5)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

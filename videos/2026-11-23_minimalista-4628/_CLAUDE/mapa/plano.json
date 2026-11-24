@@ -1,0 +1,113 @@
+{
+ "gancho_fim": 9.067,
+ "tipo": "anúncio",
+ "fechamento_inicio": 37.867,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 15.5,
+   "fim": 29.533,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o lado da Laquila. Palavra a palavra 'A Laquila nasceu dentro da advocacia. Quando a nossa campanha' (transcrição diz 'Lacla'); depois a pilha (quando errava, a pressão, o resultado)",
+   "fases": {
+    "palavra": {
+     "texto": "A Laquila nasceu dentro da advocacia. Quando a nossa campanha",
+     "inicio": 15.5
+    },
+    "cards": [
+     {
+      "palavra": "errava",
+      "tempo": 18.6,
+      "titulo": "QUANDO ERRAVA",
+      "descricao": "o nosso escritório ficava sem contrato",
+      "icone": "triangle-alert"
+     },
+     {
+      "palavra": "pressão",
+      "tempo": 22.5,
+      "titulo": "A PRESSÃO",
+      "descricao": "que construiu o método",
+      "icone": "gauge"
+     },
+     {
+      "palavra": "mil",
+      "tempo": 28.0,
+      "titulo": "+1.000 CONTRATOS",
+      "descricao": "por mês, num dos nossos escritórios",
+      "icone": "trending-up"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 15.5
+    },
+    {
+     "palavra": "errava",
+     "tempo": 18.6
+    },
+    {
+     "palavra": "pressão",
+     "tempo": 22.5
+    },
+    {
+     "palavra": "mil",
+     "tempo": 28.0
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 29.533 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 9.067,
+   "palavra": "Se",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"
+  },
+  {
+   "tempo": 15.5,
+   "palavra": "A",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 29.533,
+   "palavra": "E",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 37.867,
+   "palavra": "Nessa",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Tem uma diferença simples entre a Laquila e uma agência comum. Uma agência nunca precisou que o anúncio virasse contrato pra pagar as próprias contas.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 9.067 s"
+ }
+}

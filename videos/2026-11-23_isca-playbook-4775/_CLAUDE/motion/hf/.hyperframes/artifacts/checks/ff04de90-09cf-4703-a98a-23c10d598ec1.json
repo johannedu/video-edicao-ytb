@@ -1,0 +1,968 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4775\\_CLAUDE\\motion\\hf\\compositions\\mo06.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 13
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#mo01-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 251.31,
+          "y": 196,
+          "width": 577.38,
+          "height": 43
+        },
+        "time": 3.091,
+        "rect": {
+          "left": 251.31,
+          "top": 196,
+          "right": 828.69,
+          "bottom": 239,
+          "width": 577.38,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ADVOGADO TRABALHISTA",
+        "message": "<div> \"ADVOGADO TRABALHISTA\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.091,
+        "lastSeen": 3.091,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.091
+        ]
+      },
+      {
+        "selector": "#mo01-ar",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 804.2,
+          "y": 334.6,
+          "width": 104.53,
+          "height": 35.82
+        },
+        "time": 3.091,
+        "rect": {
+          "left": 804.2,
+          "top": 334.6,
+          "right": 908.73,
+          "bottom": 370.42,
+          "width": 104.53,
+          "height": 35.82
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NO AR",
+        "message": "<div> \"NO AR\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.091,
+        "lastSeen": 3.091,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.091
+        ]
+      },
+      {
+        "selector": "#mo03-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo03.html",
+        "bbox": {
+          "x": 332.27,
+          "y": 196,
+          "width": 415.45,
+          "height": 43
+        },
+        "time": 9.272,
+        "rect": {
+          "left": 332.27,
+          "top": 196,
+          "right": 747.72,
+          "bottom": 239,
+          "width": 415.45,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ANTES DE VENDER",
+        "message": "<div> \"ANTES DE VENDER\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.272,
+        "lastSeen": 9.272,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.272
+        ]
+      },
+      {
+        "selector": "#mo06-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 221.64,
+          "y": 196,
+          "width": 636.7,
+          "height": 43
+        },
+        "time": 21.635,
+        "rect": {
+          "left": 221.64,
+          "top": 196,
+          "right": 858.34,
+          "bottom": 239,
+          "width": 636.7,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ONDE ESTAVA O PROBLEMA?",
+        "message": "<div> \"ONDE ESTAVA O PROBLEMA?\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.635,
+        "lastSeen": 21.635,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.635
+        ]
+      },
+      {
+        "selector": "#mo06-n3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 785.5,
+          "y": 494,
+          "width": 189,
+          "height": 38
+        },
+        "time": 21.635,
+        "rect": {
+          "left": 785.5,
+          "top": 494,
+          "right": 974.5,
+          "bottom": 532,
+          "width": 189,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Atendimento",
+        "message": "<span> \"Atendimento\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.635,
+        "lastSeen": 21.635,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.635
+        ]
+      },
+      {
+        "selector": "#mo09-lab",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 602,
+          "y": 1222,
+          "width": 231.8,
+          "height": 50
+        },
+        "time": 40.179,
+        "rect": {
+          "left": 602,
+          "top": 1222,
+          "right": 833.8,
+          "bottom": 1272,
+          "width": 231.8,
+          "height": 50
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "contratos /mês",
+        "message": "<div> \"contratos /mês\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.179,
+        "lastSeen": 40.179,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.179
+        ]
+      },
+      {
+        "selector": "#mo10-t",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 143.25,
+          "y": 196,
+          "width": 785.11,
+          "height": 96
+        },
+        "time": 46.361,
+        "rect": {
+          "left": 143.25,
+          "top": 196,
+          "right": 928.36,
+          "bottom": 292,
+          "width": 785.11,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "cada erro virou uma página",
+        "message": "<div> \"cada erro virou uma página\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.361,
+        "lastSeen": 46.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.361
+        ]
+      },
+      {
+        "selector": "#mo10-30",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 731.14,
+          "y": 823.39,
+          "width": 164.89,
+          "height": 61.22
+        },
+        "time": 46.361,
+        "rect": {
+          "left": 731.14,
+          "top": 823.39,
+          "right": 896.03,
+          "bottom": 884.61,
+          "width": 164.89,
+          "height": 61.22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "30 dias",
+        "message": "<div> \"30 dias\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.361,
+        "lastSeen": 46.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.361
+        ]
+      },
+      {
+        "selector": "#mo12-f2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 264,
+          "y": 1217,
+          "width": 136.5,
+          "height": 34
+        },
+        "time": 52.542,
+        "rect": {
+          "left": 264,
+          "top": 1217,
+          "right": 400.5,
+          "bottom": 1251,
+          "width": 136.5,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "WhatsApp",
+        "message": "<span> \"WhatsApp\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 52.542,
+        "lastSeen": 52.542,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          52.542
+        ]
+      },
+      {
+        "selector": "#mo12-f3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 264,
+          "y": 1265,
+          "width": 122.45,
+          "height": 34
+        },
+        "time": 52.542,
+        "rect": {
+          "left": 264,
+          "top": 1265,
+          "right": 386.45,
+          "bottom": 1299,
+          "width": 122.45,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Escritório",
+        "message": "<span> \"Escritório\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 52.542,
+        "lastSeen": 52.542,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          52.542
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 40.179,
+        "selector": "div.mo09-luz",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -206.84,
+          "top": 1057,
+          "right": 116.84,
+          "bottom": 1333,
+          "width": 323.68,
+          "height": 276
+        },
+        "containerSelector": "#mo09-card",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 150,
+          "top": 1080,
+          "right": 930,
+          "bottom": 1310,
+          "width": 780,
+          "height": 230
+        },
+        "overflow": {
+          "left": 356.84,
+          "top": 23,
+          "bottom": 23
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": -206.84,
+          "y": 1057,
+          "width": 323.68,
+          "height": 276
+        },
+        "firstSeen": 40.179,
+        "lastSeen": 40.179,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.179
+        ]
+      }
+    ],
+    "duration": 55.633,
+    "samples": [
+      3.091,
+      9.272,
+      15.454,
+      21.635,
+      27.817,
+      33.998,
+      40.179,
+      46.361,
+      52.542
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 11,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.091,
+      15.454,
+      27.817,
+      40.179,
+      52.542
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 56 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Qual era o seu salário?\" (5 words) is on screen 0.90 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Qual era o seu salário?",
+        "selector": "#mo06-q1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 263.11,
+          "y": 616.81,
+          "width": 312.93999999999994,
+          "height": 61.85000000000002
+        },
+        "time": 25.174,
+        "words": 5,
+        "seconds": 0.896,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 24.823,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.948,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.072,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.197,
+            "opacity": 0.69,
+            "heightPx": 62
+          },
+          {
+            "time": 25.322,
+            "opacity": 1,
+            "heightPx": 53
+          },
+          {
+            "time": 25.446,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 25.571,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 25.696,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 25.821,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 25.945,
+            "opacity": 1,
+            "heightPx": 55
+          },
+          {
+            "time": 26.07,
+            "opacity": 0.42,
+            "heightPx": 55
+          },
+          {
+            "time": 26.195,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.32,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Você foi demitido?\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Você foi demitido?",
+        "selector": "#mo06-q2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 410.2,
+          "y": 709.22,
+          "width": 264.79,
+          "height": 51.22000000000003
+        },
+        "time": 25.267,
+        "words": 3,
+        "seconds": 0.834,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 24.948,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.072,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.197,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.322,
+            "opacity": 0.88,
+            "heightPx": 51
+          },
+          {
+            "time": 25.446,
+            "opacity": 1,
+            "heightPx": 49
+          },
+          {
+            "time": 25.571,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.696,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.821,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.945,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 26.07,
+            "opacity": 0.78,
+            "heightPx": 50
+          },
+          {
+            "time": 26.195,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.32,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.444,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tinha carteira assinada?\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tinha carteira assinada?",
+        "selector": "#mo06-q3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 301.54,
+          "y": 811.71,
+          "width": 356.67,
+          "height": 50.299999999999955
+        },
+        "time": 25.369,
+        "words": 3,
+        "seconds": 0.772,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 25.072,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.197,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.322,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.446,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.571,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.696,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.821,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 25.945,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 26.07,
+            "opacity": 0.94,
+            "heightPx": 50
+          },
+          {
+            "time": 26.195,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.32,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.444,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Playbook 30 dias\" (3 words) is on screen 0.93 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Playbook 30 dias",
+        "selector": "#mo12-c1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 513.9,
+          "y": 1137.49,
+          "width": 144.91999999999996,
+          "height": 40.01999999999998
+        },
+        "time": 54.705,
+        "words": 3,
+        "seconds": 0.932,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 54.386,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.51,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.635,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.76,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 54.885,
+            "opacity": 1,
+            "heightPx": 41
+          },
+          {
+            "time": 55.009,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 55.134,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 55.259,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 55.384,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 55.508,
+            "opacity": 1,
+            "heightPx": 40
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"30 dias\" (2 words) is on screen 0.93 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "30 dias",
+        "selector": "#mo12-c1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 670.82,
+          "y": 1134.99,
+          "width": 102.15999999999997,
+          "height": 45.01999999999998
+        },
+        "time": 54.705,
+        "words": 2,
+        "seconds": 0.932,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 54.386,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.51,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.635,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.76,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 54.885,
+            "opacity": 1,
+            "heightPx": 46
+          },
+          {
+            "time": 55.009,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 55.134,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 55.259,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 55.384,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 55.508,
+            "opacity": 1,
+            "heightPx": 45
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"GRATUITO\" (1 word) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "GRATUITO",
+        "selector": "#mo12-c2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 516.63,
+          "y": 1221.89,
+          "width": 191.91999999999996,
+          "height": 46.22000000000003
+        },
+        "time": 55.134,
+        "words": 1,
+        "seconds": 0.503,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 54.76,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.885,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.009,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.134,
+            "opacity": 0.61,
+            "heightPx": 46
+          },
+          {
+            "time": 55.259,
+            "opacity": 0.99,
+            "heightPx": 40
+          },
+          {
+            "time": 55.384,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 55.508,
+            "opacity": 1,
+            "heightPx": 43
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 446
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

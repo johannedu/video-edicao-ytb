@@ -1,0 +1,61 @@
+<style>
+#mo01-g { position: absolute; left: 0; right: 0; top: 1070px; height: 260px; }
+#mo01-chip { position: absolute; left: 50%; top: 0; transform: translateX(-50%); white-space: nowrap; font-size: 42px; padding: 14px 32px 14px 18px; }
+#mo01-chip .ic { width: 56px; height: 56px; border-radius: 16px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo01-chip .lq-g { font-size: 48px; margin-left: -2px; }
+#mo01-maqw { position: absolute; left: 50%; top: 0; width: 0; height: 0; }
+#mo01-maq { position: absolute; left: -170px; top: 0; width: 340px; height: 236px; overflow: visible; filter: drop-shadow(0 16px 26px rgba(12,32,90,.4)); }
+#mo01-big { position: absolute; left: 0; right: 0; top: 10px; text-align: center; white-space: nowrap; color: #fff; font-weight: 900; font-size: 196px; line-height: 1; letter-spacing: -0.03em; text-shadow: 0 0 34px rgba(12,32,90,.85), 0 0 10px rgba(12,32,90,.6); }
+#mo01-big span { font-size: 120px; vertical-align: 0.42em; margin-right: 18px; letter-spacing: 0; }
+</style>
+<markup>
+<div id="mo01-g">
+  <div id="mo01-chip" class="lq-chip"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg></div>Advogado <span class="lq-g">trabalhista</span></div>
+  <div id="mo01-maqw">
+    <svg id="mo01-maq" viewBox="0 0 340 236">
+      <defs><clipPath id="mo01-clip"><rect x="40" y="26" width="260" height="84" rx="12"/></clipPath></defs>
+      <rect x="0" y="0" width="340" height="236" rx="34" fill="#16181D"/>
+      <rect x="6" y="6" width="328" height="224" rx="30" fill="none" stroke="#2C313B" stroke-width="2"/>
+      <rect x="40" y="26" width="260" height="84" rx="12" fill="#CFE0FF"/>
+      <g clip-path="url(#mo01-clip)">
+        <g id="mo01-vis">
+          <text x="170" y="86" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 0,00</text>
+          <text x="170" y="170" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 497,00</text>
+          <text x="170" y="254" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 1.290,00</text>
+          <text x="170" y="338" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 2.970,00</text>
+          <text x="170" y="422" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 890,00</text>
+          <text x="170" y="506" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 4.500,00</text>
+          <text x="170" y="590" text-anchor="middle" font-family="Creato" font-weight="900" font-size="42" fill="#0E2A6B">R$ 0,00</text>
+        </g>
+      </g>
+      <rect id="mo01-flash" x="40" y="26" width="260" height="84" rx="12" fill="#fff" opacity="0"/>
+      <g fill="#3A404C">
+        <rect x="52" y="136" width="64" height="34" rx="10"/><rect x="138" y="136" width="64" height="34" rx="10"/><rect x="224" y="136" width="64" height="34" rx="10"/>
+        <rect x="52" y="182" width="64" height="34" rx="10"/><rect x="138" y="182" width="64" height="34" rx="10"/>
+      </g>
+      <rect x="224" y="182" width="64" height="34" rx="10" fill="#245FDE"/>
+    </svg>
+  </div>
+  <div id="mo01-big"><span>R$</span>0,00</div>
+</div>
+</markup>
+<script>
+// frame 0 já chegando: o chip crava sob a legenda
+tl.fromTo("#mo01-chip", { y: 40, scale: 1.18, opacity: 0.35, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out" }, 0);
+// "trabalhista": punch
+tl.fromTo("#mo01-chip", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.7);
+// "cobrar": o chip sai para cima e a maquininha chega de baixo, já em movimento
+tl.fromTo("#mo01-chip", { y: 0, opacity: 1 }, { y: -50, opacity: 0, duration: 0.16, ease: "power3.in", immediateRender: false }, 1.9);
+tl.set("#mo01-maq", { transformOrigin: "50% 100%" }, 1.95);
+tl.fromTo("#mo01-maq", { y: 200, rotation: 8, scale: 0.8, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.95);
+// visor girando valores e travando em R$ 0,00 em "zero"
+tl.fromTo("#mo01-vis", { y: 0 }, { y: -504, duration: 0.55, ease: "power2.inOut" }, 1.97);
+tl.fromTo("#mo01-flash", { opacity: 0.9 }, { opacity: 0, duration: 0.2, ease: "power2.out", immediateRender: false }, 2.5);
+tl.fromTo("#mo01-maq", { rotation: -3, scale: 1 }, { rotation: 0, scale: 1.06, duration: 0.08, ease: "power2.out", immediateRender: false }, 2.5);
+// "zero": R$ 0,00 sai do visor e cresce gigante sob o rosto; a maquininha afunda e some
+tl.fromTo("#mo01-maq", { y: 0, scale: 1.06, opacity: 1 }, { y: 120, scale: 0.7, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 2.6);
+tl.set("#mo01-big", { transformOrigin: "50% 40%" }, 2.6);
+tl.fromTo("#mo01-big", { scale: 0.28, y: -10, opacity: 0, filter: "blur(6px)" }, { scale: 1, y: 0, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 2.6);
+// vida: o número continua crescendo devagar até o corte seco
+tl.fromTo("#mo01-big", { scale: 1 }, { scale: 1.06, duration: D - 2.92, ease: "none", immediateRender: false }, 2.92);
+</script>

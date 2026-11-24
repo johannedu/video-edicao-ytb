@@ -1,0 +1,76 @@
+<style>
+#mo01-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo01-c { position: absolute; inset: 0; }
+#mo01-cam { position: absolute; inset: 0; }
+#mo01-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #245FDE; }
+#mo01-tit { position: absolute; left: 0; right: 0; top: 256px; text-align: center; font-weight: 800; font-size: 66px; color: #111; }
+#mo01-tit .lq-g { font-size: 90px; color: #245FDE; padding: 0 0.1em; }
+#mo01-big { position: absolute; left: 0; right: 0; top: 330px; text-align: center; font-weight: 900; font-size: 92px; line-height: 1.02; color: #111; letter-spacing: -0.01em; }
+#mo01-big .lq-g { display: block; font-size: 128px; color: #245FDE; padding: 0 0.1em; }
+#mo01-deck { position: absolute; left: 540px; top: 640px; width: 0; height: 0; }
+.mo01-cd { position: absolute; left: -85px; top: -120px; width: 170px; height: 240px; }
+.mo01-cd svg { width: 170px; height: 240px; display: block; filter: drop-shadow(0 16px 26px rgba(22,62,153,.35)); }
+#mo01-q { position: absolute; left: 540px; top: 640px; width: 0; height: 0; z-index: 8; }
+#mo01-q svg { position: absolute; left: -82px; top: -82px; width: 164px; height: 164px; filter: drop-shadow(0 12px 26px rgba(17,17,17,.3)); }
+</style>
+<markup>
+<div id="mo01-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo01-c">
+    <div id="mo01-cam">
+      <div id="mo01-k">ADVOGADO TRABALHISTA</div>
+      <div id="mo01-big">ADVOGADO<span class="lq-g" id="mo01-trab">trabalhista</span></div>
+      <div id="mo01-tit"><span class="lq-w" id="mo01-w1">qual</span> <span class="lq-w" id="mo01-w2">desses</span> <span class="lq-w lq-g" id="mo01-w3">cinco?</span></div>
+      <div id="mo01-deck">
+        <div class="mo01-cd" id="mo01-c1"><svg viewBox="0 0 170 240"><defs><linearGradient id="mo01-gr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6CEB"/><stop offset="1" stop-color="#1D4FC4"/></linearGradient></defs><rect x="2" y="2" width="166" height="236" rx="20" fill="url(#mo01-gr1)" stroke="#fff" stroke-width="5"/><rect x="16" y="16" width="138" height="208" rx="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="6 6"/><text x="85" y="152" text-anchor="middle" font-family="Creato" font-weight="900" font-size="108" fill="#fff" class="mo01-n">1</text></svg></div>
+        <div class="mo01-cd" id="mo01-c2"><svg viewBox="0 0 170 240"><rect x="2" y="2" width="166" height="236" rx="20" fill="url(#mo01-gr1)" stroke="#fff" stroke-width="5"/><rect x="16" y="16" width="138" height="208" rx="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="6 6"/><text x="85" y="152" text-anchor="middle" font-family="Creato" font-weight="900" font-size="108" fill="#fff" class="mo01-n">2</text></svg></div>
+        <div class="mo01-cd" id="mo01-c3"><svg viewBox="0 0 170 240"><rect x="2" y="2" width="166" height="236" rx="20" fill="url(#mo01-gr1)" stroke="#fff" stroke-width="5"/><rect x="16" y="16" width="138" height="208" rx="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="6 6"/><text x="85" y="152" text-anchor="middle" font-family="Creato" font-weight="900" font-size="108" fill="#fff" class="mo01-n">3</text></svg></div>
+        <div class="mo01-cd" id="mo01-c4"><svg viewBox="0 0 170 240"><rect x="2" y="2" width="166" height="236" rx="20" fill="url(#mo01-gr1)" stroke="#fff" stroke-width="5"/><rect x="16" y="16" width="138" height="208" rx="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="6 6"/><text x="85" y="152" text-anchor="middle" font-family="Creato" font-weight="900" font-size="108" fill="#fff" class="mo01-n">4</text></svg></div>
+        <div class="mo01-cd" id="mo01-c5"><svg viewBox="0 0 170 240"><rect x="2" y="2" width="166" height="236" rx="20" fill="url(#mo01-gr1)" stroke="#fff" stroke-width="5"/><rect x="16" y="16" width="138" height="208" rx="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="6 6"/><text x="85" y="152" text-anchor="middle" font-family="Creato" font-weight="900" font-size="108" fill="#fff" class="mo01-n">5</text></svg></div>
+      </div>
+      <div id="mo01-q"><svg viewBox="0 0 164 164"><circle cx="82" cy="82" r="78" fill="#111"/><text x="82" y="118" text-anchor="middle" font-family="Garamond" font-style="italic" font-size="120" fill="#fff">?</text></svg></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// câmera virtual: deriva lenta para dentro das cartas o item inteiro
+tl.set("#mo01-cam", { transformOrigin: "50% 62%" }, 0);
+tl.fromTo("#mo01-cam", { scale: 1 }, { scale: 1.05, duration: D, ease: "none" }, 0);
+// frame 0 já em movimento: kicker crava e "ADVOGADO trabalhista" gigante chega
+// o título gigante vira o kicker quando sai (em "me fala")
+tl.fromTo("#mo01-k", { y: 40, opacity: 0, scale: 1.2 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "expo.out" }, 1.9);
+tl.fromTo("#mo01-big", { y: 60, scale: 1.25, opacity: 0.35, filter: "blur(10px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0);
+tl.fromTo("#mo01-trab", { scale: 1.35, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 0.78);
+// o baralho já vem subindo, empilhado (respira)
+const mo01cs = ["#mo01-c1", "#mo01-c2", "#mo01-c3", "#mo01-c4", "#mo01-c5"];
+mo01cs.forEach((s, i) => {
+  tl.set(s, { transformOrigin: "50% 100%" }, 0);
+  tl.fromTo(s, { x: 0, y: 420 + i * 6, rotation: (i - 2) * 2, opacity: 0 }, { x: 0, y: 60 + (4 - i) * -4, rotation: (i - 2) * 2, opacity: 1, duration: 0.5, ease: "expo.out" }, 0.25 + i * 0.03);
+});
+// "me fala qual": o título gigante sai para cima, entra a pergunta
+tl.fromTo("#mo01-big", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 1.85);
+tl.fromTo("#mo01-tit", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 2.0);
+tl.fromTo("#mo01-w1", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 2.1);
+tl.fromTo("#mo01-w2", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 2.5);
+tl.fromTo("#mo01-w3", { opacity: 0.16, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 2.8);
+// "cinco": as cartas caem em leque
+const mo01f = [[-340, -14, 54], [-172, -7, 13], [0, 0, 0], [172, 7, 13], [340, 14, 54]];
+mo01cs.forEach((s, i) => {
+  const [x, r, y] = mo01f[i];
+  tl.fromTo(s, { x: 0, y: 60 + (4 - i) * -4, rotation: (i - 2) * 2 }, { x: x, y: y, rotation: r, duration: 0.42, ease: "back.out(1.3)", immediateRender: false }, 2.8 + Math.abs(i - 2) * 0.04);
+});
+tl.fromTo(".mo01-n", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, 2.98);
+// cartas respirando (vida)
+tl.fromTo("#mo01-deck", { y: 0 }, { y: -12, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 3.3);
+// "campanha": tremem
+mo01cs.forEach((s, i) => {
+  const r = mo01f[i][1];
+  tl.fromTo(s, { rotation: r }, { rotation: r + (i % 2 ? 4 : -4), duration: 0.05, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false }, 4.2 + i * 0.015);
+});
+// "tem": o "?" pulsa sobre as cartas
+tl.fromTo("#mo01-q", { scale: 0, rotation: -25 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 4.68);
+tl.fromTo("#mo01-q", { scale: 1 }, { scale: 1.14, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.98);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo01-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

@@ -1,0 +1,482 @@
+{
+ "gancho_fim": 6.733,
+ "tipo": "anúncio",
+ "fechamento_inicio": 50.733,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 6.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA; em 'custo por contato' um contador de CPL cai em verde com seta para baixo (R$ 18,40 → R$ 4,90, selo 'ilustrativo'); em 'pior notícia' o contador congela e crava 'CUSTO POR CONTATO BAIXO ≠ CAMPANHA BOA' (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "custo",
+     "tempo": 1.7
+    },
+    {
+     "palavra": "contato",
+     "tempo": 2.3
+    },
+    {
+     "palavra": "baixo",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "pior",
+     "tempo": 4.8
+    },
+    {
+     "palavra": "notícia",
+     "tempo": 5.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 6.733",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "o número bonito que engana",
+    "camadas": "fundo off-white; meio: contador de CPL; frente: frase com ≠",
+    "camera_virtual": "aproximação lenta no contador",
+    "batidas": [
+     {
+      "tempo": 1.7,
+      "o_que": "contador começa a cair"
+     },
+     {
+      "tempo": 2.8,
+      "o_que": "seta verde"
+     },
+     {
+      "tempo": 4.8,
+      "o_que": "congela"
+     },
+     {
+      "tempo": 5.3,
+      "o_que": "≠ CAMPANHA BOA crava"
+     }
+    ],
+    "heroi": "o sinal ≠",
+    "vida": "dígitos rolando",
+    "saida": "painel sobe no corte 6,733"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 6.733,
+   "fim": 12.1,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Três cartões de contato chegam um por corte, cada um com ✗: 'Fora da área' · 'Não responde' · 'Faltou na reunião'",
+   "gatilhos": [
+    {
+     "palavra": "área",
+     "tempo": 8.9
+    },
+    {
+     "palavra": "responde",
+     "tempo": 9.6
+    },
+    {
+     "palavra": "reunião",
+     "tempo": 11.6
+    }
+   ],
+   "saida": "encolhe e some no corte 12.1",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 12.1,
+   "fim": 14.1,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: 'Sai *caro* no fim do mês' com uma folha de calendário virando para o dia 30",
+   "gatilhos": [
+    {
+     "palavra": "caro",
+     "tempo": 12.6
+    },
+    {
+     "palavra": "fim",
+     "tempo": 13.5
+    },
+    {
+     "palavra": "mês",
+     "tempo": 13.7
+    }
+   ],
+   "saida": "corte seco no 14,1",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 14.1,
+   "fim": 20.533,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: celular com anúncio 'Horas extras?' em 'horas extras'; em 'WhatsApp' a conversa enche de mensagens; todas perguntam de rescisão, a palavra destacada em 'rescisão'",
+   "gatilhos": [
+    {
+     "palavra": "horas",
+     "tempo": 15.1
+    },
+    {
+     "palavra": "extras",
+     "tempo": 15.4
+    },
+    {
+     "palavra": "encher",
+     "tempo": 16.2
+    },
+    {
+     "palavra": "WhatsApp",
+     "tempo": 17.0
+    },
+    {
+     "palavra": "rescisão",
+     "tempo": 20.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 20.533",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a03"
+   ]
+  },
+  {
+   "id": "mo05",
+   "inicio": 20.533,
+   "fim": 24.833,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Contador de custo por contato verde com brilhinhos em 'lindo'; no corte 22,3 troca seco para um contador de contratos parado em vermelho em 'contrato' (briefing; selo 'números ilustrativos')",
+   "gatilhos": [
+    {
+     "palavra": "custo",
+     "tempo": 20.8
+    },
+    {
+     "palavra": "lindo",
+     "tempo": 21.9
+    },
+    {
+     "palavra": "reverte",
+     "tempo": 22.9
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 23.7
+    }
+   ],
+   "saida": "encolhe e some no corte 24.833",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 24.833,
+   "fim": 29.167,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: kicker O NÚMERO QUE IMPORTA; 'Quanto custa cada *contrato*' palavra a palavra, com a conta 'investimento ÷ contratos' se montando embaixo",
+   "gatilhos": [
+    {
+     "palavra": "número",
+     "tempo": 25.0
+    },
+    {
+     "palavra": "importa",
+     "tempo": 26.4
+    },
+    {
+     "palavra": "custa",
+     "tempo": 27.7
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 28.6
+    }
+   ],
+   "saida": "speed ramp para cima no corte 29.167",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 29.167,
+   "fim": 31.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: relatório com linhas CPL, CTR, cliques preenchidas; a última linha 'Custo por contrato' fica vazia e pisca em 'nenhum'",
+   "gatilhos": [
+    {
+     "palavra": "nenhum",
+     "tempo": 29.7
+    },
+    {
+     "palavra": "relatório",
+     "tempo": 30.1
+    },
+    {
+     "palavra": "mostra",
+     "tempo": 31.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 31.733",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo08",
+   "inicio": 31.733,
+   "fim": 36.333,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Lupa passa sobre o chip 'custo por contrato' em 'olhar'; em 'nosso dinheiro' cédulas saem da carteira",
+   "gatilhos": [
+    {
+     "palavra": "olhar",
+     "tempo": 32.8
+    },
+    {
+     "palavra": "verdadeiro",
+     "tempo": 33.4
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 34.5
+    },
+    {
+     "palavra": "dinheiro",
+     "tempo": 35.8
+    }
+   ],
+   "saida": "encolhe e some no corte 36.333",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo09",
+   "inicio": 36.333,
+   "fim": 42.9,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: o logo Laquila nasce de dentro de um escritório de advocacia (prédio com balança); em 'mil' o número '+1.000 contratos/mês' crava ao lado",
+   "gatilhos": [
+    {
+     "palavra": "Laquila",
+     "tempo": 36.5
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 38.0
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 38.4
+    },
+    {
+     "palavra": "mil",
+     "tempo": 41.2
+    },
+    {
+     "palavra": "meses",
+     "tempo": 42.5
+    }
+   ],
+   "saida": "painel sobe e sai no corte 42.9",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul",
+   "assets": [
+    "a02"
+   ]
+  },
+  {
+   "id": "mo10",
+   "inicio": 42.9,
+   "fim": 48.7,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: título 'E O CUSTO POR *CONTRATO*?' (briefing); a capa do playbook e uma régua que mede a campanha etapa a etapa, Clique → Contato → Reunião → Contrato",
+   "gatilhos": [
+    {
+     "palavra": "playbook",
+     "tempo": 43.1
+    },
+    {
+     "palavra": "medir",
+     "tempo": 45.7
+    },
+    {
+     "palavra": "campanha",
+     "tempo": 46.9
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 48.1
+    }
+   ],
+   "saida": "speed ramp para cima no corte 48.7",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 48.7,
+   "fim": 50.733,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Ficha pequena com campos sendo digitados em 'seus números'",
+   "gatilhos": [
+    {
+     "palavra": "números",
+     "tempo": 49.0
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 50.1
+    }
+   ],
+   "saida": "encolhe e some no corte 50.733",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo12",
+   "inicio": 50.733,
+   "fim": 57.633,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); formulário que se preenche em 'formulário'; capa do playbook + chip GRATUITO; em 'Você vai receber' uma caixa se abre",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 51.0
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 52.0
+    },
+    {
+     "palavra": "formulário",
+     "tempo": 53.6
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 55.9
+    },
+    {
+     "palavra": "receber",
+     "tempo": 57.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 57.633",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo13",
+   "inicio": 57.633,
+   "fim": 63.433,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Da caixa saem dois cards: 'Ficha de auditoria' e 'Roteiro de investigação'; lupa em 'investigação'; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "ficha",
+     "tempo": 57.8
+    },
+    {
+     "palavra": "auditoria",
+     "tempo": 58.3
+    },
+    {
+     "palavra": "roteiro",
+     "tempo": 59.3
+    },
+    {
+     "palavra": "investigação",
+     "tempo": 61.5
+    },
+    {
+     "palavra": "operação",
+     "tempo": 62.8
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a03",
+   "tipo": "logo",
+   "o_que": "logo do WhatsApp",
+   "busca": "WhatsApp logo",
+   "status": "falta"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

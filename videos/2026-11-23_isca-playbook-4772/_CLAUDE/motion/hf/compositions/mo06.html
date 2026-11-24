@@ -1,0 +1,129 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo06-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo06-c { position: absolute; inset: 0; }
+#mo06-cnt { position: absolute; left: 56px; top: 190px; height: 78px; padding: 0 26px 0 22px; border-radius: 999px; background: #245FDE; border: 4px solid #fff; display: flex; align-items: center; gap: 2px; box-shadow: 0 10px 26px rgba(8,24,80,.45); z-index: 6; }
+#mo06-cnt .dw { position: relative; width: 32px; height: 60px; overflow: hidden; }
+#mo06-cnt .col { position: absolute; left: 0; top: 0; }
+#mo06-cnt .col b { display: block; height: 60px; line-height: 60px; width: 32px; text-align: center; font-weight: 900; font-size: 52px; color: #fff; }
+#mo06-cnt span { font-weight: 700; font-size: 36px; color: rgba(255,255,255,.75); }
+.mo06-ch { position: absolute; left: 50%; white-space: nowrap; display: flex; align-items: center; gap: 14px; background: #fff; border-radius: 999px; padding: 8px 28px 8px 10px; font-weight: 700; font-size: 34px; color: #111; box-shadow: 0 14px 30px rgba(8,24,80,.35); }
+.mo06-ch .ic { width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; background: #E5484D; }
+.mo06-ch .ic svg { width: 30px; height: 30px; }
+.mo06-ch .lq-g { font-size: 42px; color: #E5484D; }
+#mo06-r { top: 296px; border: 4px solid #E5484D; }
+#mo06-ag { position: absolute; left: 130px; top: 400px; width: 820px; height: 300px; background: #fff; border-radius: 28px; box-shadow: 0 24px 50px rgba(8,24,80,.45); overflow: hidden; }
+#mo06-agh { position: absolute; left: 0; right: 0; top: 0; height: 78px; display: flex; align-items: center; gap: 14px; padding: 0 28px; border-bottom: 2px solid #E8ECF4; }
+#mo06-agh img { width: 50px; height: 54px; }
+#mo06-agh b { font-weight: 800; font-size: 34px; color: #111; }
+#mo06-agh span { margin-left: auto; font-weight: 600; font-size: 30px; color: #667085; }
+#mo06-hr { position: absolute; left: 28px; top: 112px; font-weight: 700; font-size: 30px; color: #98A2B3; }
+#mo06-ev { position: absolute; left: 120px; top: 104px; width: 400px; height: 150px; border-radius: 18px; background: #245FDE; padding: 20px 24px; color: #fff; box-shadow: 0 10px 24px rgba(36,95,222,.35); }
+#mo06-ev b { display: block; font-weight: 800; font-size: 34px; }
+#mo06-ev span { display: block; margin-top: 8px; font-weight: 500; font-size: 28px; opacity: .85; }
+#mo06-cad { position: absolute; left: 576px; top: 96px; width: 190px; height: 190px; }
+#mo06-luz { position: absolute; left: 556px; top: 86px; width: 230px; height: 210px; border-radius: 50%; background: radial-gradient(circle, rgba(36,95,222,.18), transparent 70%); }
+#mo06-x { position: absolute; left: 700px; top: 92px; width: 76px; height: 76px; z-index: 3; }
+#mo06-not { position: absolute; left: 160px; top: 736px; width: 760px; height: 118px; background: #fff; border-radius: 26px; border: 4px solid #1FA463; box-shadow: 0 20px 44px rgba(8,24,80,.45); display: flex; align-items: center; gap: 20px; padding: 0 26px; }
+#mo06-not i { width: 70px; height: 70px; border-radius: 50%; background: #1FA463; display: flex; align-items: center; justify-content: center; flex: none; }
+#mo06-not i svg { width: 46px; height: 46px; }
+#mo06-not i path { stroke-dasharray: 30; stroke-dashoffset: 30; }
+#mo06-not b { display: block; white-space: nowrap; line-height: 1.1; font-weight: 800; font-size: 36px; color: #111; }
+#mo06-not b .lq-g { color: #178A52; font-size: 46px; }
+#mo06-not .sub { display: block; white-space: nowrap; margin-top: 4px; font-weight: 500; font-size: 28px; color: #667085; }
+  </style>
+  <div id="root" data-composition-id="mo06" data-width="1080" data-height="1920">
+    <div id="mo06-cena" class="clip" data-start="0" data-duration="4.8" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo06-p">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo06-cnt"><div class="dw"><div class="col" id="mo06-cc"><b>3</b><b>4</b></div></div><span>/5</span></div>
+  <div id="mo06-c">
+    <div class="mo06-ch" id="mo06-r"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M12 6v8M12 18.5v.5"/></svg></div><span class="lq-w" id="mo06-r1">Reunião <span class="lq-g">marcada</span>,</span><span class="lq-w" id="mo06-r2">cliente não aparece</span></div>
+    <div id="mo06-ag">
+      <div id="mo06-agh"><img src="assets/img/a04_google-agenda.svg"><b>Agenda</b><span>Terça · 15h</span></div>
+      <div id="mo06-hr">15h</div>
+      <div id="mo06-ev"><b>Reunião com cliente</b><span>15:00 – 16:00</span></div>
+      <div id="mo06-luz"></div>
+      <svg id="mo06-cad" viewBox="0 0 100 100" fill="none" stroke="#98A2B3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 14h40a6 6 0 0 1 6 6v32H24V20a6 6 0 0 1 6-6z" fill="#EEF2F8"/><path d="M18 52h64v12H18z" fill="#E3E8F1"/><path d="M26 64l-6 28M74 64l6 28M30 76h40"/></svg>
+      <svg id="mo06-x" viewBox="0 0 76 76"><circle cx="38" cy="38" r="34" fill="#E5484D" stroke="#fff" stroke-width="5"/><path d="M26 26l24 24M50 26L26 50" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>
+    </div>
+    <div id="mo06-not"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><b><span class="lq-g">Confirmação</span> enviada</b><span class="sub">Reunião amanhã, 15h · responda SIM</span></div></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.8;
+// "Quatro": o contador vira 3 → 4
+tl.fromTo("#mo06-cc", { y: 0 }, { y: -60, duration: 0.3, ease: "back.out(1.6)" }, 0.07);
+tl.fromTo("#mo06-cc b:first-child", { opacity: 1 }, { opacity: 0, duration: 0.03, ease: "none" }, 0.39);
+tl.fromTo("#mo06-cnt", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out" }, 0.07);
+// "reunião": chip vermelho e a agenda (Google Agenda) entram
+tl.fromTo("#mo06-r", { xPercent: -50, y: 30, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { xPercent: -50, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.62);
+tl.fromTo("#mo06-r1", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.67);
+tl.fromTo("#mo06-ag", { y: 80, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.7);
+// "marcada": o bloco da reunião cai na agenda
+tl.set("#mo06-ev", { transformOrigin: "0% 50%" }, 1.07);
+tl.fromTo("#mo06-ev", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.07);
+// "cliente": a cadeira (vazia) ganha luz
+tl.fromTo("#mo06-luz", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "expo.out" }, 1.97);
+tl.fromTo("#mo06-r2", { opacity: 0.16 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 1.97);
+tl.set("#mo06-cad", { transformOrigin: "50% 100%" }, 2.0);
+tl.fromTo("#mo06-cad", { rotation: 0 }, { rotation: 3, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, 2.0);
+// "não aparece": X vermelho na cadeira; a reunião apaga
+tl.fromTo("#mo06-x", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 2.42);
+tl.fromTo("#mo06-ev", { opacity: 1 }, { opacity: 0.4, duration: 0.25, ease: "power2.out", immediateRender: false }, 2.5);
+tl.fromTo("#mo06-ag", { x: 0 }, { x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut", immediateRender: false }, 2.47);
+// "falta de": o vermelho apaga, prepara a correção
+tl.fromTo("#mo06-r > *", { opacity: 1 }, { opacity: 0.5, duration: 0.25, ease: "power2.out", immediateRender: false }, 3.47);
+// "falta de": a notificação verde desliza; em "confirmação" ganha o ✓
+tl.fromTo("#mo06-not", { x: 300, opacity: 0, scale: 0.9 }, { x: 0, opacity: 1, scale: 1, duration: 0.32, ease: "expo.out" }, 3.45);
+tl.fromTo("#mo06-not i path", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.22, ease: "power2.out" }, 4.17);
+tl.fromTo("#mo06-not", { scale: 1 }, { scale: 1.05, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.3);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo06-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+// o contador some no último quadro (o do próximo item assume no mesmo lugar)
+tl.fromTo("#mo06-cnt", { opacity: 1 }, { opacity: 0, duration: 0.03, ease: "none", immediateRender: false }, D - 0.04);
+    window.__timelines["mo06"] = tl;
+  </script>
+</template>

@@ -1,3 +1,3 @@
-- [ ] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11
-- [ ] motion · Quando a fala diz 'está na tela' (lista, tabela), mostrar o conteúdo na tela: Johann notou a falta no vídeo 1 (feriados 2027) · 20/11
-- [ ] legendas · Palavra com duração zero na transcrição ficava travada na tela; corrigido no legendas_hf_build (vale para todos) · 20/11
+- [x] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11 → perfis/organico/identidade.md (aplicado 23/11)
+- [x] motion · Quando a fala diz 'está na tela' (lista, tabela), mostrar o conteúdo na tela: Johann notou a falta no vídeo 1 (feriados 2027) · 20/11 → perfis/organico/catalogo.md (aplicado 23/11)
+- [x] legendas · Palavra com duração zero na transcrição ficava travada na tela; corrigido no legendas_hf_build (vale para todos) · 20/11 → scripts/legendas_hf_build.py (já estava) (aplicado 23/11)

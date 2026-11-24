@@ -1,0 +1,38 @@
+<style>
+#mo05-g { position: absolute; left: 50%; top: 1075px; width: 0; height: 0; }
+#mo05-cert { position: absolute; left: -280px; top: 0; width: 560px; height: 236px; filter: drop-shadow(0 16px 28px rgba(12,32,90,.42)); }
+#mo05-selo { position: absolute; left: -110px; top: 8px; width: 220px; height: 220px; opacity: 0; }
+</style>
+<markup>
+<div id="mo05-g">
+  <svg id="mo05-cert" viewBox="0 0 560 236">
+    <rect x="0" y="0" width="560" height="236" rx="22" fill="#fff"/>
+    <rect x="14" y="14" width="532" height="208" rx="14" fill="none" stroke="#245FDE" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <text x="280" y="70" text-anchor="middle" font-family="Creato" font-weight="900" font-size="30" letter-spacing="6" fill="#111">CERTIFICADO</text>
+    <text x="280" y="124" text-anchor="middle" font-family="Garamond" font-style="italic" font-size="46" fill="#245FDE">Curso de Marketing</text>
+    <line x1="80" y1="182" x2="220" y2="182" stroke="#C9CED8" stroke-width="3"/>
+    <line x1="340" y1="182" x2="480" y2="182" stroke="#C9CED8" stroke-width="3"/>
+    <path d="M92 172c12-18 22 6 32-6s18-14 26 2 16-4 28-2" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="280" cy="186" r="22" fill="#245FDE"/>
+    <path d="M268 204l-6 22 18-8 18 8-6-22" fill="#1D4FC4"/>
+    <circle cx="280" cy="186" r="12" fill="none" stroke="#fff" stroke-width="3"/>
+  </svg>
+  <svg id="mo05-selo" viewBox="0 0 170 170">
+    <circle cx="85" cy="85" r="74" fill="rgba(17,17,17,0.06)" stroke="#111" stroke-width="9"/>
+    <circle cx="85" cy="85" r="60" fill="none" stroke="#111" stroke-width="3"/>
+    <path d="M55 55l60 60M115 55l-60 60" stroke="#111" stroke-width="16" stroke-linecap="round"/>
+  </svg>
+</div>
+</markup>
+<script>
+// "não": o certificado de curso entra sob a legenda
+tl.set("#mo05-cert", { transformOrigin: "50% 100%" }, 0.4);
+tl.fromTo("#mo05-cert", { y: 60, rotation: 6, scale: 0.7, opacity: 0 }, { y: 0, rotation: -2, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.4);
+// "curso": carimbo ✗ desce com tranco e o certificado afunda
+tl.set("#mo05-selo", { transformOrigin: "50% 50%" }, 1.62);
+tl.fromTo("#mo05-selo", { scale: 2.4, rotation: -30, opacity: 0 }, { scale: 1, rotation: -12, opacity: 1, duration: 0.14, ease: "power4.in" }, 1.62);
+tl.fromTo("#mo05-cert", { scale: 1, rotation: -2 }, { scale: 0.95, rotation: -3, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.76);
+tl.fromTo("#mo05-cert", { opacity: 1 }, { opacity: 0.8, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.8);
+// saída: encolhe e some no corte
+tl.fromTo("#mo05-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

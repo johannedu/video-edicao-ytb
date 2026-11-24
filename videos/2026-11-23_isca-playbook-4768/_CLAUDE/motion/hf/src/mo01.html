@@ -1,0 +1,38 @@
+<style>
+#mo01-g { position: absolute; left: 0; right: 0; top: 1070px; height: 260px; }
+#mo01-chip { position: absolute; left: 50%; top: 0; transform: translateX(-50%); white-space: nowrap; font-size: 42px; padding: 14px 32px 14px 18px; }
+#mo01-chip .ic { width: 56px; height: 56px; border-radius: 16px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo01-chip .lq-g { font-size: 48px; margin-left: -2px; }
+#mo01-tagw { position: absolute; left: 50%; top: 116px; width: 0; height: 0; }
+#mo01-tag { position: absolute; left: -120px; top: 0; width: 240px; height: 96px; }
+#mo01-fio { position: absolute; left: 118px; top: -40px; width: 3px; height: 46px; background: #fff; border-radius: 2px; box-shadow: 0 0 8px rgba(12,32,90,.6); }
+#mo01-corpo { position: absolute; inset: 0; background: #fff; border-radius: 18px; box-shadow: 0 14px 34px rgba(12,32,90,.35); display: flex; align-items: center; justify-content: center; gap: 6px; overflow: hidden; }
+#mo01-furo { position: absolute; left: 50%; top: 10px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #F5F3EE; border: 3px solid #245FDE; }
+#mo01-rs { font-weight: 900; font-size: 48px; color: #245FDE; margin-top: 14px; margin-right: 6px; }
+.mo01-d { width: 34px; height: 60px; overflow: hidden; margin-top: 14px; position: relative; }
+.mo01-col { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; }
+.mo01-col span { height: 60px; line-height: 60px; font-weight: 900; font-size: 52px; color: #111; text-align: center; width: 34px; }
+</style>
+<markup>
+<div id="mo01-g">
+  <div id="mo01-chip" class="lq-chip"><div class="ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg></div>Advogado <span class="lq-g">trabalhista</span></div>
+  <div id="mo01-tagw"><div id="mo01-tag"><div id="mo01-fio"></div><div id="mo01-corpo"><div id="mo01-furo"></div><div id="mo01-rs">R$</div>
+    <div class="mo01-d"><div class="mo01-col" id="mo01-c1"><span>9</span><span>4</span><span>7</span><span>2</span><span>8</span><span>1</span><span>5</span><span>3</span><span>6</span><span>4</span></div></div>
+    <div class="mo01-d"><div class="mo01-col" id="mo01-c2"><span>7</span><span>0</span><span>3</span><span>8</span><span>5</span><span>1</span><span>9</span><span>4</span><span>2</span><span>7</span></div></div>
+    <div class="mo01-d"><div class="mo01-col" id="mo01-c3"><span>2</span><span>6</span><span>1</span><span>9</span><span>3</span><span>8</span><span>0</span><span>5</span><span>4</span><span>2</span></div></div>
+  </div></div></div>
+</div>
+</markup>
+<script>
+// frame 0 já chegando: o chip crava sob a legenda
+tl.fromTo("#mo01-chip", { y: 40, scale: 1.18, opacity: 0.35, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out" }, 0);
+// "trabalhista": punch
+tl.fromTo("#mo01-chip", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.7);
+// "vídeo": a etiqueta de preço desce pendurada e balança
+tl.set("#mo01-tag", { transformOrigin: "120px -40px" }, 1.95);
+tl.fromTo("#mo01-tag", { y: -60, opacity: 0, rotation: -24 }, { y: 0, opacity: 1, rotation: 0, duration: 0.45, ease: "elastic.out(1, 0.45)" }, 1.95);
+// dígitos girando (cara de venda chegando) e travando em 472
+[["#mo01-c1", 0.0], ["#mo01-c2", 0.05], ["#mo01-c3", 0.1]].forEach(([s, dl]) => {
+  tl.fromTo(s, { y: 0 }, { y: -540, duration: 0.42 - dl, ease: "power2.out" }, 1.95 + dl);
+});
+</script>

@@ -1,0 +1,56 @@
+<style>
+#mo09-g { position: absolute; left: 0; right: 0; top: 1088px; height: 220px; }
+#mo09-cal { position: absolute; left: 350px; top: 0; width: 380px; height: 216px; padding: 0; overflow: hidden; }
+#mo09-mes { position: absolute; left: 22px; top: 14px; width: 220px; height: 40px; overflow: hidden; }
+#mo09-mcol { position: absolute; left: 0; top: 0; }
+#mo09-mcol span { display: block; height: 40px; line-height: 40px; font-weight: 800; font-size: 28px; letter-spacing: .1em; color: #fff; }
+#mo09-grid { position: absolute; left: 22px; top: 60px; width: 336px; display: grid; grid-template-columns: repeat(7, 42px); grid-auto-rows: 24px; gap: 6px 7px; }
+.mo09-d { position: relative; width: 42px; height: 24px; border-radius: 6px; background: rgba(255,255,255,.16); }
+.mo09-f { position: absolute; inset: 0; border-radius: 6px; background: #fff; box-shadow: 3px -3px 0 rgba(255,255,255,.55), 6px -6px 0 rgba(255,255,255,.3); }
+#mo09-tot { position: absolute; left: 592px; top: 0; width: 300px; height: 216px; overflow: hidden; }
+#mo09-num { position: absolute; left: 0; right: 0; top: 34px; text-align: center; font-weight: 900; font-size: 88px; letter-spacing: -0.03em; color: #fff; line-height: 1.05; }
+#mo09-lab { position: absolute; left: 0; right: 0; top: 140px; text-align: center; font-size: 40px; color: #fff; }
+#mo09-lab b { font-family: "Creato"; font-style: normal; font-weight: 700; font-size: 32px; }
+.mo09-luz { position: absolute; left: -40%; top: -10%; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg); }
+</style>
+<markup>
+<div id="mo09-g">
+  <div id="mo09-cal" class="lq-card-azul">
+    <div id="mo09-mes"><div id="mo09-mcol"><span>NOVEMBRO</span><span>DEZEMBRO</span><span>JANEIRO</span></div></div>
+    <div id="mo09-grid">
+      <div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div>
+      <div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div>
+      <div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div>
+      <div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div>
+      <div class="mo09-d"><div class="mo09-f"></div></div><div class="mo09-d"><div class="mo09-f"></div></div>
+    </div>
+  </div>
+  <div id="mo09-tot" class="lq-card-azul">
+    <div id="mo09-num">+0</div>
+    <div id="mo09-lab"><span class="lq-g">contratos</span><b>/mês</b></div>
+    <div class="mo09-luz"></div>
+  </div>
+</div>
+</markup>
+<script>
+// "aprendemos": o calendário do mês entra sozinho e centrado
+tl.fromTo("#mo09-cal", { y: 50, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.2);
+// "operação": cada dia recebe uma pilha de contratos, em cascata
+tl.fromTo(".mo09-f", { scale: 0, y: -14, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.2, ease: "back.out(2.2)", stagger: 0.075 }, 1.6);
+// "fecha": entra o total e o grupo desliza para continuar centrado
+tl.fromTo("#mo09-cal", { x: 0 }, { x: -162, duration: 0.45, ease: "power3.out", immediateRender: false }, 3.55);
+tl.fromTo("#mo09-tot", { x: 120, scale: 0.7, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 3.6);
+// o contador acelera e trava em +1.000 em "mil"
+const mo09n = { v: 0 };
+tl.fromTo(mo09n, { v: 0 }, { v: 1000, duration: 0.7, ease: "power3.in", onUpdate: () => {
+  document.querySelector("#mo09-num").textContent = "+" + Math.round(mo09n.v).toLocaleString("pt-BR");
+} }, 3.6);
+tl.fromTo("#mo09-num", { scale: 1 }, { scale: 1.14, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.3);
+tl.fromTo(".mo09-luz", { x: 0 }, { x: 600, duration: 0.5, ease: "power2.out" }, 4.32);
+// "contratos": a etiqueta acende
+tl.fromTo("#mo09-lab", { opacity: 0.3 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 4.5);
+// "meses": os meses viram e o calendário continua cheio
+tl.fromTo("#mo09-mcol", { y: 0 }, { y: -80, duration: 0.45, ease: "power2.inOut" }, 5.3);
+// saída: encolhe e some no corte
+tl.fromTo("#mo09-g", { scale: 1, opacity: 1 }, { scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

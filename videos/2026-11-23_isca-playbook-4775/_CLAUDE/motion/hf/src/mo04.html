@@ -1,0 +1,40 @@
+<style>
+#mo04-g { position: absolute; left: 50%; top: 1110px; width: 0; height: 0; }
+.mo04-ch { position: absolute; top: 0; height: 120px; padding: 0 34px 0 22px; display: flex; align-items: center; gap: 20px; border-radius: 999px; white-space: nowrap; }
+.mo04-ch .ic { width: 80px; height: 80px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center; }
+.mo04-ch .ic svg { width: 48px; height: 48px; }
+.mo04-ch .tx { font-weight: 800; font-size: 46px; color: #111; }
+.mo04-ch .mk { width: 64px; height: 64px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center; }
+.mo04-ch .mk svg { width: 40px; height: 40px; }
+#mo04-a { left: -175px; width: 350px; background: #fff; box-shadow: 0 18px 40px rgba(12,32,90,.35); }
+#mo04-a .ic { background: #245FDE; }
+#mo04-a .mk { background: #245FDE; }
+#mo04-b { left: -225px; width: 450px; background: #fff; box-shadow: 0 18px 40px rgba(12,32,90,.35); }
+#mo04-b .ic { background: #E4E9F5; }
+#mo04-b .mk { background: #111; }
+#mo04-okp { stroke-dasharray: 30; stroke-dashoffset: 30; }
+</style>
+<markup>
+<div id="mo04-g">
+  <div class="mo04-ch" id="mo04-a"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div class="tx">Lead</div><div class="mk" id="mo04-ok"><svg viewBox="0 0 24 24"><path id="mo04-okp" d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="mo04-ch" id="mo04-b"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 14h8M9 18h5"/></svg></div><div class="tx">Contrato</div><div class="mk" id="mo04-x"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></div></div>
+</div>
+</markup>
+<script>
+// "lead": o chip nasce no centro
+tl.fromTo("#mo04-a", { y: 40, scale: 0.6, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 0.17);
+tl.fromTo("#mo04-ok", { scale: 0, opacity: 0 }, { scale: 0.001, opacity: 0, duration: 0.01 }, 0.17);
+// "chegava": ✓
+tl.fromTo("#mo04-ok", { scale: 0.001, opacity: 1 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.5)", immediateRender: false }, 0.77);
+tl.fromTo("#mo04-okp", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 0.8);
+tl.fromTo("#mo04-a", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.77);
+// "contrato": o grupo desliza para continuar centrado e o segundo chip chega
+tl.fromTo("#mo04-a", { x: 0 }, { x: -225, duration: 0.4, ease: "power3.out", immediateRender: false }, 1.8);
+tl.fromTo("#mo04-b", { x: 300, scale: 0.6, opacity: 0 }, { x: 200, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 1.87);
+tl.fromTo("#mo04-x", { scale: 0, opacity: 0 }, { scale: 0.001, opacity: 0, duration: 0.01 }, 1.87);
+// "não": ✗ e o chip treme
+tl.fromTo("#mo04-x", { scale: 0.001, opacity: 1, rotation: -60 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.18, ease: "back.out(2.5)", immediateRender: false }, 2.3);
+tl.fromTo("#mo04-b", { rotation: 0 }, { rotation: 3, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 2.33);
+// saída: encolhe e some no corte
+tl.fromTo("#mo04-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.12, ease: "power3.in", immediateRender: false }, D - 0.12);
+</script>

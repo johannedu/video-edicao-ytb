@@ -7,7 +7,7 @@ description: "Abre um vídeo novo: cria a pasta do projeto, copia o bruto (e o r
 
 Abre o projeto e organiza o briefing. Não analisa nenhum arquivo de mídia (isso é da `/edit-preparar`).
 
-- **Lê:** a raiz `C:\Users\johan\Documents\edicao-video-ytb\` e o que Johann disser.
+- **Lê:** a raiz `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\` e o que Johann disser.
 - **Escreve:** a pasta `videos\AAAA-MM-DD_Nome\` com as subpastas; `_CLAUDE\projeto.json`; `Docs\briefing.md`; `_CLAUDE\aprendizados.md` vazio.
 - **Próximo passo:** `/edit-preparar`
 
@@ -19,7 +19,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 2. **Que vídeo é:**
    - pergunte o nome curto (sem acento e sem espaço) ou proponha um;
    - a data é a de hoje;
-   - o bruto costuma estar em `C:\Users\johan\Documents\edicao-video-ytb\videos-brutos\`; confirme qual arquivo (e o roteiro, se Johann quiser mandar; é opcional).
+   - o bruto costuma estar em `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos-brutos\`; confirme qual arquivo (e o roteiro, se Johann quiser mandar; é opcional).
 3. **Criar a pasta** `videos\AAAA-MM-DD_Nome\` com `Brutos\`, `Docs\`, `Assets\`, `Renders\` e `_CLAUDE\`.
    - **Copie** (nunca mova) o bruto para `Brutos\` e o roteiro para `Docs\`, dizendo o tamanho antes.
 4. **Script de estado:**

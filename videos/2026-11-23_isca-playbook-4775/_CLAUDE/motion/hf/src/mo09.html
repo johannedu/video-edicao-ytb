@@ -1,0 +1,44 @@
+<style>
+#mo09-card { position: absolute; left: 50%; top: 1080px; width: 780px; height: 230px; margin-left: -390px; overflow: hidden; }
+#mo09-bars { position: absolute; left: 40px; bottom: 30px; width: 380px; height: 170px; display: flex; align-items: flex-end; gap: 14px; }
+.mo09-b { width: 34px; border-radius: 8px 8px 4px 4px; background: rgba(255,255,255,.38); }
+#mo09-b8 { background: #fff; box-shadow: 0 0 18px rgba(255,255,255,.6); }
+#mo09-num { position: absolute; left: 450px; right: 20px; top: 34px; font-weight: 900; font-size: 92px; letter-spacing: -0.03em; color: #fff; line-height: 1; }
+#mo09-lab { position: absolute; left: 452px; right: 20px; top: 140px; color: #fff; font-size: 44px; white-space: nowrap; }
+#mo09-lab b { font-family: "Creato"; font-style: normal; font-weight: 800; font-size: 32px; display: inline-block; }
+.mo09-luz { position: absolute; left: -40%; top: -10%; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg); }
+</style>
+<markup>
+<div id="mo09-card" class="lq-card-azul">
+  <div id="mo09-bars">
+    <div class="mo09-b" id="mo09-b1" style="height:28px"></div><div class="mo09-b" id="mo09-b2" style="height:40px"></div><div class="mo09-b" id="mo09-b3" style="height:52px"></div><div class="mo09-b" id="mo09-b4" style="height:68px"></div>
+    <div class="mo09-b" id="mo09-b5" style="height:86px"></div><div class="mo09-b" id="mo09-b6" style="height:106px"></div><div class="mo09-b" id="mo09-b7" style="height:132px"></div><div class="mo09-b" id="mo09-b8" style="height:170px"></div>
+  </div>
+  <div id="mo09-num">+0</div>
+  <div id="mo09-lab"><span class="lq-g">contratos</span> <b id="mo09-mes">/mês</b></div>
+  <div class="mo09-luz"></div>
+</div>
+</markup>
+<script>
+// "Hoje": o card entra
+tl.fromTo("#mo09-card", { y: 60, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.07);
+// "operações": as barras dos meses crescem em cascata
+for (let i = 1; i <= 8; i++) {
+  tl.set("#mo09-b" + i, { transformOrigin: "50% 100%" }, 0.07);
+  tl.fromTo("#mo09-b" + i, { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, 1.3 + (i - 1) * 0.15);
+}
+// o contador acelera e trava em +1.000 em "mil"
+const mo09n = { v: 0 };
+tl.fromTo(mo09n, { v: 0 }, { v: 1000, duration: 1.3, ease: "power3.in", onUpdate: () => {
+  document.querySelector("#mo09-num").textContent = "+" + Math.round(mo09n.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+} }, 1.37);
+tl.set("#mo09-num", { transformOrigin: "0% 50%" }, 2.67);
+tl.fromTo("#mo09-num", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.67);
+tl.fromTo("#mo09-b8", { scaleY: 1 }, { scaleY: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.67);
+tl.fromTo(".mo09-luz", { x: 0 }, { x: 1100, duration: 0.6, ease: "power2.out" }, 2.7);
+// "contratos" acende; "meses": /mês pulsa
+tl.fromTo("#mo09-lab", { opacity: 0.3 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 2.87);
+tl.fromTo("#mo09-mes", { scale: 1 }, { scale: 1.2, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 3.97);
+// saída: encolhe e some no corte
+tl.fromTo("#mo09-card", { scale: 1, opacity: 1 }, { scale: 0.7, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

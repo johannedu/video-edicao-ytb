@@ -1,0 +1,90 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "id": "cam01",
+   "tipo": "chega",
+   "desde": 4.5,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo01 saiu (painel sobe e sai no corte 4.5)"
+  },
+  {
+   "id": "cam02",
+   "tipo": "sobe",
+   "de": 4.5,
+   "ate": 7.833,
+   "dy": -50,
+   "nota": "peça embaixo (mo02)"
+  },
+  {
+   "id": "cam03",
+   "tipo": "acelera",
+   "ate": 7.833,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo03)"
+  },
+  {
+   "id": "cam04",
+   "tipo": "chega",
+   "desde": 14.133,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo03 saiu (speed ramp para cima no corte 14.133)"
+  },
+  {
+   "id": "cam05",
+   "tipo": "sobe",
+   "de": 14.133,
+   "ate": 19.6,
+   "dy": -50,
+   "nota": "peça embaixo (mo04)"
+  },
+  {
+   "id": "cam06",
+   "tipo": "acelera",
+   "ate": 23.067,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo06)"
+  },
+  {
+   "id": "cam07",
+   "tipo": "chega",
+   "desde": 28.2,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo06 saiu (speed ramp para cima no corte 28.2)"
+  },
+  {
+   "id": "cam08",
+   "tipo": "sobe",
+   "de": 28.2,
+   "ate": 33.767,
+   "dy": -50,
+   "nota": "peça embaixo (mo07)"
+  },
+  {
+   "id": "cam09",
+   "tipo": "chega",
+   "desde": 37.067,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo08 saiu (painel sobe e sai no corte 37.067)"
+  },
+  {
+   "id": "cam10",
+   "tipo": "sobe",
+   "de": 37.067,
+   "ate": 41.633,
+   "dy": -50,
+   "nota": "peça embaixo (mo09)"
+  }
+ ]
+}

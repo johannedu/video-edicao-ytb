@@ -1,0 +1,592 @@
+[
+ {
+  "id": "sfx01",
+  "tempo": 0.0,
+  "arquivo": "riser/riser_04_inicio-metalico.mp3",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "evento": "abertura (riser de início)",
+  "antecipa": 0
+ },
+ {
+  "id": "sfx02",
+  "tempo": 0.75,
+  "arquivo": "extras/ES_Mechanical, Lock, Padlocks, Simple, Double - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -7,
+  "max": 0.8,
+  "evento": "mo01 punch_grupo: a fileira de anúncios dá um tranco em \"trabalhista\""
+ },
+ {
+  "id": "sfx03",
+  "tempo": 1.8,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo02 tela_azul_entra: tela azul cobre tudo; carrossel grande rolando rápido de lado e a fras"
+ },
+ {
+  "id": "sfx04",
+  "tempo": 2.8,
+  "arquivo": "extras/extras_34_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -12,
+  "max": 0.8,
+  "evento": "mo02 palavra_acende: TROCAR acende"
+ },
+ {
+  "id": "sfx05",
+  "tempo": 3.5,
+  "arquivo": "extras/extras_35_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 0.8,
+  "evento": "mo02 carrossel_freia_seco: em \"criativo\" o carrossel freia seco e para num card; anel branco crav"
+ },
+ {
+  "id": "sfx06",
+  "tempo": 4.067,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.6,
+  "evento": "mo02 speed_ramp_sobe: a tela inteira acelera para cima e corta"
+ },
+ {
+  "id": "sfx07",
+  "tempo": 4.237,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo02 volta para o especialista (chegada)"
+ },
+ {
+  "id": "sfx08",
+  "tempo": 4.797,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo03 card_entra: card \"Campanha ativa\" sobe sob a legenda vindo com desfoque"
+ },
+ {
+  "id": "sfx09",
+  "tempo": 5.497,
+  "arquivo": "extras/ES_User Interface, Alert, Notification, Video Game, Error, Wrong, Negative 02 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -5,
+  "max": 0.8,
+  "evento": "mo03 erro_x_crava: o contrato leva um X preto e o card treme de leve"
+ },
+ {
+  "id": "sfx10",
+  "tempo": 7.267,
+  "arquivo": "click/click_37_ui-pack.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo03 cursor_chega: cursor chega em arco até o botão \"Trocar anúncio\""
+ },
+ {
+  "id": "sfx11",
+  "tempo": 7.667,
+  "arquivo": "click/ES_User Interface, Click, UI Buttons, Glassy, Touch - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo03 clique: clique: o botão afunda e volta com mola, o ícone de troca gira"
+ },
+ {
+  "id": "sfx12",
+  "tempo": 8.133,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Tech, Data Transition 02 - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo04 painel_entra_rolos_giram: painel claro com três janelas de caça-níquel girando"
+ },
+ {
+  "id": "sfx13",
+  "tempo": 8.433,
+  "arquivo": "extras/ES_Doors, Hardware, Gate Bolt, Metal, Lock - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 0.8,
+  "evento": "mo04 rolo_trava: 1ª janela trava em \"Vídeo novo\" com tranco e borda azul"
+ },
+ {
+  "id": "sfx14",
+  "tempo": 8.753,
+  "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo04 rolo_trava: 2ª janela trava em \"Copy nova\""
+ },
+ {
+  "id": "sfx15",
+  "tempo": 9.853,
+  "arquivo": "pop/pop_12_ui-popup.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo04 rolo_trava: 3ª janela trava em \"Público novo\" (último giro, mais longo)"
+ },
+ {
+  "id": "sfx16",
+  "tempo": 10.9,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo04 conteudo_sobe: conteúdo do painel sobe e some no corte"
+ },
+ {
+  "id": "sfx17",
+  "tempo": 12.15,
+  "arquivo": "extras/extras_85_iphone-msg.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 1.0,
+  "evento": "mo05 notificacao_chega: notificação do WhatsApp \"Novo contato\" desce e crava; o ícone pulsa"
+ },
+ {
+  "id": "sfx18",
+  "tempo": 13.1,
+  "arquivo": "extras/ES_Clocks, Tick, Designed, Ticking Clock, Speed, Fast, Loop - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo05 relogio_chega: pílula preta \"sem resposta há…\" entra embaixo; a notificação apaga um "
+ },
+ {
+  "id": "sfx19",
+  "tempo": 14.033,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Airy - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo06 desfoque_entra: Johann desfoca e CRIATIVO NENHUM RESOLVE ISSO aparece apagado"
+ },
+ {
+  "id": "sfx20",
+  "tempo": 14.703,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo06 palavra_bate: \"nenhum\" em Garamond itálica acende grande com brilho azul"
+ },
+ {
+  "id": "sfx21",
+  "tempo": 14.703,
+  "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo06 grave sob palavra_bate"
+ },
+ {
+  "id": "sfx22",
+  "tempo": 15.933,
+  "arquivo": "extras/extras_36_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -12,
+  "max": 0.8,
+  "evento": "mo06 palavra_acende: ISSO acende"
+ },
+ {
+  "id": "sfx23",
+  "tempo": 16.423,
+  "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -7,
+  "max": 0.8,
+  "evento": "mo06 texto_cai: o texto cai e some; o desfoque abre no corte"
+ },
+ {
+  "id": "sfx24",
+  "tempo": 17.2,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 0.8,
+  "evento": "cam07 punch"
+ },
+ {
+  "id": "sfx25",
+  "tempo": 19.467,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo07 painel_azul_entra: painel azul com pílula MÊS, fileira de criativos e linha do tempo M1–M"
+ },
+ {
+  "id": "sfx26",
+  "tempo": 22.067,
+  "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo07 lupa_entra: lupa entra de baixo e examina o criativo do centro"
+ },
+ {
+  "id": "sfx27",
+  "tempo": 22.767,
+  "arquivo": "pop/pop_15_minimal.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo07 lupa_varre: lupa varre os criativos para a esquerda e volta; eles apagam"
+ },
+ {
+  "id": "sfx28",
+  "tempo": 23.967,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.2,
+  "evento": "mo07 troca_cena: criativos e meses caem; a página real dos roteiros de atendimento sobe"
+ },
+ {
+  "id": "sfx29",
+  "tempo": 25.067,
+  "arquivo": "extras/ES_Mechanical, Lock, Padlocks, Simple, Double - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 0.8,
+  "evento": "mo07 lupa_para: lupa desliza até os roteiros de atendimento e para com tranco; \"script"
+ },
+ {
+  "id": "sfx30",
+  "tempo": 25.597,
+  "arquivo": "extras/ES_Objects, Book, Flip Page - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 1.0,
+  "evento": "mo07 pagina_acende: \"comercial\": o trecho dos roteiros acende em azul e a página ganha bri"
+ },
+ {
+  "id": "sfx31",
+  "tempo": 26.2,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo08 tela_clara_entra: tela off-white; a página do script chega e a chave inglesa encaixa"
+ },
+ {
+  "id": "sfx32",
+  "tempo": 26.55,
+  "arquivo": "extras/ES_Paper, Handle, Notepad, Several Pages, Flick Through, Flip Over - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 1.0,
+  "evento": "mo08 chave_aperta: chave inglesa gira apertando duas vezes (catraca), a página balança"
+ },
+ {
+  "id": "sfx33",
+  "tempo": 26.9,
+  "arquivo": "extras/extras_57_success-confirm.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo08 chip_crava: chip \"script ajustado\" com ✓ crava"
+ },
+ {
+  "id": "sfx34",
+  "tempo": 27.5,
+  "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo08 barra_sobe: gráfico aparece; barra \"antes\" do custo por lead sobe"
+ },
+ {
+  "id": "sfx35",
+  "tempo": 28.2,
+  "arquivo": "pop/pop_14_ui-pop.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo08 barra_sobe: barra \"depois\" do custo sobe até a mesma altura"
+ },
+ {
+  "id": "sfx36",
+  "tempo": 29.4,
+  "arquivo": "extras/ES_Objects, Office, Office Supplies, Rubber Stamp, Document - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.0,
+  "evento": "mo08 carimbo_igual: sinal = e \"IGUAL\" cravam"
+ },
+ {
+  "id": "sfx37",
+  "tempo": 30.9,
+  "arquivo": "extras/extras_34_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -12,
+  "max": 0.8,
+  "evento": "mo08 barra_sobe: lado CONTRATOS acende; barra \"antes\" sobe"
+ },
+ {
+  "id": "sfx38",
+  "tempo": 32.0,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.6,
+  "evento": "mo08 speed_ramp_sobe: a tela acelera para cima e corta"
+ },
+ {
+  "id": "sfx39",
+  "tempo": 32.17,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo08 volta para o especialista (chegada)"
+ },
+ {
+  "id": "sfx40",
+  "tempo": 32.45,
+  "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo09 card_entra: card de contrato sobe sob a legenda"
+ },
+ {
+  "id": "sfx41",
+  "tempo": 33.76,
+  "arquivo": "extras/ES_Office Supplies, Rubber Stamp, Document 01 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.0,
+  "evento": "mo09 carimbo_bate: carimbo \"+1.000 contratos/mês\" bate no contrato com tranco"
+ },
+ {
+  "id": "sfx42",
+  "tempo": 33.76,
+  "arquivo": "impact/impact_10_bass.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo09 grave sob carimbo_bate"
+ },
+ {
+  "id": "sfx43",
+  "tempo": 35.1,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -5,
+  "max": 1.0,
+  "evento": "mo09 punch: punch no carimbo em \"meses\""
+ },
+ {
+  "id": "sfx44",
+  "tempo": 36.067,
+  "arquivo": "pop/pop_12_ui-popup.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo10 capa_entra: capa do playbook entra girando e assenta"
+ },
+ {
+  "id": "sfx45",
+  "tempo": 36.697,
+  "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo10 chip_entra: chip \"30 dias\" chega e o grupo desliza para o centro"
+ },
+ {
+  "id": "sfx46",
+  "tempo": 37.34,
+  "arquivo": "extras/ES_Paper, Handle, Notepad, Several Pages, Flip Over, Together 01 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -4,
+  "max": 1.0,
+  "evento": "mo10 capa_abre: a capa se abre sobre a lombada e sobe"
+ },
+ {
+  "id": "sfx47",
+  "tempo": 38.05,
+  "arquivo": "extras/extras_35_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 0.8,
+  "evento": "mo11 semana_acende: semana 3 cresce com anel azul, as outras apagam; rótulo \"Atendimento\" "
+ },
+ {
+  "id": "sfx48",
+  "tempo": 39.7,
+  "arquivo": "pop/pop_06_pop.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo11 punch: punch no rótulo em \"roteiro\""
+ },
+ {
+  "id": "sfx49",
+  "tempo": 40.6,
+  "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Option - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo11 trilha_nasce: trilha começa: nó \"1º contato\" e a linha azul avançando"
+ },
+ {
+  "id": "sfx50",
+  "tempo": 41.25,
+  "arquivo": "pop/pop_13_ui-popup.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo11 no_entra: nó \"Triagem\" entra"
+ },
+ {
+  "id": "sfx51",
+  "tempo": 42.3,
+  "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo11 no_entra: nó \"Contrato\" entra"
+ },
+ {
+  "id": "sfx52",
+  "tempo": 43.0,
+  "arquivo": "extras/extras_49_ding.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo11 check_final: \"Contrato\" acende azul com ✓: trilha completa"
+ },
+ {
+  "id": "sfx53",
+  "tempo": 44.237,
+  "arquivo": "click/click_37_ui-pack.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo12 botao_entra: botão \"Saiba Mais →\" entra com mola e seta para baixo"
+ },
+ {
+  "id": "sfx54",
+  "tempo": 44.667,
+  "arquivo": "click/ES_User Interface, Click, UI Buttons, Glassy, Touch - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo12 clique: dedo toca o botão: afunda e volta com mola"
+ },
+ {
+  "id": "sfx55",
+  "tempo": 45.037,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.2,
+  "evento": "mo12 formulario_entra: o botão sai e a aplicação entra"
+ },
+ {
+  "id": "sfx56",
+  "tempo": 46.497,
+  "arquivo": "extras/extras_52_success.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo12 enviar_confirma: \"Enviar\" acende azul com ✓ e o card dá um tranco"
+ },
+ {
+  "id": "sfx57",
+  "tempo": 48.197,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo12 formulario_sai: a aplicação sobe e some"
+ },
+ {
+  "id": "sfx58",
+  "tempo": 48.467,
+  "arquivo": "pop/pop_15_minimal.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo12 logo_entra: logo Laquila pequeno aparece no topo"
+ },
+ {
+  "id": "sfx59",
+  "tempo": 49.397,
+  "arquivo": "extras/extras_36_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 0.8,
+  "evento": "mo12 palavra_acende: \"gratuito\" acende em Garamond e o selo dá punch"
+ }
+]

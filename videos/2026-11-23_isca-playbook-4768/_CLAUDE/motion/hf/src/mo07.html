@@ -1,0 +1,35 @@
+<style>
+#mo07-card { position: absolute; left: 50%; top: 1090px; width: 600px; height: 250px; margin-left: -300px; overflow: hidden; }
+#mo07-mes { position: absolute; left: 50%; top: 22px; width: 150px; height: 46px; margin-left: -75px; border-radius: 999px; background: rgba(255,255,255,.18); overflow: hidden; }
+#mo07-mcol { position: absolute; left: 0; top: 0; width: 150px; }
+#mo07-mcol span { display: block; height: 46px; line-height: 46px; text-align: center; font-weight: 800; font-size: 28px; letter-spacing: .08em; color: #fff; }
+#mo07-num { position: absolute; left: 0; right: 0; top: 66px; text-align: center; font-weight: 900; font-size: 124px; letter-spacing: -0.03em; color: #fff; line-height: 1.05; }
+#mo07-lab { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-size: 38px; color: #fff; }
+#mo07-lab b { font-family: "Creato"; font-style: normal; font-weight: 700; font-size: 32px; }
+.mo07-luz { position: absolute; left: -40%; top: -10%; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg); }
+</style>
+<markup>
+<div id="mo07-card" class="lq-card-azul">
+  <div id="mo07-mes"><div id="mo07-mcol"><span>JAN</span><span>FEV</span><span>MAR</span><span>ABR</span><span>MAI</span><span>JUN</span><span>JUL</span><span>AGO</span><span>SET</span><span>OUT</span><span>NOV</span></div></div>
+  <div id="mo07-num">+0</div>
+  <div id="mo07-lab"><span class="lq-g">contratos</span> <b>todo mês</b></div>
+  <div class="mo07-luz"></div>
+</div>
+</markup>
+<script>
+// entra cedo, em "nossas operações"
+tl.fromTo("#mo07-card", { y: 60, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.5);
+// o contador acelera e trava em +1.000 em "mil"
+const mo07n = { v: 0 };
+tl.fromTo(mo07n, { v: 0 }, { v: 1000, duration: 1.45, ease: "power3.in", onUpdate: () => {
+  const v = Math.round(mo07n.v); document.querySelector("#mo07-num").textContent = "+" + v.toLocaleString("pt-BR");
+} }, 0.88);
+tl.fromTo("#mo07-num", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.33);
+tl.fromTo(".mo07-luz", { x: 0 }, { x: 1100, duration: 0.6, ease: "power2.out" }, 2.35);
+// meses virando acima (vida), param no último
+tl.fromTo("#mo07-mcol", { y: 0 }, { y: -460, duration: 3.0, ease: "power1.inOut" }, 0.9);
+// "contratos": a etiqueta acende
+tl.fromTo("#mo07-lab", { opacity: 0.3 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 2.5);
+// saída: encolhe e some no corte
+tl.fromTo("#mo07-card", { scale: 1, opacity: 1 }, { scale: 0.7, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

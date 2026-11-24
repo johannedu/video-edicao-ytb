@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 7.533,
+ "tipo": "anúncio",
+ "fechamento_inicio": 41.333,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 7.533,
+   "fim": 25.767,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: a conta do que nem chegou. Palavra a palavra 'Não tô falando do que entrou, eu tô falando daquilo que nem chegou e você não percebeu'; depois a pilha do que se perdeu e a multiplicação pelo honorário",
+   "fases": {
+    "palavra": {
+     "texto": "Não tô falando do que entrou, eu tô falando daquilo que nem chegou e você não percebeu. O",
+     "inicio": 7.533
+    },
+    "cards": [
+     {
+      "palavra": "contato",
+      "tempo": 12.3,
+      "titulo": "CONTATO SEM RESPOSTA",
+      "descricao": "esperou e desistiu",
+      "icone": "message-square-x"
+     },
+     {
+      "palavra": "caso",
+      "tempo": 14.3,
+      "titulo": "CASO FORA DA ÁREA",
+      "descricao": "tomou a tarde da equipe",
+      "icone": "briefcase"
+     },
+     {
+      "palavra": "Documento",
+      "tempo": 17.8,
+      "titulo": "DOCUMENTO",
+      "descricao": "que nunca veio",
+      "icone": "file-x"
+     },
+     {
+      "palavra": "multiplica",
+      "tempo": 20.0,
+      "titulo": "× HONORÁRIO MÉDIO",
+      "descricao": "o preço real de não ter método",
+      "icone": "calculator"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 7.533
+    },
+    {
+     "palavra": "contato",
+     "tempo": 12.3
+    },
+    {
+     "palavra": "caso",
+     "tempo": 14.3
+    },
+    {
+     "palavra": "Documento",
+     "tempo": 17.8
+    },
+    {
+     "palavra": "multiplica",
+     "tempo": 20.0
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 25.767 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 7.533,
+   "palavra": "Não",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 25.767,
+   "palavra": "A",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 41.333,
+   "palavra": "Se",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, faz uma conta comigo: quantos contratos o seu escritório perdeu em 2026 sem nem você perceber?",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 7.533 s"
+ }
+}

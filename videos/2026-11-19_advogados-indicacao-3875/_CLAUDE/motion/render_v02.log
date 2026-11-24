@@ -1,5 +1,5 @@
 
-◆  Rendering hf → C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\motion_v02.mov
+◆  Rendering hf → C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\motion_v02.mov
    30fps · looks · auto workers (12 cores usable)
    GPU: browser GPU (auto-detect)
 
@@ -1004,12 +1004,12 @@ Browser: cache
   ██████████████████████░░░  90%  Assembling final video
 @hf-progress {"code":"assemble","done":0,"total":56.4,"pct":90}
 [INFO] [Render:trace] {"renderJobId":"5c864e22-bff3-4a24-b707-140d197f695b","phase":"assemble","status":"error","elapsedMs":219710,"durationMs":7,"message":"ENOSPC: no space left on device, copyfile '[path]' -> '[path]'","stagePhase":"capturing","hasAudio":false,"workerCount":4,"forceScreenshot":false,"totalFrames":1692,"framesCompleted":1692,"captureMode":"screenshot","captureOperation":"encode"}
-  ██████████████████████░░░  90%  Failed: ENOSPC: no space left on device, copyfile 'C:\Users\johan\AppData\Local\Temp\hf-render-hWsuhx\video-only.mov' -> 'C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\.motion_v02.hf-transaction-R6QyXw\motion_v02.mov'
-[INFO] [Render] Failure summary {"renderJobId":"5c864e22-bff3-4a24-b707-140d197f695b","failedStage":"Assembling final video","error":"ENOSPC: no space left on device, copyfile 'C:\\Users\\johan\\AppData\\Local\\Temp\\hf-render-hWsuhx\\video-only.mov' -> 'C:\\Users\\johan\\Documents\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\renders\\.motion_v02.hf-transaction-R6QyXw\\motion_v02.mov'","elapsedMs":219767,"stageTimings":{"compileOnlyMs":2388,"browserProbeMs":283,"compileMs":3476,"videoExtractMs":12,"audioProcessMs":19,"captureMs":141768,"captureFrameMs":123377,"captureSetupMs":18391,"encodeMs":74375},"isTimeout":false,"workers":"auto","protocolTimeout":300000,"observedFailedPhase":"assemble","observedLastPhase":"assemble","observedLastStatus":"error","browserDiagnostics":{"total":0,"errors":0,"pageErrors":0,"requestFailed":0,"httpErrors":0,"navigationStarts":0,"navigationFailures":0,"consoleErrors":0,"consoleWarnings":0},"extraction":{"videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"authoredTimedClipCount":27},"browserConsoleErrors":[]}
+  ██████████████████████░░░  90%  Failed: ENOSPC: no space left on device, copyfile 'C:\Users\deuse\AppData\Local\Temp\hf-render-hWsuhx\video-only.mov' -> 'C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\.motion_v02.hf-transaction-R6QyXw\motion_v02.mov'
+[INFO] [Render] Failure summary {"renderJobId":"5c864e22-bff3-4a24-b707-140d197f695b","failedStage":"Assembling final video","error":"ENOSPC: no space left on device, copyfile 'C:\\Users\\deuse\\AppData\\Local\\Temp\\hf-render-hWsuhx\\video-only.mov' -> 'C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-19_advogados-indicacao-3875\\_CLAUDE\\motion\\renders\\.motion_v02.hf-transaction-R6QyXw\\motion_v02.mov'","elapsedMs":219767,"stageTimings":{"compileOnlyMs":2388,"browserProbeMs":283,"compileMs":3476,"videoExtractMs":12,"audioProcessMs":19,"captureMs":141768,"captureFrameMs":123377,"captureSetupMs":18391,"encodeMs":74375},"isTimeout":false,"workers":"auto","protocolTimeout":300000,"observedFailedPhase":"assemble","observedLastPhase":"assemble","observedLastStatus":"error","browserDiagnostics":{"total":0,"errors":0,"pageErrors":0,"requestFailed":0,"httpErrors":0,"navigationStarts":0,"navigationFailures":0,"consoleErrors":0,"consoleWarnings":0},"extraction":{"videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"authoredTimedClipCount":27},"browserConsoleErrors":[]}
 @hf-diagnostic {"version":1,"operation":"render","code":"ENOSPC"}
 
 ✗  Render failed
 
-   ENOSPC: no space left on device, copyfile 'C:\Users\johan\AppData\Local\Temp\hf-render-hWsuhx\video-only.mov' -> 'C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\.motion_v02.hf-transaction-R6QyXw\motion_v02.mov'
+   ENOSPC: no space left on device, copyfile 'C:\Users\deuse\AppData\Local\Temp\hf-render-hWsuhx\video-only.mov' -> 'C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\2026-11-19_advogados-indicacao-3875\_CLAUDE\motion\renders\.motion_v02.hf-transaction-R6QyXw\motion_v02.mov'
    Try --docker for containerized rendering
 

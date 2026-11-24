@@ -1,0 +1,53 @@
+<style>
+.mo05-cd { position: absolute; left: 50%; top: 1075px; width: 660px; height: 215px; margin-left: -330px; }
+.mo05-cd .lb { position: absolute; left: 36px; top: 26px; font-weight: 700; font-size: 34px; color: #111; }
+.mo05-cd .se { position: absolute; right: 28px; top: 24px; font-weight: 700; font-size: 28px; color: #6B7280; border: 2px solid #D5D9E2; border-radius: 999px; padding: 4px 16px; }
+.mo05-cd .vl { position: absolute; left: 36px; top: 78px; font-weight: 900; font-size: 116px; line-height: 1; letter-spacing: -0.03em; }
+#mo05-a .vl { color: #16A34A; }
+#mo05-a .vl small { font-size: 56px; font-weight: 800; margin-right: 10px; }
+#mo05-seta { position: absolute; right: 40px; top: 96px; width: 96px; height: 96px; border-radius: 50%; background: #16A34A; display: flex; align-items: center; justify-content: center; }
+#mo05-seta svg { width: 60px; height: 60px; }
+.mo05-br { position: absolute; width: 46px; height: 46px; }
+#mo05-b .vl { color: #E0393E; }
+#mo05-b .vl small { font-size: 40px; font-weight: 800; margin-left: 12px; color: #111; letter-spacing: 0; }
+#mo05-graf { position: absolute; right: 36px; top: 96px; width: 230px; height: 100px; }
+#mo05-lin { stroke-dasharray: 100; stroke-dashoffset: 100; }
+</style>
+<markup>
+<div class="mo05-cd lq-card" id="mo05-a">
+  <div class="lb">Custo por contato</div><div class="se">ilustrativo</div>
+  <div class="vl"><small>R$</small>4,90</div>
+  <div id="mo05-seta"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></div>
+  <svg class="mo05-br" id="mo05-s1" style="left:330px;top:-20px" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#16A34A"/></svg>
+  <svg class="mo05-br" id="mo05-s2" style="left:600px;top:-24px" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#245FDE"/></svg>
+  <svg class="mo05-br" id="mo05-s3" style="left:-20px;top:150px" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#16A34A"/></svg>
+  <svg class="mo05-br" id="mo05-s4" style="left:420px;top:170px" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#245FDE"/></svg>
+</div>
+<div class="mo05-cd lq-card" id="mo05-b">
+  <div class="lb">Contratos no mês</div><div class="se">ilustrativo</div>
+  <div class="vl">0<small>contratos</small></div>
+  <svg id="mo05-graf" viewBox="0 0 230 100"><path d="M8 92H222" stroke="#E3E7EF" stroke-width="4"/><path id="mo05-lin" d="M8 70H222" pathLength="100" stroke="#E0393E" stroke-width="7" stroke-linecap="round" fill="none"/></svg>
+</div>
+</markup>
+<script>
+// "custo": o card do custo por contato entra verde
+tl.fromTo("#mo05-a", { y: 50, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 0.27);
+tl.fromTo("#mo05-seta", { scale: 0, y: -30 }, { scale: 1, y: 0, duration: 0.28, ease: "back.out(2.2)" }, 0.45);
+// "lindo": brilhinhos
+["#mo05-s1", "#mo05-s2", "#mo05-s3", "#mo05-s4"].forEach((s, i) => {
+  tl.set(s, { transformOrigin: "50% 50%" }, 1.37 + i * 0.05);
+  tl.fromTo(s, { scale: 0, rotation: -90, opacity: 1 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.25, ease: "back.out(2.5)" }, 1.37 + i * 0.05);
+  tl.fromTo(s, { scale: 1 }, { scale: 0.75, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 1.62 + i * 0.05);
+});
+tl.fromTo("#mo05-a", { scale: 1 }, { scale: 1.05, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.37);
+// corte 22,3: troca seca para o contador de contratos parado
+tl.fromTo("#mo05-a", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 1.767);
+tl.fromTo("#mo05-b", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.2, ease: "expo.out" }, 1.767);
+// "reverte": a linha de contratos desenha reta, sem subir
+tl.fromTo("#mo05-lin", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.7, ease: "none" }, 2.37);
+// "contrato": o zero vermelho treme
+tl.fromTo("#mo05-b .vl", { x: 0 }, { x: 10, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 3.17);
+tl.fromTo("#mo05-b", { scale: 1 }, { scale: 1.04, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.17);
+// saída: encolhe e some no corte
+tl.fromTo("#mo05-b", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.75, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

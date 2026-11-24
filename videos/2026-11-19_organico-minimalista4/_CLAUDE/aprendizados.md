@@ -1,2 +1,2 @@
-- [ ] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11
-- [ ] cortes · Checar fatos antes do render final: o ponto 9 ('SUS, convênio ou particular valem igual') foi cortado porque a Lei 605 dá ordem de preferência aos atestados (20/11) · 20/11
+- [x] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11 → perfis/organico/identidade.md (aplicado 23/11)
+- [x] cortes · Checar fatos antes do render final: o ponto 9 ('SUS, convênio ou particular valem igual') foi cortado porque a Lei 605 dá ordem de preferência aos atestados (20/11) · 20/11 → skills/edit-cortes (passo 5) (aplicado 23/11)

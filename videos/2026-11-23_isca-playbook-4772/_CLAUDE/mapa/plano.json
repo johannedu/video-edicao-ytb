@@ -1,0 +1,425 @@
+{
+ "gancho_fim": 5.033,
+ "tipo": "anúncio",
+ "fechamento_inicio": 47.567,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 5.033,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA; em 'cinco problemas' cinco cartas numeradas 1–5 caem viradas em leque; em 'campanha' elas tremem; em 'tem' um '?' pulsa sobre elas",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.0
+    },
+    {
+     "palavra": "cinco",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "problemas",
+     "tempo": 3.1
+    },
+    {
+     "palavra": "campanha",
+     "tempo": 4.2
+    },
+    {
+     "palavra": "tem",
+     "tempo": 4.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 5.033",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "cinco sintomas, qual é o seu?",
+    "camadas": "fundo off-white; meio: cinco cartas; frente: kicker e '?'",
+    "camera_virtual": "deriva lenta para dentro das cartas",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "kicker crava"
+     },
+     {
+      "tempo": 2.8,
+      "o_que": "cartas caem em leque"
+     },
+     {
+      "tempo": 4.7,
+      "o_que": "'?' pulsa"
+     }
+    ],
+    "heroi": "as cinco cartas",
+    "vida": "cartas respirando",
+    "saida": "painel sobe no corte 5,033"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 5.033,
+   "fim": 7.967,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chave inglesa entra sob a legenda em 'digo' e aponta com uma seta em 'onde mexer'",
+   "gatilhos": [
+    {
+     "palavra": "digo",
+     "tempo": 5.5
+    },
+    {
+     "palavra": "momento",
+     "tempo": 6.4
+    },
+    {
+     "palavra": "mexer",
+     "tempo": 7.5
+    }
+   ],
+   "saida": "encolhe e some no corte 7.967",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 7.967,
+   "fim": 11.867,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Contador '1/5' no canto (fica em todos os itens da lista); chip VERMELHO 'Muito clique · pouco contato' com cursor clicando sem parar; em 'página' chip VERDE 'Página ou formulário' (briefing: sintoma vermelho, correção verde)",
+   "gatilhos": [
+    {
+     "palavra": "Um",
+     "tempo": 8.0
+    },
+    {
+     "palavra": "clique",
+     "tempo": 8.7
+    },
+    {
+     "palavra": "contato",
+     "tempo": 9.4
+    },
+    {
+     "palavra": "página",
+     "tempo": 10.4
+    },
+    {
+     "palavra": "formulário",
+     "tempo": 11.3
+    }
+   ],
+   "saida": "o chip sobe e vira o item 1 da lista do mo04",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 11.867,
+   "fim": 18.0,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel com a lista crescendo (item 1 compacto no topo, verde); contador '2/5'; VERMELHO 'Contato barato, fora da área' com pontos caindo fora de um alvo; VERDE 'Promessa ampla demais → ajustar o anúncio', o alvo encolhe e os pontos caem dentro",
+   "gatilhos": [
+    {
+     "palavra": "Dois",
+     "tempo": 11.9
+    },
+    {
+     "palavra": "barato",
+     "tempo": 13.0
+    },
+    {
+     "palavra": "área",
+     "tempo": 14.6
+    },
+    {
+     "palavra": "promessa",
+     "tempo": 16.5
+    },
+    {
+     "palavra": "ampla",
+     "tempo": 17.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 18.0",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo05",
+   "inicio": 18.0,
+   "fim": 23.133,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Contador '3/5'; VERMELHO 'Contato bom, ninguém fala' com telefone tocando sem resposta; VERDE 'Tempo de resposta' com cronômetro",
+   "gatilhos": [
+    {
+     "palavra": "Três",
+     "tempo": 18.1
+    },
+    {
+     "palavra": "bom",
+     "tempo": 19.3
+    },
+    {
+     "palavra": "ninguém",
+     "tempo": 19.9
+    },
+    {
+     "palavra": "tempo",
+     "tempo": 21.8
+    },
+    {
+     "palavra": "resposta",
+     "tempo": 22.5
+    }
+   ],
+   "saida": "encolhe e some no corte 23.133",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 23.133,
+   "fim": 27.933,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: contador '4/5'; VERMELHO 'Reunião marcada, cliente não aparece' (agenda com cadeira vazia); VERDE 'Confirmação' (notificação com ✓)",
+   "gatilhos": [
+    {
+     "palavra": "Quatro",
+     "tempo": 23.2
+    },
+    {
+     "palavra": "reunião",
+     "tempo": 23.8
+    },
+    {
+     "palavra": "aparece",
+     "tempo": 25.6
+    },
+    {
+     "palavra": "confirmação",
+     "tempo": 27.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 27.933",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo07",
+   "inicio": 27.933,
+   "fim": 33.033,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: a lista 1–5 completa; entra o 5: VERMELHO 'Reunião boa, sem contrato' → VERDE 'Proposta'; contador '5/5'",
+   "gatilhos": [
+    {
+     "palavra": "Cinco",
+     "tempo": 28.0
+    },
+    {
+     "palavra": "reunião",
+     "tempo": 28.6
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 30.8
+    },
+    {
+     "palavra": "proposta",
+     "tempo": 32.4
+    }
+   ],
+   "saida": "speed ramp para cima no corte 33.033",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo08",
+   "inicio": 33.033,
+   "fim": 39.2,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: cards de anúncio trocando sem parar em 'troca anúncio'; em 'atendimento' um headset acende como o problema real; em 'gasta mais' um contador de R$ sobe; em 'mesmo lugar' um marcador de posição corre e não sai do lugar",
+   "gatilhos": [
+    {
+     "palavra": "troca",
+     "tempo": 33.3
+    },
+    {
+     "palavra": "anúncio",
+     "tempo": 33.6
+    },
+    {
+     "palavra": "atendimento",
+     "tempo": 35.7
+    },
+    {
+     "palavra": "Gasta",
+     "tempo": 36.6
+    },
+    {
+     "palavra": "lugar",
+     "tempo": 38.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 39.2",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo09",
+   "inicio": 39.2,
+   "fim": 45.133,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Calendário de um mês em que cada dia recebe uma pilha de contratos; em 'mil' o total crava '+1.000 contratos/mês'",
+   "gatilhos": [
+    {
+     "palavra": "aprendemos",
+     "tempo": 39.4
+    },
+    {
+     "palavra": "operação",
+     "tempo": 40.8
+    },
+    {
+     "palavra": "mil",
+     "tempo": 43.5
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 43.7
+    },
+    {
+     "palavra": "meses",
+     "tempo": 44.8
+    }
+   ],
+   "saida": "encolhe e some no corte 45.133",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo10",
+   "inicio": 45.133,
+   "fim": 47.567,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: capa do playbook com 'O diagnóstico *completo*'",
+   "gatilhos": [
+    {
+     "palavra": "diagnóstico",
+     "tempo": 45.3
+    },
+    {
+     "palavra": "completo",
+     "tempo": 45.8
+    },
+    {
+     "palavra": "playbook",
+     "tempo": 47.0
+    }
+   ],
+   "saida": "speed ramp para cima no corte 47.567",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 47.567,
+   "fim": 53.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); formulário que se preenche rápido em 'rapidamente'; selo '100% gratuito'; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "Clica",
+     "tempo": 47.6
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 48.7
+    },
+    {
+     "palavra": "formulário",
+     "tempo": 49.4
+    },
+    {
+     "palavra": "rapidamente",
+     "tempo": 50.0
+    },
+    {
+     "palavra": "gratuita",
+     "tempo": 52.5
+    },
+    {
+     "palavra": "material",
+     "tempo": 53.4
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "um corte por item",
+   "tempo": 8.0,
+   "o_que": "na lista 1–5, alternar aberto/fechado a cada corte (ritmo rápido, briefing)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

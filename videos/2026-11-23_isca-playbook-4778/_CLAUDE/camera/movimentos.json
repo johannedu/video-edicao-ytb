@@ -1,0 +1,98 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "id": "cam01",
+   "tipo": "chega",
+   "desde": 6.7,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo01 saiu (painel sobe e sai no corte 6.7)"
+  },
+  {
+   "id": "cam02",
+   "tipo": "sobe",
+   "de": 6.7,
+   "ate": 11.2,
+   "dy": -50,
+   "nota": "peça embaixo (mo02)"
+  },
+  {
+   "id": "cam03",
+   "tipo": "acelera",
+   "ate": 11.2,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo03)"
+  },
+  {
+   "id": "cam04",
+   "tipo": "chega",
+   "desde": 15.033,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo03 saiu (speed ramp para cima no corte 15.033)"
+  },
+  {
+   "id": "cam05",
+   "tipo": "chega",
+   "desde": 21.467,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo04 saiu (painel sobe e sai no corte 21.467)"
+  },
+  {
+   "id": "cam06",
+   "tipo": "sobe",
+   "de": 21.467,
+   "ate": 25.033,
+   "dy": -50,
+   "nota": "peça embaixo (mo05)"
+  },
+  {
+   "id": "cam07",
+   "tipo": "chega",
+   "desde": 29.533,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo06 saiu (painel sobe e sai no corte 29.533)"
+  },
+  {
+   "id": "cam08",
+   "tipo": "sobe",
+   "de": 29.533,
+   "ate": 32.5,
+   "dy": -50,
+   "nota": "peça embaixo (mo07)"
+  },
+  {
+   "id": "cam09",
+   "tipo": "acelera",
+   "ate": 32.5,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo08)"
+  },
+  {
+   "id": "cam10",
+   "tipo": "chega",
+   "desde": 38.467,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo08 saiu (speed ramp para cima no corte 38.467)"
+  },
+  {
+   "id": "cam11",
+   "tipo": "sobe",
+   "de": 38.467,
+   "ate": 40.933,
+   "dy": -50,
+   "nota": "peça embaixo (mo09)"
+  }
+ ]
+}

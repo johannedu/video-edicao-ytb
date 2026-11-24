@@ -1,0 +1,135 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo01-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo01-c { position: absolute; inset: 0; }
+#mo01-cam { position: absolute; inset: 0; }
+#mo01-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 36px; letter-spacing: 0.14em; color: #245FDE; }
+#mo01-card { position: absolute; left: 50%; top: 290px; width: 780px; height: 400px; margin-left: -390px; z-index: 5; }
+#mo01-hd { position: absolute; left: 40px; right: 40px; top: 30px; height: 80px; display: flex; align-items: center; gap: 22px; }
+#mo01-meta { width: 96px; height: 64px; flex: none; display: block; }
+#mo01-tit { font-weight: 800; font-size: 40px; color: #111; }
+#mo01-ar { margin-left: auto; display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 28px; letter-spacing: 0.08em; color: #245FDE; }
+#mo01-dot { width: 16px; height: 16px; border-radius: 50%; background: #245FDE; box-shadow: 0 0 0 6px rgba(36,95,222,.18); }
+#mo01-sep { position: absolute; left: 40px; right: 40px; top: 128px; height: 3px; background: #EEF1F7; }
+#mo01-lab { position: absolute; left: 44px; top: 156px; font-weight: 700; font-size: 30px; color: rgba(17,17,17,.55); }
+#mo01-num { position: absolute; left: 40px; top: 196px; font-weight: 900; font-size: 116px; letter-spacing: -0.02em; color: #111; line-height: 1; }
+#mo01-bar { position: absolute; left: 44px; right: 44px; top: 340px; height: 18px; border-radius: 9px; background: #E4E9F5; overflow: hidden; }
+#mo01-barf { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #245FDE; border-radius: 9px; }
+.mo01-n { position: absolute; left: 50%; top: 0; width: 230px; height: 116px; margin-left: -115px; z-index: 2; }
+.mo01-n svg { width: 230px; height: 116px; display: block; filter: drop-shadow(0 10px 18px rgba(17,17,17,.18)); }
+.mo01-a { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #6F7380; z-index: 6; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="4.567" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo01-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo01-c">
+    <div id="mo01-k">ADVOGADO TRABALHISTA</div>
+    <div id="mo01-cam">
+      <div class="mo01-n" id="mo01-n1"><svg viewBox="0 0 230 116"><rect x="2" y="2" width="226" height="112" rx="12" fill="#DCE7FF" stroke="#245FDE" stroke-width="3"/><rect x="14" y="14" width="202" height="88" rx="8" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="115" cy="58" r="30" fill="#fff" stroke="#245FDE" stroke-width="3"/><path d="M107 44h16M107 72h16M115 38v40" stroke="#245FDE" stroke-width="5" stroke-linecap="round"/></svg></div>
+      <div class="mo01-n" id="mo01-n2"><svg viewBox="0 0 230 116"><rect x="2" y="2" width="226" height="112" rx="12" fill="#DCE7FF" stroke="#245FDE" stroke-width="3"/><rect x="14" y="14" width="202" height="88" rx="8" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="115" cy="58" r="30" fill="#fff" stroke="#245FDE" stroke-width="3"/><path d="M107 44h16M107 72h16M115 38v40" stroke="#245FDE" stroke-width="5" stroke-linecap="round"/></svg></div>
+      <div class="mo01-n" id="mo01-n3"><svg viewBox="0 0 230 116"><rect x="2" y="2" width="226" height="112" rx="12" fill="#DCE7FF" stroke="#245FDE" stroke-width="3"/><rect x="14" y="14" width="202" height="88" rx="8" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="115" cy="58" r="30" fill="#fff" stroke="#245FDE" stroke-width="3"/><text x="115" y="70" text-anchor="middle" font-family="Creato" font-weight="900" font-size="32" fill="#245FDE">R$</text></svg></div>
+      <div class="mo01-n" id="mo01-n4"><svg viewBox="0 0 230 116"><rect x="2" y="2" width="226" height="112" rx="12" fill="#DCE7FF" stroke="#245FDE" stroke-width="3"/><rect x="14" y="14" width="202" height="88" rx="8" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="115" cy="58" r="30" fill="#fff" stroke="#245FDE" stroke-width="3"/><text x="115" y="70" text-anchor="middle" font-family="Creato" font-weight="900" font-size="32" fill="#245FDE">R$</text></svg></div>
+      <div class="mo01-n" id="mo01-n5"><svg viewBox="0 0 230 116"><rect x="2" y="2" width="226" height="112" rx="12" fill="#DCE7FF" stroke="#245FDE" stroke-width="3"/><rect x="14" y="14" width="202" height="88" rx="8" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="115" cy="58" r="30" fill="#fff" stroke="#245FDE" stroke-width="3"/><text x="115" y="70" text-anchor="middle" font-family="Creato" font-weight="900" font-size="32" fill="#245FDE">R$</text></svg></div>
+      <div id="mo01-cinza"></div>
+      <div id="mo01-card" class="lq-card">
+        <div id="mo01-hd"><img id="mo01-meta" src="assets/img/a04_meta.svg"><div id="mo01-tit">Campanha ativa</div><div id="mo01-ar"><div id="mo01-dot"></div>NO AR</div></div>
+        <div id="mo01-sep"></div>
+        <div id="mo01-lab">Valor investido <span style="margin-left:10px;font-size:28px;padding:0 12px;border-radius:999px;background:rgba(17,17,17,.06);color:rgba(17,17,17,.5)">ilustrativo</span></div>
+        <div id="mo01-num">R$ 0</div>
+        <div id="mo01-bar"><div id="mo01-barf"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.567;
+const mo01fmt = v => "R$ " + Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+// cinzas: partículas com posição fixa (sem sorteio)
+const mo01cz = document.querySelector("#mo01-cinza");
+const mo01pos = [];
+for (let i = 0; i < 48; i++) { const a = document.createElement("div"); a.className = "mo01-a"; a.id = "mo01-a" + i; mo01cz.appendChild(a); }
+// câmera virtual: aproximação lenta no card, o item inteiro
+tl.set("#mo01-cam", { transformOrigin: "540px 500px" }, 0);
+tl.fromTo("#mo01-cam", { scale: 1 }, { scale: 1.06, duration: D, ease: "power1.out" }, 0);
+// frame 0 já em movimento: kicker e card chegando
+tl.fromTo("#mo01-k", { y: -26, opacity: 0.3, filter: "blur(6px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo01-card", { y: 50, scale: 1.08, opacity: 0.4, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0);
+tl.fromTo("#mo01-k", { scale: 1 }, { scale: 1.07, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.8);
+tl.fromTo("#mo01-dot", { scale: 1 }, { scale: 1.35, duration: 0.3, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.2);
+// contador de gasto subindo desde o frame 0; em "campanhas" dispara
+const mo01v = { v: 1240 };
+const mo01up = () => { document.querySelector("#mo01-num").textContent = mo01fmt(mo01v.v); };
+tl.fromTo(mo01v, { v: 1240 }, { v: 6870, duration: 3.9, ease: "none", onUpdate: mo01up }, 0);
+tl.fromTo(mo01v, { v: 6870 }, { v: 18940, duration: 0.35, ease: "power3.in", onUpdate: mo01up, immediateRender: false }, 3.95);
+tl.set("#mo01-barf", { transformOrigin: "0% 50%" }, 0);
+tl.fromTo("#mo01-barf", { scaleX: 0.08 }, { scaleX: 0.36, duration: 3.9, ease: "none" }, 0);
+tl.fromTo("#mo01-barf", { scaleX: 0.36 }, { scaleX: 0.98, duration: 0.35, ease: "power3.in", immediateRender: false }, 3.95);
+tl.fromTo("#mo01-num", { scale: 1 }, { scale: 1.06, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.15);
+tl.set("#mo01-num", { transformOrigin: "0% 50%" }, 4.15);
+// cédulas entram no card (sobem por baixo e somem atrás dele)
+[["#mo01-n1", -250, 0.0, 6], ["#mo01-n2", 230, 0.45, -5]].forEach(([s, x, t, r]) => {
+  tl.fromTo(s, { x: x, y: 980, rotation: r, opacity: 1 }, { x: x * 0.4, y: 560, rotation: 0, duration: 0.9, ease: "power2.in" }, t);
+});
+// em "queimamos": três cédulas no caminho viram cinza e se desfazem
+const mo01b = [["#mo01-n3", -260, 0.95, 7, 770], ["#mo01-n4", 0, 1.15, -4, 800], ["#mo01-n5", 260, 1.35, 5, 775]];
+mo01b.forEach(([s, x, t, r, yf]) => {
+  tl.fromTo(s, { x: x, y: 980, rotation: r * 2, opacity: 1 }, { x: x, y: yf, rotation: r, duration: 2.3 - t, ease: "power2.out" }, t);
+  tl.fromTo(s, { filter: "grayscale(0) brightness(1)" }, { filter: "grayscale(1) brightness(0.72)", duration: 0.18, ease: "power2.out" }, 2.3);
+  tl.fromTo(s, { opacity: 1, scale: 1, y: yf }, { opacity: 0, scale: 0.85, y: yf - 50, duration: 0.55, ease: "power2.in", immediateRender: false }, 2.48);
+});
+// partículas de cinza sobem do lugar de cada cédula
+for (let i = 0; i < 48; i++) {
+  const k = i % 3, cx = 540 + mo01b[k][1] + ((i * 53) % 200) - 100, cy = mo01b[k][4] + 20 + ((i * 29) % 80);
+  const s = 0.6 + ((i * 7) % 10) / 10, dy = 50 + ((i * 41) % 90), dx = ((i * 17) % 60) - 30;
+  const el = document.querySelector("#mo01-a" + i); el.style.left = cx + "px"; el.style.top = cy + "px";
+  tl.fromTo("#mo01-a" + i, { x: 0, y: 0, scale: s, opacity: 0 }, { x: dx, y: -dy, opacity: 0.85, duration: 0.3, ease: "power2.out" }, 2.42 + (i % 6) * 0.03);
+  tl.fromTo("#mo01-a" + i, { opacity: 0.85 }, { opacity: 0, x: dx * 1.6, y: -dy - 50, duration: 0.8, ease: "power1.in", immediateRender: false }, 2.72 + (i % 6) * 0.03);
+}
+// saída: o conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo01-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

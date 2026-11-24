@@ -1,0 +1,61 @@
+<style>
+#mo07-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo07-c { position: absolute; inset: 0; }
+#mo07-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #fff; }
+#mo07-g { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; }
+#mo07-card { position: absolute; left: 110px; top: 290px; width: 470px; height: 210px; padding: 22px 30px; }
+#mo07-num { font-weight: 900; font-size: 104px; line-height: 1; letter-spacing: -0.03em; color: #245FDE; }
+#mo07-lab { margin-top: 10px; font-size: 40px; color: #111; white-space: nowrap; }
+#mo07-lab .lq-g { color: #245FDE; font-size: 46px; }
+#mo07-lab b { font-weight: 800; }
+.mo07-luz { position: absolute; left: -40%; top: -10%; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(36,95,222,.12), transparent); transform: skewX(-18deg); }
+#mo07-ant { position: absolute; left: 120px; top: 872px; font-weight: 800; font-size: 30px; letter-spacing: 0.1em; color: rgba(255,255,255,.65); }
+#mo07-hj { position: absolute; left: 800px; width: 140px; top: 872px; text-align: right; font-weight: 900; font-size: 30px; letter-spacing: 0.1em; color: #fff; }
+#mo07-pt { position: absolute; left: 930px; top: 380px; width: 44px; height: 44px; margin-left: -22px; margin-top: -22px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 12px rgba(255,255,255,.25), 0 0 30px rgba(255,255,255,.7); }
+</style>
+<markup>
+<div id="mo07-p">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo07-c">
+    <div id="mo07-k">HOJE, UMA DAS NOSSAS OPERAÇÕES</div>
+    <svg id="mo07-g" viewBox="0 0 1080 960">
+      <g stroke="rgba(255,255,255,.16)" stroke-width="2">
+        <line x1="120" y1="560" x2="960" y2="560"/><line x1="120" y1="700" x2="960" y2="700"/><line x1="120" y1="840" x2="960" y2="840"/>
+      </g>
+      <path id="mo07-l1" opacity="0" d="M120 800 L180 780 L230 815 L290 790 L340 822 L400 800 L450 818 L500 796" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+      <path id="mo07-l2" opacity="0" d="M500 796 C600 780 680 740 760 640 S880 430 930 380" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+    </svg>
+    <div id="mo07-pt"></div>
+    <div id="mo07-ant">ANTES</div>
+    <div id="mo07-hj">HOJE</div>
+    <div id="mo07-card" class="lq-card"><div id="mo07-num">+0</div><div id="mo07-lab"><span class="lq-g">contratos</span> <b>todo mês</b></div><div class="mo07-luz"></div></div>
+  </div>
+</div>
+</markup>
+<script>
+// "Hoje": kicker e o começo baixo da linha (os erros)
+tl.fromTo("#mo07-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.07);
+tl.fromTo(["#mo07-ant", "#mo07-hj"], { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out", stagger: 0.05 }, 0.1);
+tl.fromTo("#mo07-l1", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 0.1);
+tl.fromTo("#mo07-l2", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 1.37);
+tl.fromTo("#mo07-l1", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 1.1, ease: "power2.out" }, 0.1);
+tl.fromTo("#mo07-card", { y: 40, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.3);
+// "operações": a linha decola e o contador acelera até travar em +1.000 no "mil"
+tl.fromTo("#mo07-l2", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 1.4, ease: "power3.in" }, 1.37);
+const mo07n = { v: 0 };
+tl.fromTo(mo07n, { v: 0 }, { v: 1000, duration: 1.4, ease: "power3.in", onUpdate: () => {
+  document.querySelector("#mo07-num").textContent = "+" + Math.round(mo07n.v).toLocaleString("pt-BR");
+} }, 1.37);
+tl.fromTo("#mo07-pt", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(2.6)" }, 2.77);
+tl.fromTo("#mo07-num", { scale: 1 }, { scale: 1.1, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.77);
+tl.set("#mo07-num", { transformOrigin: "0% 50%" }, 2.77);
+tl.fromTo(".mo07-luz", { x: 0 }, { x: 900, duration: 0.6, ease: "power2.out" }, 2.8);
+tl.fromTo("#mo07-hj", { scale: 1 }, { scale: 1.2, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.8);
+// vida: o ponto respira no topo
+tl.fromTo("#mo07-pt", { scale: 1 }, { scale: 1.15, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 3.2);
+// "meses": "todo mês" pulsa
+tl.set("#mo07-lab", { transformOrigin: "0% 50%" }, 4.17);
+tl.fromTo("#mo07-lab", { scale: 1 }, { scale: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out" }, 4.17);
+// saída: conteúdo sobe
+tl.fromTo("#mo07-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

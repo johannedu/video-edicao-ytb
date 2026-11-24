@@ -1,1 +1,1 @@
-- [ ] som · música de fundo "MUITO baixa" no minimalista a −18 dB: Johann pediu o dobro ("de 10 para 20") → subiu para −12 dB nos 9 do lote 20/11; o estilo-som.md do minimalista ainda diz −18 · 20/11
+- [x] som · música de fundo "MUITO baixa" no minimalista a −18 dB: Johann pediu o dobro ("de 10 para 20") → subiu para −12 dB nos 9 do lote 20/11; o estilo-som.md do minimalista ainda diz −18 · 20/11 → perfis/minimalista/estilo-som.md (−12 dB) (aplicado 23/11)

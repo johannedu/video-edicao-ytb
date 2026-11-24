@@ -1,0 +1,3172 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo09-capa\" for rotation between 2.20s and 2.57s.",
+        "selector": "#mo09-capa",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4769\\_CLAUDE\\motion\\hf\\compositions\\mo09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 11
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 35,
+    "infoCount": 21,
+    "findings": [
+      {
+        "selector": "#mo01-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 195.95,
+          "y": 196,
+          "width": 688.08,
+          "height": 52
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 195.95,
+          "top": 196,
+          "right": 884.03,
+          "bottom": 248,
+          "width": 688.08,
+          "height": 52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ADVOGADO TRABALHISTA",
+        "message": "<div> \"ADVOGADO TRABALHISTA\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 795.04,
+          "y": -77.07,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 795.04,
+          "top": -77.07,
+          "right": 828.55,
+          "bottom": -10.91,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<span> \"2\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 797.01,
+          "y": -12.98,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 797.01,
+          "top": -12.98,
+          "right": 826.62,
+          "bottom": 53.18,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "7",
+        "message": "<span> \"7\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.4,
+          "y": 51.1,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 794.4,
+          "top": 51.1,
+          "right": 829.26,
+          "bottom": 117.26,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3",
+        "message": "<span> \"3\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.38,
+          "y": 115.18,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 794.38,
+          "top": 115.18,
+          "right": 829.35,
+          "bottom": 181.34,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "8",
+        "message": "<span> \"8\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 800.31,
+          "y": 179.27,
+          "width": 23.13,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 800.31,
+          "top": 179.27,
+          "right": 823.44,
+          "bottom": 245.43,
+          "width": 23.13,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1",
+        "message": "<span> \"1\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c1 > span:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.32,
+          "y": 243.35,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 794.32,
+          "top": 243.35,
+          "right": 829.52,
+          "bottom": 309.51,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "6",
+        "message": "<span> \"6\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.87,
+          "y": -68.11,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 833.87,
+          "top": -68.11,
+          "right": 868.27,
+          "bottom": -1.95,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5",
+        "message": "<span> \"5\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 839.52,
+          "y": -4.03,
+          "width": 23.14,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 839.52,
+          "top": -4.03,
+          "right": 862.66,
+          "bottom": 62.13,
+          "width": 23.14,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1",
+        "message": "<span> \"1\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.63,
+          "y": 60.05,
+          "width": 34.97,
+          "height": 66.17
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 833.63,
+          "top": 60.05,
+          "right": 868.6,
+          "bottom": 126.22,
+          "width": 34.97,
+          "height": 66.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "8",
+        "message": "<span> \"8\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.7,
+          "y": 124.14,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 833.7,
+          "top": 124.14,
+          "right": 868.56,
+          "bottom": 190.3,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3",
+        "message": "<span> \"3\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.58,
+          "y": 188.22,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 833.58,
+          "top": 188.22,
+          "right": 868.78,
+          "bottom": 254.38,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "6",
+        "message": "<span> \"6\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c2 > span:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.6,
+          "y": 252.3,
+          "width": 36.86,
+          "height": 66.17
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 833.6,
+          "top": 252.3,
+          "right": 870.46,
+          "bottom": 318.47,
+          "width": 36.86,
+          "height": 66.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "0",
+        "message": "<span> \"0\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.87,
+          "y": -56.18,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.87,
+          "top": -56.18,
+          "right": 907.84,
+          "bottom": 9.98,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "8",
+        "message": "<span> \"8\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.94,
+          "y": 7.9,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.94,
+          "top": 7.9,
+          "right": 907.8,
+          "bottom": 74.06,
+          "width": 34.86,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3",
+        "message": "<span> \"3\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.82,
+          "y": 71.98,
+          "width": 35.19,
+          "height": 66.17
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.82,
+          "top": 71.98,
+          "right": 908.01,
+          "bottom": 138.15,
+          "width": 35.19,
+          "height": 66.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "6",
+        "message": "<span> \"6\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 878.85,
+          "y": 136.07,
+          "width": 23.13,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 878.85,
+          "top": 136.07,
+          "right": 901.98,
+          "bottom": 202.23,
+          "width": 23.13,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1",
+        "message": "<span> \"1\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.86,
+          "y": 200.15,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.86,
+          "top": 200.15,
+          "right": 908.06,
+          "bottom": 266.31,
+          "width": 35.2,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "9",
+        "message": "<span> \"9\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.88,
+          "y": 264.23,
+          "width": 35.75,
+          "height": 66.17
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.88,
+          "top": 264.23,
+          "right": 908.63,
+          "bottom": 330.4,
+          "width": 35.75,
+          "height": 66.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4",
+        "message": "<span> \"4\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 873.73,
+          "y": 328.32,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 873.73,
+          "top": 328.32,
+          "right": 907.24,
+          "bottom": 394.48,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<span> \"2\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(8)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 873.3,
+          "y": 392.4,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 873.3,
+          "top": 392.4,
+          "right": 907.7,
+          "bottom": 458.56,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5",
+        "message": "<span> \"5\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(9)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.94,
+          "y": 456.48,
+          "width": 36.86,
+          "height": 66.17
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 872.94,
+          "top": 456.48,
+          "right": 909.8,
+          "bottom": 522.65,
+          "width": 36.86,
+          "height": 66.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "0",
+        "message": "<span> \"0\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo01-c3 > span:nth-of-type(10)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 875.74,
+          "y": 520.57,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "time": 2.646,
+        "rect": {
+          "left": 875.74,
+          "top": 520.57,
+          "right": 905.35,
+          "bottom": 586.73,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "7",
+        "message": "<span> \"7\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "selector": "#mo02-l1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 173.61,
+          "y": 211,
+          "width": 732.77,
+          "height": 93
+        },
+        "time": 7.939,
+        "rect": {
+          "left": 173.61,
+          "top": 211,
+          "right": 906.38,
+          "bottom": 304,
+          "width": 732.77,
+          "height": 93
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Onde o seu anúncio",
+        "message": "<div> \"Onde o seu anúncio\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.939,
+        "lastSeen": 7.939,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.939
+        ]
+      },
+      {
+        "selector": "#mo04-num",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 70,
+          "y": 126,
+          "width": 147.23,
+          "height": 387
+        },
+        "time": 13.231,
+        "rect": {
+          "left": 70,
+          "top": 126,
+          "right": 217.23,
+          "bottom": 513,
+          "width": 147.23,
+          "height": 387
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4",
+        "message": "<div> \"4\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.231,
+        "lastSeen": 13.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.231
+        ]
+      },
+      {
+        "selector": "#mo04-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 280,
+          "y": 214,
+          "width": 447.23,
+          "height": 38
+        },
+        "time": 13.231,
+        "rect": {
+          "left": 280,
+          "top": 214,
+          "right": 727.23,
+          "bottom": 252,
+          "width": 447.23,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PÁGINA DO PLAYBOOK",
+        "message": "<div> \"PÁGINA DO PLAYBOOK\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.231,
+        "lastSeen": 13.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.231
+        ]
+      },
+      {
+        "selector": "#mo04-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 280,
+          "y": 259,
+          "width": 337.19,
+          "height": 117.59
+        },
+        "time": 13.231,
+        "rect": {
+          "left": 280,
+          "top": 259,
+          "right": 617.19,
+          "bottom": 376.59,
+          "width": 337.19,
+          "height": 117.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "O painel mínimode decisão",
+        "message": "<div> \"O painel mínimode decisão\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.231,
+        "lastSeen": 13.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.231
+        ]
+      },
+      {
+        "selector": "#mo05-num",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 70,
+          "y": 115,
+          "width": 155.89,
+          "height": 410
+        },
+        "time": 18.524,
+        "rect": {
+          "left": 70,
+          "top": 115,
+          "right": 225.89,
+          "bottom": 525,
+          "width": 155.89,
+          "height": 410
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "6",
+        "message": "<div> \"6\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.524,
+        "lastSeen": 23.817,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          18.524,
+          23.817
+        ]
+      },
+      {
+        "selector": "#mo05-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 300,
+          "y": 222,
+          "width": 447.23,
+          "height": 38
+        },
+        "time": 18.524,
+        "rect": {
+          "left": 300,
+          "top": 222,
+          "right": 747.23,
+          "bottom": 260,
+          "width": 447.23,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PÁGINA DO PLAYBOOK",
+        "message": "<div> \"PÁGINA DO PLAYBOOK\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.524,
+        "lastSeen": 23.817,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          18.524,
+          23.817
+        ]
+      },
+      {
+        "selector": "#mo05-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 300,
+          "y": 267,
+          "width": 525.92,
+          "height": 129
+        },
+        "time": 18.524,
+        "rect": {
+          "left": 300,
+          "top": 267,
+          "right": 825.92,
+          "bottom": 396,
+          "width": 525.92,
+          "height": 129
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Semana 1Reconstruir o caminho",
+        "message": "<div> \"Semana 1Reconstruir o caminho\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.524,
+        "lastSeen": 23.817,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          18.524,
+          23.817
+        ]
+      },
+      {
+        "selector": "#mo06-num",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 50,
+          "y": 127,
+          "width": 259.39,
+          "height": 376
+        },
+        "time": 29.109,
+        "rect": {
+          "left": 50,
+          "top": 127,
+          "right": 309.39,
+          "bottom": 503,
+          "width": 259.39,
+          "height": 376
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "12",
+        "message": "<div> \"12\" is outside the safe area: TikTok (left and top edges), Instagram Reels (left and top edges), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.109,
+        "lastSeen": 29.109,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.109
+        ]
+      },
+      {
+        "selector": "#mo06-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 400,
+          "y": 214,
+          "width": 447.23,
+          "height": 38
+        },
+        "time": 29.109,
+        "rect": {
+          "left": 400,
+          "top": 214,
+          "right": 847.23,
+          "bottom": 252,
+          "width": 447.23,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PÁGINA DO PLAYBOOK",
+        "message": "<div> \"PÁGINA DO PLAYBOOK\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.109,
+        "lastSeen": 29.109,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.109
+        ]
+      },
+      {
+        "selector": "#mo06-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 400,
+          "y": 259,
+          "width": 469.86,
+          "height": 117.59
+        },
+        "time": 29.109,
+        "rect": {
+          "left": 400,
+          "top": 259,
+          "right": 869.86,
+          "bottom": 376.59,
+          "width": 469.86,
+          "height": 117.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Revisão de conversas comerciais",
+        "message": "<div> \"Revisão de conversas comerciais\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.109,
+        "lastSeen": 29.109,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.109
+        ]
+      },
+      {
+        "selector": "#mo09-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 334.3,
+          "y": 196,
+          "width": 411.4,
+          "height": 40
+        },
+        "time": 39.694,
+        "rect": {
+          "left": 334.3,
+          "top": 196,
+          "right": 745.7,
+          "bottom": 236,
+          "width": 411.4,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NOSSA ADVOCACIA",
+        "message": "<div> \"NOSSA ADVOCACIA\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.694,
+        "lastSeen": 39.694,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.694
+        ]
+      },
+      {
+        "selector": "#mo10-f3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 285,
+          "y": 1249,
+          "width": 91.17,
+          "height": 34
+        },
+        "time": 44.987,
+        "rect": {
+          "left": 285,
+          "top": 1249,
+          "right": 376.17,
+          "bottom": 1283,
+          "width": 91.17,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Cidade",
+        "message": "<span> \"Cidade\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 44.987,
+        "lastSeen": 44.987,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.987
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 795.04,
+          "top": -77.07,
+          "right": 828.55,
+          "bottom": -10.91,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "containerSelector": "#root",
+        "text": "2",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 77.07
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 795.04,
+          "y": -77.07,
+          "width": 33.51,
+          "height": 66.16
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 797.01,
+          "top": -12.98,
+          "right": 826.62,
+          "bottom": 53.18,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "containerSelector": "#root",
+        "text": "7",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 12.98
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 797.01,
+          "y": -12.98,
+          "width": 29.61,
+          "height": 66.16
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1 > span:nth-of-type(9)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 795.21,
+          "top": 448.01,
+          "right": 828.73,
+          "bottom": 488.32,
+          "width": 33.52,
+          "height": 40.31
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(3)",
+        "text": "2",
+        "fixHint": "Text is 34px x 40px inside 35px x 64px and overflows by up to 14px; increase the container height to at least ~78px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 794.39,
+          "top": 461.71,
+          "right": 829.56,
+          "bottom": 525.81,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "top": 13.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 795.21,
+          "y": 448.01,
+          "width": 33.52,
+          "height": 40.31
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1 > span:nth-of-type(10)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 794.41,
+          "top": 513.12,
+          "right": 830.15,
+          "bottom": 552.4,
+          "width": 35.74,
+          "height": 39.28
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(3)",
+        "text": "4",
+        "fixHint": "Text is 36px x 39px inside 35px x 64px and overflows by up to 27px; increase the container height to at least ~91px or shrink font-size from 54px to ~53px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 794.39,
+          "top": 461.71,
+          "right": 829.56,
+          "bottom": 525.81,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "bottom": 26.59
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.41,
+          "y": 513.12,
+          "width": 35.74,
+          "height": 39.28
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 833.87,
+          "top": -68.11,
+          "right": 868.27,
+          "bottom": -1.95,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "containerSelector": "#root",
+        "text": "5",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 68.11
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.87,
+          "y": -68.11,
+          "width": 34.4,
+          "height": 66.16
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 839.52,
+          "top": -4.03,
+          "right": 862.66,
+          "bottom": 62.13,
+          "width": 23.14,
+          "height": 66.16
+        },
+        "containerSelector": "#root",
+        "text": "1",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 4.03
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 839.52,
+          "y": -4.03,
+          "width": 23.14,
+          "height": 66.16
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2 > span:nth-of-type(9)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 834.49,
+          "top": 456.96,
+          "right": 868,
+          "bottom": 497.28,
+          "width": 33.51,
+          "height": 40.32
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(4)",
+        "text": "2",
+        "fixHint": "Text is 34px x 40px inside 35px x 64px and overflows by up to 5px; increase the container height to at least ~69px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 833.67,
+          "top": 461.7,
+          "right": 868.83,
+          "bottom": 525.8,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "top": 4.74
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 834.49,
+          "y": 456.96,
+          "width": 33.51,
+          "height": 40.32
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2 > span:nth-of-type(10)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 833.69,
+          "top": 521.04,
+          "right": 868.88,
+          "bottom": 562.4,
+          "width": 35.19,
+          "height": 41.36
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(4)",
+        "text": "9",
+        "fixHint": "Text is 35px x 41px inside 35px x 64px and overflows by up to 37px; increase the container height to at least ~101px or shrink font-size from 54px to ~54px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 833.67,
+          "top": 461.7,
+          "right": 868.83,
+          "bottom": 525.8,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "bottom": 36.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.69,
+          "y": 521.04,
+          "width": 35.19,
+          "height": 41.36
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c3 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 872.87,
+          "top": -56.18,
+          "right": 907.84,
+          "bottom": 9.98,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "containerSelector": "#root",
+        "text": "8",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 56.18
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.87,
+          "y": -56.18,
+          "width": 34.97,
+          "height": 66.16
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 794.21,
+          "top": -76.03,
+          "right": 829.57,
+          "bottom": 564.81,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(3)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 794.39,
+          "top": 461.71,
+          "right": 829.56,
+          "bottom": 525.81,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "top": 537.74,
+          "bottom": 39
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.21,
+          "y": -76.03,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 833.49,
+          "top": -67.08,
+          "right": 868.85,
+          "bottom": 573.77,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(4)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 833.67,
+          "top": 461.7,
+          "right": 868.83,
+          "bottom": 525.8,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "top": 528.78,
+          "bottom": 47.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.49,
+          "y": -67.08,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 872.78,
+          "top": -55.15,
+          "right": 908.13,
+          "bottom": 585.7,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(5)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 872.95,
+          "top": 461.69,
+          "right": 908.11,
+          "bottom": 525.78,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "overflow": {
+          "top": 516.84,
+          "bottom": 59.92
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.78,
+          "y": -55.15,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c1",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 794.21,
+          "top": -76.03,
+          "right": 829.57,
+          "bottom": 564.81,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(3)",
+        "text": "2 7 3 8 1 6 9 5 2 4",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 794.39,
+          "top": 461.71,
+          "right": 829.56,
+          "bottom": 525.81,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 794.21,
+          "y": -76.03,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c2",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 833.49,
+          "top": -67.08,
+          "right": 868.85,
+          "bottom": 573.77,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(4)",
+        "text": "5 1 8 3 6 0 4 7 2 9",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 833.67,
+          "top": 461.7,
+          "right": 868.83,
+          "bottom": 525.8,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 833.49,
+          "y": -67.08,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 2.646,
+        "selector": "#mo01-c3",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 872.78,
+          "top": -55.15,
+          "right": 908.13,
+          "bottom": 585.7,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "containerSelector": "#mo01-fr > div:nth-of-type(5)",
+        "text": "8 3 6 1 9 4 2 5 0 7",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 872.95,
+          "top": 461.69,
+          "right": 908.11,
+          "bottom": 525.78,
+          "width": 35.16,
+          "height": 64.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.78,
+          "y": -55.15,
+          "width": 35.35,
+          "height": 640.84
+        },
+        "firstSeen": 2.646,
+        "lastSeen": 2.646,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.646
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.231,
+        "selector": "#mo04-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -40.32,
+          "top": -352.4,
+          "right": 1120.32,
+          "bottom": 1289.5,
+          "width": 1160.64,
+          "height": 1641.9
+        },
+        "containerSelector": "#mo04-w",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 30,
+          "top": 450,
+          "right": 1050,
+          "bottom": 920,
+          "width": 1020,
+          "height": 470
+        },
+        "overflow": {
+          "left": 70.32,
+          "right": 70.32,
+          "top": 802.4,
+          "bottom": 369.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": -40.32,
+          "y": -352.4,
+          "width": 1160.64,
+          "height": 1641.9
+        },
+        "firstSeen": 13.231,
+        "lastSeen": 13.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.231
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 13.231,
+        "selector": "#mo04-cam",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -40.32,
+          "top": -352.4,
+          "right": 1120.32,
+          "bottom": 1289.5,
+          "width": 1160.64,
+          "height": 1641.9
+        },
+        "containerSelector": "#mo04-w",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 30,
+          "top": 450,
+          "right": 1050,
+          "bottom": 920,
+          "width": 1020,
+          "height": 470
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": -40.32,
+          "y": -352.4,
+          "width": 1160.64,
+          "height": 1641.9
+        },
+        "firstSeen": 13.231,
+        "lastSeen": 13.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.231
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 18.524,
+        "selector": "#mo05-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 48.96,
+          "top": 476.01,
+          "right": 1031.04,
+          "bottom": 1865.31,
+          "width": 982.08,
+          "height": 1389.3
+        },
+        "containerSelector": "#mo05-w",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 40,
+          "top": 470,
+          "right": 1040,
+          "bottom": 1340,
+          "width": 1000,
+          "height": 870
+        },
+        "overflow": {
+          "bottom": 525.31
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 48.96,
+          "y": 476.01,
+          "width": 982.08,
+          "height": 1389.3
+        },
+        "firstSeen": 18.524,
+        "lastSeen": 23.817,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          18.524,
+          23.817
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 23.817,
+        "selector": "#mo05-cam",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -788.58,
+          "top": -438.54,
+          "right": 1175.28,
+          "bottom": 2339.63,
+          "width": 1963.86,
+          "height": 2778.18
+        },
+        "containerSelector": "#mo05-w",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 40,
+          "top": 470,
+          "right": 1040,
+          "bottom": 1340,
+          "width": 1000,
+          "height": 870
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": -788.58,
+          "y": -438.54,
+          "width": 1963.86,
+          "height": 2778.18
+        },
+        "firstSeen": 23.817,
+        "lastSeen": 23.817,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.817
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 29.109,
+        "selector": "#mo06-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -242.77,
+          "top": -631.41,
+          "right": 1605.18,
+          "bottom": 1982.79,
+          "width": 1847.95,
+          "height": 2614.2
+        },
+        "containerSelector": "#mo06-w",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 30,
+          "top": 450,
+          "right": 1050,
+          "bottom": 920,
+          "width": 1020,
+          "height": 470
+        },
+        "overflow": {
+          "left": 272.77,
+          "right": 555.18,
+          "top": 1081.41,
+          "bottom": 1062.79
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": -242.77,
+          "y": -631.41,
+          "width": 1847.95,
+          "height": 2614.2
+        },
+        "firstSeen": 29.109,
+        "lastSeen": 29.109,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.109
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 29.109,
+        "selector": "#mo06-cam",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -242.77,
+          "top": -631.41,
+          "right": 1605.18,
+          "bottom": 1982.79,
+          "width": 1847.95,
+          "height": 2614.2
+        },
+        "containerSelector": "#mo06-w",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 30,
+          "top": 450,
+          "right": 1050,
+          "bottom": 920,
+          "width": 1020,
+          "height": 470
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": -242.77,
+          "y": -631.41,
+          "width": 1847.95,
+          "height": 2614.2
+        },
+        "firstSeen": 29.109,
+        "lastSeen": 29.109,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.109
+        ]
+      }
+    ],
+    "duration": 47.633,
+    "samples": [
+      2.646,
+      7.939,
+      13.231,
+      18.524,
+      23.817,
+      29.109,
+      34.402,
+      39.694,
+      44.987
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 56,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.646,
+      13.231,
+      23.817,
+      34.402,
+      44.987
+    ],
+    "checked": 42,
+    "passed": 42
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 18,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 48 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"8\" (1 word) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "8",
+        "selector": "#mo01-c3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 856.98,
+          "y": 491.11,
+          "width": 37.610000000000014,
+          "height": 38.5
+        },
+        "time": 2.136,
+        "words": 1,
+        "seconds": 0.132,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 39
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"8\" (1 word) is on screen 0.06 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "8",
+        "selector": "#mo01-c1 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 779.62,
+          "y": 484.26,
+          "width": 37.710000000000036,
+          "height": 39.58000000000004
+        },
+        "time": 2.205,
+        "words": 1,
+        "seconds": 0.062,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"1\" (1 word) is on screen 0.07 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "1",
+        "selector": "#mo01-c1 > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 779.85,
+          "y": 519.28,
+          "width": 28.5,
+          "height": 31.07000000000005
+        },
+        "time": 2.236,
+        "words": 1,
+        "seconds": 0.07,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"8\" (1 word) is on screen 0.03 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "8",
+        "selector": "#mo01-c2 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 816.7,
+          "y": 487.68,
+          "width": 39.25999999999999,
+          "height": 57.19
+        },
+        "time": 2.236,
+        "words": 1,
+        "seconds": 0.031,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"3\" (1 word) is on screen 0.07 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "3",
+        "selector": "#mo01-c3 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 854.44,
+          "y": 524.54,
+          "width": 37.02999999999997,
+          "height": 32.65999999999997
+        },
+        "time": 2.236,
+        "words": 1,
+        "seconds": 0.07,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0\" (1 word) is on screen 0.06 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0",
+        "selector": "#mo01-c2 > span:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 832.61,
+          "y": 457.81,
+          "width": 35.799999999999955,
+          "height": 56.04000000000002
+        },
+        "time": 2.338,
+        "words": 1,
+        "seconds": 0.063,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": 0.97,
+            "heightPx": 56
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"9\" (1 word) is on screen 0.07 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "9",
+        "selector": "#mo01-c1 > span:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 793.77,
+          "y": 466.03,
+          "width": 35.690000000000055,
+          "height": 56.440000000000055
+        },
+        "time": 2.369,
+        "words": 1,
+        "seconds": 0.07,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": 0.97,
+            "heightPx": 56
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"9\" (1 word) is on screen 0.03 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "9",
+        "selector": "#mo01-c3 > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 871.56,
+          "y": 457.23,
+          "width": 35.67999999999995,
+          "height": 53.51999999999998
+        },
+        "time": 2.369,
+        "words": 1,
+        "seconds": 0.031,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": 0.97,
+            "heightPx": 54
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"5\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "5",
+        "selector": "#mo01-c1 > span:nth-of-type(8)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 792.77,
+          "y": 463.47,
+          "width": 34.52999999999997,
+          "height": 56.85000000000002
+        },
+        "time": 2.439,
+        "words": 1,
+        "seconds": 0.102,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.868,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"2\" (1 word) is on screen 0.06 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "2",
+        "selector": "#mo01-c3 > span:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 871.38,
+          "y": 463.84,
+          "width": 33.64999999999998,
+          "height": 57.11999999999995
+        },
+        "time": 2.439,
+        "words": 1,
+        "seconds": 0.063,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.868,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"7\" (1 word) is on screen 0.10 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "7",
+        "selector": "#mo01-c2 > span:nth-of-type(8)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 834.11,
+          "y": 482,
+          "width": 29.75999999999999,
+          "height": 45.59000000000003
+        },
+        "time": 2.471,
+        "words": 1,
+        "seconds": 0.102,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 46
+          },
+          {
+            "time": 2.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.743,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.868,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"2\" (1 word) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "2",
+        "selector": "#mo01-c1 > span:nth-of-type(9)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 795.01,
+          "y": 461.65,
+          "width": 33.51999999999998,
+          "height": 51.64999999999998
+        },
+        "time": 2.502,
+        "words": 1,
+        "seconds": 0.202,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": 1,
+            "heightPx": 9
+          },
+          {
+            "time": 2.619,
+            "opacity": 1,
+            "heightPx": 52
+          },
+          {
+            "time": 2.743,
+            "opacity": 1,
+            "heightPx": 16
+          },
+          {
+            "time": 2.868,
+            "opacity": 1,
+            "heightPx": 3
+          },
+          {
+            "time": 2.993,
+            "opacity": 1,
+            "heightPx": 1
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"2\" (1 word) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "2",
+        "selector": "#mo01-c2 > span:nth-of-type(9)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 834.26,
+          "y": 461.62,
+          "width": 33.51999999999998,
+          "height": 63.27999999999997
+        },
+        "time": 2.541,
+        "words": 1,
+        "seconds": 0.163,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.743,
+            "opacity": 1,
+            "heightPx": 20
+          },
+          {
+            "time": 2.868,
+            "opacity": 1,
+            "heightPx": 3
+          },
+          {
+            "time": 2.993,
+            "opacity": 1,
+            "heightPx": 1
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0\" (1 word) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0",
+        "selector": "#mo01-c3 > span:nth-of-type(9)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 872.69,
+          "y": 474.23,
+          "width": 35.14999999999998,
+          "height": 51.39999999999998
+        },
+        "time": 2.572,
+        "words": 1,
+        "seconds": 0.163,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 2.244,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.369,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.494,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.619,
+            "opacity": 1,
+            "heightPx": 51
+          },
+          {
+            "time": 2.743,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 2.868,
+            "opacity": 1,
+            "heightPx": 4
+          },
+          {
+            "time": 2.993,
+            "opacity": 1,
+            "heightPx": 1
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"todo mês\" (2 words) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "todo mês",
+        "selector": "#mo09-mes",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 728.97,
+          "y": 457.56,
+          "width": 142.04999999999995,
+          "height": 39.889999999999986
+        },
+        "time": 42.567,
+        "words": 2,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 42.271,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.396,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.521,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.645,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 42.77,
+            "opacity": 1,
+            "heightPx": 38
+          },
+          {
+            "time": 42.895,
+            "opacity": 0.8,
+            "heightPx": 38
+          },
+          {
+            "time": 43.019,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.144,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.269,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"GRATUITO\" (1 word) is on screen 0.96 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "GRATUITO",
+        "selector": "#mo10-c1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 486.8,
+          "y": 1139.69,
+          "width": 178.46999999999997,
+          "height": 43.61999999999989
+        },
+        "time": 46.674,
+        "words": 1,
+        "seconds": 0.963,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 46.386,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.511,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.635,
+            "opacity": 0.31,
+            "heightPx": 37
+          },
+          {
+            "time": 46.76,
+            "opacity": 1,
+            "heightPx": 44
+          },
+          {
+            "time": 46.885,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.01,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.134,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 47.259,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.384,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.508,
+            "opacity": 1,
+            "heightPx": 43
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"22 PÁGINAS\" (2 words) is on screen 0.87 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "22 PÁGINAS",
+        "selector": "#mo10-c2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo10.html",
+        "bbox": {
+          "x": 483.28,
+          "y": 1229.45,
+          "width": 210.28999999999996,
+          "height": 44.09999999999991
+        },
+        "time": 46.768,
+        "words": 2,
+        "seconds": 0.869,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 46.511,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.635,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.76,
+            "opacity": 0.31,
+            "heightPx": 37
+          },
+          {
+            "time": 46.885,
+            "opacity": 1,
+            "heightPx": 44
+          },
+          {
+            "time": 47.01,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.134,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.259,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.384,
+            "opacity": 1,
+            "heightPx": 43
+          },
+          {
+            "time": 47.508,
+            "opacity": 1,
+            "heightPx": 43
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 382
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

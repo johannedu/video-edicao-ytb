@@ -1,0 +1,40 @@
+<style>
+#mo09-g { position: absolute; left: 50%; top: 1085px; width: 0; height: 0; }
+#mo09-card { position: absolute; left: -340px; top: 0; width: 680px; height: 210px; }
+#mo09-doc { position: absolute; left: 30px; top: 40px; width: 96px; height: 130px; }
+#mo09-tit { position: absolute; left: 150px; top: 30px; font-weight: 900; font-size: 32px; letter-spacing: 0.14em; color: #111; }
+.mo09-ln { position: absolute; left: 150px; height: 12px; border-radius: 6px; background: #E3E7EF; }
+#mo09-ass { position: absolute; left: 150px; top: 132px; width: 230px; height: 56px; }
+#mo09-ass path { stroke-dasharray: 300; stroke-dashoffset: 300; }
+#mo09-sw { position: absolute; left: 400px; top: 14px; width: 0; height: 0; }
+#mo09-st { position: absolute; left: 0; top: 0; width: 260px; height: 176px; border-radius: 20px; border: 7px solid #245FDE; background: rgba(255,255,255,.9); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #245FDE; }
+#mo09-st b { font-weight: 900; font-size: 74px; line-height: 1; letter-spacing: -0.02em; text-shadow: 0 0 20px rgba(36,95,222,.3); }
+#mo09-st span { font-weight: 800; font-size: 28px; margin-top: 6px; }
+</style>
+<markup>
+<div id="mo09-g">
+  <div id="mo09-card" class="lq-card">
+    <svg id="mo09-doc" viewBox="0 0 24 32"><path d="M2 1h14l6 6v24H2z" fill="#F5F3EE" stroke="#245FDE" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 1v6h6" fill="none" stroke="#245FDE" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 14h12M6 19h12M6 24h8" stroke="#245FDE" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <div id="mo09-tit">CONTRATO</div>
+    <div class="mo09-ln" style="top:88px;width:220px"></div>
+    <div class="mo09-ln" style="top:112px;width:180px"></div>
+    <svg id="mo09-ass" viewBox="0 0 230 56"><path d="M6 40c18-30 30-30 26-6s14-26 26-10 10 18 24 4 18-20 22-4 16 14 30-6 20 8 40 2" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div id="mo09-sw"><div id="mo09-st"><b>+1.000</b><span>contratos/mês</span></div></div>
+  </div>
+</div>
+</markup>
+<script>
+// "operação": o contrato entra sob a legenda e é assinado
+tl.fromTo("#mo09-card", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.45);
+tl.fromTo("#mo09-ass path", { strokeDashoffset: 300 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0.9);
+// "mil": o carimbo bate com tranco
+tl.set("#mo09-st", { transformOrigin: "50% 50%" }, 1.76);
+tl.fromTo("#mo09-st", { scale: 2.4, rotation: -2, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.14, ease: "power4.in" }, 1.76);
+tl.set("#mo09-card", { transformOrigin: "50% 50%" }, 1.9);
+tl.fromTo("#mo09-card", { scale: 1 }, { scale: 0.96, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.9);
+tl.fromTo("#mo09-card", { y: 0 }, { y: 8, duration: 0.05, yoyo: true, repeat: 1, ease: "power1.out", immediateRender: false }, 1.9);
+// "meses": punch no carimbo
+tl.fromTo("#mo09-st", { scale: 1 }, { scale: 1.07, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.1);
+// saída: encolhe e some no corte
+tl.fromTo("#mo09-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

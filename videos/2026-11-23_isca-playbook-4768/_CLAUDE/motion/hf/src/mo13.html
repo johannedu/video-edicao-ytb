@@ -1,0 +1,47 @@
+<style>
+#mo13-logo { position: absolute; left: 50%; top: 190px; width: 120px; height: 120px; margin-left: -60px; filter: drop-shadow(0 0 18px rgba(12,32,90,.7)); }
+#mo13-btnw { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo13-btn { position: absolute; left: -250px; top: 0; width: 500px; height: 120px; border-radius: 999px; background: #245FDE; box-shadow: 0 18px 40px rgba(22,62,153,.5); display: flex; align-items: center; justify-content: center; gap: 18px; color: #fff; font-weight: 800; font-size: 50px; }
+#mo13-btn svg { width: 48px; height: 48px; }
+#mo13-seta { position: absolute; left: -26px; top: 140px; width: 52px; height: 52px; }
+#mo13-dedo { position: absolute; left: 60px; top: 40px; width: 120px; height: 120px; z-index: 4; }
+#mo13-row { position: absolute; left: 50%; top: 1090px; width: 620px; height: 240px; margin-left: -310px; }
+#mo13-capa { position: absolute; left: 0; top: 0; width: 170px; height: 240px; border-radius: 8px; overflow: hidden; box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo13-capa img { width: 100%; height: 100%; display: block; }
+.mo13-c { position: absolute; left: 200px; white-space: nowrap; font-size: 34px; padding: 12px 26px; }
+#mo13-c1 { top: 2px; background: #245FDE; color: #fff; } #mo13-c2 { top: 86px; } #mo13-c3 { top: 170px; }
+</style>
+<markup>
+<img id="mo13-logo" src="assets/img/a02_laquila.png">
+<div id="mo13-btnw">
+  <div id="mo13-btn">Saiba Mais <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <svg id="mo13-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(12,32,90,.8))"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  <svg id="mo13-dedo" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo13-row">
+  <div id="mo13-capa"><img src="assets/img/a01_capa.png"></div>
+  <div class="lq-chip mo13-c" id="mo13-c1">GRATUITO</div>
+  <div class="lq-chip mo13-c" id="mo13-c2">22 PÁGINAS</div>
+  <div class="lq-chip mo13-c" id="mo13-c3">30 DIAS</div>
+</div>
+</markup>
+<script>
+// "clica aqui embaixo": botão entra e a seta aponta para baixo
+tl.fromTo("#mo13-btn", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.6)" }, 0.07);
+tl.fromTo("#mo13-seta", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.37);
+tl.fromTo("#mo13-seta", { y: 0 }, { y: 14, duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 0.57);
+// "Saiba Mais": o dedo chega em arco e toca (afunda e volta com mola)
+tl.fromTo("#mo13-dedo", { x: 200, y: 160, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.55);
+tl.fromTo("#mo13-dedo", { scale: 1 }, { scale: 0.86, duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 0.95);
+tl.fromTo("#mo13-btn", { scale: 1 }, { scale: 0.92, duration: 0.08, ease: "power2.in", immediateRender: false }, 0.97);
+tl.fromTo("#mo13-btn", { scale: 0.92 }, { scale: 1, duration: 0.4, ease: "elastic.out(1, 0.45)", immediateRender: false }, 1.05);
+tl.fromTo("#mo13-seta", { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power2.in", immediateRender: false }, 1.6);
+// "playbook": botão sai para cima, entra a capa com os chips em cascata
+tl.fromTo("#mo13-btnw", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, 2.75);
+tl.fromTo("#mo13-capa", { y: 60, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 2.87);
+tl.fromTo(".mo13-c", { x: 40, opacity: 0, scale: 0.8 }, { x: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.1 }, 3.0);
+// "gratuito": punch no chip
+tl.fromTo("#mo13-c1", { scale: 1 }, { scale: 1.1, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.47);
+// logo Laquila pequeno no topo no fim
+tl.fromTo("#mo13-logo", { y: -20, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 3.3);
+</script>

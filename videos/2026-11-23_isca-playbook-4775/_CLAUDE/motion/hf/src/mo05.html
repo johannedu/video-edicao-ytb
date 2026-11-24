@@ -1,0 +1,41 @@
+<style>
+#mo05-c { position: absolute; inset: 0; }
+#mo05-k { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-weight: 900; font-size: 40px; letter-spacing: 0.14em; color: #245FDE; }
+.mo05-r { position: absolute; left: 140px; width: 800px; height: 190px; display: flex; align-items: center; gap: 36px; padding: 0 40px; }
+.mo05-r .ic { width: 116px; height: 116px; border-radius: 32px; background: #245FDE; flex: none; display: flex; align-items: center; justify-content: center; }
+.mo05-r .ic svg { width: 64px; height: 64px; }
+.mo05-r .tx { position: relative; font-weight: 900; font-size: 86px; letter-spacing: -0.01em; color: #111; }
+.mo05-r .rs { position: absolute; left: -10px; right: -10px; top: 50%; height: 10px; margin-top: -5px; border-radius: 5px; background: #111; }
+.mo05-r .x { position: absolute; right: 40px; top: 50%; width: 96px; height: 96px; margin-top: -48px; border-radius: 50%; background: #111; display: flex; align-items: center; justify-content: center; }
+.mo05-r .x svg { width: 54px; height: 54px; }
+#mo05-r1 { top: 420px; } #mo05-r2 { top: 650px; } #mo05-r3 { top: 880px; }
+#mo05-nada { position: absolute; left: 0; right: 0; top: 1110px; text-align: center; font-family: "Garamond", serif; font-style: italic; font-size: 190px; color: #245FDE; line-height: 1; }
+#mo05-nada span { display: inline-block; padding: 0.1em 0.14em; text-shadow: 0 0 34px rgba(36,95,222,0.45); }
+</style>
+<markup>
+<div class="lq-fundo-off-grade"></div>
+<div id="mo05-c">
+  <div id="mo05-k">TROCAMOS TUDO</div>
+  <div class="mo05-r lq-card" id="mo05-r1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="tx">CRIATIVO<div class="rs"></div></div><div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></div></div>
+  <div class="mo05-r lq-card" id="mo05-r2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 10h16M4 14h10M4 18h13"/></svg></div><div class="tx">COPY<div class="rs"></div></div><div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></div></div>
+  <div class="mo05-r lq-card" id="mo05-r3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></div><div class="tx">OFERTA<div class="rs"></div></div><div class="x"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></div></div>
+  <div id="mo05-nada"><span>e nada.</span></div>
+</div>
+</markup>
+<script>
+// a tela entra com o kicker; cada coisa trocada entra no seu nome e é riscada
+tl.fromTo("#mo05-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.05);
+[["#mo05-r1", 0.6, 1.3], ["#mo05-r2", 2.5, 3.05], ["#mo05-r3", 3.8, 4.25]].forEach(([s, t, tr]) => {
+  tl.fromTo(s, { x: -80, scale: 0.9, opacity: 0, filter: "blur(8px)" }, { x: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, t);
+  tl.set(s + " .rs", { transformOrigin: "0% 50%" }, t);
+  tl.fromTo(s + " .rs", { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power3.out" }, tr);
+  tl.fromTo(s + " .tx", { color: "#111111" }, { color: "#9097A6", duration: 0.2, ease: "power2.out" }, tr);
+  tl.fromTo(s + " .x", { scale: 0, rotation: -60 }, { scale: 1, rotation: 0, duration: 0.22, ease: "back.out(2.5)" }, tr + 0.05);
+  tl.fromTo(s, { scale: 1 }, { scale: 1.03, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, tr + 0.05);
+});
+// "nada": os três esmaecem e o "e nada." crava
+tl.fromTo(["#mo05-r1", "#mo05-r2", "#mo05-r3"], { opacity: 1 }, { opacity: 0.3, duration: 0.2, ease: "power2.out", immediateRender: false }, 4.5);
+tl.fromTo("#mo05-nada", { scale: 1.4, opacity: 0, filter: "blur(10px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 4.52);
+// saída: speed ramp para cima no corte
+tl.fromTo("#mo05-c", { y: 0 }, { y: -700, duration: 0.3, ease: "power4.in", immediateRender: false }, D - 0.3);
+</script>

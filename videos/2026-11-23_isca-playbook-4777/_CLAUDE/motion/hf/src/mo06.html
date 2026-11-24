@@ -1,0 +1,60 @@
+<style>
+#mo06-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo06-c { position: absolute; inset: 0; }
+#mo06-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #245FDE; }
+.mo06-b { position: absolute; left: 50%; height: 140px; }
+.mo06-b .f { position: absolute; inset: 0; clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%); }
+.mo06-b .l { position: absolute; left: 64px; top: 0; height: 140px; line-height: 140px; font-weight: 700; font-size: 38px; color: #fff; white-space: nowrap; }
+.mo06-b .n { position: absolute; right: 64px; top: 0; height: 140px; line-height: 140px; font-weight: 900; font-size: 64px; color: #fff; }
+#mo06-b1 { top: 260px; width: 900px; margin-left: -450px; } #mo06-b1 .f { background: #5B86E8; }
+#mo06-b2 { top: 420px; width: 740px; margin-left: -370px; } #mo06-b2 .f { background: #245FDE; }
+#mo06-b3 { top: 580px; width: 600px; margin-left: -300px; } #mo06-b3 .f { background: #163E99; }
+#mo06-b3 .l { left: 56px; font-size: 34px; } #mo06-b3 .n { right: 56px; }
+#mo06-okb { position: absolute; left: 50%; top: 608px; margin-left: 318px; width: 86px; height: 86px; border-radius: 50%; background: #fff; border: 5px solid #245FDE; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(22,62,153,.3); }
+#mo06-okb svg { width: 54px; height: 54px; }
+#mo06-ass { position: absolute; left: 50%; top: 745px; width: 420px; height: 150px; margin-left: -210px; }
+#mo06-ass .linha { position: absolute; left: 0; right: 0; top: 128px; height: 4px; border-radius: 2px; background: rgba(17,17,17,.35); }
+#mo06-ass svg.sig { position: absolute; left: 50px; top: 20px; width: 320px; height: 100px; }
+#mo06-sigp { stroke-dasharray: 100; stroke-dashoffset: 100; }
+#mo06-pen { position: absolute; left: 0; top: 0; width: 80px; height: 80px; z-index: 3; }
+</style>
+<markup>
+<div id="mo06-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo06-c">
+    <div id="mo06-selo" style="position:absolute;right:60px;top:880px;font-weight:700;font-size:28px;color:rgba(17,17,17,.45);letter-spacing:.06em">números ilustrativos</div>
+    <div id="mo06-k">O QUE COBRAR, NÚMERO A NÚMERO</div>
+    <div class="mo06-b" id="mo06-b1"><div class="f"></div><div class="l">Atendidos</div><div class="n" id="mo06-n1">0</div></div>
+    <div class="mo06-b" id="mo06-b2"><div class="f"></div><div class="l">Reuniões</div><div class="n" id="mo06-n2">0</div></div>
+    <div class="mo06-b" id="mo06-b3"><div class="f"></div><div class="l">Contratos assinados</div><div class="n" id="mo06-n3">0</div></div>
+    <div id="mo06-okb"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#245FDE" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div id="mo06-ass">
+      <div class="linha"></div>
+      <svg class="sig" viewBox="0 0 320 100"><path id="mo06-sigp" d="M6 70 C 26 20, 46 14, 52 56 S 80 96, 98 50 S 138 6, 146 52 S 186 92, 206 44 S 244 24, 262 64 L 312 36" pathLength="100" fill="none" stroke="#245FDE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg id="mo06-pen" viewBox="0 0 80 80"><path d="M10 70 L18 50 L58 10 L70 22 L30 62 Z" fill="#111"/><path d="M58 10 L70 22 L76 16 L64 4 Z" fill="#245FDE"/><path d="M10 70 L18 50 L30 62 Z" fill="#F5F3EE" stroke="#111" stroke-width="2"/></svg>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+tl.fromTo("#mo06-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.0);
+// cada etapa do funil entra na palavra, com o contador subindo (números ilustrativos)
+const mo06e = [["#mo06-b1", "#mo06-n1", 0.55, 120], ["#mo06-b2", "#mo06-n2", 2.65, 34], ["#mo06-b3", "#mo06-n3", 4.45, 9]];
+mo06e.forEach(([b, n, t, v]) => {
+  tl.set(b, { transformOrigin: "50% 0%" }, t);
+  tl.fromTo(b, { y: -30, scaleX: 0.6, opacity: 0, filter: "blur(8px)" }, { y: 0, scaleX: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, t);
+  const o = { v: 0 };
+  tl.fromTo(o, { v: 0 }, { v: v, duration: 0.7, ease: "power2.out", onUpdate: () => { document.querySelector(n).textContent = Math.round(o.v); } }, t + 0.1);
+});
+// "assinaram": a caneta assina embaixo
+tl.fromTo("#mo06-pen", { x: 330, y: -40, opacity: 0, rotation: 20 }, { x: 40, y: 20, opacity: 1, rotation: 0, duration: 0.25, ease: "power3.out" }, 4.3);
+tl.fromTo("#mo06-sigp", { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 0.65, ease: "none" }, 4.55);
+tl.fromTo("#mo06-pen", { x: 40 }, { x: 350, duration: 0.65, ease: "none", immediateRender: false }, 4.55);
+tl.fromTo("#mo06-pen", { y: 20 }, { keyframes: [{ y: -10, duration: 0.08 }, { y: 40, duration: 0.09 }, { y: -6, duration: 0.09 }, { y: 36, duration: 0.09 }, { y: -2, duration: 0.09 }, { y: 30, duration: 0.09 }, { y: 0, duration: 0.12 }], ease: "sine.inOut", immediateRender: false }, 4.55);
+tl.fromTo("#mo06-pen", { opacity: 1 }, { opacity: 0, x: 420, y: -30, duration: 0.2, ease: "power3.in", immediateRender: false }, 5.22);
+// "contrato": o ✓ crava na última etapa
+tl.fromTo("#mo06-okb", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 5.17);
+tl.fromTo("#mo06-b3", { scale: 1 }, { scale: 1.05, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.17);
+// saída: conteúdo sobe
+tl.fromTo("#mo06-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

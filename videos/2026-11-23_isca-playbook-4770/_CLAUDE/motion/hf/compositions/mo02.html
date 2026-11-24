@@ -1,0 +1,131 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo02-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo02-c { position: absolute; inset: 0; }
+.mo02-ph { position: absolute; top: 200px; width: 390px; height: 720px; margin-left: -195px; border-radius: 54px; background: #111; padding: 14px; box-shadow: 0 30px 60px rgba(17,17,17,.28), 0 4px 12px rgba(17,17,17,.12); }
+.mo02-sc { position: relative; width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #0B0D12; }
+.mo02-feed { position: absolute; left: 0; top: 0; width: 100%; }
+.mo02-v { position: relative; width: 362px; height: 692px; overflow: hidden; }
+.mo02-v .pes { position: absolute; left: 50%; bottom: 0; width: 240px; height: 400px; margin-left: -150px; }
+.mo02-v .ui { position: absolute; right: 16px; bottom: 120px; display: flex; flex-direction: column; gap: 26px; }
+.mo02-v .ui svg { width: 46px; height: 46px; display: block; filter: drop-shadow(0 2px 4px rgba(0,0,0,.4)); }
+.mo02-v .bar { position: absolute; left: 22px; bottom: 44px; width: 190px; height: 16px; border-radius: 8px; background: rgba(255,255,255,.55); }
+.mo02-v .bar2 { position: absolute; left: 22px; bottom: 76px; width: 120px; height: 16px; border-radius: 8px; background: rgba(255,255,255,.85); }
+.mo02-v .av { position: absolute; left: 22px; bottom: 104px; width: 44px; height: 44px; border-radius: 50%; background: #F5F3EE; border: 3px solid #fff; }
+.mo02-top { position: absolute; left: 0; right: 0; top: 0; height: 84px; background: linear-gradient(180deg, rgba(0,0,0,.55), transparent); z-index: 3; }
+#mo02-hdr { position: absolute; left: 18px; top: 18px; height: 56px; padding: 0 22px 0 10px; border-radius: 999px; background: #fff; display: flex; align-items: center; gap: 10px; z-index: 4; box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+#mo02-hdr img { width: 38px; height: 38px; display: block; }
+#mo02-hdr span { font-weight: 800; font-size: 30px; color: #111; }
+.mo02-dedo { position: absolute; left: 190px; top: 520px; width: 110px; height: 110px; z-index: 6; filter: drop-shadow(0 8px 14px rgba(0,0,0,.35)); }
+#mo02-ph1 { left: 540px; z-index: 3; }
+#mo02-ph2 { left: 190px; z-index: 1; }
+#mo02-ph3 { left: 890px; z-index: 1; }
+  </style>
+  <div id="root" data-composition-id="mo02" data-width="1080" data-height="1920">
+    <div id="mo02-cena" class="clip" data-start="0" data-duration="3.6" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo02-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo02-c">
+    <div class="mo02-ph" id="mo02-ph2"><div class="mo02-sc"><div class="mo02-feed" id="mo02-f2"></div><div class="mo02-top"></div></div><svg class="mo02-dedo" id="mo02-d2" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+    <div class="mo02-ph" id="mo02-ph3"><div class="mo02-sc"><div class="mo02-feed" id="mo02-f3"></div><div class="mo02-top"></div></div><svg class="mo02-dedo" id="mo02-d3" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+    <div class="mo02-ph" id="mo02-ph1"><div class="mo02-sc"><div class="mo02-feed" id="mo02-f1"></div><div class="mo02-top"></div>
+      <div id="mo02-hdr"><img src="assets/img/a03_instagram.svg"><span>Reels</span></div></div>
+      <svg class="mo02-dedo" id="mo02-d1" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.6;
+// monta os feeds (determinístico): vídeos de Reels com coração, comentário e enviar ao lado
+const mo02cores = [["#2A68EA", "#0E2A6B"], ["#3B3F4A", "#111"], ["#6E93E8", "#1D4FC4"], ["#C9B9A3", "#5C4B3A"], ["#1D4FC4", "#0B1A44"], ["#8A8F9C", "#2C313B"], ["#245FDE", "#111"], ["#D9DEE8", "#6B7280"], ["#4A6FC0", "#14244F"], ["#B7C6E6", "#3A4A70"]];
+const mo02ui = '<div class="ui">'
+  + '<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 21l-1.4-1.3C5.4 15 2 12 2 8.4 2 5.4 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.4 22 8.4c0 3.6-3.4 6.6-8.6 11.3z"/></svg>'
+  + '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5A8.5 8.5 0 1 1 21 11.5z"/></svg>'
+  + '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M22 3L10 14M22 3l-7 19-5-8-8-5z"/></svg>'
+  + '</div>';
+function mo02feed(id, off) {
+  let h = "";
+  for (let i = 0; i < 9; i++) {
+    const c = mo02cores[(i + off) % mo02cores.length];
+    h += '<div class="mo02-v" style="background:linear-gradient(160deg,' + c[0] + ' 0%,' + c[1] + ' 100%)">'
+      + '<svg class="pes" viewBox="0 0 240 400"><circle cx="120" cy="120" r="62" fill="rgba(255,255,255,.28)"/><path d="M10 400c0-90 50-170 110-170s110 80 110 170z" fill="rgba(255,255,255,.22)"/></svg>'
+      + '<div class="av"></div><div class="bar2"></div><div class="bar"></div>' + mo02ui + '</div>';
+  }
+  document.querySelector(id).innerHTML = h;
+}
+mo02feed("#mo02-f1", 0); mo02feed("#mo02-f2", 3); mo02feed("#mo02-f3", 6);
+const mo02H = 692;
+// o celular do centro chega de baixo
+tl.fromTo("#mo02-ph1", { y: 260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+tl.fromTo("#mo02-hdr", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.12);
+// polegar: chega e passa o vídeo (rolagem por vídeo, power3.inOut)
+function mo02swipe(dedo, feed, t, de, ate, primeiro) {
+  const o = primeiro ? {} : { immediateRender: false };
+  tl.fromTo(dedo, { x: 40, y: 140, opacity: 0 }, Object.assign({ x: 0, y: 0, opacity: 1, duration: 0.14, ease: "power2.out" }, o), t - 0.14);
+  tl.fromTo(dedo, { y: 0 }, { y: -300, duration: 0.3, ease: "power3.inOut", immediateRender: false }, t);
+  tl.fromTo(dedo, { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power2.in", immediateRender: false }, t + 0.24);
+  tl.fromTo(feed, { y: -de * mo02H }, Object.assign({ y: -ate * mo02H, duration: 0.36, ease: "power3.inOut" }, o), t + 0.04);
+}
+// "mesmo": um polegar passa
+mo02swipe("#mo02-d1", "#mo02-f1", 0.33, 0, 1, true);
+mo02swipe("#mo02-d1", "#mo02-f1", 1.05, 1, 2, false);
+// "maioria": chegam mais celulares dos lados e todos passam ao mesmo tempo
+tl.fromTo("#mo02-ph2", { x: -320, rotation: -10, opacity: 0, scale: 0.86 }, { x: 0, rotation: -7, opacity: 1, scale: 0.86, duration: 0.35, ease: "expo.out" }, 1.73);
+tl.fromTo("#mo02-ph3", { x: 320, rotation: 10, opacity: 0, scale: 0.86 }, { x: 0, rotation: 7, opacity: 1, scale: 0.86, duration: 0.35, ease: "expo.out" }, 1.76);
+mo02swipe("#mo02-d1", "#mo02-f1", 1.95, 2, 3, false);
+mo02swipe("#mo02-d2", "#mo02-f2", 1.97, 0, 1, true);
+mo02swipe("#mo02-d3", "#mo02-f3", 1.99, 0, 1, true);
+// "profissionais": de novo, todos juntos
+mo02swipe("#mo02-d1", "#mo02-f1", 2.4, 3, 4, false);
+mo02swipe("#mo02-d2", "#mo02-f2", 2.42, 1, 2, false);
+mo02swipe("#mo02-d3", "#mo02-f3", 2.44, 1, 2, false);
+// "passar": os feeds disparam para cima
+[["#mo02-f1", 4], ["#mo02-f2", 2], ["#mo02-f3", 2]].forEach(([f, de], i) => {
+  tl.fromTo(f, { y: -de * mo02H }, { y: -(de + 3.6) * mo02H, duration: D - 3.13, ease: "power4.in", immediateRender: false }, 3.13 + i * 0.02);
+});
+// saída: speed ramp para cima no corte (o fundo do painel fica parado)
+tl.fromTo("#mo02-c", { y: 0 }, { y: -700, duration: 0.3, ease: "power4.in", immediateRender: false }, D - 0.3);
+    window.__timelines["mo02"] = tl;
+  </script>
+</template>

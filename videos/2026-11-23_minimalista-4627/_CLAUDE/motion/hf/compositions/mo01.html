@@ -1,0 +1,269 @@
+<template>
+  <style>
+/* Peças-base do perfil minimalista (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e medidas de identidade.md e estilo-motion.md (refs 02–05, 19/11/2026). */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #0E3A60; }
+.mn-abs { position: absolute; }
+
+/* tela branca opaca (palco 2) e o preto do flash de entrada (2 quadros) */
+.mn-branco { position: absolute; inset: 0; background: #FFFFFF; }
+.mn-preto { position: absolute; inset: 0; background: #000; }
+
+/* fase palavra: uma palavra por vez, centro da tela (troca seca com tl.set) */
+.mn-palavra { position: absolute; left: 60px; right: 60px; top: 50%; transform: translateY(-50%);
+  text-align: center; font-weight: 700; font-size: 72px; line-height: 1.1; letter-spacing: -0.03em; color: #0E3A60; }
+
+/* fase lista: coluna de cards centralizada; a palavra falada fica embaixo da pilha (.mn-rodape) */
+.mn-pilha { position: absolute; left: 50%; transform: translateX(-50%); width: 570px;
+  display: flex; flex-direction: column; gap: 44px; }
+.mn-card { display: flex; align-items: center; gap: 22px; height: 118px; padding: 0 26px; border-radius: 22px;
+  background: linear-gradient(100deg, #042440 0%, #0B3358 100%); color: #fff;
+  box-shadow: 0 10px 26px rgba(4, 36, 64, 0.22); will-change: transform, filter; }
+.mn-icone { flex: none; width: 66px; height: 66px; border-radius: 16px; border: 2px solid #C9A45C;
+  display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.04); }
+.mn-icone svg, .mn-icone img { width: 34px; height: 34px; }
+.mn-titulo { font-weight: 700; font-size: 30px; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.05; }
+.mn-desc { font-weight: 400; font-size: 20px; opacity: 0.6; margin-top: 6px; line-height: 1.1; }
+.mn-rodape { position: absolute; left: 60px; right: 60px; text-align: center;
+  font-weight: 700; font-size: 40px; letter-spacing: -0.02em; color: #0E3A60; }
+
+/* entrada do card: sobe de baixo em 3–4 quadros, expo.out, com desfoque de movimento (ver estilo-motion §1–§2)
+   gsap: tl.fromTo(card, { y: 260, opacity: 0, filter: "blur(12px)" },
+                         { y: 0, opacity: 1, filter: "blur(0px)", duration: 4/30, ease: "expo.out", immediateRender: false }, t) */
+.mn-card.mn-escondido { opacity: 0; }
+
+.mo01-w { visibility: hidden; }
+.mn-pilha .mn-card { height: 240px; padding: 0 44px; gap: 37px; border-radius: 37px; }
+.mn-pilha .mn-icone { width: 112px; height: 112px; border-radius: 27px; }
+.mn-pilha .mn-icone svg { width: 58px; height: 58px; }
+.mn-pilha .mn-titulo { font-size: 51px; }
+.mn-rodape { font-size: 80px; line-height: 1.2; }
+.mn-pilha .mn-desc { font-size: 34px; margin-top: 10px; }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="14.667" data-track-index="0" style="position:absolute;inset:0">
+<div class="mn-branco"></div>
+<div id="mo01-w00" class="mn-palavra mo01-w">quantos</div>
+<div id="mo01-w01" class="mn-palavra mo01-w">eram</div>
+<div id="mo01-w02" class="mn-palavra mo01-w">da</div>
+<div id="mo01-w03" class="mn-palavra mo01-w">sua</div>
+<div id="mo01-w04" class="mn-rodape mo01-w" style="top:1315px">área</div>
+<div id="mo01-w05" class="mn-rodape mo01-w" style="top:1315px">quantos</div>
+<div id="mo01-w06" class="mn-rodape mo01-w" style="top:1315px">foram</div>
+<div id="mo01-w07" class="mn-rodape mo01-w" style="top:1315px">respondido</div>
+<div id="mo01-w08" class="mn-rodape mo01-w" style="top:1315px">rápido</div>
+<div id="mo01-w09" class="mn-rodape mo01-w" style="top:1315px">quantos</div>
+<div id="mo01-w10" class="mn-rodape mo01-w" style="top:1315px">mandaram</div>
+<div id="mo01-w11" class="mn-rodape mo01-w" style="top:1315px">o</div>
+<div id="mo01-w12" class="mn-rodape mo01-w" style="top:1315px">documento</div>
+<div id="mo01-w13" class="mn-rodape mo01-w" style="top:1315px">quantos</div>
+<div id="mo01-w14" class="mn-rodape mo01-w" style="top:1315px">assinaram</div>
+<div id="mo01-w15" class="mn-rodape mo01-w" style="top:1315px">se</div>
+<div id="mo01-w16" class="mn-rodape mo01-w" style="top:1315px">você</div>
+<div id="mo01-w17" class="mn-rodape mo01-w" style="top:1315px">não</div>
+<div id="mo01-w18" class="mn-rodape mo01-w" style="top:1315px">sabe</div>
+<div id="mo01-w19" class="mn-rodape mo01-w" style="top:1315px">responder</div>
+<div id="mo01-w20" class="mn-rodape mo01-w" style="top:1315px">ninguém</div>
+<div id="mo01-w21" class="mn-rodape mo01-w" style="top:1315px">tá</div>
+<div id="mo01-w22" class="mn-rodape mo01-w" style="top:1315px">olhando</div>
+<div id="mo01-w23" class="mn-rodape mo01-w" style="top:1315px">pro</div>
+<div id="mo01-w24" class="mn-rodape mo01-w" style="top:1315px">seu</div>
+<div id="mo01-w25" class="mn-rodape mo01-w" style="top:1315px">funil</div>
+<div id="mo01-w26" class="mn-rodape mo01-w" style="top:1315px">nem</div>
+<div id="mo01-w27" class="mn-rodape mo01-w" style="top:1315px">você</div>
+<div id="mo01-w28" class="mn-rodape mo01-w" style="top:1315px">nem</div>
+<div id="mo01-w29" class="mn-rodape mo01-w" style="top:1315px">quem</div>
+<div id="mo01-w30" class="mn-rodape mo01-w" style="top:1315px">cuida</div>
+<div id="mo01-w31" class="mn-rodape mo01-w" style="top:1315px">da</div>
+<div id="mo01-w32" class="mn-rodape mo01-w" style="top:1315px">sua</div>
+<div id="mo01-w33" class="mn-rodape mo01-w" style="top:1315px">campanha</div>
+<div id="mo01-w34" class="mn-rodape mo01-w" style="top:1315px">no</div>
+<div id="mo01-w35" class="mn-rodape mo01-w" style="top:1315px">nosso</div>
+<div id="mo01-w36" class="mn-rodape mo01-w" style="top:1315px">escritório</div>
+<div id="mo01-w37" class="mn-rodape mo01-w" style="top:1315px">essas</div>
+<div id="mo01-w38" class="mn-rodape mo01-w" style="top:1315px">quatro</div>
+<div id="mo01-w39" class="mn-rodape mo01-w" style="top:1315px">perguntas</div>
+<div id="mo01-w40" class="mn-rodape mo01-w" style="top:1315px">elas</div>
+<div id="mo01-w41" class="mn-rodape mo01-w" style="top:1315px">decidem</div>
+<div id="mo01-w42" class="mn-rodape mo01-w" style="top:1315px">qual</div>
+<div id="mo01-w43" class="mn-rodape mo01-w" style="top:1315px">anúncio</div>
+<div id="mo01-w44" class="mn-rodape mo01-w" style="top:1315px">continua</div>
+<div id="mo01-w45" class="mn-rodape mo01-w" style="top:1315px">no</div>
+<div id="mo01-w46" class="mn-rodape mo01-w" style="top:1315px">ar</div>
+<div class="mn-pilha" style="top:228px; gap:29px; width:920px">
+  <div id="mo01-c0" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" />
+</svg></div><div><div class="mn-titulo">DA SUA ÁREA?</div><div class="mn-desc">o caso era pra você?</div></div></div>
+  <div id="mo01-c1" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</svg></div><div><div class="mn-titulo">RESPONDIDOS RÁPIDO?</div><div class="mn-desc">ou esperaram resposta?</div></div></div>
+  <div id="mo01-c2" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="m9 15 2 2 4-4" />
+</svg></div><div><div class="mn-titulo">MANDARAM O DOCUMENTO?</div><div class="mn-desc">o caso andou?</div></div></div>
+  <div id="mo01-c3" class="mn-card mn-escondido"><div class="mn-icone"><svg
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#C9A45C"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h9" />
+  <path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" />
+</svg></div><div><div class="mn-titulo">ASSINARAM?</div><div class="mn-desc">virou contrato?</div></div></div>
+</div>
+<div id="mo01-preto" class="mn-preto"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 14.667;
+// gerado por motion_branca.py · 4 cards · palavras 47
+tl.set("#mo01-w00", { visibility: "visible" }, 0.06666666666666667);
+tl.set("#mo01-w00", { visibility: "hidden" }, 0.38);
+tl.set("#mo01-w01", { visibility: "visible" }, 0.38);
+tl.set("#mo01-w01", { visibility: "hidden" }, 0.52);
+tl.set("#mo01-w02", { visibility: "visible" }, 0.52);
+tl.set("#mo01-w02", { visibility: "hidden" }, 0.66);
+tl.set("#mo01-w03", { visibility: "visible" }, 0.66);
+tl.set("#mo01-w03", { visibility: "hidden" }, 0.88);
+tl.set("#mo01-w04", { visibility: "visible" }, 0.88);
+tl.set("#mo01-w04", { visibility: "hidden" }, 1.319);
+tl.set("#mo01-w05", { visibility: "visible" }, 1.319);
+tl.set("#mo01-w05", { visibility: "hidden" }, 1.639);
+tl.set("#mo01-w06", { visibility: "visible" }, 1.639);
+tl.set("#mo01-w06", { visibility: "hidden" }, 1.84);
+tl.set("#mo01-w07", { visibility: "visible" }, 1.84);
+tl.set("#mo01-w07", { visibility: "hidden" }, 2.34);
+tl.set("#mo01-w08", { visibility: "visible" }, 2.34);
+tl.set("#mo01-w08", { visibility: "hidden" }, 2.927);
+tl.set("#mo01-w09", { visibility: "visible" }, 2.927);
+tl.set("#mo01-w09", { visibility: "hidden" }, 3.187);
+tl.set("#mo01-w10", { visibility: "visible" }, 3.187);
+tl.set("#mo01-w10", { visibility: "hidden" }, 3.467);
+tl.set("#mo01-w11", { visibility: "visible" }, 3.467);
+tl.set("#mo01-w11", { visibility: "hidden" }, 3.487);
+tl.set("#mo01-w12", { visibility: "visible" }, 3.487);
+tl.set("#mo01-w12", { visibility: "hidden" }, 4.147);
+tl.set("#mo01-w13", { visibility: "visible" }, 4.147);
+tl.set("#mo01-w13", { visibility: "hidden" }, 4.407);
+tl.set("#mo01-w14", { visibility: "visible" }, 4.407);
+tl.set("#mo01-w14", { visibility: "hidden" }, 5.093);
+tl.set("#mo01-w15", { visibility: "visible" }, 5.093);
+tl.set("#mo01-w15", { visibility: "hidden" }, 5.213);
+tl.set("#mo01-w16", { visibility: "visible" }, 5.213);
+tl.set("#mo01-w16", { visibility: "hidden" }, 5.453);
+tl.set("#mo01-w17", { visibility: "visible" }, 5.453);
+tl.set("#mo01-w17", { visibility: "hidden" }, 5.613);
+tl.set("#mo01-w18", { visibility: "visible" }, 5.613);
+tl.set("#mo01-w18", { visibility: "hidden" }, 5.813);
+tl.set("#mo01-w19", { visibility: "visible" }, 5.813);
+tl.set("#mo01-w19", { visibility: "hidden" }, 6.48);
+tl.set("#mo01-w20", { visibility: "visible" }, 6.48);
+tl.set("#mo01-w20", { visibility: "hidden" }, 6.76);
+tl.set("#mo01-w21", { visibility: "visible" }, 6.76);
+tl.set("#mo01-w21", { visibility: "hidden" }, 6.86);
+tl.set("#mo01-w22", { visibility: "visible" }, 6.86);
+tl.set("#mo01-w22", { visibility: "hidden" }, 7.08);
+tl.set("#mo01-w23", { visibility: "visible" }, 7.08);
+tl.set("#mo01-w23", { visibility: "hidden" }, 7.16);
+tl.set("#mo01-w24", { visibility: "visible" }, 7.16);
+tl.set("#mo01-w24", { visibility: "hidden" }, 7.32);
+tl.set("#mo01-w25", { visibility: "visible" }, 7.32);
+tl.set("#mo01-w25", { visibility: "hidden" }, 7.727);
+tl.set("#mo01-w26", { visibility: "visible" }, 7.727);
+tl.set("#mo01-w26", { visibility: "hidden" }, 7.887);
+tl.set("#mo01-w27", { visibility: "visible" }, 7.887);
+tl.set("#mo01-w27", { visibility: "hidden" }, 8.373);
+tl.set("#mo01-w28", { visibility: "visible" }, 8.373);
+tl.set("#mo01-w28", { visibility: "hidden" }, 8.513);
+tl.set("#mo01-w29", { visibility: "visible" }, 8.513);
+tl.set("#mo01-w29", { visibility: "hidden" }, 8.693);
+tl.set("#mo01-w30", { visibility: "visible" }, 8.693);
+tl.set("#mo01-w30", { visibility: "hidden" }, 8.893);
+tl.set("#mo01-w31", { visibility: "visible" }, 8.893);
+tl.set("#mo01-w31", { visibility: "hidden" }, 9.013);
+tl.set("#mo01-w32", { visibility: "visible" }, 9.013);
+tl.set("#mo01-w32", { visibility: "hidden" }, 9.153);
+tl.set("#mo01-w33", { visibility: "visible" }, 9.153);
+tl.set("#mo01-w33", { visibility: "hidden" }, 9.707);
+tl.set("#mo01-w34", { visibility: "visible" }, 9.707);
+tl.set("#mo01-w34", { visibility: "hidden" }, 9.807);
+tl.set("#mo01-w35", { visibility: "visible" }, 9.807);
+tl.set("#mo01-w35", { visibility: "hidden" }, 10.027);
+tl.set("#mo01-w36", { visibility: "visible" }, 10.027);
+tl.set("#mo01-w36", { visibility: "hidden" }, 10.887);
+tl.set("#mo01-w37", { visibility: "visible" }, 10.887);
+tl.set("#mo01-w37", { visibility: "hidden" }, 11.167);
+tl.set("#mo01-w38", { visibility: "visible" }, 11.167);
+tl.set("#mo01-w38", { visibility: "hidden" }, 11.507);
+tl.set("#mo01-w39", { visibility: "visible" }, 11.507);
+tl.set("#mo01-w39", { visibility: "hidden" }, 12.227);
+tl.set("#mo01-w40", { visibility: "visible" }, 12.227);
+tl.set("#mo01-w40", { visibility: "hidden" }, 12.487);
+tl.set("#mo01-w41", { visibility: "visible" }, 12.487);
+tl.set("#mo01-w41", { visibility: "hidden" }, 13.327);
+tl.set("#mo01-w42", { visibility: "visible" }, 13.327);
+tl.set("#mo01-w42", { visibility: "hidden" }, 13.527);
+tl.set("#mo01-w43", { visibility: "visible" }, 13.527);
+tl.set("#mo01-w43", { visibility: "hidden" }, 13.867);
+tl.set("#mo01-w44", { visibility: "visible" }, 13.867);
+tl.set("#mo01-w44", { visibility: "hidden" }, 14.267);
+tl.set("#mo01-w45", { visibility: "visible" }, 14.267);
+tl.set("#mo01-w45", { visibility: "hidden" }, 14.407);
+tl.set("#mo01-w46", { visibility: "visible" }, 14.407);
+tl.fromTo("#mo01-c0", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 0.88);
+tl.fromTo("#mo01-c1", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 2.34);
+tl.fromTo("#mo01-c2", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 3.487);
+tl.fromTo("#mo01-c3", { y: 320, opacity: 0, filter: "blur(14px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 3/30, ease: "expo.out", immediateRender: false, lazy: false }, 4.407);
+tl.set("#mo01-preto", { visibility: "hidden" }, 0.0667);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

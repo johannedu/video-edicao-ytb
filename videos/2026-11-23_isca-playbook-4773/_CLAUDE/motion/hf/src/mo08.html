@@ -1,0 +1,47 @@
+<style>
+#mo08-g { position: absolute; left: 0; right: 0; top: 1090px; height: 240px; }
+#mo08-chip { position: absolute; left: 50%; top: 10px; white-space: nowrap; font-size: 46px; padding: 16px 34px; }
+#mo08-chip .lq-g { font-size: 56px; }
+#mo08-lupa { position: absolute; left: 0; top: -10px; width: 160px; height: 160px; z-index: 5; }
+#mo08-cart { position: absolute; left: 50%; top: 0; width: 210px; height: 170px; margin-left: -105px; }
+#mo08-cart .cp { position: absolute; left: 0; top: 40px; width: 210px; height: 130px; border-radius: 26px; background: #111; box-shadow: 0 14px 30px rgba(12,32,90,.45); z-index: 3; }
+#mo08-cart .ab { position: absolute; left: 0; top: 40px; width: 210px; height: 62px; border-radius: 26px 26px 14px 14px; background: #245FDE; z-index: 4; }
+#mo08-cart .bt { position: absolute; right: 22px; top: 60px; width: 34px; height: 34px; border-radius: 50%; background: #F5F3EE; z-index: 5; }
+.mo08-ced { position: absolute; left: 45px; top: 20px; width: 120px; height: 68px; z-index: 2; }
+</style>
+<markup>
+<div id="mo08-g">
+  <div id="mo08-chip" class="lq-chip">custo por <span class="lq-g">contrato</span></div>
+  <svg id="mo08-lupa" viewBox="0 0 100 100"><circle cx="40" cy="40" r="28" fill="rgba(36,95,222,0.12)" stroke="#fff" stroke-width="7"/><path d="M61 61l26 26" stroke="#fff" stroke-width="11" stroke-linecap="round"/></svg>
+  <div id="mo08-cart">
+    <svg class="mo08-ced" id="mo08-b1" viewBox="0 0 120 68"><rect x="2" y="2" width="116" height="64" rx="8" fill="#D9F2E1" stroke="#16A34A" stroke-width="4"/><circle cx="60" cy="34" r="16" fill="none" stroke="#16A34A" stroke-width="4"/><text x="60" y="41" text-anchor="middle" font-family="Creato" font-weight="900" font-size="20" fill="#16A34A">$</text></svg>
+    <svg class="mo08-ced" id="mo08-b2" viewBox="0 0 120 68"><rect x="2" y="2" width="116" height="64" rx="8" fill="#D9F2E1" stroke="#16A34A" stroke-width="4"/><circle cx="60" cy="34" r="16" fill="none" stroke="#16A34A" stroke-width="4"/></svg>
+    <svg class="mo08-ced" id="mo08-b3" viewBox="0 0 120 68"><rect x="2" y="2" width="116" height="64" rx="8" fill="#D9F2E1" stroke="#16A34A" stroke-width="4"/><circle cx="60" cy="34" r="16" fill="none" stroke="#16A34A" stroke-width="4"/></svg>
+    <div class="cp"></div><div class="ab"></div><div class="bt"></div>
+  </div>
+</div>
+</markup>
+<script>
+// "Nós aprendemos": o chip chega desfocado
+tl.fromTo("#mo08-chip", { xPercent: -50, y: 40, scale: 0.8, opacity: 0, filter: "blur(12px)" }, { xPercent: -50, y: 0, scale: 1, opacity: 0.55, filter: "blur(7px)", duration: 0.3, ease: "expo.out" }, 0.07);
+// "olhar": a lupa entra e varre o chip, que fica nítido por onde ela passa
+tl.set("#mo08-lupa", { transformOrigin: "40% 40%" }, 1.07);
+tl.fromTo("#mo08-lupa", { x: 120, y: 80, scale: 0.4, opacity: 0 }, { x: 250, y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.07);
+tl.fromTo("#mo08-lupa", { x: 250 }, { x: 690, duration: 0.88, ease: "sine.inOut", immediateRender: false }, 1.37);
+tl.fromTo("#mo08-chip", { filter: "blur(7px)", opacity: 0.55 }, { filter: "blur(0px)", opacity: 1, duration: 0.55, ease: "power2.out", immediateRender: false }, 1.2);
+// "verdadeiro": o chip acende azul
+tl.fromTo("#mo08-chip", { backgroundColor: "#ffffff", color: "#245FDE" }, { backgroundColor: "#245FDE", color: "#ffffff", duration: 0.18, ease: "expo.out", immediateRender: false }, 1.67);
+tl.fromTo("#mo08-chip", { scale: 1 }, { scale: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.67);
+// "contrato": a lupa trava na palavra com punch
+tl.fromTo("#mo08-lupa", { scale: 1 }, { scale: 1.15, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.77);
+// "nosso": a lupa sai, o chip desliza e a carteira entra ao lado
+tl.fromTo("#mo08-lupa", { opacity: 1 }, { opacity: 0, scale: 0.6, duration: 0.18, ease: "power3.in", immediateRender: false }, 3.5);
+tl.fromTo("#mo08-chip", { x: 0 }, { x: -220, duration: 0.45, ease: "power3.out", immediateRender: false }, 3.67);
+tl.fromTo("#mo08-cart", { x: 400, y: 30, rotation: 12, opacity: 0 }, { x: 300, y: 0, rotation: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 3.67);
+// "dinheiro": as cédulas saem da carteira
+[["#mo08-b1", -70, -95, -18], ["#mo08-b2", 10, -120, 6], ["#mo08-b3", 85, -90, 22]].forEach(([s, x, y, r], i) => {
+  tl.fromTo(s, { x: 0, y: 40, rotation: 0, opacity: 0 }, { x: x, y: y, rotation: r, opacity: 1, duration: 0.35, ease: "expo.out" }, 4.07 + i * 0.05);
+});
+// saída: encolhe e some no corte
+tl.fromTo("#mo08-g", { scale: 1, opacity: 1 }, { scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

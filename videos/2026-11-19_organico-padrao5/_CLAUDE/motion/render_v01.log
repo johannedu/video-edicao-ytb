@@ -1,5 +1,5 @@
 
-◆  Rendering hf → C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao5\_CLAUDE\motion\renders\motion_v01.mov
+◆  Rendering hf → C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\2026-11-19_organico-padrao5\_CLAUDE\motion\renders\motion_v01.mov
    30fps · looks · auto workers (12 cores usable)
    GPU: browser GPU (auto-detect)
 
@@ -14,7 +14,7 @@ Browser: cache
 [INFO] [Render:trace] {"renderJobId":"4dc913a6-e44b-4413-9b67-80f3565e57d9","phase":"compile","status":"start","elapsedMs":17,"needsAlpha":true}
   █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
 @hf-progress {"code":"compile","pct":5}
-[INFO] [Compiler] Fetched 1 font face(s) for "Noto Color Emoji" from Google Fonts (cached to C:\Users\johan\.cache\hyperframes\fonts\noto-color-emoji)
+[INFO] [Compiler] Fetched 1 font face(s) for "Noto Color Emoji" from Google Fonts (cached to C:\Users\deuse\.cache\hyperframes\fonts\noto-color-emoji)
 [INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
 [WARN] [Compiler] No deterministic font mapping for: Apple Color Emoji, Segoe UI Emoji\x0a  Mapped fonts: andale mono → jetbrains-mono, archivo black → archivo-black, arial black → montserrat, arial → inter, avenir next → inter, avenir → inter, bebas neue → league-gothic, book antiqua → eb-garamond, calibri → inter, cambria → eb-garamond, candara → inter, consolas → jetbrains-mono, corbel → inter, courier new → jetbrains-mono, courier → jetbrains-mono, dejavu sans mono → jetbrains-mono, dejavu sans → inter, dejavu serif → eb-garamond, din alternate → montserrat, eb garamond → eb-garamond, futura → montserrat, garamond → eb-garamond, geneva → inter, georgia → eb-garamond, helvetica bold → inter, helvetica neue → inter, helvetica → inter, ibm plex mono → ibm-plex-mono, inter, jetbrains mono → jetbrains-mono, lato, league gothic → league-gothic, liberation mono → jetbrains-mono, liberation sans → inter, liberation serif → eb-garamond, lucida console → jetbrains-mono, lucida grande → inter, lucida sans typewriter → jetbrains-mono, lucida sans unicode → inter, lucida sans → inter, menlo → jetbrains-mono, monaco → jetbrains-mono, montserrat, noto sans japanese → noto-sans-jp, noto sans jp → noto-sans-jp, noto sans → inter, nunito, open sans → open-sans, optima → inter, oswald, outfit, palatino linotype → eb-garamond, palatino → eb-garamond, playfair display → playfair-display, poppins, roboto, segoe ui → roboto, sf mono → jetbrains-mono, sf pro display → inter, sf pro rounded → inter, sf pro text → inter, sf pro → inter, source code pro → source-code-pro, space mono → space-mono, tahoma → inter, times new roman → eb-garamond, times → eb-garamond, trebuchet ms → inter, verdana → inter\x0a  To fix, pick one:\x0a    1. Use a mapped font name instead (see list above)\x0a    2. Add a @font-face block in your HTML with a local or hosted font file\x0a    3. Install the font locally on the render machine (Docker: add to Dockerfile)\x0a    4. Add an alias to FONT_ALIAS_MAP in packages/core/src/fonts/aliases.ts (for contributors)\x0a  Docs: https://hyperframes.heygen.com/docs/fonts
 [INFO] Compiled composition metadata {"renderJobId":"4dc913a6-e44b-4413-9b67-80f3565e57d9","entryFile":"index.html","staticDuration":43.233,"width":1080,"height":1920,"videoCount":0,"audioCount":0,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
@@ -813,7 +813,7 @@ Browser: cache
 [INFO] [Render:trace] {"renderJobId":"4dc913a6-e44b-4413-9b67-80f3565e57d9","phase":"pipeline","status":"checkpoint","elapsedMs":161915,"message":"artifact validated","totalElapsedMs":161897}
   █████████████████████████  100%  Render complete
 
-◇  C:\Users\johan\Documents\edicao-video-ytb\videos\2026-11-19_organico-padrao5\_CLAUDE\motion\renders\motion_v01.mov
+◇  C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\2026-11-19_organico-padrao5\_CLAUDE\motion\renders\motion_v01.mov
    515.4 MB · 43.2s video · rendered in 2m 43.2s
    screenshot capture · hardware gpu · compile 1.7s · extract 0.0s · audio 0.0s · probe 0.1s · setup 15.9s · capture 1m 40.8s · encode 43.2s · assemble 0.2s
    Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=windows&src=cli

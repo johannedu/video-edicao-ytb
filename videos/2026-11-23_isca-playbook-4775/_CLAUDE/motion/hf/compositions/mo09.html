@@ -1,0 +1,90 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo09-card { position: absolute; left: 50%; top: 1080px; width: 780px; height: 230px; margin-left: -390px; overflow: hidden; }
+#mo09-bars { position: absolute; left: 40px; bottom: 30px; width: 380px; height: 170px; display: flex; align-items: flex-end; gap: 14px; }
+.mo09-b { width: 34px; border-radius: 8px 8px 4px 4px; background: rgba(255,255,255,.38); }
+#mo09-b8 { background: #fff; box-shadow: 0 0 18px rgba(255,255,255,.6); }
+#mo09-num { position: absolute; left: 450px; right: 20px; top: 34px; font-weight: 900; font-size: 92px; letter-spacing: -0.03em; color: #fff; line-height: 1; }
+#mo09-lab { position: absolute; left: 452px; right: 20px; top: 140px; color: #fff; font-size: 44px; white-space: nowrap; }
+#mo09-lab b { font-family: "Creato"; font-style: normal; font-weight: 800; font-size: 32px; display: inline-block; }
+.mo09-luz { position: absolute; left: -40%; top: -10%; width: 30%; height: 120%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg); }
+  </style>
+  <div id="root" data-composition-id="mo09" data-width="1080" data-height="1920">
+    <div id="mo09-cena" class="clip" data-start="0" data-duration="4.367" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo09-card" class="lq-card-azul">
+  <div id="mo09-bars">
+    <div class="mo09-b" id="mo09-b1" style="height:28px"></div><div class="mo09-b" id="mo09-b2" style="height:40px"></div><div class="mo09-b" id="mo09-b3" style="height:52px"></div><div class="mo09-b" id="mo09-b4" style="height:68px"></div>
+    <div class="mo09-b" id="mo09-b5" style="height:86px"></div><div class="mo09-b" id="mo09-b6" style="height:106px"></div><div class="mo09-b" id="mo09-b7" style="height:132px"></div><div class="mo09-b" id="mo09-b8" style="height:170px"></div>
+  </div>
+  <div id="mo09-num">+0</div>
+  <div id="mo09-lab"><span class="lq-g">contratos</span> <b id="mo09-mes">/mês</b></div>
+  <div class="mo09-luz"></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.367;
+// "Hoje": o card entra
+tl.fromTo("#mo09-card", { y: 60, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.07);
+// "operações": as barras dos meses crescem em cascata
+for (let i = 1; i <= 8; i++) {
+  tl.set("#mo09-b" + i, { transformOrigin: "50% 100%" }, 0.07);
+  tl.fromTo("#mo09-b" + i, { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "expo.out" }, 1.3 + (i - 1) * 0.15);
+}
+// o contador acelera e trava em +1.000 em "mil"
+const mo09n = { v: 0 };
+tl.fromTo(mo09n, { v: 0 }, { v: 1000, duration: 1.3, ease: "power3.in", onUpdate: () => {
+  document.querySelector("#mo09-num").textContent = "+" + Math.round(mo09n.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+} }, 1.37);
+tl.set("#mo09-num", { transformOrigin: "0% 50%" }, 2.67);
+tl.fromTo("#mo09-num", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.67);
+tl.fromTo("#mo09-b8", { scaleY: 1 }, { scaleY: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.67);
+tl.fromTo(".mo09-luz", { x: 0 }, { x: 1100, duration: 0.6, ease: "power2.out" }, 2.7);
+// "contratos" acende; "meses": /mês pulsa
+tl.fromTo("#mo09-lab", { opacity: 0.3 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 2.87);
+tl.fromTo("#mo09-mes", { scale: 1 }, { scale: 1.2, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" }, 3.97);
+// saída: encolhe e some no corte
+tl.fromTo("#mo09-card", { scale: 1, opacity: 1 }, { scale: 0.7, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo09"] = tl;
+  </script>
+</template>

@@ -1,0 +1,68 @@
+{
+  "projeto": "2026-11-23_isca-playbook-4766",
+  "perfil": "padrao",
+  "criado_em": "2026-11-23",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "nao_precisa",
+    "mapa": "nao_precisa",
+    "assets": "nao_precisa",
+    "motion": "nao_precisa",
+    "legendas": "pendente",
+    "camera": "nao_precisa",
+    "som": "nao_precisa"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "preparar",
+      "texto": "Este bruto é só o gancho de outro vídeo do lote (Johann, 23/11): achar pelo roteiro qual e levar para o projeto dele; este projeto não é editado sozinho",
+      "aberta": false,
+      "criada": "2026-11-23T16:35"
+    }
+  ],
+  "assinaturas": {},
+  "midia": {
+    "brutos": [
+      "Brutos/IMG_4766.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/IMG_4766_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/IMG_4766_16k.wav",
+    "info": {
+      "duracao": 10.4,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md",
+    "roteiro": "Docs/roteiro.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -19.3,
+      "speaker_0": -39.9
+    },
+    "n_palavras": 19,
+    "n_frases": 3,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)",
+    "roteiro": "#1 (só uma tentativa de gancho, abortada)",
+    "custo_usd_aprox": 0.001
+  },
+  "notas_edicao": [],
+  "projeto_encerrado": "tentativa abortada do gancho do #1 (só \"Advogado trabalhista, mes-\"); o 4768 já tem o gancho completo. Encerrado por Johann em 23/11."
+}

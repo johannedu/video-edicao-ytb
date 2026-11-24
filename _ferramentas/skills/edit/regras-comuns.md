@@ -2,7 +2,7 @@
 
 Lidas uma vez por sessão por todas as skills de edição. Mudou uma regra geral? Mude aqui, não em cada skill.
 
-- **Raiz:** `C:\Users\johan\Documents\edicao-video-ytb\`
+- **Raiz:** `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\`
 - **Ferramentas:** `_ferramentas\` (scripts em `scripts\`; Python do ambiente em `_ferramentas\.venv\Scripts\python.exe`, criado na primeira `/edit-preparar`; o Git é o da pasta raiz, com cópia no GitHub privado).
 - **Perfil (estilo):** `_ferramentas\perfis\<nome>\`. O nome vem do campo `perfil` do `projeto.json` do vídeo; **toda etapa lê o perfil desse campo, nunca um nome fixo**. Perfis hoje: `padrao` (motion denso, marca Laquila) e `minimalista`. Cor, fonte, palcos, densidade, legenda e som vêm do perfil; as skills só trazem o ofício.
 - **Fontes, cores e sons citados nas skills** são exemplos do `padrao`. Valendo outro perfil, vale o que ele disser.

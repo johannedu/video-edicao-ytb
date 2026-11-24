@@ -1,0 +1,433 @@
+{
+ "gancho_fim": 4.567,
+ "tipo": "anúncio",
+ "fechamento_inicio": 51.033,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.567,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA; card 'Campanha ativa' com o contador de gasto em R$ subindo rápido; em 'queimamos' as cédulas que entram no card viram cinza e se desfazem",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.0
+    },
+    {
+     "palavra": "queimamos",
+     "tempo": 2.3
+    },
+    {
+     "palavra": "dinheiro",
+     "tempo": 3.4
+    },
+    {
+     "palavra": "campanhas",
+     "tempo": 4.0
+    }
+   ],
+   "saida": "painel sobe e sai no corte 4.567",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "dinheiro entrando e virando cinza",
+    "camadas": "fundo off-white; meio: card da campanha; frente: cédulas e contador",
+    "camera_virtual": "aproximação lenta no card",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "kicker + contador já subindo"
+     },
+     {
+      "tempo": 2.3,
+      "o_que": "cédulas viram cinza"
+     },
+     {
+      "tempo": 4.0,
+      "o_que": "contador dispara"
+     }
+    ],
+    "heroi": "as cédulas virando cinza",
+    "vida": "partículas de cinza subindo",
+    "saida": "painel sobe no corte 4,567"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.567,
+   "fim": 6.467,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Carteira com a etiqueta 'NOSSO' abre vazia em 'próprio'",
+   "gatilhos": [
+    {
+     "palavra": "nosso",
+     "tempo": 5.7
+    },
+    {
+     "palavra": "próprio",
+     "tempo": 6.0
+    }
+   ],
+   "saida": "encolhe e some no corte 6.467",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 6.467,
+   "fim": 12.633,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: à esquerda o nosso escritório com a etiqueta 'TESTE'; à direita outros escritórios esperando, com cadeado; em 'testamos tudo' o nosso acende e as peças de campanha entram nele",
+   "gatilhos": [
+    {
+     "palavra": "vender",
+     "tempo": 7.0
+    },
+    {
+     "palavra": "assessoria",
+     "tempo": 7.8
+    },
+    {
+     "palavra": "testamos",
+     "tempo": 9.8
+    },
+    {
+     "palavra": "operações",
+     "tempo": 11.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 12.633",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 12.633,
+   "fim": 15.3,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Dois chips: 'Lead ✓' em 'chegava' e 'Contrato ✗' em 'não'",
+   "gatilhos": [
+    {
+     "palavra": "lead",
+     "tempo": 12.8
+    },
+    {
+     "palavra": "chegava",
+     "tempo": 13.4
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 14.5
+    },
+    {
+     "palavra": "não",
+     "tempo": 15.0
+    }
+   ],
+   "saida": "encolhe e some no corte 15.3",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo05",
+   "inicio": 15.3,
+   "fim": 20.267,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: CRIATIVO ✗ · COPY ✗ · OFERTA ✗, riscados um a um (briefing); em 'nada' os três esmaecem",
+   "gatilhos": [
+    {
+     "palavra": "criativos",
+     "tempo": 15.9
+    },
+    {
+     "palavra": "copies",
+     "tempo": 17.8
+    },
+    {
+     "palavra": "oferta",
+     "tempo": 19.1
+    },
+    {
+     "palavra": "nada",
+     "tempo": 19.9
+    }
+   ],
+   "saida": "speed ramp para cima no corte 20.267",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo06",
+   "inicio": 20.267,
+   "fim": 26.833,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: trilha Anúncio → Clique → Atendimento; ✗ no anúncio; a câmera virtual anda para depois do clique; em 'perguntas' surge uma lista de perguntas embaralhada; em 'atendimento' crava 'ATENDIMENTO ✓' (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "anúncio",
+     "tempo": 21.6
+    },
+    {
+     "palavra": "depois",
+     "tempo": 22.7
+    },
+    {
+     "palavra": "clique",
+     "tempo": 23.4
+    },
+    {
+     "palavra": "perguntas",
+     "tempo": 25.1
+    },
+    {
+     "palavra": "atendimento",
+     "tempo": 26.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 26.833",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo07",
+   "inicio": 26.833,
+   "fim": 32.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Peneira de triagem: leads passam; em 'lead bom' um lead com estrela cai no lixo 'descartado'; em 'porquê' surge um '?'",
+   "gatilhos": [
+    {
+     "palavra": "triava",
+     "tempo": 27.6
+    },
+    {
+     "palavra": "bom",
+     "tempo": 29.1
+    },
+    {
+     "palavra": "descartado",
+     "tempo": 29.8
+    },
+    {
+     "palavra": "porquê",
+     "tempo": 32.2
+    }
+   ],
+   "saida": "encolhe e some no corte 32.567",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo08",
+   "inicio": 32.567,
+   "fim": 38.033,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: 'Ajustamos só isso' e depois duas barras: 'CUSTO POR LEAD: IGUAL' e 'CONTRATOS: QUASE 2X' (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "Ajustamos",
+     "tempo": 32.6
+    },
+    {
+     "palavra": "custo",
+     "tempo": 34.2
+    },
+    {
+     "palavra": "mesmo",
+     "tempo": 35.4
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 36.8
+    },
+    {
+     "palavra": "dobrou",
+     "tempo": 37.6
+    }
+   ],
+   "saida": "speed ramp para cima no corte 38.033",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo09",
+   "inicio": 38.033,
+   "fim": 42.4,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Gráfico de barras por mês crescendo; a última trava em '+1.000 CONTRATOS/MÊS' (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "Hoje",
+     "tempo": 38.1
+    },
+    {
+     "palavra": "operações",
+     "tempo": 39.4
+    },
+    {
+     "palavra": "mil",
+     "tempo": 40.7
+    },
+    {
+     "palavra": "meses",
+     "tempo": 42.0
+    }
+   ],
+   "saida": "encolhe e some no corte 42.4",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo10",
+   "inicio": 42.4,
+   "fim": 47.167,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: os ✗ de antes (criativo, copy, oferta, lead descartado) voam e viram páginas que se encadernam no playbook; chip '30 dias'",
+   "gatilhos": [
+    {
+     "palavra": "erro",
+     "tempo": 42.8
+    },
+    {
+     "palavra": "página",
+     "tempo": 44.2
+    },
+    {
+     "palavra": "playbook",
+     "tempo": 45.7
+    },
+    {
+     "palavra": "trinta",
+     "tempo": 46.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 47.167",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 47.167,
+   "fim": 51.033,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase (tom de confissão): Johann desfoca; 'Pra você não *pagar* como a gente pagou'",
+   "gatilhos": [
+    {
+     "palavra": "pagar",
+     "tempo": 48.0
+    },
+    {
+     "palavra": "mesma",
+     "tempo": 49.3
+    },
+    {
+     "palavra": "pagamos",
+     "tempo": 50.5
+    }
+   ],
+   "saida": "texto cai e o desfoque abre no corte 51.033",
+   "camera": {
+    "durante": "apresentador desfocado (desfoque na pós, com marcador)"
+   },
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo12",
+   "inicio": 51.033,
+   "fim": 55.633,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); aplicação mini; capa do playbook + chip GRATUITO; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 51.3
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 52.0
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 52.7
+    },
+    {
+     "palavra": "material",
+     "tempo": 54.5
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 55.1
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a03",
+   "tipo": "video",
+   "o_que": "b-roll real da operação (equipe atendendo, quadro de metas, sala) pedido no briefing #7",
+   "status": "falta",
+   "obs": "não está nos brutos; se Johann mandar, entra intercalado"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

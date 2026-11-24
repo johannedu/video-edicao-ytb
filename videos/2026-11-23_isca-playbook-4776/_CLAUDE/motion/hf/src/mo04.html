@@ -1,0 +1,64 @@
+<style>
+#mo04-g { position: absolute; left: 0; top: 1080px; width: 1080px; height: 240px; }
+#mo04-f { position: absolute; left: 0; top: 0; width: 1080px; height: 240px; }
+#mo04-fsvg { position: absolute; left: 0; top: 0; width: 1080px; height: 240px; overflow: visible; filter: drop-shadow(0 12px 26px rgba(12,32,90,.4)); }
+.mo04-b { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #245FDE; box-shadow: inset 0 -4px 0 rgba(0,0,0,.18), 0 0 0 2px #fff; }
+.mo04-anel { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; border: 5px solid #245FDE; box-shadow: 0 0 18px rgba(36,95,222,.9), inset 0 0 10px rgba(36,95,222,.6); opacity: 0; }
+.mo04-al { position: absolute; width: 46px; height: 46px; margin: -23px 0 0 -23px; opacity: 0; }
+</style>
+<markup>
+<div id="mo04-g">
+  <div id="mo04-f">
+    <svg id="mo04-fsvg" viewBox="0 0 1080 240">
+      <path d="M330 10L710 80H800V140H710L330 210Z" fill="#fff" stroke="#245FDE" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="430" cy="191.6" r="13" fill="#111"/><circle cx="530" cy="173.2" r="13" fill="#111"/><circle cx="630" cy="154.7" r="13" fill="#111"/>
+    </svg>
+    <div class="mo04-anel" id="mo04-a0" style="left:430px;top:191.6px"></div>
+    <div class="mo04-anel" id="mo04-a1" style="left:530px;top:173.2px"></div>
+    <div class="mo04-anel" id="mo04-a2" style="left:630px;top:154.7px"></div>
+  </div>
+  <div id="mo04-bolas"></div>
+  <svg class="mo04-al" id="mo04-al0" style="left:470px;top:222px" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#245FDE" stroke="#fff" stroke-width="3"/><rect x="20" y="10" width="6" height="17" rx="3" fill="#fff"/><circle cx="23" cy="34" r="3.4" fill="#fff"/></svg>
+  <svg class="mo04-al" id="mo04-al1" style="left:570px;top:204px" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#245FDE" stroke="#fff" stroke-width="3"/><rect x="20" y="10" width="6" height="17" rx="3" fill="#fff"/><circle cx="23" cy="34" r="3.4" fill="#fff"/></svg>
+  <svg class="mo04-al" id="mo04-al2" style="left:670px;top:186px" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#245FDE" stroke="#fff" stroke-width="3"/><rect x="20" y="10" width="6" height="17" rx="3" fill="#fff"/><circle cx="23" cy="34" r="3.4" fill="#fff"/></svg>
+</div>
+</markup>
+<script>
+// "trazer": o funil furado entra sob a legenda
+tl.fromTo("#mo04-f", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.05);
+// "leads": as bolinhas entram pela boca e escapam pelos furos (posições fixas)
+const mo04box = document.querySelector("#mo04-bolas");
+const mo04furos = [[430, 191.6], [530, 173.2], [630, 154.7]];
+const mo04dest = [0, 1, 9, 2, 0, 1, 2, 9, 1, 0, 2, 1, 9, 0, 2];
+const mo04ys = [70, 130, 100, 150, 85, 115, 60, 140, 95, 125];
+let mo04t = 1.87, mo04i = 0;
+while (mo04t < D - 0.5) {
+  const b = document.createElement("div"); b.className = "mo04-b"; mo04box.appendChild(b);
+  const dst = mo04dest[mo04i % mo04dest.length], y0 = mo04ys[mo04i % mo04ys.length];
+  if (dst === 9) {
+    const dur = (860 - 200) / 700;
+    tl.fromTo(b, { x: 200, opacity: 0 }, { x: 860, duration: dur, ease: "none" }, mo04t);
+    tl.fromTo(b, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, mo04t);
+    tl.fromTo(b, { y: y0 }, { y: 110, duration: dur * 0.75, ease: "power1.inOut", immediateRender: false }, mo04t);
+    tl.fromTo(b, { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, mo04t + dur - 0.12);
+  } else {
+    const [hx, hy] = mo04furos[dst];
+    const dur = (hx - 200) / 700;
+    tl.fromTo(b, { x: 200, opacity: 0 }, { x: hx, opacity: 1, duration: dur, ease: "none" }, mo04t);
+    tl.fromTo(b, { y: y0 }, { y: hy - 4, duration: dur, ease: "power1.in", immediateRender: false }, mo04t);
+    tl.fromTo(b, { y: hy - 4 }, { y: hy + 95, duration: 0.3, ease: "power2.in", immediateRender: false }, mo04t + dur);
+    tl.fromTo(b, { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, mo04t + dur + 0.18);
+  }
+  mo04t += mo04t < 3.27 ? 0.1 : 0.055; mo04i++;
+}
+// "problemas": os furos acendem como alerta
+[0, 1, 2].forEach((k) => {
+  tl.fromTo("#mo04-a" + k, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, 3.27 + k * 0.05);
+  tl.fromTo("#mo04-a" + k, { scale: 1 }, { scale: 1.25, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 3.5 + k * 0.05);
+  tl.fromTo("#mo04-al" + k, { scale: 0, rotation: -30, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.25, ease: "back.out(2.4)" }, 3.3 + k * 0.06);
+});
+// "resolve": o funil treme
+tl.fromTo("#mo04-g", { x: 0 }, { x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 4.87);
+// saída: encolhe e some no corte
+tl.fromTo("#mo04-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

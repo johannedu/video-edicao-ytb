@@ -1,0 +1,124 @@
+{
+ "gancho_fim": 10.467,
+ "tipo": "anúncio",
+ "fechamento_inicio": 37.167,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 16.167,
+   "fim": 32.033,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: o silêncio que a Laquila aprendeu a ouvir. Palavra a palavra 'A Laquila nasceu dentro de uma advocacia e aprendeu a ouvir este silêncio dentro do próprio escritório' (transcrição diz 'Lakela'); depois a pilha dos contratos silenciosos e o resultado",
+   "fases": {
+    "palavra": {
+     "texto": "A Laquila nasceu dentro de uma advocacia e aprendeu a ouvir este silêncio dentro do próprio escritório. O",
+     "inicio": 16.167
+    },
+    "cards": [
+     {
+      "palavra": "esfriou",
+      "tempo": 22.8,
+      "titulo": "CONTRATO QUE ESFRIOU",
+      "descricao": "sem ninguém perceber",
+      "icone": "thermometer-snowflake"
+     },
+     {
+      "palavra": "atrasou",
+      "tempo": 24.2,
+      "titulo": "RESPOSTA QUE ATRASOU",
+      "descricao": "o cliente cansou de esperar",
+      "icone": "clock-alert"
+     },
+     {
+      "palavra": "contrato",
+      "tempo": 25.3,
+      "titulo": "CONTRATO QUE NÃO VEIO",
+      "descricao": "assinou com outro escritório",
+      "icone": "file-x"
+     },
+     {
+      "palavra": "mil",
+      "tempo": 29.9,
+      "titulo": "+1.000 CONTRATOS",
+      "descricao": "por mês, corrigindo isso",
+      "icone": "trending-up"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 16.167
+    },
+    {
+     "palavra": "esfriou",
+     "tempo": 22.8
+    },
+    {
+     "palavra": "atrasou",
+     "tempo": 24.2
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "mil",
+     "tempo": 29.9
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 32.033 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 10.467,
+   "palavra": "E",
+   "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"
+  },
+  {
+   "tempo": 16.167,
+   "palavra": "A",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 32.033,
+   "palavra": "E",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 37.167,
+   "palavra": "Quer",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, você sabe qual é o som de um contrato perdido? Nenhum.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 10.467 s"
+ }
+}

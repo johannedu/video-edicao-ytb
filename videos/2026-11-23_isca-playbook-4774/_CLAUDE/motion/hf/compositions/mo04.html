@@ -1,0 +1,97 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo04-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo04-c { position: absolute; inset: 0; }
+#mo04-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #245FDE; }
+#mo04-tit { position: absolute; left: 0; right: 0; top: 250px; text-align: center; font-weight: 800; font-size: 62px; color: #111; }
+#mo04-tit .lq-g { font-size: 84px; color: #245FDE; padding: 0 0.1em; }
+.mo04-j { position: absolute; top: 410px; width: 280px; height: 290px; border-radius: 32px; background: #fff; overflow: hidden; box-shadow: 0 16px 38px rgba(17,17,17,.12), inset 0 0 0 4px #E3E7EF; }
+#mo04-j1 { left: 80px; } #mo04-j2 { left: 400px; } #mo04-j3 { left: 720px; }
+.mo04-rolo { position: absolute; left: 0; top: 0; width: 280px; }
+.mo04-rolo .it { height: 290px; display: flex; align-items: center; justify-content: center; }
+.mo04-rolo .it svg { width: 130px; height: 130px; }
+.mo04-borda { position: absolute; inset: 0; border-radius: 32px; border: 6px solid #245FDE; opacity: 0; }
+.mo04-l { position: absolute; top: 735px; width: 280px; text-align: center; font-weight: 800; font-size: 40px; color: #111; white-space: nowrap; }
+.mo04-l .lq-g { color: #245FDE; font-size: 50px; }
+#mo04-l1 { left: 80px; } #mo04-l2 { left: 400px; } #mo04-l3 { left: 720px; }
+  </style>
+  <div id="root" data-composition-id="mo04" data-width="1080" data-height="1920">
+    <div id="mo04-cena" class="clip" data-start="0" data-duration="2.767" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo04-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo04-c">
+    <div id="mo04-k">A PRIMEIRA DECISÃO</div>
+    <div id="mo04-tit">trocar o <span class="lq-g">anúncio</span></div>
+    <div class="mo04-j" id="mo04-j1"><div class="mo04-rolo" id="mo04-r1"><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h10M4 18h12"/></svg></div></div><div class="mo04-borda" id="mo04-b1"></div></div>
+    <div class="mo04-j" id="mo04-j2"><div class="mo04-rolo" id="mo04-r2"><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.7l6.2-.9z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h10M4 18h12"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.7l6.2-.9z"/></svg></div></div><div class="mo04-borda" id="mo04-b2"></div></div>
+    <div class="mo04-j" id="mo04-j3"><div class="mo04-rolo" id="mo04-r3"><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.7l6.2-.9z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h10M4 18h12"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.7l6.2-.9z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h10M4 18h12"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.7l6.2-.9z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/></svg></div><div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" color="#245FDE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div></div><div class="mo04-borda" id="mo04-b3"></div></div>
+    <div class="mo04-l" id="mo04-l1">Vídeo <span class="lq-g">novo</span></div>
+    <div class="mo04-l" id="mo04-l2">Copy <span class="lq-g">nova</span></div>
+    <div class="mo04-l" id="mo04-l3">Público <span class="lq-g">novo</span></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 2.767;
+// painel parado; título e janelas entram, as três janelas giram como caça-níquel
+tl.fromTo("#mo04-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.0);
+tl.fromTo("#mo04-tit", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.03);
+tl.fromTo(".mo04-j", { y: 60, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.5)", stagger: 0.04 }, 0.0);
+// cada rolo: giro linear até a trava; trava com mola de 1 item (260 px) na palavra
+const mo04H = 290;
+[["#mo04-r1", 3, 0.3, "#mo04-b1", "#mo04-l1", "#mo04-j1"],
+ ["#mo04-r2", 8, 0.62, "#mo04-b2", "#mo04-l2", "#mo04-j2"],
+ ["#mo04-r3", 20, 1.72, "#mo04-b3", "#mo04-l3", "#mo04-j3"]].forEach(([r, F, tL, b, l, j]) => {
+  tl.fromTo(r, { y: 0, filter: "blur(5px)" }, { y: -(F - 1) * mo04H, filter: "blur(5px)", duration: tL, ease: "none" }, 0);
+  tl.fromTo(r, { y: -(F - 1) * mo04H, filter: "blur(5px)" }, { y: -F * mo04H, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.8)", immediateRender: false }, tL);
+  tl.fromTo(b, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, tL + 0.08);
+  tl.set(j, { transformOrigin: "50% 50%" }, tL + 0.08);
+  tl.fromTo(j, { scale: 1 }, { scale: 1.06, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, tL + 0.08);
+  tl.fromTo(l, { y: 24, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, tL + 0.1);
+});
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo04-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo04"] = tl;
+  </script>
+</template>

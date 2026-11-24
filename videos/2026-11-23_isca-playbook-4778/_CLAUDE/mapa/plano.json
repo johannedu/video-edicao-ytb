@@ -1,0 +1,365 @@
+{
+ "gancho_fim": 6.7,
+ "tipo": "anúncio",
+ "fechamento_inicio": 40.933,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 6.7,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA; em 'aposto' uma ficha de aposta gira e cai na mesa; em 'não sabe' entra um contrato assinado com uma etiqueta 'R$ ???' em que os dígitos giram como caça-níquel e não param",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "aposto",
+     "tempo": 1.8
+    },
+    {
+     "palavra": "sabe",
+     "tempo": 3.5
+    },
+    {
+     "palavra": "custou",
+     "tempo": 4.7
+    },
+    {
+     "palavra": "último",
+     "tempo": 5.8
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 6.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 6.7",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "a aposta: você não sabe esse número",
+    "camadas": "fundo off-white; meio: ficha de aposta e contrato; frente: etiqueta R$ ???",
+    "camera_virtual": "aproximação lenta até a etiqueta",
+    "batidas": [
+     {
+      "tempo": 1.8,
+      "o_que": "ficha cai"
+     },
+     {
+      "tempo": 3.5,
+      "o_que": "contrato entra"
+     },
+     {
+      "tempo": 4.7,
+      "o_que": "etiqueta R$ ??? girando"
+     }
+    ],
+    "heroi": "a etiqueta que não para",
+    "vida": "dígitos girando",
+    "saida": "painel sobe no corte 6,7"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 6.7,
+   "fim": 11.2,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chips com ✓ em cascata: 'Custo por lead ✓' e 'Leads que entraram ✓'",
+   "gatilhos": [
+    {
+     "palavra": "campanha",
+     "tempo": 7.3
+    },
+    {
+     "palavra": "custo",
+     "tempo": 8.5
+    },
+    {
+     "palavra": "lead",
+     "tempo": 8.8
+    },
+    {
+     "palavra": "leads",
+     "tempo": 10.5
+    },
+    {
+     "palavra": "entraram",
+     "tempo": 10.7
+    }
+   ],
+   "saida": "encolhe e some no corte 11.2",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 11.2,
+   "fim": 15.033,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: 'Quanto custou *cada cliente* que assinou?'; em 'ninguém' entra um terceiro chip vazio só com '?'",
+   "gatilhos": [
+    {
+     "palavra": "quanto",
+     "tempo": 11.5
+    },
+    {
+     "palavra": "cliente",
+     "tempo": 12.6
+    },
+    {
+     "palavra": "assinou",
+     "tempo": 13.1
+    },
+    {
+     "palavra": "ninguém",
+     "tempo": 14.1
+    }
+   ],
+   "saida": "speed ramp para cima no corte 15.033",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 15.033,
+   "fim": 21.467,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: calculadora com o visor vazio em 'sem essa conta'; depois uma balança com os pratos 'Lucro' e 'Movimento' que oscila sem decidir",
+   "gatilhos": [
+    {
+     "palavra": "conta",
+     "tempo": 15.6
+    },
+    {
+     "palavra": "lucro",
+     "tempo": 18.4
+    },
+    {
+     "palavra": "movimento",
+     "tempo": 20.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 21.467",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo05",
+   "inicio": 21.467,
+   "fim": 25.033,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Calculadora resolve a conta 'investimento ÷ contratos = custo por contrato' em 'conta que importa'",
+   "gatilhos": [
+    {
+     "palavra": "advocacia",
+     "tempo": 22.0
+    },
+    {
+     "palavra": "conta",
+     "tempo": 23.9
+    },
+    {
+     "palavra": "importa",
+     "tempo": 24.5
+    }
+   ],
+   "saida": "encolhe e some no corte 25.033",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 25.033,
+   "fim": 29.533,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: fila de pastas de contratos passando em esteira, contador travando em '+1.000/mês'",
+   "gatilhos": [
+    {
+     "palavra": "operações",
+     "tempo": 25.8
+    },
+    {
+     "palavra": "mil",
+     "tempo": 28.0
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 28.3
+    },
+    {
+     "palavra": "meses",
+     "tempo": 29.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 29.533",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo07",
+   "inicio": 29.533,
+   "fim": 32.5,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Card 'CPL baixo 🎉' com confete que sobe e cai murcho em 'ninguém comemora'",
+   "gatilhos": [
+    {
+     "palavra": "ninguém",
+     "tempo": 30.1
+    },
+    {
+     "palavra": "comemora",
+     "tempo": 30.7
+    },
+    {
+     "palavra": "lead",
+     "tempo": 32.1
+    }
+   ],
+   "saida": "encolhe e some no corte 32.5",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo08",
+   "inicio": 32.5,
+   "fim": 38.467,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: capa do playbook com 'Faça essa *conta* no seu escritório' e uma ficha que se preenche com a conta",
+   "gatilhos": [
+    {
+     "palavra": "gratuito",
+     "tempo": 33.3
+    },
+    {
+     "palavra": "material",
+     "tempo": 34.7
+    },
+    {
+     "palavra": "conta",
+     "tempo": 36.9
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 37.9
+    }
+   ],
+   "saida": "speed ramp para cima no corte 38.467",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo09",
+   "inicio": 38.467,
+   "fim": 40.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Caixa de comentário com o texto 'eu sei o meu custo por contrato' sendo digitado em 'comentários'",
+   "gatilhos": [
+    {
+     "palavra": "aposta",
+     "tempo": 39.0
+    },
+    {
+     "palavra": "comentários",
+     "tempo": 40.3
+    }
+   ],
+   "saida": "encolhe e some no corte 40.933",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo10",
+   "inicio": 40.933,
+   "fim": 47.1,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: aplicação que se preenche em 'aplicação'; seta para baixo em 'clicando aqui embaixo'; capa do playbook + selo '100% gratuito'; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "preencha",
+     "tempo": 41.2
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 42.2
+    },
+    {
+     "palavra": "clicando",
+     "tempo": 42.9
+    },
+    {
+     "palavra": "embaixo",
+     "tempo": 43.5
+    },
+    {
+     "palavra": "cem",
+     "tempo": 45.8
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 46.6
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

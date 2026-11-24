@@ -23,3 +23,8 @@ Repertório, nunca obrigação. Cresce com os vídeos aprovados.
 - Fachada que racha: a peça bonita (proposta "Premium") racha e cai, mostrando o vazio por trás (3874 mo02).
 - Agenda cheia em que um bloco ("Divulgação") não cabe e é espremido no cantinho que sobrou (3875 mo06).
 - Celular à noite: grava, impulsiona, caixa de mensagens vazia com "digitando…" que some (3875 mo05).
+
+## Aprovados no lote isca-playbook (23/11/2026)
+- Página real do material como papel (cantos 8–12 px, sombra, nunca esticada): a câmera virtual desce pela página e um marca-texto amarelo passa no ritmo da leitura (4769 mo04–mo06). Páginas renderizadas do PDF em alta (~1488×2105).
+- Mockup de plataforma com o logo real (Iconify CC0, sem distorcer): post patrocinado do Instagram, relatório do Gerenciador de Anúncios da Meta, conversa e notificação do WhatsApp, pin do Google Maps, ícone do Google Agenda (4769, 4772, 4773, 4774, 4777).
+- Selo "números ilustrativos" (Creato 28 px, cinza, discreto) em todo número inventado que pareça dado real: placar, funil, valor investido, custo por contato (4773, 4775, 4777).

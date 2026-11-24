@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 5.8,
+ "tipo": "anúncio",
+ "fechamento_inicio": 31.867,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 5.8,
+   "fim": 20.467,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: as quatro perguntas do desafio. Palavra a palavra 'Quantos eram da sua'; depois a pilha das 4 perguntas, que fica enquanto ele diz que elas decidem qual anúncio continua no ar",
+   "fases": {
+    "palavra": {
+     "texto": "Quantos eram da sua",
+     "inicio": 5.8
+    },
+    "cards": [
+     {
+      "palavra": "área?",
+      "tempo": 6.7,
+      "titulo": "DA SUA ÁREA?",
+      "descricao": "o caso era pra você?",
+      "icone": "target"
+     },
+     {
+      "palavra": "rápido?",
+      "tempo": 8.1,
+      "titulo": "RESPONDIDOS RÁPIDO?",
+      "descricao": "ou esperaram resposta?",
+      "icone": "timer"
+     },
+     {
+      "palavra": "documento?",
+      "tempo": 9.3,
+      "titulo": "MANDARAM O DOCUMENTO?",
+      "descricao": "o caso andou?",
+      "icone": "file-check"
+     },
+     {
+      "palavra": "assinaram?",
+      "tempo": 10.2,
+      "titulo": "ASSINARAM?",
+      "descricao": "virou contrato?",
+      "icone": "pen-line"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 5.8
+    },
+    {
+     "palavra": "área?",
+     "tempo": 6.7
+    },
+    {
+     "palavra": "rápido?",
+     "tempo": 8.1
+    },
+    {
+     "palavra": "documento?",
+     "tempo": 9.3
+    },
+    {
+     "palavra": "assinaram?",
+     "tempo": 10.2
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 20.467 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 5.8,
+   "palavra": "Quantos",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 20.467,
+   "palavra": "E",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 31.867,
+   "palavra": "Fez",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, te desafio a fazer uma coisa agora. Abre os últimos dez contatos que chegaram pelo seu anúncio.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 5.8 s"
+ }
+}

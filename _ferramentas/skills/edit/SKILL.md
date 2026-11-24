@@ -23,7 +23,7 @@ Antes de tudo, leia `regras-comuns.md` (nesta pasta), uma vez por sessão.
 
 ## /edit
 1. **Sem projeto:**
-   - Se a pasta atual não tiver `_CLAUDE\projeto.json`, liste os vídeos em `C:\Users\johan\Documents\edicao-video-ytb\videos\` com o estilo (`perfil`) e a etapa em que cada um está, agrupados por estilo, e pergunte qual é, ou ofereça a `/edit-iniciar` para um vídeo novo.
+   - Se a pasta atual não tiver `_CLAUDE\projeto.json`, liste os vídeos em `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\videos\` com o estilo (`perfil`) e a etapa em que cada um está, agrupados por estilo, e pergunte qual é, ou ofereça a `/edit-iniciar` para um vídeo novo.
    - Se a pasta não parecer um projeto, pergunte se o Claude Code foi aberto no lugar certo.
 2. **Status:** rode `estado.py <pasta> status` (regras comuns, seção 3) e mostre de forma curta, começando pelo **estilo do vídeo** (`perfil`): as etapas, as pendências, os alertas e quantos aprendizados estão anotados.
 3. **Próximo passo:** diga qual é e pergunte se segue. Com o "sim", abra a skill da etapa e siga as instruções dela.
@@ -40,4 +40,4 @@ Siga a seção 8 das regras comuns.
 ## Regras
 - Não editar vídeo nem rodar scripts de etapa: isso é das skills de cada etapa.
 - Nunca mover, renomear ou apagar arquivos do projeto.
-- Para mudar o próprio fluxo (etapas, ordem, ferramentas), Johann usa `/fluxo-de-edicao` (a skill em `C:\Users\johan\Documents\edicao-video-ytb\`).
+- Para mudar o próprio fluxo (etapas, ordem, ferramentas), Johann usa `/fluxo-de-edicao` (a skill em `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\`).

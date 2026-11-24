@@ -5,7 +5,7 @@ $raiz = $PSScriptRoot
 $skills = Join-Path $env:USERPROFILE ".claude\skills"
 New-Item -ItemType Directory -Force $skills | Out-Null
 
-# skills de edição (edit, edit-*) e skills extras (reel, reels-de-teste)
+# skills de edição (edit, edit-*) e skills extras (reel, reels-de-teste, modelo-maquete, modelo-narrador)
 foreach ($pasta in @("_ferramentas\skills", "_claude\skills")) {
     Get-ChildItem (Join-Path $raiz $pasta) -Directory | ForEach-Object {
         Copy-Item $_.FullName (Join-Path $skills $_.Name) -Recurse -Force

@@ -1,0 +1,117 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo11-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo11-c { position: absolute; inset: 0; }
+#mo11-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #245FDE; }
+.mo11-pg { position: absolute; top: 262px; width: 190px; height: 269px; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 16px 34px rgba(17,17,17,.16); }
+.mo11-pg img { width: 100%; height: 100%; display: block; }
+.mo11-pg i { position: absolute; right: 8px; bottom: 8px; font-style: normal; background: #111; color: #fff; font-weight: 800; font-size: 28px; padding: 2px 12px; border-radius: 999px; }
+#mo11-p1 { left: 115px; } #mo11-p2 { left: 335px; } #mo11-p3 { left: 555px; } #mo11-p4 { left: 775px; }
+#mo11-anel { position: absolute; left: 543px; top: 250px; width: 214px; height: 293px; border-radius: 16px; border: 6px solid #245FDE; box-shadow: 0 0 30px rgba(36,95,222,.45); }
+#mo11-lab { position: absolute; left: 650px; top: 562px; white-space: nowrap; background: #245FDE; color: #fff; font-size: 36px; padding: 10px 26px; }
+#mo11-tr { position: absolute; left: 0; width: 1080px; top: 660px; height: 260px; }
+#mo11-lb { position: absolute; left: 180px; width: 720px; top: 58px; height: 6px; border-radius: 3px; background: #D9DEE8; }
+#mo11-la { position: absolute; left: 180px; width: 720px; top: 58px; height: 6px; border-radius: 3px; background: #245FDE; }
+.mo11-n { position: absolute; top: 0; width: 220px; margin-left: -110px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.mo11-n .b { width: 120px; height: 120px; border-radius: 34px; background: #fff; box-shadow: 0 12px 28px rgba(17,17,17,.12); display: flex; align-items: center; justify-content: center; }
+.mo11-n .b svg { width: 58px; height: 58px; }
+.mo11-n span { font-weight: 700; font-size: 32px; color: #111; white-space: nowrap; }
+#mo11-n4 .b { position: relative; }
+#mo11-ok { position: absolute; inset: 0; border-radius: 34px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo11-ok svg { width: 64px; height: 64px; }
+#mo11-ok path { stroke-dasharray: 30; stroke-dashoffset: 30; }
+  </style>
+  <div id="root" data-composition-id="mo11" data-width="1080" data-height="1920">
+    <div id="mo11-cena" class="clip" data-start="0" data-duration="6.467" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo11-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo11-c">
+    <div id="mo11-k">PLAYBOOK · 4 SEMANAS</div>
+    <div class="mo11-pg" id="mo11-p1"><img src="assets/img/a06_playbook_pag06.png"><i>S1</i></div>
+    <div class="mo11-pg" id="mo11-p2"><img src="assets/img/a07_playbook_pag07.png"><i>S2</i></div>
+    <div class="mo11-pg" id="mo11-p3"><img src="assets/img/a08_playbook_pag08.png"><i>S3</i></div>
+    <div class="mo11-pg" id="mo11-p4"><img src="assets/img/a09_playbook_pag09.png"><i>S4</i></div>
+    <div id="mo11-anel"></div>
+    <div id="mo11-lab" class="lq-chip">Atendimento</div>
+    <div id="mo11-tr">
+      <div id="mo11-lb"></div><div id="mo11-la"></div>
+      <div class="mo11-n" id="mo11-n1" style="left:180px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><span>1º contato</span></div>
+      <div class="mo11-n" id="mo11-n2" style="left:420px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg></div><span>Triagem</span></div>
+      <div class="mo11-n" id="mo11-n3" style="left:660px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><span>Proposta</span></div>
+      <div class="mo11-n" id="mo11-n4" style="left:900px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 14h8M9 18h5"/></svg><div id="mo11-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><span>Contrato</span></div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.467;
+// continuidade do mo10: as 4 semanas reais saem do centro e se abrem em fileira
+tl.fromTo("#mo11-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.0);
+[["#mo11-p1", 330], ["#mo11-p2", 110], ["#mo11-p3", -110], ["#mo11-p4", -330]].forEach(([s, dx], i) => {
+  tl.fromTo(s, { x: dx, y: 160, rotation: (i - 1.5) * 6, scale: 0.7, opacity: 0 }, { x: 0, y: 0, rotation: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 0.02 + i * 0.04);
+});
+// "semana": a semana 3 acende com o rótulo Atendimento; as outras apagam
+tl.fromTo(["#mo11-p1", "#mo11-p2", "#mo11-p4"], { opacity: 1 }, { opacity: 0.35, duration: 0.25, ease: "power2.out", immediateRender: false }, 0.5);
+tl.set("#mo11-p3", { transformOrigin: "50% 50%" }, 0.45);
+tl.fromTo("#mo11-p3", { scale: 1 }, { scale: 1.06, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 0.45);
+tl.fromTo("#mo11-anel", { opacity: 0, scale: 1.15 }, { opacity: 1, scale: 1.04, duration: 0.25, ease: "expo.out" }, 0.45);
+tl.fromTo("#mo11-lab", { xPercent: -50, y: 24, scale: 0.6, opacity: 0 }, { xPercent: -50, y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, 0.5);
+// "roteiro": punch no rótulo
+tl.fromTo("#mo11-lab", { scale: 1 }, { scale: 1.1, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.1);
+// "primeiro contato" → "fechamento de contrato": a trilha nasce e se completa
+tl.fromTo("#mo11-lb", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 2.95);
+tl.set("#mo11-la", { transformOrigin: "0% 50%" }, 3.0);
+tl.fromTo("#mo11-la", { scaleX: 0 }, { scaleX: 1, duration: 2.4, ease: "none" }, 3.0);
+[["#mo11-n1", 3.0], ["#mo11-n2", 3.65], ["#mo11-n3", 4.15], ["#mo11-n4", 4.7]].forEach(([s, t]) => {
+  tl.fromTo(s, { y: 40, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.7)" }, t);
+});
+// "contrato": o último nó acende com ✓
+tl.fromTo("#mo11-ok", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2.5)" }, 5.4);
+tl.fromTo("#mo11-ok path", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 5.45);
+tl.fromTo("#mo11-n4", { scale: 1 }, { scale: 1.08, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.4);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo11-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo11"] = tl;
+  </script>
+</template>

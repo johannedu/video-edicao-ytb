@@ -14,7 +14,7 @@ A etapa que mais decide a qualidade do vídeo. Planeja onde entra animação, o 
 Se `cortes` não estiver `concluido`, pare e sugira terminá-la.
 
 ## Regras comuns
-Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por sessão). Leia também `C:\Users\johan\Documents\edicao-video-ytb\guias\oficio-motion.md` (o ofício; quando o perfil disser outra coisa, vale o perfil).
+Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por sessão). Leia também `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\guias\oficio-motion.md` (o ofício; quando o perfil disser outra coisa, vale o perfil).
 
 ## Ofício
 - **O conteúdo decide a animação.** Para cada ideia, a forma visual que explica melhor *aquela* ideia. O catálogo do perfil é repertório, nunca obrigação. No gancho, um conceito próprio do assunto vale mais.

@@ -1,1 +1,1 @@
-- [ ] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11
+- [x] mapa · Estilo organico = minimalista na essência (limpo, calmo); headline, dourado, tela preta e punches entram como toques por cima, sem virar o padrao denso (Johann ao aprovar os mapas) · 19/11 → perfis/organico/identidade.md (aplicado 23/11)

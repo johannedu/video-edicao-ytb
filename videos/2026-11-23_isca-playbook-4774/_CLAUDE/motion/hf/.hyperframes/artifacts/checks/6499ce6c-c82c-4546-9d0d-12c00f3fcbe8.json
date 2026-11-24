@@ -1,0 +1,3338 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 14 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4774\\_CLAUDE\\motion\\hf\\compositions\\mo01.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 12 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4774\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 7 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4774\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo07-dc\" for y between 0.47s and 0.65s.",
+        "selector": "#mo07-dc",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4774\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo07-s\" for x between 0.43s and 0.67s.",
+        "selector": "#mo07-s",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4774\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 13
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 36,
+    "infoCount": 28,
+    "findings": [
+      {
+        "selector": "#mo02-l1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 103.39,
+          "y": 223,
+          "width": 873.22,
+          "height": 119
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 103.39,
+          "top": 223,
+          "right": 976.61,
+          "bottom": 342,
+          "width": 873.22,
+          "height": 119
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PARA DE TROCAR",
+        "message": "<div> \"PARA DE TROCAR\" is outside the safe area: TikTok (left and top and right edges), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k0 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1911.22,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1911.22,
+          "top": 721.89,
+          "right": -1669.01,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k0 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1977.26,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1977.26,
+          "top": 1124.09,
+          "right": -1761.01,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1471,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1471,
+          "top": 721.89,
+          "right": -1228.79,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k1 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1537.04,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1537.04,
+          "top": 1124.09,
+          "right": -1320.79,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k2 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1030.78,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1030.78,
+          "top": 721.89,
+          "right": -788.57,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k2 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1096.82,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -1096.82,
+          "top": 1124.09,
+          "right": -880.57,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k3 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -590.56,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -590.56,
+          "top": 721.89,
+          "right": -348.35,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k3 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -656.6,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -656.6,
+          "top": 1124.09,
+          "right": -440.35,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k4 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -150.34,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -150.34,
+          "top": 721.89,
+          "right": 91.87,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k4 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -216.38,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": -216.38,
+          "top": 1124.09,
+          "right": -0.13,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k6 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 730.1,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 730.1,
+          "top": 721.89,
+          "right": 972.31,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k6 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 664.06,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 664.06,
+          "top": 1124.09,
+          "right": 880.31,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k7 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1170.31,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 1170.31,
+          "top": 721.89,
+          "right": 1412.53,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k7 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1104.28,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 1104.28,
+          "top": 1124.09,
+          "right": 1320.53,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k8 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1610.53,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 1610.53,
+          "top": 721.89,
+          "right": 1852.75,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k8 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1544.5,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 1544.5,
+          "top": 1124.09,
+          "right": 1760.75,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k9 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2050.75,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 2050.75,
+          "top": 721.89,
+          "right": 2292.97,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k9 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1984.72,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 1984.72,
+          "top": 1124.09,
+          "right": 2200.97,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k10 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2490.97,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 2490.97,
+          "top": 721.89,
+          "right": 2733.19,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k10 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2424.94,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 2424.94,
+          "top": 1124.09,
+          "right": 2641.19,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k11 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2931.19,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 2931.19,
+          "top": 721.89,
+          "right": 3173.41,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Patrocinado",
+        "message": "<span> \"Patrocinado\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo02-k11 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2865.16,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "time": 2.774,
+        "rect": {
+          "left": 2865.16,
+          "top": 1124.09,
+          "right": 3081.41,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Saiba mais",
+        "message": "<span> \"Saiba mais\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "selector": "#mo04-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 314.95,
+          "y": 195.88,
+          "width": 450.1,
+          "height": 40
+        },
+        "time": 8.322,
+        "rect": {
+          "left": 314.95,
+          "top": 195.88,
+          "right": 765.05,
+          "bottom": 235.88,
+          "width": 450.1,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A PRIMEIRA DECISÃO",
+        "message": "<div> \"A PRIMEIRA DECISÃO\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "selector": "#mo04-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 286.44,
+          "y": 251.04,
+          "width": 498.73,
+          "height": 96
+        },
+        "time": 8.322,
+        "rect": {
+          "left": 286.44,
+          "top": 251.04,
+          "right": 785.17,
+          "bottom": 347.04,
+          "width": 498.73,
+          "height": 96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "trocar o anúncio",
+        "message": "<div> \"trocar o anúncio\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "selector": "#mo05-l1 > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 840.31,
+          "y": 1096.99,
+          "width": 73.62,
+          "height": 34
+        },
+        "time": 13.87,
+        "rect": {
+          "left": 840.31,
+          "top": 1096.99,
+          "right": 913.93,
+          "bottom": 1130.99,
+          "width": 73.62,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "agora",
+        "message": "<span> \"agora\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.87,
+        "lastSeen": 13.87,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.87
+        ]
+      },
+      {
+        "selector": "#mo05-rel > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 410.64,
+          "y": 1247.46,
+          "width": 310.71,
+          "height": 45
+        },
+        "time": 13.87,
+        "rect": {
+          "left": 410.64,
+          "top": 1247.46,
+          "right": 721.35,
+          "bottom": 1292.46,
+          "width": 310.71,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "sem resposta há 3h",
+        "message": "<span> \"sem resposta há 3h\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.87,
+        "lastSeen": 13.87,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.87
+        ]
+      },
+      {
+        "selector": "#mo08-g1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 100.84,
+          "y": 640,
+          "width": 378.3,
+          "height": 43
+        },
+        "time": 30.515,
+        "rect": {
+          "left": 100.84,
+          "top": 640,
+          "right": 479.14,
+          "bottom": 683,
+          "width": 378.3,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CUSTO POR LEAD",
+        "message": "<div> \"CUSTO POR LEAD\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.515,
+        "lastSeen": 30.515,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.515
+        ]
+      },
+      {
+        "selector": "#mo08-g2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 657.41,
+          "y": 640,
+          "width": 265.18,
+          "height": 43
+        },
+        "time": 30.515,
+        "rect": {
+          "left": 657.41,
+          "top": 640,
+          "right": 922.59,
+          "bottom": 683,
+          "width": 265.18,
+          "height": 43
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CONTRATOS",
+        "message": "<div> \"CONTRATOS\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.515,
+        "lastSeen": 30.515,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.515
+        ]
+      },
+      {
+        "selector": "#mo08-c > div:nth-of-type(14)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 822.02,
+          "y": 1194,
+          "width": 85.96,
+          "height": 34
+        },
+        "time": 30.515,
+        "rect": {
+          "left": 822.02,
+          "top": 1194,
+          "right": 907.98,
+          "bottom": 1228,
+          "width": 85.96,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "depois",
+        "message": "<div> \"depois\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.515,
+        "lastSeen": 30.515,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.515
+        ]
+      },
+      {
+        "selector": "#mo08-r1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 188.48,
+          "y": 1244,
+          "width": 203.04,
+          "height": 79
+        },
+        "time": 30.515,
+        "rect": {
+          "left": 188.48,
+          "top": 1244,
+          "right": 391.52,
+          "bottom": 1323,
+          "width": 203.04,
+          "height": 79
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "IGUAL",
+        "message": "<div> \"IGUAL\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 30.515,
+        "lastSeen": 30.515,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.515
+        ]
+      },
+      {
+        "selector": "#mo11-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 282.55,
+          "y": 196,
+          "width": 514.9,
+          "height": 40
+        },
+        "time": 41.611,
+        "rect": {
+          "left": 282.55,
+          "top": 196,
+          "right": 797.45,
+          "bottom": 236,
+          "width": 514.9,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PLAYBOOK · 4 SEMANAS",
+        "message": "<div> \"PLAYBOOK · 4 SEMANAS\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 41.611,
+        "lastSeen": 41.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          41.611
+        ]
+      },
+      {
+        "selector": "#mo11-p4 > i:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 909.09,
+          "y": 487,
+          "width": 35.91,
+          "height": 34
+        },
+        "time": 41.611,
+        "rect": {
+          "left": 909.09,
+          "top": 487,
+          "right": 945,
+          "bottom": 521,
+          "width": 35.91,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "S4",
+        "message": "<i> \"S4\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 41.611,
+        "lastSeen": 41.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          41.611
+        ]
+      },
+      {
+        "selector": "#mo11-n1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 106.09,
+          "y": 792,
+          "width": 147.82,
+          "height": 38
+        },
+        "time": 41.611,
+        "rect": {
+          "left": 106.09,
+          "top": 792,
+          "right": 253.91,
+          "bottom": 830,
+          "width": 147.82,
+          "height": 38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1º contato",
+        "message": "<span> \"1º contato\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 41.611,
+        "lastSeen": 41.611,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          41.611
+        ]
+      },
+      {
+        "selector": "#mo12-env",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 729.27,
+          "y": 1095,
+          "width": 81.73,
+          "height": 34
+        },
+        "time": 47.159,
+        "rect": {
+          "left": 729.27,
+          "top": 1095,
+          "right": 811,
+          "bottom": 1129,
+          "width": 81.73,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Enviar",
+        "message": "<div> \"Enviar\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.159,
+        "lastSeen": 47.159,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.159
+        ]
+      },
+      {
+        "selector": "#mo12-t3",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 228,
+          "y": 1246,
+          "width": 226.47,
+          "height": 34
+        },
+        "time": 47.159,
+        "rect": {
+          "left": 228,
+          "top": 1246,
+          "right": 454.47,
+          "bottom": 1280,
+          "width": 226.47,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Direito trabalhista",
+        "message": "<span> \"Direito trabalhista\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.159,
+        "lastSeen": 47.159,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.159
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k0 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1911.22,
+          "top": 721.89,
+          "right": -1669.01,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1911.22
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1911.22,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k0 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1977.26,
+          "top": 1124.09,
+          "right": -1761.01,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1977.26
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1977.26,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1471,
+          "top": 721.89,
+          "right": -1228.79,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1471
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1471,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k1 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1537.04,
+          "top": 1124.09,
+          "right": -1320.79,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1537.04
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1537.04,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k2 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1030.78,
+          "top": 721.89,
+          "right": -788.57,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1030.78
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1030.78,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k2 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -1096.82,
+          "top": 1124.09,
+          "right": -880.57,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 1096.82
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -1096.82,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k3 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -590.56,
+          "top": 721.89,
+          "right": -348.35,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 590.56
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -590.56,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k3 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -656.6,
+          "top": 1124.09,
+          "right": -440.35,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 656.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -656.6,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k4 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -150.34,
+          "top": 721.89,
+          "right": 91.87,
+          "bottom": 773.91,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 150.34
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -150.34,
+          "y": 721.89,
+          "width": 242.21,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k4 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -216.38,
+          "top": 1124.09,
+          "right": -0.13,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 216.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -216.38,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k7 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1170.31,
+          "top": 721.89,
+          "right": 1412.53,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 332.53
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1170.31,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k7 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1104.28,
+          "top": 1124.09,
+          "right": 1320.53,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 240.53
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1104.28,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k8 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1610.53,
+          "top": 721.89,
+          "right": 1852.75,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 772.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1610.53,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k8 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1544.5,
+          "top": 1124.09,
+          "right": 1760.75,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 680.75
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1544.5,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k9 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2050.75,
+          "top": 721.89,
+          "right": 2292.97,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1212.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2050.75,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k9 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1984.72,
+          "top": 1124.09,
+          "right": 2200.97,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1120.97
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1984.72,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k10 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2490.97,
+          "top": 721.89,
+          "right": 2733.19,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1653.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2490.97,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k10 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2424.94,
+          "top": 1124.09,
+          "right": 2641.19,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 1561.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2424.94,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k11 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2931.19,
+          "top": 721.89,
+          "right": 3173.41,
+          "bottom": 773.91,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2093.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2931.19,
+          "y": 721.89,
+          "width": 242.22,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k11 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 2865.16,
+          "top": 1124.09,
+          "right": 3081.41,
+          "bottom": 1176.11,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "containerSelector": "#root",
+        "text": "Saiba mais",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 2001.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 2865.16,
+          "y": 1124.09,
+          "width": 216.25,
+          "height": 52.02
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k4",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -244.39,
+          "top": 699.88,
+          "right": 155.81,
+          "bottom": 1200.13,
+          "width": 400.2,
+          "height": 500.25
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado Saiba mais",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 244.39
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": -244.39,
+          "y": 699.88,
+          "width": 400.2,
+          "height": 500.25
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 2.774,
+        "selector": "#mo02-k7",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 1076.27,
+          "top": 699.88,
+          "right": 1476.47,
+          "bottom": 1200.13,
+          "width": 400.2,
+          "height": 500.25
+        },
+        "containerSelector": "#root",
+        "text": "Patrocinado Saiba mais",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 396.47
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1076.27,
+          "y": 699.88,
+          "width": 400.2,
+          "height": 500.25
+        },
+        "firstSeen": 2.774,
+        "lastSeen": 2.774,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.774
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 77.84,
+          "top": 99.45,
+          "right": 362.16,
+          "bottom": 1419.47,
+          "width": 284.31,
+          "height": 1320.02
+        },
+        "containerSelector": "#mo04-j1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 77.84,
+          "top": 393.38,
+          "right": 362.16,
+          "bottom": 657.38,
+          "width": 284.31,
+          "height": 264
+        },
+        "overflow": {
+          "top": 293.93,
+          "bottom": 762.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 77.84,
+          "y": 99.45,
+          "width": 284.31,
+          "height": 1320.02
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 399.45,
+          "top": -93.81,
+          "right": 680.55,
+          "bottom": 2516.33,
+          "width": 281.09,
+          "height": 2610.14
+        },
+        "containerSelector": "#mo04-j2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 399.45,
+          "top": 398.33,
+          "right": 680.55,
+          "bottom": 659.34,
+          "width": 281.09,
+          "height": 261.01
+        },
+        "overflow": {
+          "top": 492.14,
+          "bottom": 1856.99
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 399.45,
+          "y": -93.81,
+          "width": 281.09,
+          "height": 2610.14
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 723.88,
+          "top": -54.43,
+          "right": 996.12,
+          "bottom": 5507.12,
+          "width": 272.24,
+          "height": 5561.56
+        },
+        "containerSelector": "#mo04-j3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 723.88,
+          "top": 411.92,
+          "right": 996.12,
+          "bottom": 664.72,
+          "width": 272.24,
+          "height": 252.8
+        },
+        "overflow": {
+          "top": 466.35,
+          "bottom": 4842.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 723.88,
+          "y": -54.43,
+          "width": 272.24,
+          "height": 5561.56
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r1",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 77.84,
+          "top": 99.45,
+          "right": 362.16,
+          "bottom": 1419.47,
+          "width": 284.31,
+          "height": 1320.02
+        },
+        "containerSelector": "#mo04-j1",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 77.84,
+          "top": 393.38,
+          "right": 362.16,
+          "bottom": 657.38,
+          "width": 284.31,
+          "height": 264
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 77.84,
+          "y": 99.45,
+          "width": 284.31,
+          "height": 1320.02
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r2",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 399.45,
+          "top": -93.81,
+          "right": 680.55,
+          "bottom": 2516.33,
+          "width": 281.09,
+          "height": 2610.14
+        },
+        "containerSelector": "#mo04-j2",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 399.45,
+          "top": 398.33,
+          "right": 680.55,
+          "bottom": 659.34,
+          "width": 281.09,
+          "height": 261.01
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 399.45,
+          "y": -93.81,
+          "width": 281.09,
+          "height": 2610.14
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 8.322,
+        "selector": "#mo04-r3",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 723.88,
+          "top": -54.43,
+          "right": 996.12,
+          "bottom": 5507.12,
+          "width": 272.24,
+          "height": 5561.56
+        },
+        "containerSelector": "#mo04-j3",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 723.88,
+          "top": 411.92,
+          "right": 996.12,
+          "bottom": 664.72,
+          "width": 272.24,
+          "height": 252.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 723.88,
+          "y": -54.43,
+          "width": 272.24,
+          "height": 5561.56
+        },
+        "firstSeen": 8.322,
+        "lastSeen": 8.322,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.322
+        ]
+      }
+    ],
+    "duration": 49.933,
+    "samples": [
+      2.774,
+      8.322,
+      13.87,
+      19.418,
+      24.967,
+      30.515,
+      36.063,
+      41.611,
+      47.159
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 64,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.774,
+      13.87,
+      24.967,
+      36.063,
+      47.159
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 13,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 50 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Saiba mais\" (2 words) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Saiba mais",
+        "selector": "#mo01-k0 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 164.08,
+          "y": 1259.68,
+          "width": 137.54999999999998,
+          "height": 34
+        },
+        "time": 0.039,
+        "words": 2,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": 0.4,
+            "heightPx": 34
+          },
+          {
+            "time": 0.125,
+            "opacity": 0.97,
+            "heightPx": 34
+          },
+          {
+            "time": 0.25,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 0.374,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.499,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.624,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.34 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo01-k10 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 1012.53,
+          "y": 1085,
+          "width": 14.549999999999955,
+          "height": 34
+        },
+        "time": 1.467,
+        "words": 1,
+        "seconds": 0.336,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.123,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.248,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.623,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.748,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Saiba mais\" (2 words) is on screen 0.34 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Saiba mais",
+        "selector": "#mo01-k10 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 976.53,
+          "y": 1258,
+          "width": 50.549999999999955,
+          "height": 34
+        },
+        "time": 1.467,
+        "words": 2,
+        "seconds": 0.336,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.123,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.248,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.623,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.748,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo01-k11 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 1010,
+          "y": 1085,
+          "width": 17.079999999999927,
+          "height": 34
+        },
+        "time": 1.67,
+        "words": 1,
+        "seconds": 0.132,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.748,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Saiba mais\" (2 words) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Saiba mais",
+        "selector": "#mo01-k11 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 974,
+          "y": 1258,
+          "width": 53.07999999999993,
+          "height": 34
+        },
+        "time": 1.67,
+        "words": 2,
+        "seconds": 0.132,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.748,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 1.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo02-k1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 738.64,
+          "width": 152.6,
+          "height": 48.210000000000036
+        },
+        "time": 1.802,
+        "words": 1,
+        "seconds": 0.203,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.748,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.872,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 1.997,
+            "opacity": 1,
+            "heightPx": 49
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.247,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.372,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Saiba mais\" (2 words) is on screen 0.13 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Saiba mais",
+        "selector": "#mo02-k1 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 1111.3,
+          "width": 67.36,
+          "height": 48.200000000000045
+        },
+        "time": 1.802,
+        "words": 2,
+        "seconds": 0.132,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.623,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.748,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.872,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 1.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.122,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.247,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Saiba mais\" (2 words) is on screen 0.27 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Saiba mais",
+        "selector": "#mo02-k9 > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 946.45,
+          "y": 1129.5,
+          "width": 133.54999999999995,
+          "height": 53.6400000000001
+        },
+        "time": 3.401,
+        "words": 2,
+        "seconds": 0.266,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 3.121,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.246,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.37,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.495,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 3.62,
+            "opacity": 0.68,
+            "heightPx": 54
+          },
+          {
+            "time": 3.745,
+            "opacity": 0.36,
+            "heightPx": 54
+          },
+          {
+            "time": 3.87,
+            "opacity": 0.35,
+            "heightPx": 54
+          },
+          {
+            "time": 3.995,
+            "opacity": 0.35,
+            "heightPx": 54
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Patrocinado\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Patrocinado",
+        "selector": "#mo02-k9 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo02.html",
+        "bbox": {
+          "x": 1014.54,
+          "y": 714.8,
+          "width": 65.46000000000004,
+          "height": 53.639999999999986
+        },
+        "time": 3.44,
+        "words": 1,
+        "seconds": 0.227,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 3.121,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.246,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.37,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.495,
+            "opacity": 1,
+            "heightPx": 54
+          },
+          {
+            "time": 3.62,
+            "opacity": 0.68,
+            "heightPx": 54
+          },
+          {
+            "time": 3.745,
+            "opacity": 0.36,
+            "heightPx": 54
+          },
+          {
+            "time": 3.87,
+            "opacity": 0.35,
+            "heightPx": 54
+          },
+          {
+            "time": 3.995,
+            "opacity": 0.35,
+            "heightPx": 54
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"sem resposta há 1h\" (4 words) is on screen 0.90 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "sem resposta há 1h",
+        "selector": "#mo05-rel > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo05.html",
+        "bbox": {
+          "x": 410.35,
+          "y": 1246.41,
+          "width": 305.47,
+          "height": 45.40000000000009
+        },
+        "time": 13.138,
+        "words": 4,
+        "seconds": 0.897,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 12.858,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.983,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.107,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.232,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 13.357,
+            "opacity": 1,
+            "heightPx": 46
+          },
+          {
+            "time": 13.482,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 13.607,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 13.732,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 13.856,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 13.981,
+            "opacity": 0.8,
+            "heightPx": 43
+          },
+          {
+            "time": 14.106,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.231,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.356,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Totalmente gratuito\" (2 words) is on screen 0.94 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Totalmente gratuito",
+        "selector": "#mo12-selo",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 426.52,
+          "y": 1170.79,
+          "width": 211.10000000000002,
+          "height": 48.90000000000009
+        },
+        "time": 49.059,
+        "words": 2,
+        "seconds": 0.937,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 48.685,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.81,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.934,
+            "opacity": 0.45,
+            "heightPx": 40
+          },
+          {
+            "time": 49.059,
+            "opacity": 1,
+            "heightPx": 49
+          },
+          {
+            "time": 49.184,
+            "opacity": 1,
+            "heightPx": 49
+          },
+          {
+            "time": 49.309,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 49.434,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 49.559,
+            "opacity": 1,
+            "heightPx": 52
+          },
+          {
+            "time": 49.683,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 49.808,
+            "opacity": 1,
+            "heightPx": 48
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"gratuito\" (1 word) is on screen 0.56 s (±0.06 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "gratuito",
+        "selector": "#mo12-grat",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo12.html",
+        "bbox": {
+          "x": 646.91,
+          "y": 1162.65,
+          "width": 169.99,
+          "height": 67.70000000000005
+        },
+        "time": 49.434,
+        "words": 1,
+        "seconds": 0.562,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 49.059,
+            "opacity": 0.16,
+            "heightPx": 60
+          },
+          {
+            "time": 49.184,
+            "opacity": 0.16,
+            "heightPx": 60
+          },
+          {
+            "time": 49.309,
+            "opacity": 0.16,
+            "heightPx": 59
+          },
+          {
+            "time": 49.434,
+            "opacity": 0.69,
+            "heightPx": 68
+          },
+          {
+            "time": 49.559,
+            "opacity": 0.99,
+            "heightPx": 64
+          },
+          {
+            "time": 49.683,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 49.808,
+            "opacity": 1,
+            "heightPx": 59
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 400
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

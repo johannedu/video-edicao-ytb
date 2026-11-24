@@ -1,0 +1,403 @@
+{
+ "gancho_fim": 4.5,
+ "tipo": "anúncio",
+ "fechamento_inicio": 39.467,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 1.667,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Desde o frame 0: notificação 'Relatório semanal da agência' desce e assenta sob a legenda",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "trabalhista",
+     "tempo": 0.8
+    }
+   ],
+   "saida": "a notificação é amassada pela ênfase do mo02",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "storyboard": {
+    "conceito": "o relatório da agência sob ameaça",
+    "camadas": "fundo: Johann; meio: notificação",
+    "camera_virtual": "notificação chega já em movimento",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "notificação desce"
+     }
+    ],
+    "heroi": "a notificação",
+    "vida": "pulso de nova mensagem",
+    "saida": "amassada no mo02"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 1.667,
+   "fim": 4.5,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase do gancho: Johann desfoca; 'AS AGÊNCIAS VÃO *ODIAR* ESSE VÍDEO' palavra a palavra (briefing), com a notificação amassando",
+   "gatilhos": [
+    {
+     "palavra": "agência",
+     "tempo": 2.1
+    },
+    {
+     "palavra": "odiar",
+     "tempo": 3.4
+    },
+    {
+     "palavra": "vídeo",
+     "tempo": 4.1
+    }
+   ],
+   "saida": "texto cai e o desfoque abre no corte 4.5",
+   "camera": {
+    "durante": "apresentador desfocado (desfoque na pós, com marcador)"
+   },
+   "desfocar_camera": true,
+   "storyboard": {
+    "conceito": "AS AGÊNCIAS VÃO ODIAR ESSE VÍDEO",
+    "camadas": "fundo: Johann desfocado; frente: frase",
+    "camera_virtual": "punch leve em 'odiar'",
+    "batidas": [
+     {
+      "tempo": 2.1,
+      "o_que": "AS AGÊNCIAS"
+     },
+     {
+      "tempo": 3.4,
+      "o_que": "ODIAR em Garamond azul"
+     }
+    ],
+    "heroi": "ODIAR",
+    "vida": "a notificação amassada caindo",
+    "saida": "texto cai no corte 4,5"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 4.5,
+   "fim": 9.567,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: um presente abre em 'de graça'; de dentro sai uma lista 'O que cobrar da agência:' com uma linha vazia que pisca em 'cobrar'",
+   "gatilhos": [
+    {
+     "palavra": "graça",
+     "tempo": 6.4
+    },
+    {
+     "palavra": "realmente",
+     "tempo": 7.8
+    },
+    {
+     "palavra": "cobrar",
+     "tempo": 8.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 9.567",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo04",
+   "inicio": 9.567,
+   "fim": 12.6,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: CONTRATO ✓ crava no topo em 'contratos'; embaixo CLIQUE ✗ e CPL ✗ riscados um a um (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "contratos",
+     "tempo": 9.6
+    },
+    {
+     "palavra": "clique",
+     "tempo": 10.7
+    },
+    {
+     "palavra": "custo",
+     "tempo": 11.6
+    },
+    {
+     "palavra": "lead",
+     "tempo": 12.2
+    }
+   ],
+   "saida": "speed ramp para cima no corte 12.6",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo05",
+   "inicio": 12.6,
+   "fim": 16.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chip 'Contatos da sua área' com um mapa e um pin que crava em 'área'",
+   "gatilhos": [
+    {
+     "palavra": "contatos",
+     "tempo": 13.6
+    },
+    {
+     "palavra": "realmente",
+     "tempo": 14.4
+    },
+    {
+     "palavra": "área",
+     "tempo": 15.7
+    }
+   ],
+   "saida": "encolhe e some no corte 16.0",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 16.0,
+   "fim": 21.767,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: funil Atendidos → Reuniões → Contratos assinados; cada etapa entra na palavra com um contador (números ilustrativos); em 'assinaram' uma caneta assina",
+   "gatilhos": [
+    {
+     "palavra": "atendidos",
+     "tempo": 16.6
+    },
+    {
+     "palavra": "reuniões",
+     "tempo": 18.7
+    },
+    {
+     "palavra": "assinaram",
+     "tempo": 20.5
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 21.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 21.767",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 21.767,
+   "fim": 26.867,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Folha de relatório que termina em 'Cliques' e se rasga logo abaixo; em 'funcionando' um '?' fica no lugar do resto",
+   "gatilhos": [
+    {
+     "palavra": "relatório",
+     "tempo": 22.0
+    },
+    {
+     "palavra": "clique",
+     "tempo": 23.2
+    },
+    {
+     "palavra": "ninguém",
+     "tempo": 23.7
+    },
+    {
+     "palavra": "funcionando",
+     "tempo": 26.2
+    }
+   ],
+   "saida": "encolhe e some no corte 26.867",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo08",
+   "inicio": 29.067,
+   "fim": 35.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: logo Laquila dentro de um escritório de advocacia em 'advocacia'; em 'mil' crava '+1.000 contratos/mês'",
+   "gatilhos": [
+    {
+     "palavra": "nascemos",
+     "tempo": 29.5
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 30.7
+    },
+    {
+     "palavra": "operações",
+     "tempo": 32.1
+    },
+    {
+     "palavra": "mil",
+     "tempo": 34.1
+    },
+    {
+     "palavra": "meses",
+     "tempo": 35.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 35.733",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul",
+   "assets": [
+    "a02"
+   ]
+  },
+  {
+   "id": "mo09",
+   "inicio": 35.733,
+   "fim": 39.467,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: 'É assim que *nós* cobramos' e um placar da própria campanha com 'Contratos ✓'",
+   "gatilhos": [
+    {
+     "palavra": "assim",
+     "tempo": 36.0
+    },
+    {
+     "palavra": "cobramos",
+     "tempo": 37.2
+    },
+    {
+     "palavra": "campanhas",
+     "tempo": 38.8
+    }
+   ],
+   "saida": "speed ramp para cima no corte 39.467",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo10",
+   "inicio": 39.467,
+   "fim": 44.2,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); aplicação mini; capa do playbook + chip GRATUITO",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 39.8
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 40.5
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 41.1
+    },
+    {
+     "palavra": "material",
+     "tempo": 43.1
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 43.6
+    }
+   ],
+   "saida": "encolhe e some no corte 44.2",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 44.2,
+   "fim": 50.3,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: o playbook abre e mostra dois cards: 'Ficha de auditoria' e 'Roteiro de investigação'; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "ficha",
+     "tempo": 45.6
+    },
+    {
+     "palavra": "auditoria",
+     "tempo": 46.1
+    },
+    {
+     "palavra": "roteiro",
+     "tempo": 47.1
+    },
+    {
+     "palavra": "investigar",
+     "tempo": 48.5
+    },
+    {
+     "palavra": "operação",
+     "tempo": 49.7
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "assessoria",
+   "tempo": 28.5,
+   "o_que": "sem peça de 26,9 a 29,1: aproximação lenta para o meio sorriso (briefing)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 5.033,
+ "tipo": "anúncio",
+ "fechamento_inicio": 37.267,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 5.033,
+   "fim": 17.133,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: como o cliente escolhe. Palavra a palavra 'O cliente não compra currículo. Ele'; depois a pilha do caminho do cliente (procura, responde, entende o caso) e o método",
+   "fases": {
+    "palavra": {
+     "texto": "O cliente não compra currículo. Ele",
+     "inicio": 5.033
+    },
+    "cards": [
+     {
+      "palavra": "procura",
+      "tempo": 7.4,
+      "titulo": "PROCURA",
+      "descricao": "e chama quem aparece",
+      "icone": "search"
+     },
+     {
+      "palavra": "responde",
+      "tempo": 10.6,
+      "titulo": "QUEM RESPONDE",
+      "descricao": "é quem assina",
+      "icone": "message-circle"
+     },
+     {
+      "palavra": "caso",
+      "tempo": 11.8,
+      "titulo": "ENTENDE O CASO",
+      "descricao": "primeiro",
+      "icone": "file-search"
+     },
+     {
+      "palavra": "método",
+      "tempo": 14.8,
+      "titulo": "MÉTODO",
+      "descricao": "não é talento: dá pra copiar",
+      "icone": "copy"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 5.033
+    },
+    {
+     "palavra": "procura",
+     "tempo": 7.4
+    },
+    {
+     "palavra": "responde",
+     "tempo": 10.6
+    },
+    {
+     "palavra": "caso",
+     "tempo": 11.8
+    },
+    {
+     "palavra": "método",
+     "tempo": 14.8
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 17.133 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 5.033,
+   "palavra": "O",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 17.133,
+   "palavra": "A",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 37.267,
+   "palavra": "Pra",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, seu concorrente, ele não advoga melhor que você. Ele só tá sendo encontrado antes.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 5.033 s"
+ }
+}

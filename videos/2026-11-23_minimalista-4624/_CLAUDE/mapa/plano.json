@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 5.867,
+ "tipo": "anúncio",
+ "fechamento_inicio": 33.567,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 5.867,
+   "fim": 16.067,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: por que campanha precisa de tempo. Palavra a palavra 'Campanha não nasce pronta. Ela precisa de tempo pra entender o seu'; depois a pilha do que ela aprende (público, área, equipe) e quem fecha agora",
+   "fases": {
+    "palavra": {
+     "texto": "Campanha não nasce pronta. Ela precisa de tempo pra entender o seu",
+     "inicio": 5.867
+    },
+    "cards": [
+     {
+      "palavra": "público",
+      "tempo": 9.6,
+      "titulo": "O SEU PÚBLICO",
+      "descricao": "quem procura o seu escritório",
+      "icone": "users"
+     },
+     {
+      "palavra": "área",
+      "tempo": 10.6,
+      "titulo": "A SUA ÁREA",
+      "descricao": "os casos que você atende",
+      "icone": "scale"
+     },
+     {
+      "palavra": "equipe",
+      "tempo": 11.7,
+      "titulo": "A SUA EQUIPE",
+      "descricao": "o que ela consegue atender",
+      "icone": "headset"
+     },
+     {
+      "palavra": "2027",
+      "tempo": 14.3,
+      "titulo": "2027 JÁ RODANDO",
+      "descricao": "pra quem fecha agora",
+      "icone": "rocket"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 5.867
+    },
+    {
+     "palavra": "público",
+     "tempo": 9.6
+    },
+    {
+     "palavra": "área",
+     "tempo": 10.6
+    },
+    {
+     "palavra": "equipe",
+     "tempo": 11.7
+    },
+    {
+     "palavra": "2027",
+     "tempo": 14.3
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 16.067 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 5.867,
+   "palavra": "Campanha",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 16.067,
+   "palavra": "Agora",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 33.567,
+   "palavra": "Então",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, se você esperar pra resolver isso em janeiro, você não começa 2027, cê começa atrasado.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 5.867 s"
+ }
+}

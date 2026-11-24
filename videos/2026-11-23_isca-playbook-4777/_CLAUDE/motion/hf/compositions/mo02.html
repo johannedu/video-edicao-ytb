@@ -1,0 +1,84 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo02-t { position: absolute; left: 0; right: 0; top: 620px; text-align: center; color: #fff; font-weight: 900; text-shadow: 0 0 30px rgba(12,32,90,.85); }
+#mo02-l1, #mo02-l3 { font-size: 90px; letter-spacing: -0.01em; line-height: 1.08; }
+#mo02-l2 { font-size: 90px; line-height: 1.12; }
+#mo02-odiar { font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 150px; color: #fff; padding: 0 0.1em; text-shadow: 0 0 40px rgba(36,95,222,.95), 0 0 12px rgba(36,95,222,.9); }
+#mo02-n { position: absolute; left: 50%; top: 1090px; width: 680px; height: 130px; margin-left: -340px; }
+#mo02-n svg { position: absolute; left: 0; top: 0; width: 680px; height: 130px; filter: drop-shadow(0 16px 30px rgba(12,32,90,.35)); }
+#mo02-bad { position: absolute; left: 92px; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: #245FDE; border: 4px solid #fff; }
+#mo02-bola { position: absolute; left: 50%; top: 1095px; width: 130px; height: 120px; margin-left: -65px; opacity: 0; filter: drop-shadow(0 12px 22px rgba(12,32,90,.4)); }
+  </style>
+  <div id="root" data-composition-id="mo02" data-width="1080" data-height="1920">
+    <div id="mo02-cena" class="clip" data-start="0" data-duration="2.833" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo02-t">
+  <div id="mo02-l1"><span class="lq-w" id="mo02-w1">AS</span> <span class="lq-w" id="mo02-w2">AGÊNCIAS</span></div>
+  <div id="mo02-l2"><span class="lq-w" id="mo02-w3">VÃO</span> <span class="lq-w" id="mo02-odiar">odiar</span></div>
+  <div id="mo02-l3"><span class="lq-w" id="mo02-w4">ESSE</span> <span class="lq-w" id="mo02-w5">VÍDEO</span></div>
+</div>
+<div id="mo02-n">
+  <svg viewBox="0 0 680 130"><rect x="0" y="0" width="680" height="130" rx="28" fill="#fff"/><rect x="22" y="23" width="84" height="84" rx="22" fill="#245FDE"/><path d="M44 88V64M58 88V52M72 88V70M86 88V44" stroke="#fff" stroke-width="8" stroke-linecap="round"/><text x="130" y="62" font-family="Creato" font-weight="700" font-size="36" fill="#111">Relatório semanal</text><text x="130" y="102" font-family="Creato" font-weight="500" font-size="28" fill="#111" fill-opacity="0.55">da agência · agora</text></svg>
+  <div id="mo02-bad"></div>
+</div>
+<svg id="mo02-bola" viewBox="0 0 130 120"><path d="M18 52 L34 18 L62 26 L86 8 L112 30 L122 62 L106 92 L80 112 L46 106 L22 90 L8 70 Z" fill="#fff"/><path d="M34 18 L52 54 L86 8 M52 54 L112 30 M52 54 L46 106 M52 54 L8 70 M80 112 L84 66 L122 62 M84 66 L52 54" fill="none" stroke="#111" stroke-opacity="0.16" stroke-width="3" stroke-linejoin="round"/><path d="M60 70 L72 60 L78 76" fill="none" stroke="#245FDE" stroke-opacity="0.5" stroke-width="4"/></svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 2.833;
+// continuidade: a notificação do mo01 segue no lugar; a frase aparece apagada e acende palavra a palavra
+tl.fromTo("#mo02-t", { y: 30, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 0.0);
+[["#mo02-w1", 0.03], ["#mo02-w2", 0.43], ["#mo02-w3", 1.43], ["#mo02-w4", 2.23], ["#mo02-w5", 2.43]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.16, scale: 1.1 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, t);
+});
+tl.fromTo("#mo02-odiar", { opacity: 0.16, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 1.73);
+// "odiar": a notificação é amassada até virar bola e cai
+tl.set("#mo02-n", { transformOrigin: "50% 50%" }, 1.73);
+tl.fromTo("#mo02-n", { scaleX: 1, scaleY: 1, rotation: 0, opacity: 1 }, { scaleX: 0.18, scaleY: 0.5, rotation: 140, opacity: 0, duration: 0.16, ease: "power3.in", immediateRender: false }, 1.73);
+tl.set("#mo02-bola", { transformOrigin: "50% 50%" }, 1.8);
+tl.fromTo("#mo02-bola", { scale: 0.5, opacity: 0, rotation: 0 }, { scale: 1, opacity: 1, rotation: 30, duration: 0.14, ease: "back.out(2)", immediateRender: false }, 1.8);
+tl.fromTo("#mo02-bola", { y: 0, x: 0, rotation: 30 }, { y: 760, x: 60, rotation: 260, duration: 0.7, ease: "power2.in", immediateRender: false }, 1.94);
+// saída: a frase cai rápido no corte
+tl.fromTo("#mo02-t", { y: 0, opacity: 1 }, { y: 120, opacity: 0, duration: 0.16, ease: "power3.in", immediateRender: false }, D - 0.17);
+    window.__timelines["mo02"] = tl;
+  </script>
+</template>

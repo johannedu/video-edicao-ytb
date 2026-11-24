@@ -1,0 +1,90 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo02-g { position: absolute; left: 50%; top: 1080px; width: 0; height: 0; }
+#mo02-cart { position: absolute; left: -60px; top: 20px; width: 340px; height: 210px; }
+#mo02-fundo { position: absolute; left: 0; top: 0; width: 340px; height: 210px; border-radius: 30px; background: #1B2B55; box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo02-dentro { position: absolute; left: 22px; top: 18px; width: 296px; height: 110px; border-radius: 18px; background: #F5F3EE; overflow: hidden; }
+#mo02-dentro i { position: absolute; left: 24px; right: 24px; top: 52px; border-top: 4px dashed rgba(17,17,17,.18); }
+#mo02-bolso { position: absolute; left: 0; top: 0; width: 340px; height: 210px; border-radius: 30px; background: #245FDE; box-shadow: inset 0 -10px 0 rgba(0,0,0,.12); z-index: 2; }
+#mo02-bolso b { position: absolute; right: 26px; top: 82px; width: 60px; height: 46px; border-radius: 14px; background: #1B4BB8; border: 4px solid rgba(255,255,255,.55); }
+#mo02-tag { position: absolute; left: -290px; top: 90px; z-index: 4; white-space: nowrap; font-size: 38px; padding: 12px 28px; letter-spacing: .06em; font-weight: 900; }
+#mo02-fio { position: absolute; left: -84px; top: 124px; width: 34px; height: 3px; background: #fff; box-shadow: 0 0 8px rgba(12,32,90,.6); z-index: 3; }
+.mo02-p { position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #C9CFDB; z-index: 3; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo02" data-width="1080" data-height="1920">
+    <div id="mo02-cena" class="clip" data-start="0" data-duration="1.9" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo02-g">
+  <div id="mo02-cart">
+    <div id="mo02-fundo"><div id="mo02-dentro"><i></i></div></div>
+    <div id="mo02-bolso"><b></b></div>
+    <div class="mo02-p" id="mo02-p1" style="left:120px;top:60px"></div>
+    <div class="mo02-p" id="mo02-p2" style="left:170px;top:50px"></div>
+    <div class="mo02-p" id="mo02-p3" style="left:220px;top:64px"></div>
+  </div>
+  <div id="mo02-fio"></div>
+  <div id="mo02-tag" class="lq-chip">NOSSO</div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 1.9;
+// "dinheiro": a carteira entra sob a legenda, fechada
+tl.fromTo("#mo02-cart", { x: -110, y: 50, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { x: -110, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.6)" }, 0.33);
+tl.fromTo("#mo02-cart", { x: -110 }, { x: 0, duration: 0.35, ease: "power3.out", immediateRender: false }, 0.68);
+tl.fromTo("#mo02-fio", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.72);
+tl.set("#mo02-fio", { transformOrigin: "100% 50%" }, 0.72);
+tl.fromTo("#mo02-tag", { x: 40, scale: 0.6, opacity: 0 }, { x: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.7);
+// "nosso": a etiqueta bate
+tl.fromTo("#mo02-tag", { scale: 1, backgroundColor: "#ffffff", color: "#245FDE" }, { scale: 1.12, backgroundColor: "#245FDE", color: "#ffffff", duration: 0.12, ease: "power2.out", immediateRender: false }, 1.13);
+tl.fromTo("#mo02-tag", { scale: 1.12 }, { scale: 1, duration: 0.25, ease: "power2.out", immediateRender: false }, 1.25);
+// "próprio": o bolso abre (cai para frente) e mostra a carteira vazia
+tl.set("#mo02-bolso", { transformOrigin: "50% 100%" }, 1.43);
+tl.fromTo("#mo02-bolso", { scaleY: 1, y: 0 }, { scaleY: 0.42, y: 40, duration: 0.22, ease: "expo.out", immediateRender: false }, 1.43);
+["#mo02-p1", "#mo02-p2", "#mo02-p3"].forEach((s, i) => {
+  tl.fromTo(s, { y: 0, opacity: 0, scale: 0.5 }, { y: -50 - i * 14, opacity: 0.9, scale: 1.2, duration: 0.3, ease: "power2.out" }, 1.5 + i * 0.04);
+});
+// saída: encolhe e some no corte
+tl.fromTo("#mo02-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.18);
+    window.__timelines["mo02"] = tl;
+  </script>
+</template>

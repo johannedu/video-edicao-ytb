@@ -1,0 +1,51 @@
+<style>
+#mo07-g { position: absolute; left: 0; right: 0; top: 1090px; height: 240px; }
+#mo07-cw { position: absolute; left: 50%; top: 10px; width: 0; height: 0; }
+#mo07-card { position: absolute; left: -250px; top: 0; width: 500px; height: 150px; padding: 0 30px; display: flex; align-items: center; gap: 22px; }
+#mo07-pop { width: 96px; height: 96px; flex: none; }
+#mo07-card .tx { display: flex; flex-direction: column; }
+#mo07-card .k { font-weight: 800; font-size: 28px; letter-spacing: 0.12em; color: #245FDE; }
+#mo07-card .v { font-weight: 900; font-size: 52px; color: #111; line-height: 1.05; }
+#mo07-card .v .lq-g { font-size: 60px; color: #245FDE; }
+#mo07-conf { position: absolute; left: -250px; top: 0; width: 0; height: 0; z-index: 4; }
+.mo07-cf { position: absolute; left: 0; top: 0; width: 14px; height: 24px; border-radius: 3px; }
+</style>
+<markup>
+<div id="mo07-g">
+  <div id="mo07-cw">
+    <div id="mo07-card" class="lq-card">
+      <svg id="mo07-pop" viewBox="0 0 100 100"><g id="mo07-cone"><path d="M14 92L40 30l30 30z" fill="#245FDE"/><path d="M24 70l10 10M30 55l16 16" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g><path d="M58 22c6-8 14-8 18-14M72 40c8-2 14 2 22-2" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>
+      <div class="tx"><div class="k">CUSTO POR LEAD</div><div class="v">CPL <span class="lq-g">baixo</span></div></div>
+    </div>
+    <div id="mo07-conf"></div>
+  </div>
+</div>
+</markup>
+<script>
+// confete com posições fixas (sem sorteio): sobe do canhão e cai murcho
+const mo07c = document.querySelector("#mo07-conf");
+const mo07cor = ["#245FDE", "#111111", "#8FB0F5", "#245FDE", "#C9D6F5", "#111111", "#245FDE", "#8FB0F5", "#245FDE", "#111111", "#C9D6F5", "#245FDE"];
+const mo07dx = [-70, -30, 20, 60, 110, 150, 200, 250, -110, 300, 90, 170];
+const mo07up = [70, 95, 85, 100, 80, 95, 75, 90, 60, 70, 100, 85];
+const mo07rot = [140, -200, 260, -120, 300, -240, 180, -300, 220, -160, 280, -260];
+mo07cor.forEach((c, i) => { const d = document.createElement("div"); d.className = "mo07-cf"; d.id = "mo07-cf" + i; d.style.background = c; d.style.left = "70px"; d.style.top = "30px"; mo07c.appendChild(d); });
+// "ninguém": o card entra
+tl.fromTo("#mo07-card", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 0.5);
+// "comemora": o canhão estoura; o confete sobe pouco e cai murcho, devagar
+tl.set("#mo07-cone", { transformOrigin: "14px 92px" }, 1.1);
+tl.fromTo("#mo07-cone", { rotation: 0 }, { rotation: -10, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out" }, 1.1);
+mo07cor.forEach((c, i) => {
+  const s = "#mo07-cf" + i, t0 = 1.17 + (i % 4) * 0.02;
+  tl.fromTo(s, { x: 0, y: 0, rotation: 0, opacity: 0, scale: 0.4 }, { x: mo07dx[i] * 0.6, y: -mo07up[i], rotation: mo07rot[i] * 0.5, opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, t0);
+  tl.fromTo(s, { x: mo07dx[i] * 0.6, y: -mo07up[i], rotation: mo07rot[i] * 0.5, opacity: 1 }, { x: mo07dx[i] * 0.75, y: 190 + (i % 3) * 20, rotation: mo07rot[i], opacity: 0, duration: 1.2, ease: "power1.in", immediateRender: false }, t0 + 0.3);
+});
+// o card murcha junto
+tl.set("#mo07-card", { transformOrigin: "0% 100%" }, 1.6);
+tl.fromTo("#mo07-card", { rotation: 0, opacity: 1 }, { rotation: 4, opacity: 0.85, duration: 0.6, ease: "power2.out", immediateRender: false }, 1.6);
+tl.fromTo("#mo07-cone", { rotation: 0 }, { rotation: 35, duration: 0.6, ease: "power2.inOut", immediateRender: false }, 1.6);
+// "lead": o card dá um tranco de desdém
+tl.fromTo("#mo07-card", { x: 0 }, { x: -12, duration: 0.06, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 2.55);
+// saída: encolhe e some no corte
+tl.set("#mo07-g", { transformOrigin: "50% 30%" }, D - 0.2);
+tl.fromTo("#mo07-g", { scale: 1, y: 0, opacity: 1 }, { scale: 0.7, y: -30, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

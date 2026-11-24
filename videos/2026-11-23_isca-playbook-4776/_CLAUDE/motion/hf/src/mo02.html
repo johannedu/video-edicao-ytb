@@ -1,0 +1,43 @@
+<style>
+#mo02-card { position: absolute; left: 50%; top: 1095px; width: 620px; height: 190px; margin-left: -310px; overflow: hidden; }
+#mo02-gente { position: absolute; inset: 0; }
+.mo02-p { position: absolute; width: 74px; height: 96px; }
+.mo02-p svg { width: 74px; height: 96px; display: block; }
+#mo02-xw { position: absolute; left: 50%; top: 1130px; width: 0; height: 0; z-index: 3; }
+#mo02-x { position: absolute; left: -62px; top: 0; width: 124px; height: 124px; border-radius: 50%; background: #111; box-shadow: 0 0 0 10px rgba(255,255,255,.9), 0 16px 36px rgba(12,32,90,.45); display: flex; align-items: center; justify-content: center; }
+#mo02-x svg { width: 66px; height: 66px; }
+#mo02-x path { stroke-dasharray: 30; stroke-dashoffset: 30; }
+</style>
+<markup>
+<div id="mo02-card" class="lq-card"><div id="mo02-gente"></div></div>
+<div id="mo02-xw"><div id="mo02-x"><svg viewBox="0 0 24 24"><path id="mo02-x1" d="M6 6l12 12" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><path id="mo02-x2" d="M18 6L6 18" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></svg></div></div>
+</markup>
+<script>
+// multidão de ícones de pessoas aglomerada (fileira de trás mais clara)
+const mo02g = document.querySelector("#mo02-gente");
+const mo02pes = (cor) => `<svg viewBox="0 0 74 96"><circle cx="37" cy="26" r="18" fill="${cor}"/><path d="M5 96V78a26 26 0 0 1 26-26h12a26 26 0 0 1 26 26v18z" fill="${cor}"/></svg>`;
+const mo02ps = [];
+for (let i = 0; i < 7; i++) mo02ps.push([96 + i * 62, 30, "#9DB6F0", 0.9]);
+for (let i = 0; i < 8; i++) mo02ps.push([66 + i * 62, 80, "#245FDE", 1]);
+mo02ps.forEach(([x, y, cor, s], i) => {
+  const d = document.createElement("div"); d.className = "mo02-p"; d.id = "mo02-p" + i;
+  d.style.left = x + "px"; d.style.top = y + "px"; d.innerHTML = mo02pes(cor); mo02g.appendChild(d);
+});
+// "problema": o card entra e a multidão se aglomera em cascata
+tl.fromTo("#mo02-card", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.45);
+const mo02ord = [7, 14, 3, 10, 0, 12, 5, 8, 1, 13, 4, 11, 2, 9, 6];
+mo02ord.forEach((n, k) => {
+  tl.fromTo("#mo02-p" + n, { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.55 + k * 0.045);
+});
+// a multidão "empurra" (vida)
+tl.fromTo("#mo02-gente", { x: 0 }, { x: -10, duration: 1.4, ease: "sine.inOut", immediateRender: false }, 0.9);
+// "quantidade": a multidão apaga e o ✗ crava no meio
+tl.fromTo("#mo02-gente", { opacity: 1 }, { opacity: 0.3, duration: 0.2, ease: "power2.out", immediateRender: false }, 2.3);
+tl.fromTo("#mo02-x", { scale: 1.8, rotation: -30, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 2.28);
+tl.fromTo("#mo02-x1", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.12, ease: "power2.out" }, 2.36);
+tl.fromTo("#mo02-x2", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.12, ease: "power2.out" }, 2.45);
+// "pessoas": o card treme
+tl.fromTo("#mo02-card", { x: 0 }, { x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 2.8);
+// saída: encolhe e some no corte
+tl.fromTo(["#mo02-card", "#mo02-xw"], { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

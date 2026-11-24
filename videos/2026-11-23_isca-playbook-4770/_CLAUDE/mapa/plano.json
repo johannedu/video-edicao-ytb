@@ -1,0 +1,392 @@
+{
+ "gancho_fim": 3.567,
+ "tipo": "anúncio",
+ "fechamento_inicio": 36.1,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 3.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Desde o frame 0: chip 'Advogado trabalhista'; em 'cobrar' entra uma maquininha de cartão com o visor girando valores; em 'zero' o visor crava 'R$ 0,00' e o número cresce gigante sob o rosto (briefing); cara séria, corte seco",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "cobrar",
+     "tempo": 2.0
+    },
+    {
+     "palavra": "zero",
+     "tempo": 2.5
+    },
+    {
+     "palavra": "reais",
+     "tempo": 2.8
+    }
+   ],
+   "saida": "corte seco no 3,567 (some junto com o corte)",
+   "camera": {
+    "durante": "rosto sobe por causa do número grande embaixo; sem punch (cara séria)"
+   },
+   "storyboard": {
+    "conceito": "o preço é zero, dito sério",
+    "camadas": "fundo: Johann; meio: maquininha; frente: R$ 0,00 gigante",
+    "camera_virtual": "a maquininha chega de baixo já em movimento",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "chip crava"
+     },
+     {
+      "tempo": 2.0,
+      "o_que": "maquininha entra, visor girando"
+     },
+     {
+      "tempo": 2.5,
+      "o_que": "R$ 0,00 crava e cresce"
+     }
+    ],
+    "heroi": "R$ 0,00",
+    "vida": "visor piscando",
+    "saida": "corte seco"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 3.567,
+   "fim": 7.167,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: feed de vídeos rolando com o polegar passando; em 'maioria' vários polegares deslizam ao mesmo tempo; em 'passar' o feed dispara para cima",
+   "gatilhos": [
+    {
+     "palavra": "mesmo",
+     "tempo": 3.9
+    },
+    {
+     "palavra": "maioria",
+     "tempo": 5.3
+    },
+    {
+     "palavra": "profissionais",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "passar",
+     "tempo": 6.7
+    }
+   ],
+   "saida": "o feed dispara e o painel sai junto (speed ramp para cima) no corte 7,167",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo03",
+   "inicio": 7.167,
+   "fim": 11.6,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: mira de precisão entra em 'achar' e trava com clique em 'ponto exato'",
+   "gatilhos": [
+    {
+     "palavra": "material",
+     "tempo": 7.4
+    },
+    {
+     "palavra": "achar",
+     "tempo": 9.8
+    },
+    {
+     "palavra": "ponto",
+     "tempo": 10.7
+    },
+    {
+     "palavra": "exato",
+     "tempo": 11.0
+    }
+   ],
+   "saida": "encolhe e some no corte 11.6",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 11.6,
+   "fim": 15.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: trilha com dois nós, 'Clique' e 'Contrato'; uma bolinha (o contato) sai do clique e some no meio do caminho em 'se perde', deixando um '?'",
+   "gatilhos": [
+    {
+     "palavra": "contato",
+     "tempo": 12.0
+    },
+    {
+     "palavra": "perde",
+     "tempo": 12.7
+    },
+    {
+     "palavra": "clique",
+     "tempo": 13.8
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 14.4
+    }
+   ],
+   "saida": "painel sobe e sai no corte 15.067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo05",
+   "inicio": 15.067,
+   "fim": 17.333,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Certificado de curso entra e leva um carimbo ✗ em 'curso'",
+   "gatilhos": [
+    {
+     "palavra": "não",
+     "tempo": 15.5
+    },
+    {
+     "palavra": "curso",
+     "tempo": 16.8
+    }
+   ],
+   "saida": "encolhe e some no corte 17.333",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo06",
+   "inicio": 17.333,
+   "fim": 22.533,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: 'Aprendemos na *própria advocacia*' palavra a palavra; no corte, 'errando com o *nosso dinheiro*': uma carteira se esvazia, cédula por cédula",
+   "gatilhos": [
+    {
+     "palavra": "Aprendemos",
+     "tempo": 17.4
+    },
+    {
+     "palavra": "própria",
+     "tempo": 18.6
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 19.1
+    },
+    {
+     "palavra": "Errando",
+     "tempo": 20.1
+    },
+    {
+     "palavra": "dinheiro",
+     "tempo": 22.0
+    }
+   ],
+   "saida": "speed ramp para cima no corte 22.533",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 22.533,
+   "fim": 27.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: gráfico de linha que começa baixo (os erros) e sobe a partir de 'Hoje', travando em '+1.000 contratos/mês'",
+   "gatilhos": [
+    {
+     "palavra": "Hoje",
+     "tempo": 22.6
+    },
+    {
+     "palavra": "operações",
+     "tempo": 23.9
+    },
+    {
+     "palavra": "mil",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "meses",
+     "tempo": 26.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 27.067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo08",
+   "inicio": 27.067,
+   "fim": 32.167,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chips em pílula em cascata: '22 páginas' · '30 dias' · '1 tarefa por dia' · 'sem pegadinha' (este com escudo ✓), o grupo sempre centralizado",
+   "gatilhos": [
+    {
+     "palavra": "duas",
+     "tempo": 27.6
+    },
+    {
+     "palavra": "Trinta",
+     "tempo": 28.7
+    },
+    {
+     "palavra": "tarefa",
+     "tempo": 30.0
+    },
+    {
+     "palavra": "pegadinha",
+     "tempo": 31.6
+    }
+   ],
+   "saida": "encolhe e some no corte 32.167",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo09",
+   "inicio": 32.167,
+   "fim": 36.1,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: grade de bonecos cinza (a maioria); em 'minoria' quase todos somem para cima e sobram poucos, acesos em azul; título 'VOCÊ É DA *MINORIA*?' (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "minoria",
+     "tempo": 33.4
+    },
+    {
+     "palavra": "passou",
+     "tempo": 34.5
+    },
+    {
+     "palavra": "comigo",
+     "tempo": 35.6
+    }
+   ],
+   "saida": "speed ramp para cima no corte 36.1",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo10",
+   "inicio": 36.1,
+   "fim": 41.0,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: seta para baixo em 'aqui embaixo', botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); ficha de aplicação mini em 'aplicação'; capa do playbook + chip GRATUITO",
+   "gatilhos": [
+    {
+     "palavra": "preencher",
+     "tempo": 36.8
+    },
+    {
+     "palavra": "embaixo",
+     "tempo": 37.4
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 38.0
+    },
+    {
+     "palavra": "playbook",
+     "tempo": 39.8
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 40.3
+    }
+   ],
+   "saida": "encolhe e some no corte 41.0",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo11",
+   "inicio": 41.0,
+   "fim": 44.033,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: barras de contratos fechados sobem como alavanca em 'alavancar'; 'seu escritório' com ícone de prédio; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "alavancar",
+     "tempo": 41.3
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 42.8
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 43.5
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul",
+   "assets": [
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "zero",
+   "tempo": 2.5,
+   "o_que": "sem movimento: câmera parada e corte seco (cara séria)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

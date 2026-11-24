@@ -1,0 +1,733 @@
+[
+ {
+  "id": "ev001",
+  "item": "mo01",
+  "tempo": 0.0,
+  "tipo": "card_chega",
+  "forca": "media",
+  "descricao": "card do custo por contato chega desfocado no painel e crava"
+ },
+ {
+  "id": "ev002",
+  "item": "mo01",
+  "tempo": 1.7,
+  "tipo": "digitos_rolam_caindo",
+  "forca": "media",
+  "descricao": "contador de R$ 18,40 rola para baixo até R$ 4,90",
+  "duracao": 1.1
+ },
+ {
+  "id": "ev003",
+  "item": "mo01",
+  "tempo": 2.8,
+  "tipo": "seta_verde_pop",
+  "forca": "media",
+  "descricao": "seta verde para baixo salta ao lado do número"
+ },
+ {
+  "id": "ev004",
+  "item": "mo01",
+  "tempo": 4.8,
+  "tipo": "congela",
+  "forca": "media",
+  "descricao": "o contador congela: borda gelada e o número perde a cor"
+ },
+ {
+  "id": "ev005",
+  "item": "mo01",
+  "tempo": 5.3,
+  "tipo": "sinal_crava",
+  "forca": "forte",
+  "descricao": "sinal ≠ grande crava girando no centro"
+ },
+ {
+  "id": "ev006",
+  "item": "mo01",
+  "tempo": 5.42,
+  "tipo": "texto_entra",
+  "forca": "leve",
+  "descricao": "“campanha boa” sobe desfocando"
+ },
+ {
+  "id": "ev007",
+  "item": "mo01",
+  "tempo": 6.533,
+  "tipo": "painel_sobe",
+  "forca": "leve",
+  "descricao": "conteúdo do painel sobe e sai no corte"
+ },
+ {
+  "id": "ev008",
+  "item": "mo02",
+  "tempo": 6.803,
+  "tipo": "card_chega",
+  "forca": "leve",
+  "descricao": "cartão de contato entra sob a legenda"
+ },
+ {
+  "id": "ev009",
+  "item": "mo02",
+  "tempo": 8.9,
+  "tipo": "x_carimba",
+  "forca": "media",
+  "descricao": "✗ vermelho carimba no cartão “Fora da área” e ele treme"
+ },
+ {
+  "id": "ev010",
+  "item": "mo02",
+  "tempo": 9.2,
+  "tipo": "card_chega",
+  "forca": "leve",
+  "descricao": "2º contato chega e o grupo desliza para recentralizar"
+ },
+ {
+  "id": "ev011",
+  "item": "mo02",
+  "tempo": 9.6,
+  "tipo": "x_carimba",
+  "forca": "media",
+  "descricao": "✗ vermelho no “Não responde”"
+ },
+ {
+  "id": "ev012",
+  "item": "mo02",
+  "tempo": 10.8,
+  "tipo": "card_chega",
+  "forca": "leve",
+  "descricao": "3º contato chega, grupo desliza"
+ },
+ {
+  "id": "ev013",
+  "item": "mo02",
+  "tempo": 11.6,
+  "tipo": "x_carimba",
+  "forca": "forte",
+  "descricao": "✗ vermelho no “Faltou na reunião”"
+ },
+ {
+  "id": "ev014",
+  "item": "mo02",
+  "tempo": 11.9,
+  "tipo": "grupo_encolhe",
+  "forca": "leve",
+  "descricao": "cartões encolhem e somem no corte"
+ },
+ {
+  "id": "ev015",
+  "item": "mo03",
+  "tempo": 12.1,
+  "tipo": "tela_azul_entra",
+  "forca": "forte",
+  "descricao": "tela azul entra no corte e assenta; calendário sobe"
+ },
+ {
+  "id": "ev016",
+  "item": "mo03",
+  "tempo": 12.6,
+  "tipo": "palavra_bate",
+  "forca": "media",
+  "descricao": "“caro” em Garamond bate grande"
+ },
+ {
+  "id": "ev017",
+  "item": "mo03",
+  "tempo": 13.1,
+  "tipo": "dias_correm",
+  "forca": "media",
+  "descricao": "dias do calendário correm de 01 a 30 tremendo",
+  "duracao": 0.6
+ },
+ {
+  "id": "ev018",
+  "item": "mo03",
+  "tempo": 13.7,
+  "tipo": "trava_vermelho",
+  "forca": "forte",
+  "descricao": "calendário trava no 30 em vermelho com tranco"
+ },
+ {
+  "id": "ev019",
+  "item": "mo04",
+  "tempo": 14.1,
+  "tipo": "celular_chega",
+  "forca": "media",
+  "descricao": "celular sobe para o painel"
+ },
+ {
+  "id": "ev020",
+  "item": "mo04",
+  "tempo": 14.2,
+  "tipo": "anuncio_aparece",
+  "forca": "leve",
+  "descricao": "anúncio patrocinado aparece no feed"
+ },
+ {
+  "id": "ev021",
+  "item": "mo04",
+  "tempo": 15.1,
+  "tipo": "palavra_acende",
+  "forca": "leve",
+  "descricao": "“Horas” acende no anúncio"
+ },
+ {
+  "id": "ev022",
+  "item": "mo04",
+  "tempo": 15.4,
+  "tipo": "palavra_acende",
+  "forca": "leve",
+  "descricao": "“extras?” acende"
+ },
+ {
+  "id": "ev023",
+  "item": "mo04",
+  "tempo": 16.2,
+  "tipo": "tela_troca_deslize",
+  "forca": "media",
+  "descricao": "a tela desliza para a conversa do WhatsApp"
+ },
+ {
+  "id": "ev024",
+  "item": "mo04",
+  "tempo": 16.45,
+  "tipo": "mensagens_chegando",
+  "forca": "media",
+  "descricao": "mensagens chegam em sequência cada vez mais rápida; não lidas sobem até 47",
+  "duracao": 2.6
+ },
+ {
+  "id": "ev025",
+  "item": "mo04",
+  "tempo": 17.0,
+  "tipo": "logo_pulsa",
+  "forca": "leve",
+  "descricao": "logo do WhatsApp pulsa no cabeçalho"
+ },
+ {
+  "id": "ev026",
+  "item": "mo04",
+  "tempo": 20.0,
+  "tipo": "marca_texto",
+  "forca": "media",
+  "descricao": "marca-texto azul passa sobre “rescisão” em todas as mensagens",
+  "duracao": 0.45
+ },
+ {
+  "id": "ev027",
+  "item": "mo04",
+  "tempo": 20.333,
+  "tipo": "painel_sobe",
+  "forca": "leve",
+  "descricao": "conteúdo sobe e sai no corte"
+ },
+ {
+  "id": "ev028",
+  "item": "mo05",
+  "tempo": 20.803,
+  "tipo": "card_chega",
+  "forca": "media",
+  "descricao": "card verde do custo por contato chega com seta para baixo"
+ },
+ {
+  "id": "ev029",
+  "item": "mo05",
+  "tempo": 21.903,
+  "tipo": "brilhinhos",
+  "forca": "leve",
+  "descricao": "brilhinhos estalam em volta do card (“lindo”)",
+  "duracao": 0.4
+ },
+ {
+  "id": "ev030",
+  "item": "mo05",
+  "tempo": 22.3,
+  "tipo": "troca_seca",
+  "forca": "forte",
+  "descricao": "troca seca para o card de contratos parado em 0 vermelho"
+ },
+ {
+  "id": "ev031",
+  "item": "mo05",
+  "tempo": 22.903,
+  "tipo": "linha_desenha",
+  "forca": "leve",
+  "descricao": "linha vermelha desenha reta, sem subir",
+  "duracao": 0.7
+ },
+ {
+  "id": "ev032",
+  "item": "mo05",
+  "tempo": 23.703,
+  "tipo": "tremida_erro",
+  "forca": "media",
+  "descricao": "o zero vermelho treme (erro)",
+  "duracao": 0.3
+ },
+ {
+  "id": "ev033",
+  "item": "mo05",
+  "tempo": 24.633,
+  "tipo": "card_encolhe",
+  "forca": "leve",
+  "descricao": "card encolhe e some no corte"
+ },
+ {
+  "id": "ev034",
+  "item": "mo06",
+  "tempo": 24.833,
+  "tipo": "tela_clara_entra",
+  "forca": "forte",
+  "descricao": "tela clara entra; a página real do playbook sobe"
+ },
+ {
+  "id": "ev035",
+  "item": "mo06",
+  "tempo": 26.403,
+  "tipo": "zoom_camera",
+  "forca": "media",
+  "descricao": "câmera aproxima na última linha da tabela da página",
+  "duracao": 1.25
+ },
+ {
+  "id": "ev036",
+  "item": "mo06",
+  "tempo": 27.203,
+  "tipo": "chip_pop",
+  "forca": "leve",
+  "descricao": "chip “Investimento” aparece"
+ },
+ {
+  "id": "ev037",
+  "item": "mo06",
+  "tempo": 27.703,
+  "tipo": "marca_texto",
+  "forca": "media",
+  "descricao": "linha “Custo por contrato” é marcada em azul; o ÷ gira e entra",
+  "duracao": 0.35
+ },
+ {
+  "id": "ev038",
+  "item": "mo06",
+  "tempo": 28.303,
+  "tipo": "chip_pop",
+  "forca": "leve",
+  "descricao": "chip “contratos” aparece"
+ },
+ {
+  "id": "ev039",
+  "item": "mo06",
+  "tempo": 28.603,
+  "tipo": "palavra_bate",
+  "forca": "media",
+  "descricao": "“contrato” em Garamond bate grande"
+ },
+ {
+  "id": "ev040",
+  "item": "mo06",
+  "tempo": 28.866,
+  "tipo": "speed_ramp_sobe",
+  "forca": "forte",
+  "descricao": "tela acelera para cima e corta",
+  "duracao": 0.3
+ },
+ {
+  "id": "ev041",
+  "item": "mo07",
+  "tempo": 29.167,
+  "tipo": "relatorio_chega",
+  "forca": "media",
+  "descricao": "relatório do Gerenciador de Anúncios sobe com as linhas em cascata"
+ },
+ {
+  "id": "ev042",
+  "item": "mo07",
+  "tempo": 29.697,
+  "tipo": "linha_vazia_pisca",
+  "forca": "media",
+  "descricao": "linha “Custo por contrato” entra vazia e pisca",
+  "duracao": 1.6
+ },
+ {
+  "id": "ev043",
+  "item": "mo07",
+  "tempo": 30.097,
+  "tipo": "logo_pulsa",
+  "forca": "leve",
+  "descricao": "logo da Meta pulsa no cabeçalho"
+ },
+ {
+  "id": "ev044",
+  "item": "mo07",
+  "tempo": 30.997,
+  "tipo": "tranco",
+  "forca": "leve",
+  "descricao": "linha vazia dá um tranco lateral"
+ },
+ {
+  "id": "ev045",
+  "item": "mo07",
+  "tempo": 31.534,
+  "tipo": "painel_sobe",
+  "forca": "leve",
+  "descricao": "conteúdo sobe e sai no corte"
+ },
+ {
+  "id": "ev046",
+  "item": "mo08",
+  "tempo": 31.803,
+  "tipo": "chip_desfocado",
+  "forca": "leve",
+  "descricao": "chip “custo por contrato” chega desfocado"
+ },
+ {
+  "id": "ev047",
+  "item": "mo08",
+  "tempo": 32.803,
+  "tipo": "lupa_varre",
+  "forca": "media",
+  "descricao": "lupa entra e varre o chip, que fica nítido",
+  "duracao": 1.2
+ },
+ {
+  "id": "ev048",
+  "item": "mo08",
+  "tempo": 33.403,
+  "tipo": "chip_acende",
+  "forca": "media",
+  "descricao": "chip acende azul"
+ },
+ {
+  "id": "ev049",
+  "item": "mo08",
+  "tempo": 34.503,
+  "tipo": "lupa_punch",
+  "forca": "leve",
+  "descricao": "lupa dá punch sobre “contrato”"
+ },
+ {
+  "id": "ev050",
+  "item": "mo08",
+  "tempo": 35.403,
+  "tipo": "carteira_chega",
+  "forca": "media",
+  "descricao": "chip desliza e a carteira entra ao lado"
+ },
+ {
+  "id": "ev051",
+  "item": "mo08",
+  "tempo": 35.803,
+  "tipo": "cedulas_saem",
+  "forca": "media",
+  "descricao": "três cédulas saltam da carteira",
+  "duracao": 0.45
+ },
+ {
+  "id": "ev052",
+  "item": "mo08",
+  "tempo": 36.133,
+  "tipo": "grupo_encolhe",
+  "forca": "leve",
+  "descricao": "grupo encolhe e some no corte"
+ },
+ {
+  "id": "ev053",
+  "item": "mo09",
+  "tempo": 36.503,
+  "tipo": "logo_nasce",
+  "forca": "forte",
+  "descricao": "logo Laquila nasce grande girando no painel azul"
+ },
+ {
+  "id": "ev054",
+  "item": "mo09",
+  "tempo": 38.003,
+  "tipo": "predio_monta",
+  "forca": "forte",
+  "descricao": "degraus, colunas e frontão do escritório se montam em volta do logo",
+  "duracao": 0.55
+ },
+ {
+  "id": "ev055",
+  "item": "mo09",
+  "tempo": 38.403,
+  "tipo": "balanca_pop",
+  "forca": "media",
+  "descricao": "balança acende no frontão; chip “Escritório de advocacia” crava"
+ },
+ {
+  "id": "ev056",
+  "item": "mo09",
+  "tempo": 40.303,
+  "tipo": "contador_corre",
+  "forca": "media",
+  "descricao": "prédio desliza e o contador acelera de 0 a 1.000",
+  "duracao": 0.87
+ },
+ {
+  "id": "ev057",
+  "item": "mo09",
+  "tempo": 41.203,
+  "tipo": "contador_trava",
+  "forca": "forte",
+  "descricao": "contador trava em +1.000 com punch"
+ },
+ {
+  "id": "ev058",
+  "item": "mo09",
+  "tempo": 42.503,
+  "tipo": "rotulo_pulsa",
+  "forca": "leve",
+  "descricao": "“contratos/mês” pulsa"
+ },
+ {
+  "id": "ev059",
+  "item": "mo09",
+  "tempo": 42.7,
+  "tipo": "painel_sobe",
+  "forca": "leve",
+  "descricao": "conteúdo sobe e sai no corte"
+ },
+ {
+  "id": "ev060",
+  "item": "mo10",
+  "tempo": 42.9,
+  "tipo": "tela_clara_entra",
+  "forca": "forte",
+  "descricao": "tela clara com “E O CUSTO POR contrato?” assenta"
+ },
+ {
+  "id": "ev061",
+  "item": "mo10",
+  "tempo": 43.1,
+  "tipo": "capa_cai",
+  "forca": "media",
+  "descricao": "capa do playbook cai e assenta"
+ },
+ {
+  "id": "ev062",
+  "item": "mo10",
+  "tempo": 43.9,
+  "tipo": "selo_crava",
+  "forca": "media",
+  "descricao": "chip “30 dias” crava na capa"
+ },
+ {
+  "id": "ev063",
+  "item": "mo10",
+  "tempo": 45.7,
+  "tipo": "regua_entra",
+  "forca": "media",
+  "descricao": "régua entra e começa a medir"
+ },
+ {
+  "id": "ev064",
+  "item": "mo10",
+  "tempo": 45.8,
+  "tipo": "etapa_acende",
+  "forca": "leve",
+  "descricao": "“Clique” acende"
+ },
+ {
+  "id": "ev065",
+  "item": "mo10",
+  "tempo": 46.25,
+  "tipo": "etapa_acende",
+  "forca": "leve",
+  "descricao": "“Contato” acende"
+ },
+ {
+  "id": "ev066",
+  "item": "mo10",
+  "tempo": 46.9,
+  "tipo": "etapa_acende",
+  "forca": "leve",
+  "descricao": "“Reunião” acende"
+ },
+ {
+  "id": "ev067",
+  "item": "mo10",
+  "tempo": 48.1,
+  "tipo": "etapa_acende",
+  "forca": "forte",
+  "descricao": "“Contrato” acende e a palavra do título bate"
+ },
+ {
+  "id": "ev068",
+  "item": "mo10",
+  "tempo": 48.4,
+  "tipo": "speed_ramp_sobe",
+  "forca": "forte",
+  "descricao": "tela acelera para cima e corta",
+  "duracao": 0.3
+ },
+ {
+  "id": "ev069",
+  "item": "mo11",
+  "tempo": 48.7,
+  "tipo": "ficha_chega",
+  "forca": "media",
+  "descricao": "ficha de números chega sob a legenda"
+ },
+ {
+  "id": "ev070",
+  "item": "mo11",
+  "tempo": 49.0,
+  "tipo": "digitacao",
+  "forca": "leve",
+  "descricao": "campos digitados: investimento e contratos",
+  "duracao": 0.65
+ },
+ {
+  "id": "ev071",
+  "item": "mo11",
+  "tempo": 50.1,
+  "tipo": "resultado_crava",
+  "forca": "media",
+  "descricao": "custo por contrato “R$ 250” crava em azul"
+ },
+ {
+  "id": "ev072",
+  "item": "mo11",
+  "tempo": 50.533,
+  "tipo": "ficha_encolhe",
+  "forca": "leve",
+  "descricao": "ficha encolhe e some no corte"
+ },
+ {
+  "id": "ev073",
+  "item": "mo12",
+  "tempo": 50.803,
+  "tipo": "botao_chega",
+  "forca": "media",
+  "descricao": "botão “Saiba Mais →” entra com mola; seta aponta para baixo"
+ },
+ {
+  "id": "ev074",
+  "item": "mo12",
+  "tempo": 51.483,
+  "tipo": "clique_dedo",
+  "forca": "media",
+  "descricao": "dedo toca o botão: afunda e volta com mola"
+ },
+ {
+  "id": "ev075",
+  "item": "mo12",
+  "tempo": 51.933,
+  "tipo": "troca_formulario",
+  "forca": "media",
+  "descricao": "botão sai para cima e o formulário sobe"
+ },
+ {
+  "id": "ev076",
+  "item": "mo12",
+  "tempo": 52.233,
+  "tipo": "digitacao",
+  "forca": "leve",
+  "descricao": "nome, WhatsApp e escritório digitados",
+  "duracao": 1.33
+ },
+ {
+  "id": "ev077",
+  "item": "mo12",
+  "tempo": 53.603,
+  "tipo": "enviar_check",
+  "forca": "media",
+  "descricao": "“Enviar” afunda e ganha o ✓"
+ },
+ {
+  "id": "ev078",
+  "item": "mo12",
+  "tempo": 54.283,
+  "tipo": "whoosh_lateral",
+  "forca": "media",
+  "descricao": "formulário sai para a esquerda e a capa do playbook entra pela direita",
+  "duracao": 0.75
+ },
+ {
+  "id": "ev079",
+  "item": "mo12",
+  "tempo": 55.903,
+  "tipo": "selo_crava",
+  "forca": "forte",
+  "descricao": "selo GRATUITO crava na capa"
+ },
+ {
+  "id": "ev080",
+  "item": "mo12",
+  "tempo": 56.483,
+  "tipo": "caixa_sobe",
+  "forca": "leve",
+  "descricao": "caixa de presente sobe embaixo da capa"
+ },
+ {
+  "id": "ev081",
+  "item": "mo12",
+  "tempo": 57.003,
+  "tipo": "caixa_abre",
+  "forca": "forte",
+  "descricao": "tampa da caixa abre e a luz escapa"
+ },
+ {
+  "id": "ev082",
+  "item": "mo12",
+  "tempo": 57.513,
+  "tipo": "painel_sobe",
+  "forca": "leve",
+  "descricao": "conteúdo sobe e sai no corte"
+ },
+ {
+  "id": "ev083",
+  "item": "mo13",
+  "tempo": 57.803,
+  "tipo": "sai_da_caixa",
+  "forca": "media",
+  "descricao": "a ficha de auditoria real sai da caixa"
+ },
+ {
+  "id": "ev084",
+  "item": "mo13",
+  "tempo": 58.303,
+  "tipo": "etiqueta_crava",
+  "forca": "leve",
+  "descricao": "etiqueta “Ficha de auditoria” crava"
+ },
+ {
+  "id": "ev085",
+  "item": "mo13",
+  "tempo": 59.303,
+  "tipo": "sai_da_caixa",
+  "forca": "media",
+  "descricao": "roteiro de investigação sai da caixa e o grupo recentraliza"
+ },
+ {
+  "id": "ev086",
+  "item": "mo13",
+  "tempo": 59.783,
+  "tipo": "caixa_some",
+  "forca": "leve",
+  "descricao": "caixa vazia afunda e some"
+ },
+ {
+  "id": "ev087",
+  "item": "mo13",
+  "tempo": 61.503,
+  "tipo": "lupa_pousa",
+  "forca": "media",
+  "descricao": "lupa pousa no roteiro e passeia"
+ },
+ {
+  "id": "ev088",
+  "item": "mo13",
+  "tempo": 62.133,
+  "tipo": "logo_aparece",
+  "forca": "media",
+  "descricao": "logo Laquila pequeno aparece no topo"
+ },
+ {
+  "id": "ev089",
+  "item": "mo13",
+  "tempo": 62.803,
+  "tipo": "punch_final",
+  "forca": "leve",
+  "descricao": "grupo dá um punch em “operação”"
+ }
+]

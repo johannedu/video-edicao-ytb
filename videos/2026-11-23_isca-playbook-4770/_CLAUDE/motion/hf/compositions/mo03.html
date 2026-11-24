@@ -1,0 +1,97 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo03-g { position: absolute; left: 50%; top: 1070px; width: 0; height: 0; }
+#mo03-capa { position: absolute; left: -85px; top: 0; width: 170px; height: 240px; border-radius: 10px; overflow: hidden; background: #fff; box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo03-capa img { width: 100%; height: 100%; display: block; }
+#mo03-card { position: absolute; left: -240px; top: 8px; width: 480px; height: 224px; }
+#mo03-mira { position: absolute; left: 0; top: 0; width: 120px; height: 120px; margin-left: -60px; margin-top: -60px; z-index: 5; }
+#mo03-ring { position: absolute; left: 0; top: 0; width: 120px; height: 120px; margin-left: -60px; margin-top: -60px; border-radius: 50%; border: 5px solid #245FDE; z-index: 4; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo03" data-width="1080" data-height="1920">
+    <div id="mo03-cena" class="clip" data-start="0" data-duration="4.433" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo03-g">
+  <div id="mo03-capa"><img src="assets/img/a01_capa.png"></div>
+  <div id="mo03-card">
+    <svg width="480" height="224" viewBox="0 0 480 224" style="position:absolute;left:0;top:0;filter:drop-shadow(0 16px 28px rgba(12,32,90,.4))">
+      <rect x="0" y="0" width="480" height="224" rx="28" fill="#fff"/>
+      <text x="32" y="58" font-family="Creato" font-weight="900" font-size="28" letter-spacing="3" fill="#245FDE">DO CLIQUE AO CONTRATO</text>
+      <line x1="62" y1="140" x2="418" y2="140" stroke="#D9DEE8" stroke-width="8" stroke-linecap="round"/>
+      <line id="mo03-fe" x1="62" y1="140" x2="240" y2="140" stroke="#245FDE" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="62" cy="140" r="20" fill="#245FDE"/>
+      <circle cx="152" cy="140" r="20" fill="#245FDE"/>
+      <circle id="mo03-alvo" cx="240" cy="140" r="20" fill="#fff" stroke="#D9DEE8" stroke-width="6"/>
+      <circle cx="330" cy="140" r="20" fill="#fff" stroke="#D9DEE8" stroke-width="6"/>
+      <circle cx="418" cy="140" r="20" fill="#fff" stroke="#D9DEE8" stroke-width="6"/>
+      <circle id="mo03-alvoA" cx="240" cy="140" r="20" fill="#245FDE" opacity="0"/>
+    </svg>
+    <div id="mo03-ring"></div>
+    <svg id="mo03-mira" viewBox="0 0 120 120"><circle cx="60" cy="60" r="38" fill="rgba(36,95,222,0.08)" stroke="#111" stroke-width="5"/><circle cx="60" cy="60" r="5" fill="#245FDE"/><path d="M60 6v26M60 88v26M6 60h26M88 60h26" stroke="#111" stroke-width="6" stroke-linecap="round"/></svg>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.433;
+// "material": a capa do playbook entra sob a legenda
+tl.fromTo("#mo03-capa", { y: 70, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.23);
+tl.fromTo("#mo03-capa", { rotation: -3 }, { rotation: 2, duration: 2.2, ease: "sine.inOut", immediateRender: false }, 0.63);
+// "achar": a capa dá lugar ao mapa do caminho e a mira entra procurando
+tl.fromTo("#mo03-capa", { x: 0, opacity: 1, scale: 1 }, { x: -120, opacity: 0, scale: 0.8, duration: 0.18, ease: "power3.in", immediateRender: false }, 2.55);
+tl.fromTo("#mo03-card", { y: 40, scale: 0.85, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 2.6);
+tl.fromTo("#mo03-mira", { x: 420, y: 60, scale: 0.4, opacity: 0, rotation: -60 }, { x: 380, y: 150, scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "expo.out" }, 2.68);
+// varre o caminho
+tl.fromTo("#mo03-mira", { x: 380, y: 150 }, { x: 110, y: 125, duration: 0.5, ease: "sine.inOut", immediateRender: false }, 3.04);
+// "ponto": trava no nó do meio
+tl.fromTo("#mo03-mira", { x: 110, y: 125 }, { x: 240, y: 140, duration: 0.2, ease: "expo.out", immediateRender: false }, 3.55);
+// "exato": clique (afunda e volta com mola), o nó acende e o anel pulsa
+tl.fromTo("#mo03-mira", { scale: 1, rotation: 0 }, { scale: 0.78, rotation: 45, duration: 0.08, ease: "power2.in", immediateRender: false }, 3.83);
+tl.fromTo("#mo03-mira", { scale: 0.78 }, { scale: 1, duration: 0.4, ease: "elastic.out(1, 0.45)", immediateRender: false }, 3.91);
+tl.fromTo("#mo03-alvoA", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 3.85);
+tl.set("#mo03-ring", { x: 240, y: 140 }, 3.85);
+tl.fromTo("#mo03-ring", { scale: 0.3, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.45, ease: "expo.out", immediateRender: false }, 3.86);
+// saída: encolhe e some no corte
+tl.set("#mo03-card", { transformOrigin: "50% 50%" }, D - 0.2);
+tl.fromTo("#mo03-card", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo03"] = tl;
+  </script>
+</template>

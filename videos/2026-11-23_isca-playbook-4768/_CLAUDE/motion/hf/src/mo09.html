@@ -1,0 +1,32 @@
+<style>
+#mo09-g { position: absolute; left: 0; right: 0; top: 1065px; height: 260px; }
+.mo09-pg { position: absolute; left: 50%; top: 0; width: 180px; height: 255px; margin-left: -90px; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 18px 40px rgba(12,32,90,.4); }
+.mo09-pg img { width: 100%; height: 100%; display: block; }
+.mo09-et { position: absolute; top: 70px; white-space: nowrap; font-size: 32px; padding: 10px 22px; z-index: 3; }
+#mo09-e1 { left: 50%; } #mo09-e2 { left: 50%; }
+#mo09-chip { position: absolute; left: 50%; top: 165px; z-index: 4; white-space: nowrap; background: #245FDE; color: #fff; font-size: 34px; padding: 12px 26px; }
+</style>
+<markup>
+<div id="mo09-g">
+  <div class="mo09-pg" id="mo09-ficha"><img src="assets/img/a07_playbook_pag18.png"></div>
+  <div class="mo09-pg" id="mo09-quadro"><img src="assets/img/a08_playbook_pag20.png"></div>
+  <div class="lq-chip mo09-et" id="mo09-e1">Ficha de <span class="lq-g">auditoria</span></div>
+  <div class="lq-chip mo09-et" id="mo09-e2">Quadro de <span class="lq-g">decisão</span></div>
+  <div class="lq-chip" id="mo09-chip">toda semana</div>
+</div>
+</markup>
+<script>
+// "ficha de auditoria": a ficha real entra no centro, com a etiqueta
+tl.set("#mo09-ficha", { xPercent: 0 }, 0);
+tl.fromTo("#mo09-ficha", { x: 0, y: 60, rotation: -8, scale: 0.6, opacity: 0 }, { x: -130, y: 0, rotation: -4, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.37);
+tl.fromTo("#mo09-e1", { x: -130, xPercent: -50, y: 20, scale: 0.7, opacity: 0 }, { x: -130, xPercent: -50, y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.6);
+// "quadro": o quadro real chega e o grupo desliza para continuar centrado
+tl.fromTo("#mo09-ficha", { x: -130 }, { x: -200, duration: 0.45, ease: "power3.out", immediateRender: false }, 2.47);
+tl.fromTo("#mo09-e1", { x: -130 }, { x: -200, duration: 0.45, ease: "power3.out", immediateRender: false }, 2.47);
+tl.fromTo("#mo09-quadro", { x: 420, y: 40, rotation: 12, opacity: 0, scale: 0.7 }, { x: 200, y: 0, rotation: 4, opacity: 1, scale: 1, duration: 0.42, ease: "expo.out" }, 2.47);
+tl.fromTo("#mo09-e2", { x: 200, xPercent: -50, y: 20, scale: 0.7, opacity: 0 }, { x: 200, xPercent: -50, y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 2.65);
+// "semana": chip crava entre os dois
+tl.fromTo("#mo09-chip", { xPercent: -50, y: 30, scale: 0.6, opacity: 0 }, { xPercent: -50, y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2.2)" }, 3.85);
+// saída: encolhe e some no corte
+tl.fromTo("#mo09-g", { scale: 1, opacity: 1 }, { scale: 0.8, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

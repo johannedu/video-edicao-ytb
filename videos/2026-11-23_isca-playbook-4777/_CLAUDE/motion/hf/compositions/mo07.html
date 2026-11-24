@@ -1,0 +1,97 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo07-g { position: absolute; left: 50%; top: 1068px; width: 600px; height: 240px; margin-left: -300px; }
+#mo07-folha { position: absolute; inset: 0; filter: drop-shadow(0 16px 26px rgba(12,32,90,.38)); }
+#mo07-up { position: absolute; left: 0; top: 0; width: 600px; height: 176px; background: #fff; border-radius: 22px 22px 0 0; }
+#mo07-hd { position: absolute; left: 28px; right: 28px; top: 16px; height: 50px; display: flex; align-items: center; gap: 14px; border-bottom: 2px solid #E6E9F0; padding-bottom: 8px; }
+#mo07-hd img { width: 54px; height: 36px; display: block; }
+#mo07-hd span { font-weight: 800; font-size: 30px; color: #111; }
+.mo07-r { position: absolute; left: 16px; right: 16px; height: 46px; padding: 0 12px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; font-size: 30px; color: #111; }
+.mo07-r b { font-weight: 800; }
+#mo07-r1 { top: 76px; color: rgba(17,17,17,.6); }
+#mo07-r2 { top: 122px; }
+#mo07-low { position: absolute; left: 0; top: 163px; width: 600px; height: 76px; }
+#mo07-q { position: absolute; left: 50%; top: 186px; width: 88px; height: 88px; margin-left: -44px; border-radius: 50%; background: #245FDE; box-shadow: 0 12px 26px rgba(12,32,90,.45); display: flex; align-items: center; justify-content: center; }
+#mo07-q span { font-family: "Garamond", serif; font-style: italic; font-size: 76px; color: #fff; line-height: 1; margin-top: 8px; }
+  </style>
+  <div id="root" data-composition-id="mo07" data-width="1080" data-height="1920">
+    <div id="mo07-cena" class="clip" data-start="0" data-duration="5.1" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo07-g">
+  <div id="mo07-folha">
+    <div id="mo07-up">
+      <div id="mo07-hd"><img src="assets/img/a04_meta.svg"><span>Relatório da campanha</span></div>
+      <div class="mo07-r" id="mo07-r1"><span>Impressões</span><b>48.210</b></div>
+      <div class="mo07-r" id="mo07-r2"><span>Cliques</span><b>1.284</b></div>
+    </div>
+    <svg id="mo07-low" viewBox="0 0 600 76"><path id="mo07-lowp" fill="#fff"/><text x="40" y="58" font-family="Creato" font-size="30" fill="#111" fill-opacity="0.45">Contatos</text><text x="560" y="58" text-anchor="end" font-family="Creato" font-weight="800" font-size="30" fill="#111" fill-opacity="0.45">—</text></svg>
+  </div>
+  <div id="mo07-q"><span>?</span></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.1;
+// borda rasgada: a parte de cima termina em ziguezague e a de baixo encaixa nela
+(function () {
+  const H = 176, Z = 12, W = 600, step = 30; let up = ["0 0", W + "px 0"], low = [];
+  for (let x = W, i = W / step; x >= 0; x -= step, i--) up.push(x + "px " + (i % 2 === 0 ? H : H - Z) + "px");
+  document.querySelector("#mo07-up").style.clipPath = "polygon(" + up.join(",") + ")";
+  for (let x = 0, i = 0; x <= W; x += step, i++) low.push((i === 0 ? "M" : "L") + x + " " + (i % 2 === 0 ? Z : 0));
+  document.querySelector("#mo07-lowp").setAttribute("d", low.join(" ") + " L600 56 Q600 76 580 76 L20 76 Q0 76 0 56 Z");
+})();
+// "relatório": a folha entra sob a legenda, com o logo da Meta no cabeçalho
+tl.fromTo("#mo07-folha", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.2);
+// "clique": a linha Cliques acende
+tl.fromTo("#mo07-r2", { backgroundColor: "rgba(36,95,222,0)", color: "#111111" }, { backgroundColor: "rgba(36,95,222,0.14)", color: "#245FDE", duration: 0.2, ease: "power2.out" }, 1.42);
+tl.fromTo("#mo07-r2", { scale: 1 }, { scale: 1.05, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.42);
+// "ninguém": a folha se rasga logo abaixo de Cliques e o resto cai
+tl.set("#mo07-low", { transformOrigin: "100% 0%" }, 1.93);
+tl.fromTo("#mo07-low", { x: 0, y: 0, rotation: 0, opacity: 1 }, { x: -40, y: 300, rotation: -22, opacity: 0, duration: 0.5, ease: "power2.in", immediateRender: false }, 1.93);
+tl.fromTo("#mo07-up", { y: 0 }, { y: -8, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.93);
+// "funcionando": um "?" fica no lugar do resto
+tl.fromTo("#mo07-q", { scale: 0, rotation: -30, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.3, ease: "back.out(2.4)" }, 4.38);
+// saída: encolhe e some no corte
+tl.fromTo("#mo07-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo07"] = tl;
+  </script>
+</template>

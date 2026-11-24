@@ -1,0 +1,113 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "id": "cam01",
+   "tipo": "sobe",
+   "de": 0.0,
+   "ate": 3.567,
+   "dy": -50,
+   "nota": "peça embaixo (mo01)"
+  },
+  {
+   "id": "cam02",
+   "tipo": "punch",
+   "tempo": 2.5,
+   "alvo": 1.1,
+   "nota": "zero"
+  },
+  {
+   "id": "cam03",
+   "tipo": "chega",
+   "desde": 7.167,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo02 saiu (o feed dispara e o painel sai junto (spe)"
+  },
+  {
+   "id": "cam04",
+   "tipo": "sobe",
+   "de": 7.167,
+   "ate": 11.6,
+   "dy": -50,
+   "nota": "peça embaixo (mo03)"
+  },
+  {
+   "id": "cam05",
+   "tipo": "chega",
+   "desde": 15.067,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo04 saiu (painel sobe e sai no corte 15.067)"
+  },
+  {
+   "id": "cam06",
+   "tipo": "sobe",
+   "de": 15.067,
+   "ate": 17.333,
+   "dy": -50,
+   "nota": "peça embaixo (mo05)"
+  },
+  {
+   "id": "cam07",
+   "tipo": "acelera",
+   "ate": 17.333,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo06)"
+  },
+  {
+   "id": "cam08",
+   "tipo": "chega",
+   "desde": 22.533,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo06 saiu (speed ramp para cima no corte 22.533)"
+  },
+  {
+   "id": "cam09",
+   "tipo": "chega",
+   "desde": 27.067,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo07 saiu (painel sobe e sai no corte 27.067)"
+  },
+  {
+   "id": "cam10",
+   "tipo": "sobe",
+   "de": 27.067,
+   "ate": 32.167,
+   "dy": -50,
+   "nota": "peça embaixo (mo08)"
+  },
+  {
+   "id": "cam11",
+   "tipo": "acelera",
+   "ate": 32.167,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo09)"
+  },
+  {
+   "id": "cam12",
+   "tipo": "chega",
+   "desde": 36.1,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo09 saiu (speed ramp para cima no corte 36.1)"
+  },
+  {
+   "id": "cam13",
+   "tipo": "sobe",
+   "de": 36.1,
+   "ate": 41.0,
+   "dy": -50,
+   "nota": "peça embaixo (mo10)"
+  }
+ ]
+}

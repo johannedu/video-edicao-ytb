@@ -1,0 +1,96 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo05-c { position: absolute; inset: 0; }
+#mo05-num { position: absolute; left: 70px; top: 140px; font-family: "Garamond", serif; font-style: italic; font-weight: 400; font-size: 360px; line-height: 1; color: #245FDE; text-shadow: 0 0 34px rgba(36,95,222,.35); }
+#mo05-k { position: absolute; left: 300px; top: 222px; font-weight: 900; font-size: 32px; letter-spacing: 0.14em; color: #245FDE; }
+#mo05-tit { position: absolute; left: 300px; top: 270px; font-weight: 800; font-size: 50px; line-height: 1.1; color: #111; }
+#mo05-tit .lq-g { color: #245FDE; font-size: 64px; }
+#mo05-w { position: absolute; left: 40px; top: 470px; width: 1000px; height: 870px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 34px 70px rgba(17,17,17,.2), 0 4px 12px rgba(17,17,17,.08); }
+#mo05-cam { position: absolute; left: 0; top: 0; width: 1488px; height: 2105px; }
+#mo05-cam img { position: absolute; left: 0; top: 0; width: 1488px; height: 2105px; display: block; }
+.mo05-h { position: absolute; background: rgba(255, 214, 0, 0.62); mix-blend-mode: multiply; border-radius: 6px; }
+  </style>
+  <div id="root" data-composition-id="mo05" data-width="1080" data-height="1920">
+    <div id="mo05-cena" class="clip" data-start="0" data-duration="6.834" data-track-index="0" style="position:absolute;inset:0">
+<div class="lq-fundo-off-grade"></div>
+<div id="mo05-c">
+  <div id="mo05-num">6</div>
+  <div id="mo05-k">PÁGINA DO PLAYBOOK</div>
+  <div id="mo05-tit">Semana 1<br>Reconstruir o <span class="lq-g">caminho</span></div>
+  <div id="mo05-w"><div id="mo05-cam">
+    <img src="assets/img/a04_playbook_pag06.png">
+    <div class="mo05-h" id="mo05-h1" style="left:234px; top:1001px; width:209px; height:36px"></div>
+    <div class="mo05-h" id="mo05-h2" style="left:585px; top:1001px; width:185px; height:36px"></div>
+    <div class="mo05-h" id="mo05-h3" style="left:768px; top:1001px; width:92px; height:36px"></div>
+    <div class="mo05-h" id="mo05-h4" style="left:1041px; top:1001px; width:184px; height:36px"></div>
+  </div></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.834;
+// câmera virtual sobre a página: ponto (px, py) no centro da janela, escala s
+const mo05cam = (px, py, s) => ({ x: 500 - px * s, y: 435 - py * s, scale: s });
+tl.set("#mo05-cam", { transformOrigin: "0px 0px" }, 0);
+// a tela entra já montada: a página chega e assenta
+tl.fromTo("#mo05-w", { y: 140, scale: 1.04 }, { y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+tl.fromTo(["#mo05-k", "#mo05-tit"], { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "expo.out", stagger: 0.05 }, 0.05);
+tl.fromTo("#mo05-cam", mo05cam(744, 600, 0.62), { ...mo05cam(744, 650, 0.66), duration: 0.7, ease: "power2.out" }, 0);
+// "seis": o 6 gigante crava
+tl.fromTo("#mo05-num", { scale: 1.5, opacity: 0, filter: "blur(10px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.37);
+// "faça um envio teste": a câmera desce pela página até o ponto de controle e aproxima
+tl.fromTo("#mo05-cam", mo05cam(744, 650, 0.66), { ...mo05cam(340, 1018, 1.3), duration: 0.9, ease: "power2.inOut", immediateRender: false }, 0.7);
+// "e veja se o contato chega": segue para a direita
+tl.fromTo("#mo05-cam", mo05cam(340, 1018, 1.3), { ...mo05cam(690, 1018, 1.3), duration: 0.6, ease: "power2.inOut", immediateRender: false }, 2.9);
+// "com o anúncio certo"
+tl.fromTo("#mo05-cam", mo05cam(690, 1018, 1.3), { ...mo05cam(1010, 1018, 1.32), duration: 0.6, ease: "power2.inOut", immediateRender: false }, 5.45);
+// marca-texto no ritmo da leitura
+[["#mo05-h1", 0.9, 1.1], ["#mo05-h2", 3.1, 0.9], ["#mo05-h3", 4.77, 0.35], ["#mo05-h4", 5.97, 0.6]].forEach(([s, t, d]) => {
+  tl.set(s, { transformOrigin: "0% 50%" }, t);
+  tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, duration: d, ease: "power1.inOut" }, t);
+});
+// saída: speed ramp para cima no corte (o fundo fica)
+tl.fromTo("#mo05-c", { y: 0 }, { y: -700, duration: 0.3, ease: "power4.in", immediateRender: false }, D - 0.3);
+    window.__timelines["mo05"] = tl;
+  </script>
+</template>

@@ -1,0 +1,77 @@
+<style>
+#mo10-btnw { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo10-btn { position: absolute; left: -250px; top: 0; width: 500px; height: 120px; border-radius: 999px; background: #245FDE; box-shadow: 0 18px 40px rgba(22,62,153,.5); display: flex; align-items: center; justify-content: center; gap: 18px; color: #fff; font-weight: 800; font-size: 50px; }
+#mo10-btn svg { width: 48px; height: 48px; }
+#mo10-seta { position: absolute; left: -26px; top: 140px; width: 52px; height: 52px; }
+#mo10-dedo { position: absolute; left: 60px; top: 40px; width: 120px; height: 120px; z-index: 4; }
+#mo10-f { position: absolute; left: 50%; top: 1072px; width: 620px; height: 204px; margin-left: -310px; }
+#mo10-fh { position: absolute; left: 30px; top: 18px; height: 52px; display: flex; align-items: center; gap: 16px; }
+#mo10-fh i { width: 52px; height: 52px; border-radius: 16px; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+#mo10-fh i img { width: 40px; height: 40px; }
+#mo10-fh span { font-weight: 800; font-size: 36px; color: #111; }
+#mo10-fh .lq-g { color: #245FDE; font-size: 44px; font-weight: 400; display: inline-block; }
+.mo10-cp { position: absolute; left: 30px; width: 370px; height: 50px; border-radius: 14px; background: #F1F3F8; display: flex; align-items: center; padding: 0 18px; gap: 16px; }
+.mo10-cp em { font-style: normal; font-size: 28px; color: rgba(17,17,17,.5); width: 120px; flex: none; }
+.mo10-cp u { display: block; height: 14px; border-radius: 7px; background: #111; width: 0; }
+#mo10-cp1 { top: 82px; } #mo10-cp2 { top: 140px; }
+#mo10-env { position: absolute; left: 420px; top: 140px; width: 170px; height: 50px; border-radius: 999px; background: #245FDE; color: #fff; font-weight: 800; font-size: 30px; display: flex; align-items: center; justify-content: center; }
+#mo10-envok { position: absolute; inset: 0; border-radius: 999px; background: #111; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#mo10-envok svg { width: 40px; height: 40px; }
+#mo10-dedo2 { position: absolute; left: 520px; top: 168px; width: 100px; height: 100px; z-index: 6; }
+#mo10-row { position: absolute; left: 50%; top: 1085px; width: 470px; height: 220px; margin-left: -235px; }
+#mo10-capa { position: absolute; left: 0; top: 0; width: 152px; height: 215px; border-radius: 8px; overflow: hidden; box-shadow: 0 0 0 3px rgba(255,255,255,.9), 0 18px 40px rgba(12,32,90,.45); }
+#mo10-capa img { width: 100%; height: 100%; display: block; }
+.mo10-c { position: absolute; left: 186px; white-space: nowrap; font-size: 36px; padding: 12px 28px; }
+#mo10-c1 { top: 28px; background: #245FDE; color: #fff; } #mo10-c2 { top: 116px; }
+</style>
+<markup>
+<div id="mo10-btnw">
+  <div id="mo10-btn">Saiba Mais <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <svg id="mo10-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(12,32,90,.8))"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  <svg id="mo10-dedo" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo10-f" class="lq-card">
+  <div id="mo10-fh"><i><img src="assets/img/a02_laquila.png"></i><span>Preencha a <span class="lq-g" id="mo10-ap">aplicação</span></span></div>
+  <div class="mo10-cp" id="mo10-cp1"><em>Nome</em><u id="mo10-u1"></u></div>
+  <div class="mo10-cp" id="mo10-cp2"><em>Escritório</em><u id="mo10-u2"></u></div>
+  <div id="mo10-env">Enviar<div id="mo10-envok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <svg id="mo10-dedo2" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo10-row">
+  <div id="mo10-capa"><img src="assets/img/a01_capa.png"></div>
+  <div class="lq-chip mo10-c" id="mo10-c1">GRATUITO</div>
+  <div class="lq-chip mo10-c" id="mo10-c2">PLAYBOOK</div>
+</div>
+</markup>
+<script>
+// "clica aqui embaixo": botão entra, a seta aponta para baixo e o dedo toca
+tl.fromTo("#mo10-btn", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "back.out(1.6)" }, 0.3);
+tl.fromTo("#mo10-seta", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.45);
+tl.fromTo("#mo10-seta", { y: 0 }, { y: 14, duration: 0.15, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 0.65);
+tl.fromTo("#mo10-dedo", { x: 200, y: 160, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.4);
+tl.fromTo("#mo10-dedo", { scale: 1 }, { scale: 0.86, duration: 0.07, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 0.7);
+tl.fromTo("#mo10-btn", { scale: 1 }, { scale: 0.92, duration: 0.07, ease: "power2.in", immediateRender: false }, 0.72);
+tl.fromTo("#mo10-btn", { scale: 0.92 }, { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.45)", immediateRender: false }, 0.79);
+// "preencha": o botão sai para cima e a aplicação entra no lugar
+tl.fromTo("#mo10-btnw", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 0.98);
+tl.fromTo("#mo10-f", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 1.05);
+// "aplicação": a palavra pulsa e os campos se preenchem
+tl.fromTo("#mo10-ap", { scale: 1 }, { scale: 1.15, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out" }, 1.62);
+tl.fromTo("#mo10-u1", { width: 0 }, { width: 170, duration: 0.45, ease: "steps(9)" }, 1.4);
+tl.fromTo("#mo10-u2", { width: 0 }, { width: 140, duration: 0.4, ease: "steps(8)" }, 1.9);
+// "receba": o dedo toca Enviar e vira ✓
+tl.fromTo("#mo10-dedo2", { x: 160, y: 120, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.28, ease: "power3.out" }, 2.1);
+tl.fromTo("#mo10-dedo2", { scale: 1 }, { scale: 0.86, duration: 0.07, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 2.4);
+tl.fromTo("#mo10-env", { scale: 1 }, { scale: 0.9, duration: 0.07, ease: "power2.in" }, 2.42);
+tl.fromTo("#mo10-env", { scale: 0.9 }, { scale: 1, duration: 0.3, ease: "elastic.out(1, 0.45)", immediateRender: false }, 2.49);
+tl.fromTo("#mo10-envok", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, 2.45);
+tl.fromTo("#mo10-dedo2", { opacity: 1 }, { opacity: 0, x: 80, y: 80, duration: 0.2, ease: "power3.in", immediateRender: false }, 2.8);
+// "material": a aplicação sai e entra a capa do playbook com os chips
+tl.fromTo("#mo10-f", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 3.5);
+tl.fromTo("#mo10-capa", { y: 60, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 3.6);
+tl.fromTo(".mo10-c", { x: 40, opacity: 0, scale: 0.8 }, { x: 0, opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.1 }, 3.7);
+// "gratuito": punch no chip
+tl.fromTo("#mo10-c1", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.12);
+// saída: encolhe e some no corte
+tl.fromTo("#mo10-row", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

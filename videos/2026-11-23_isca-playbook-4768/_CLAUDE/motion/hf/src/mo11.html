@@ -1,0 +1,26 @@
+<style>
+#mo11-g { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo11-bal { position: absolute; left: -330px; top: 0; width: 660px; height: 130px; padding: 0 30px 0 22px; display: flex; align-items: center; gap: 20px; border-radius: 34px 34px 34px 10px; }
+#mo11-av { width: 84px; height: 84px; border-radius: 50%; background: #245FDE; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo11-av img { width: 62px; height: 62px; }
+#mo11-tx { font-weight: 700; font-size: 40px; color: #111; }
+#mo11-tx .lq-g { color: #245FDE; font-size: 48px; }
+#mo11-up { position: absolute; left: 270px; top: -40px; width: 104px; height: 104px; border-radius: 50%; background: #245FDE; box-shadow: 0 10px 26px rgba(12,32,90,.45); display: flex; align-items: center; justify-content: center; z-index: 3; }
+#mo11-up svg { width: 58px; height: 58px; }
+</style>
+<markup>
+<div id="mo11-g">
+  <div id="mo11-bal" class="lq-card"><div id="mo11-av"><img src="assets/img/a02_laquila.png"></div><div id="mo11-tx">Conversar com a <span class="lq-g">Laquila?</span></div></div>
+  <div id="mo11-up"><svg viewBox="0 0 24 24" fill="#fff"><path d="M2 21h4V9H2zm20-11a2 2 0 0 0-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 8 6 8.5 6 9v10a2 2 0 0 0 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7z"/></svg></div>
+</div>
+</markup>
+<script>
+// "conversar": o balão entra sob a legenda
+tl.set("#mo11-bal", { transformOrigin: "0% 100%" }, 1.13);
+tl.fromTo("#mo11-bal", { y: 40, scale: 0.6, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.38, ease: "back.out(1.6)" }, 1.13);
+// "ótimo": 👍 com mola
+tl.fromTo("#mo11-up", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.45, ease: "elastic.out(1, 0.5)" }, 2.43);
+tl.fromTo("#mo11-bal", { scale: 1 }, { scale: 1.03, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.43);
+// saída: encolhe e some no corte
+tl.fromTo("#mo11-g", { scale: 1, opacity: 1 }, { scale: 0.75, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

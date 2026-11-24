@@ -1,0 +1,455 @@
+{
+ "gancho_fim": 4.133,
+ "tipo": "anúncio",
+ "fechamento_inicio": 43.433,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 2.4,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Desde o frame 0: chip 'Advogado trabalhista' com ícone de balança crava sob a legenda; em 'vídeo' entra pendurada uma etiqueta de preço 'R$' com os dígitos girando (cara de venda chegando)",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.0
+    },
+    {
+     "palavra": "trabalhista",
+     "tempo": 0.7
+    },
+    {
+     "palavra": "vídeo",
+     "tempo": 2.0
+    }
+   ],
+   "saida": "a etiqueta segue para o mo02 (vira o alvo do NÃO)",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "storyboard": {
+    "conceito": "o vídeo que parece que vai vender, e não vende",
+    "camadas": "fundo: Johann; meio: chip e etiqueta de preço; frente: legenda",
+    "camera_virtual": "peça entra já em movimento no frame 0, deriva lenta",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "chip crava"
+     },
+     {
+      "tempo": 2.0,
+      "o_que": "etiqueta de preço balança e entra"
+     }
+    ],
+    "heroi": "a etiqueta de preço",
+    "vida": "dígitos girando na etiqueta",
+    "saida": "vai para a ênfase"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 2.4,
+   "fim": 4.133,
+   "palco": "enfase",
+   "legenda": "some",
+   "ideia": "Ênfase do gancho: Johann desfoca, 'NÃO VOU TE VENDER NADA' entra palavra a palavra; em 'nada' (Garamond itálica azul) a etiqueta de preço é rasgada ao meio e cai",
+   "gatilhos": [
+    {
+     "palavra": "não",
+     "tempo": 2.5
+    },
+    {
+     "palavra": "vou",
+     "tempo": 2.6
+    },
+    {
+     "palavra": "vender",
+     "tempo": 3.5
+    },
+    {
+     "palavra": "nada",
+     "tempo": 3.7
+    }
+   ],
+   "saida": "texto cai e o desfoque abre no corte 4.133",
+   "camera": {
+    "durante": "apresentador desfocado (desfoque na pós, com marcador)"
+   },
+   "desfocar_camera": true,
+   "storyboard": {
+    "conceito": "NÃO VOU TE VENDER NADA (briefing)",
+    "camadas": "fundo: Johann desfocado; meio: etiqueta; frente: frase",
+    "camera_virtual": "punch leve na palavra 'nada'",
+    "batidas": [
+     {
+      "tempo": 2.5,
+      "o_que": "desfoque + NÃO"
+     },
+     {
+      "tempo": 3.5,
+      "o_que": "VENDER"
+     },
+     {
+      "tempo": 3.7,
+      "o_que": "NADA + etiqueta rasga"
+     }
+    ],
+    "heroi": "a palavra NADA",
+    "vida": "metades da etiqueta caindo e girando",
+    "saida": "texto cai, desfoque abre no corte 4,133"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 4.133,
+   "fim": 9.267,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: trilha da campanha Anúncio → Contato → Reunião → Contrato; em 'método' uma lupa entra, em 'descobrir' ela varre a trilha, em 'travando' trava num ponto entre Contato e Reunião que acende com um cadeado",
+   "gatilhos": [
+    {
+     "palavra": "método",
+     "tempo": 4.7
+    },
+    {
+     "palavra": "descobrir",
+     "tempo": 5.8
+    },
+    {
+     "palavra": "campanha",
+     "tempo": 7.2
+    },
+    {
+     "palavra": "travando",
+     "tempo": 8.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 9.267",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo04",
+   "inicio": 9.267,
+   "fim": 12.967,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Checklist de sintomas sob a legenda: card 'Gera contato, mas o contrato não vem' entra em 'contato' e ganha o ✓ em 'vem'",
+   "gatilhos": [
+    {
+     "palavra": "contato",
+     "tempo": 10.2
+    },
+    {
+     "palavra": "contrato",
+     "tempo": 11.6
+    },
+    {
+     "palavra": "vem",
+     "tempo": 12.7
+    }
+   ],
+   "saida": "o card sobe e vira o topo do painel do mo05 (continuidade)",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo05",
+   "inicio": 12.967,
+   "fim": 17.433,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel com a checklist crescendo: item 1 já marcado no topo; item 2 'A agência só fala de custo por lead' ✓ em 'lead'; item 3 'Todo lead é ruim' ✓ em 'ruim' (um ✓ para cada sintoma, briefing)",
+   "gatilhos": [
+    {
+     "palavra": "agência",
+     "tempo": 13.2
+    },
+    {
+     "palavra": "lead",
+     "tempo": 15.1
+    },
+    {
+     "palavra": "ruim",
+     "tempo": 17.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 17.433",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo06",
+   "inicio": 17.433,
+   "fim": 19.567,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: a capa do playbook cai no centro e assenta; 'Esse material é *pra você*' palavra a palavra, 'pra você' em Garamond itálica azul",
+   "gatilhos": [
+    {
+     "palavra": "material",
+     "tempo": 17.9
+    },
+    {
+     "palavra": "você",
+     "tempo": 19.2
+    }
+   ],
+   "saida": "speed ramp para cima no corte 19.567",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo07",
+   "inicio": 19.567,
+   "fim": 23.667,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Contador que acelera e trava em '+1.000' com 'contratos/mês' embaixo e os meses virando acima",
+   "gatilhos": [
+    {
+     "palavra": "operações",
+     "tempo": 20.4
+    },
+    {
+     "palavra": "mil",
+     "tempo": 21.9
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 22.1
+    },
+    {
+     "palavra": "meses",
+     "tempo": 23.3
+    }
+   ],
+   "saida": "encolhe e some no corte 23.667",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo08",
+   "inicio": 26.567,
+   "fim": 30.133,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: calendário de 30 dias em grade que preenche em cascata; em 'quarenta e cinco minutos' um relógio desenha o arco até 45 min com 'por dia'",
+   "gatilhos": [
+    {
+     "palavra": "trinta",
+     "tempo": 26.9
+    },
+    {
+     "palavra": "dias",
+     "tempo": 27.4
+    },
+    {
+     "palavra": "quarenta",
+     "tempo": 28.1
+    },
+    {
+     "palavra": "minutos",
+     "tempo": 29.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 30.133",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo09",
+   "inicio": 30.133,
+   "fim": 34.633,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Sob a legenda: ícone de ficha (prancheta com linhas) entra em 'ficha de auditoria'; ao lado entra um quadro de 4 colunas em 'quadro'; chip 'toda semana' em 'semana'",
+   "gatilhos": [
+    {
+     "palavra": "ficha",
+     "tempo": 30.5
+    },
+    {
+     "palavra": "auditoria",
+     "tempo": 31.0
+    },
+    {
+     "palavra": "quadro",
+     "tempo": 32.6
+    },
+    {
+     "palavra": "semana",
+     "tempo": 34.1
+    }
+   ],
+   "saida": "encolhe e some no corte 34.633",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo10",
+   "inicio": 34.633,
+   "fim": 37.867,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: o quadro de decisão, uma coluna por corte: MANTER (34,7) · CORRIGIR (35,5) · REDUZIR (36,2) · AMPLIAR (37,3), cada uma acende azul ao ser dita; kicker 'TODA SEMANA, DECIDA'",
+   "gatilhos": [
+    {
+     "palavra": "Manter",
+     "tempo": 34.7
+    },
+    {
+     "palavra": "corrigir",
+     "tempo": 35.5
+    },
+    {
+     "palavra": "Reduzir",
+     "tempo": 36.2
+    },
+    {
+     "palavra": "ampliar",
+     "tempo": 37.3
+    }
+   ],
+   "saida": "corte seco no 37,867",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo11",
+   "inicio": 37.867,
+   "fim": 40.767,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Balão de conversa 'Conversar com a Laquila?' entra em 'conversar'; em 'ótimo' ganha um 👍 com mola",
+   "gatilhos": [
+    {
+     "palavra": "conversar",
+     "tempo": 39.0
+    },
+    {
+     "palavra": "ótimo",
+     "tempo": 40.3
+    }
+   ],
+   "saida": "encolhe e some no corte 40.767",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo12",
+   "inicio": 40.767,
+   "fim": 43.433,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: o playbook com uma etiqueta de nome; em 'Se não' o balão do mo11 some e o playbook fica; em 'seu' a etiqueta crava 'SEU' (tira o medo de cair numa venda)",
+   "gatilhos": [
+    {
+     "palavra": "não",
+     "tempo": 41.0
+    },
+    {
+     "palavra": "material",
+     "tempo": 41.6
+    },
+    {
+     "palavra": "seu",
+     "tempo": 43.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 43.433",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo13",
+   "inicio": 43.433,
+   "fim": 47.467,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola) em 'Saiba Mais'; em 'playbook' entra a capa pequena e três chips em cascata GRATUITO · 22 PÁGINAS · 30 DIAS (briefing); logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "Clica",
+     "tempo": 43.5
+    },
+    {
+     "palavra": "Saiba",
+     "tempo": 44.3
+    },
+    {
+     "palavra": "Mais",
+     "tempo": 44.6
+    },
+    {
+     "palavra": "playbook",
+     "tempo": 46.3
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 46.9
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "vivemos",
+   "tempo": 26.0,
+   "o_que": "punch seco (sem peça na tela)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

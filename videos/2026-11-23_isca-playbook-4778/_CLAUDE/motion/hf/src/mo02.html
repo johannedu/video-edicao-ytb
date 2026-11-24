@@ -1,0 +1,37 @@
+<style>
+#mo02-g { position: absolute; left: 0; right: 0; top: 1080px; height: 240px; }
+#mo02-meta { position: absolute; left: 50%; top: 20px; width: 150px; height: 150px; margin-left: -75px; border-radius: 40px; background: #fff; box-shadow: 0 16px 36px rgba(12,32,90,.4); display: flex; align-items: center; justify-content: center; }
+#mo02-meta img { width: 104px; height: auto; display: block; }
+.mo02-chw { position: absolute; left: 50%; width: 0; height: 0; }
+#mo02-w1 { top: 50px; } #mo02-w2 { top: 150px; }
+.mo02-ch { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); white-space: nowrap; font-size: 40px; padding: 12px 16px 12px 22px; gap: 14px; }
+.mo02-ch img { width: 48px; height: auto; display: block; }
+.mo02-ok { width: 50px; height: 50px; border-radius: 50%; background: #245FDE; display: flex; align-items: center; justify-content: center; }
+.mo02-ok svg { width: 34px; height: 34px; }
+.mo02-ok path { stroke-dasharray: 30; stroke-dashoffset: 30; }
+</style>
+<markup>
+<div id="mo02-g">
+  <div id="mo02-meta"><img src="assets/img/a03_meta.svg"></div>
+  <div class="mo02-chw" id="mo02-w1"><div class="lq-chip mo02-ch" id="mo02-ch1"><img src="assets/img/a03_meta.svg">Custo por lead<div class="mo02-ok" id="mo02-ok1"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div>
+  <div class="mo02-chw" id="mo02-w2"><div class="lq-chip mo02-ch" id="mo02-ch2"><img src="assets/img/a03_meta.svg">Leads que entraram<div class="mo02-ok" id="mo02-ok2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div>
+</div>
+</markup>
+<script>
+// "campanha": o selo da Meta pula sob a legenda
+tl.fromTo("#mo02-meta", { y: 40, scale: 0.4, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.8)" }, 0.6);
+tl.fromTo("#mo02-meta", { scale: 1, opacity: 1 }, { scale: 0.3, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 1.65);
+// "custo": o primeiro chip nasce no centro do grupo; "lead": ✓
+tl.fromTo("#mo02-w1", { y: 50, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 50, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 1.8);
+tl.fromTo("#mo02-ok1", { scale: 0 }, { scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 2.1);
+tl.fromTo("#mo02-ok1 path", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 2.14);
+tl.fromTo("#mo02-ch1", { scale: 1 }, { scale: 1.05, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.1);
+// "leads": o grupo sobe para recentrar e o segundo chip entra; "entraram": ✓
+tl.fromTo("#mo02-w1", { y: 50 }, { y: 0, duration: 0.35, ease: "power3.out", immediateRender: false }, 3.8);
+tl.fromTo("#mo02-w2", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 3.8);
+tl.fromTo("#mo02-ok2", { scale: 0 }, { scale: 1, duration: 0.22, ease: "back.out(2.5)" }, 4.0);
+tl.fromTo("#mo02-ok2 path", { strokeDashoffset: 30 }, { strokeDashoffset: 0, duration: 0.2, ease: "power2.out" }, 4.04);
+// saída: encolhe e some no corte
+tl.set("#mo02-g", { transformOrigin: "50% 30%" }, D - 0.2);
+tl.fromTo("#mo02-g", { scale: 1, y: 0, opacity: 1 }, { scale: 0.7, y: -30, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

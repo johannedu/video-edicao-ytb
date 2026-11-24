@@ -1,0 +1,105 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo03-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo03-c { position: absolute; inset: 0; }
+#mo03-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #245FDE; }
+#mo03-tit { position: absolute; left: 0; right: 0; top: 256px; text-align: center; font-weight: 800; font-size: 64px; color: #111; }
+#mo03-tit .lq-g { font-size: 86px; color: #245FDE; padding: 0 0.1em; }
+#mo03-tr { position: absolute; left: 70px; width: 940px; top: 480px; height: 220px; }
+#mo03-linha { position: absolute; left: 100px; right: 100px; top: 70px; height: 6px; border-radius: 3px; background: #D9DEE8; }
+#mo03-linhaA { position: absolute; left: 100px; top: 70px; height: 6px; width: 740px; border-radius: 3px; background: #245FDE; }
+.mo03-n { position: absolute; top: 0; width: 200px; margin-left: -100px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.mo03-n .b { width: 146px; height: 146px; border-radius: 40px; background: #fff; box-shadow: 0 14px 34px rgba(17,17,17,.12); display: flex; align-items: center; justify-content: center; }
+.mo03-n .b svg { width: 70px; height: 70px; }
+.mo03-n span { font-weight: 700; font-size: 32px; color: #111; }
+#mo03-lupa { position: absolute; left: 0; top: 0; width: 210px; height: 210px; z-index: 5; }
+#mo03-cad { position: absolute; left: 470px; top: 25px; width: 96px; height: 96px; margin-left: -48px; border-radius: 28px; background: #111; display: flex; align-items: center; justify-content: center; z-index: 6; box-shadow: 0 0 0 10px rgba(36,95,222,.25), 0 14px 30px rgba(17,17,17,.3); }
+#mo03-trava { position: absolute; left: 0; right: 0; top: 770px; text-align: center; }
+#mo03-trava .lq-chip { font-size: 36px; background: #245FDE; color: #fff; }
+  </style>
+  <div id="root" data-composition-id="mo03" data-width="1080" data-height="1920">
+    <div id="mo03-cena" class="clip" data-start="0" data-duration="5.134" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo03-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo03-c">
+    <div id="mo03-k">O MÉTODO</div>
+    <div id="mo03-tit">onde a campanha <span class="lq-g">trava?</span></div>
+    <div id="mo03-tr">
+      <div id="mo03-linha"></div><div id="mo03-linhaA"></div>
+      <div class="mo03-n" id="mo03-n1" style="left:100px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg></div><span>Anúncio</span></div>
+      <div class="mo03-n" id="mo03-n2" style="left:346px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><span>Contato</span></div>
+      <div class="mo03-n" id="mo03-n3" style="left:593px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><span>Reunião</span></div>
+      <div class="mo03-n" id="mo03-n4" style="left:840px"><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 14h8M9 18h5"/></svg></div><span>Contrato</span></div>
+      <div id="mo03-cad"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+    </div>
+    <svg id="mo03-lupa" viewBox="0 0 100 100"><circle cx="40" cy="40" r="28" fill="rgba(36,95,222,0.10)" stroke="#111" stroke-width="7"/><path d="M61 61l26 26" stroke="#111" stroke-width="11" stroke-linecap="round"/></svg>
+    <div id="mo03-trava"><span class="lq-chip">travou aqui</span></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 5.134;
+// painel parado o item inteiro; só o conteúdo se move
+tl.fromTo("#mo03-k", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.0);
+tl.fromTo("#mo03-tit", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.05);
+tl.fromTo(".mo03-n", { y: 50, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)", stagger: 0.08 }, 0.15);
+tl.set("#mo03-linhaA", { transformOrigin: "0% 50%" }, 0.25);
+tl.fromTo("#mo03-linhaA", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 0.25);
+// "método": a lupa entra
+tl.set("#mo03-lupa", { transformOrigin: "40% 40%" }, 0.55);
+tl.fromTo("#mo03-lupa", { x: 40, y: 760, scale: 0.4, opacity: 0 }, { x: 90, y: 430, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 0.57);
+// "descobrir": varre a trilha; "campanha": volta procurando
+tl.fromTo("#mo03-lupa", { x: 90 }, { x: 830, duration: 1.3, ease: "sine.inOut", immediateRender: false }, 1.65);
+tl.fromTo("#mo03-lupa", { x: 830 }, { x: 470, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 3.0);
+// "travando": trava entre Contato e Reunião, cadeado acende, o resto da trilha apaga
+tl.fromTo("#mo03-lupa", { scale: 1 }, { scale: 1.12, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.5);
+tl.fromTo("#mo03-cad", { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 4.55);
+tl.fromTo("#mo03-linhaA", { scaleX: 1 }, { scaleX: 0.5, duration: 0.25, ease: "power3.out", immediateRender: false }, 4.6);
+tl.fromTo(["#mo03-n3", "#mo03-n4"], { opacity: 1 }, { opacity: 0.35, duration: 0.25, ease: "power2.out", immediateRender: false }, 4.6);
+tl.fromTo("#mo03-trava", { y: 30, opacity: 0, scale: 0.8 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)" }, 4.62);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo03-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo03"] = tl;
+  </script>
+</template>

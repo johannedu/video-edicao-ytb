@@ -1,0 +1,111 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo11-logo { position: absolute; left: 50%; top: 190px; width: 120px; height: 120px; margin-left: -60px; filter: drop-shadow(0 0 18px rgba(12,32,90,.7)); }
+#mo11-btnw { position: absolute; left: 50%; top: 1100px; width: 0; height: 0; }
+#mo11-btn { position: absolute; left: -250px; top: 0; width: 500px; height: 120px; border-radius: 999px; background: #245FDE; box-shadow: 0 18px 40px rgba(22,62,153,.5); display: flex; align-items: center; justify-content: center; gap: 18px; color: #fff; font-weight: 800; font-size: 50px; }
+#mo11-btn svg { width: 48px; height: 48px; }
+#mo11-seta { position: absolute; left: -26px; top: 140px; width: 52px; height: 52px; }
+#mo11-dedo { position: absolute; left: 60px; top: 40px; width: 120px; height: 120px; z-index: 4; }
+#mo11-row { position: absolute; left: 50%; top: 1088px; width: 734px; height: 216px; margin-left: -367px; }
+#mo11-capa { position: absolute; left: 0; top: 0; width: 152px; height: 215px; border-radius: 8px; overflow: hidden; box-shadow: 0 18px 40px rgba(12,32,90,.45); }
+#mo11-capa img { width: 100%; height: 100%; display: block; }
+#mo11-selo { position: absolute; left: -64px; top: -56px; width: 180px; height: 180px; z-index: 5; filter: drop-shadow(0 8px 18px rgba(12,32,90,.45)); }
+#mo11-form { position: absolute; left: 174px; top: 0; width: 560px; height: 216px; padding: 18px 20px; }
+.mo11-f { position: relative; height: 52px; margin-bottom: 12px; border-radius: 14px; border: 3px solid #E3E8F1; background: #F7F8FB; display: flex; align-items: center; gap: 12px; padding: 0 14px; }
+.mo11-f svg { width: 30px; height: 30px; flex: none; }
+.mo11-f span { font-weight: 600; font-size: 30px; color: #111; white-space: nowrap; }
+#mo11-env { height: 52px; border-radius: 999px; background: #245FDE; display: flex; align-items: center; justify-content: center; gap: 12px; color: #fff; font-weight: 800; font-size: 30px; }
+#mo11-ok { width: 34px; height: 34px; border-radius: 50%; background: #1FA463; display: flex; align-items: center; justify-content: center; }
+#mo11-ok svg { width: 24px; height: 24px; }
+  </style>
+  <div id="root" data-composition-id="mo11" data-width="1080" data-height="1920">
+    <div id="mo11-cena" class="clip" data-start="0" data-duration="6.366" data-track-index="0" style="position:absolute;inset:0">
+<img id="mo11-logo" src="assets/img/a02_laquila.png">
+<div id="mo11-btnw">
+  <div id="mo11-btn">Saiba Mais <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <svg id="mo11-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px rgba(12,32,90,.8))"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+  <svg id="mo11-dedo" viewBox="0 0 24 24"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10l5.2.9a2 2 0 0 1 1.6 2.3l-.9 5.3A3 3 0 0 1 14.9 21H11a3 3 0 0 1-2.4-1.2L5 15.2a1.4 1.4 0 0 1 2-2z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
+</div>
+<div id="mo11-row">
+  <div id="mo11-capa"><img src="assets/img/a01_capa.png"></div>
+  <svg id="mo11-selo" viewBox="0 0 128 128"><circle cx="64" cy="64" r="60" fill="#245FDE" stroke="#fff" stroke-width="5"/><text x="64" y="62" text-anchor="middle" font-family="Creato" font-weight="900" font-size="36" fill="#fff">100%</text><text x="64" y="88" text-anchor="middle" font-family="Creato" font-weight="800" font-size="20" fill="#fff">GRATUITO</text></svg>
+  <div id="mo11-form" class="lq-card">
+    <div class="mo11-f"><svg viewBox="0 0 24 24" fill="none" stroke="#98A2B3" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span id="mo11-t1">Dra. Ana Lima</span></div>
+    <div class="mo11-f"><svg viewBox="0 0 24 24" fill="none" stroke="#98A2B3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span id="mo11-t2">(11) 98765-4321</span></div>
+    <div id="mo11-env"><div id="mo11-ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>Receber o playbook</div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.366;
+// "Clica aqui embaixo": botão entra e a seta aponta para baixo
+tl.fromTo("#mo11-btn", { y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "back.out(1.6)" }, 0.03);
+tl.fromTo("#mo11-seta", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.43);
+tl.fromTo("#mo11-seta", { y: 0 }, { y: 14, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 0.63);
+// o dedo chega em arco e toca (afunda e volta com mola)
+tl.fromTo("#mo11-dedo", { x: 200, y: 160, rotation: 20, opacity: 0 }, { x: 0, y: 0, rotation: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.3);
+tl.fromTo("#mo11-dedo", { scale: 1 }, { scale: 0.86, duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1, immediateRender: false }, 0.66);
+tl.fromTo("#mo11-btn", { scale: 1 }, { scale: 0.92, duration: 0.08, ease: "power2.in", immediateRender: false }, 0.68);
+tl.fromTo("#mo11-btn", { scale: 0.92 }, { scale: 1, duration: 0.4, ease: "elastic.out(1, 0.45)", immediateRender: false }, 0.76);
+// "preencha o formulário": o botão sai para cima, entram a capa e o formulário
+tl.fromTo("#mo11-btnw", { y: 0, opacity: 1 }, { y: -80, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, 1.13);
+tl.fromTo("#mo11-capa", { y: 60, rotation: -10, scale: 0.6, opacity: 0 }, { y: 0, rotation: -3, scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 1.25);
+tl.fromTo("#mo11-form", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 1.3);
+// "rapidamente": os campos se preenchem rápido
+tl.fromTo("#mo11-t1", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.38, ease: "steps(13)" }, 2.43);
+tl.fromTo("#mo11-t2", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.45, ease: "steps(15)" }, 2.85);
+// "receber": o botão do formulário afunda e ganha o ✓
+tl.fromTo("#mo11-env", { scale: 1 }, { scale: 0.94, duration: 0.08, ease: "power2.in", yoyo: true, repeat: 1 }, 3.63);
+tl.fromTo("#mo11-ok", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 3.7);
+// "totalmente gratuita": o selo crava na capa
+tl.set("#mo11-selo", { transformOrigin: "50% 50%" }, 4.85);
+tl.fromTo("#mo11-selo", { scale: 2, rotation: -40, opacity: 0 }, { scale: 1, rotation: -12, opacity: 1, duration: 0.25, ease: "power4.in" }, 4.75);
+tl.fromTo("#mo11-capa", { scale: 1 }, { scale: 0.96, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.0);
+// logo Laquila pequeno no topo no fim
+tl.fromTo("#mo11-logo", { y: -20, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 5.1);
+// "material": a capa dá um punch
+tl.fromTo("#mo11-capa", { scale: 1 }, { scale: 1.07, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.83);
+    window.__timelines["mo11"] = tl;
+  </script>
+</template>

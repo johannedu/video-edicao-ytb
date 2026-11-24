@@ -1,0 +1,785 @@
+{
+  "projeto": "2026-11-23_minimalista-4621",
+  "perfil": "minimalista",
+  "criado_em": "2026-11-23",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "3fca89b9f78b"
+    },
+    "mapa": {
+      "cortes": "b58e75f5e3ae"
+    },
+    "motion": {
+      "cortes": "b58e75f5e3ae",
+      "motions.plano": "86952dbf151e"
+    },
+    "legendas": {
+      "cortes": "b58e75f5e3ae",
+      "motions.itens": "1a42bc14a254"
+    },
+    "camera": {
+      "cortes": "b58e75f5e3ae",
+      "motions.itens": "1a42bc14a254"
+    },
+    "som": {
+      "cortes": "b58e75f5e3ae",
+      "motions.itens": "1a42bc14a254",
+      "camera": "91f6ecbbdc45"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/IMG_4621.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/IMG_4621_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/IMG_4621_16k.wav",
+    "info": {
+      "duracao": 112.715,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_1",
+    "nivel_db": {
+      "speaker_1": -19.5,
+      "speaker_0": -43.3
+    },
+    "n_palavras": 296,
+    "n_frases": 37,
+    "estrutura": "bastidor le cada frase do roteiro e o apresentador repete (pares B/P)",
+    "custo_usd_aprox": 0.0069
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 13.8667,
+        "fim": 17.9333,
+        "texto": "Advogado, você sabe qual é o som de um contrato perdido?",
+        "de": "w0031",
+        "ate": "w0041"
+      },
+      {
+        "id": "s002",
+        "inicio": 18.8,
+        "fim": 19.2667,
+        "texto": "Nenhum.",
+        "de": "w0042",
+        "ate": "w0042"
+      },
+      {
+        "id": "s003",
+        "inicio": 22.5333,
+        "fim": 24.7333,
+        "texto": "Ele não reclama, não manda mensagem.",
+        "de": "w0049",
+        "ate": "w0054"
+      },
+      {
+        "id": "s004",
+        "inicio": 28.3333,
+        "fim": 30.9,
+        "texto": "Não aparece no relatório e simplesmente",
+        "de": "w0065",
+        "ate": "w0070"
+      },
+      {
+        "id": "s005",
+        "inicio": 31.5,
+        "fim": 32.6667,
+        "texto": "assina com outro escritório.",
+        "de": "w0071",
+        "ate": "w0074"
+      },
+      {
+        "id": "s006",
+        "inicio": 35.0667,
+        "fim": 35.8,
+        "texto": "E já você",
+        "de": "w0081",
+        "ate": "w0083"
+      },
+      {
+        "id": "s007",
+        "inicio": 36.1667,
+        "fim": 37.9667,
+        "texto": "nunca fica nem sabendo.",
+        "de": "w0084",
+        "ate": "w0087"
+      },
+      {
+        "id": "s008",
+        "inicio": 41.8667,
+        "fim": 43.8,
+        "texto": "E é por isso que tanto escritório",
+        "de": "w0100",
+        "ate": "w0106"
+      },
+      {
+        "id": "s009",
+        "inicio": 44.2,
+        "fim": 45.4333,
+        "texto": "acha que tá tudo bem.",
+        "de": "w0107",
+        "ate": "w0111"
+      },
+      {
+        "id": "s010",
+        "inicio": 59.5333,
+        "fim": 61.9333,
+        "texto": "A Lakela nasceu dentro de uma advocacia",
+        "de": "w0147",
+        "ate": "w0153"
+      },
+      {
+        "id": "s011",
+        "inicio": 62.4,
+        "fim": 66.0333,
+        "texto": "e aprendeu a ouvir este silêncio dentro do próprio escritório.",
+        "de": "w0154",
+        "ate": "w0163"
+      },
+      {
+        "id": "s012",
+        "inicio": 71.6,
+        "fim": 76.3667,
+        "texto": "O contrato que esfriou, a resposta que atrasou e o contrato que não veio.",
+        "de": "w0178",
+        "ate": "w0191"
+      },
+      {
+        "id": "s013",
+        "inicio": 81.3667,
+        "fim": 86.4333,
+        "texto": "Corrigindo isso, um dos nossos escritórios chegou a mais de mil contratos por mês.",
+        "de": "w0206",
+        "ate": "w0219"
+      },
+      {
+        "id": "s014",
+        "inicio": 90.1,
+        "fim": 95.2333,
+        "texto": "E nessa Black Friday, a assessoria tá com quarenta por cento de desconto.",
+        "de": "w0233",
+        "ate": "w0245"
+      },
+      {
+        "id": "s015",
+        "inicio": 99.2,
+        "fim": 109.1667,
+        "texto": "Quer sair da mesmice, parar de fazer aquilo que não dá resultado, parar de perder o contrato silencioso, que você nem sabe, mas tá indo pro teu concorrente?",
+        "de": "w0257",
+        "ate": "w0284"
+      },
+      {
+        "id": "s016",
+        "inicio": 109.4667,
+        "fim": 112.0333,
+        "texto": "Clica em saiba mais aqui e fala com um dos nossos assessores.",
+        "de": "w0285",
+        "ate": "w0296"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.5,
+      "ar": 0.14,
+      "limiar_db": -37.1
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "duvida_take",
+      "tempo": 13.92,
+      "texto": "abertura: usei o 2º take (f006-f007, após 'faz de novo'); o 1º (f003-f004, 0:05) também está limpo",
+      "id": "m001"
+    },
+    {
+      "tipo": "alerta",
+      "tempo": 35.14,
+      "texto": "'E já você nunca fica nem sabendo': conferir se o 'já' soa como tropeço",
+      "id": "m002"
+    },
+    {
+      "tipo": "hesitacao",
+      "tempo": 43.74,
+      "texto": "som sem palavra entre 'escritório' e 'acha' (cortado): conferir",
+      "id": "m003"
+    },
+    {
+      "tipo": "duvida_take",
+      "tempo": 59.58,
+      "texto": "usei o último take ('aprendeu'); o anterior (f020-f021, 0:50) diz 'aprende'",
+      "id": "m004"
+    },
+    {
+      "tipo": "nota",
+      "tempo": 71.66,
+      "texto": "fala 'o contrato que não veio' (o roteiro era 'o documento'); único take",
+      "id": "m005"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 10.467,
+      "tipo": "anúncio",
+      "fechamento_inicio": 37.167,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 16.167,
+        "fim": 32.033,
+        "palco": "branca",
+        "painel": "branco #FFFFFF",
+        "legenda": "some",
+        "ideia": "Tela branca: o silêncio que a Laquila aprendeu a ouvir. Palavra a palavra 'A Laquila nasceu dentro de uma advocacia e aprendeu a ouvir este silêncio dentro do próprio escritório' (transcrição diz 'Lakela'); depois a pilha dos contratos silenciosos e o resultado",
+        "fases": {
+          "palavra": {
+            "texto": "A Laquila nasceu dentro de uma advocacia e aprendeu a ouvir este silêncio dentro do próprio escritório. O",
+            "inicio": 16.167
+          },
+          "cards": [
+            {
+              "palavra": "esfriou",
+              "tempo": 22.8,
+              "titulo": "CONTRATO QUE ESFRIOU",
+              "descricao": "sem ninguém perceber",
+              "icone": "thermometer-snowflake"
+            },
+            {
+              "palavra": "atrasou",
+              "tempo": 24.2,
+              "titulo": "RESPOSTA QUE ATRASOU",
+              "descricao": "o cliente cansou de esperar",
+              "icone": "clock-alert"
+            },
+            {
+              "palavra": "contrato",
+              "tempo": 25.3,
+              "titulo": "CONTRATO QUE NÃO VEIO",
+              "descricao": "assinou com outro escritório",
+              "icone": "file-x"
+            },
+            {
+              "palavra": "mil",
+              "tempo": 29.9,
+              "titulo": "+1.000 CONTRATOS",
+              "descricao": "por mês, corrigindo isso",
+              "icone": "trending-up"
+            }
+          ],
+          "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+        },
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 16.167
+          },
+          {
+            "palavra": "esfriou",
+            "tempo": 22.8
+          },
+          {
+            "palavra": "atrasou",
+            "tempo": 24.2
+          },
+          {
+            "palavra": "contrato",
+            "tempo": 25.3
+          },
+          {
+            "palavra": "mil",
+            "tempo": 29.9
+          }
+        ],
+        "saida": "sai de uma vez com a pilha inteira no corte de 32.033 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+        "camera": {
+          "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+          "depois": "volta no plano aberto, parado"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 961,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "antes": "plano aberto parado até o corte (2 quadros pretos na entrada)",
+          "depois": "volta no plano aberto, parado"
+        }
+      },
+      "batidas": [
+        {
+          "tempo": 0.0,
+          "palavra": "",
+          "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+        },
+        {
+          "tempo": 10.467,
+          "palavra": "E",
+          "o_que": "plano aberto (corte seco, câmera parada) · flash de negativo nos 2 quadros antes"
+        },
+        {
+          "tempo": 16.167,
+          "palavra": "A",
+          "o_que": "tela branca (mo01)"
+        },
+        {
+          "tempo": 32.033,
+          "palavra": "E",
+          "o_que": "plano aberto (câmera parada) · flash de saída"
+        },
+        {
+          "tempo": 37.167,
+          "palavra": "Quer",
+          "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+        }
+      ]
+    },
+    "flashes": [
+      [
+        10.4,
+        10.4667
+      ],
+      [
+        32.0,
+        32.0667
+      ],
+      [
+        37.1,
+        37.1667
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v02.mp4",
+      "versao": 2,
+      "quadros": 1491
+    },
+    "movimentos": [],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.35,
+      "push": 0,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "planos": [
+        {
+          "de": 0.0,
+          "plano": "fechado"
+        },
+        {
+          "de": 10.4667,
+          "plano": "aberto"
+        },
+        {
+          "de": 37.1667,
+          "plano": "fechado"
+        }
+      ],
+      "deriva": {
+        "vel": 0.025,
+        "max": 0.08
+      }
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "hyperframes": "0.9.85",
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "blocos": 96,
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "musica": {
+    "arquivo": "C:/Users/deuse/OneDrive/Documentos/edicao-video-ytb/musicas/ES_Spectral - Christoffer Moe Ditlevsen.mp3",
+    "inicio": 2.0,
+    "volume_db": -12,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "briefing sem música; variando as músicas do lote (igual ao lote 20/11)"
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico, mais alto",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx02",
+        "tempo": 0.06,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "abertura: primeira legenda",
+        "inicio": 0.06,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "id": "sfx03",
+        "tempo": 10.4,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "flash fim do gancho: whoosh",
+        "inicio": 10.07,
+        "ganho_db": -13.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx04",
+        "tempo": 10.4,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "flash fim do gancho: batida",
+        "inicio": 10.4,
+        "ganho_db": -11.9,
+        "dur": 0.823
+      },
+      {
+        "id": "sfx05",
+        "tempo": 10.4,
+        "arquivo": "extras/extras_09_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "flash fim do gancho: estalo de flash",
+        "inicio": 10.4,
+        "ganho_db": -22.1,
+        "dur": 0.343
+      },
+      {
+        "id": "sfx06",
+        "tempo": 16.167,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela branca: riser que corta seco na entrada",
+        "inicio": 14.467,
+        "ganho_db": -22.7,
+        "dur": 1.707
+      },
+      {
+        "id": "sfx07",
+        "tempo": 16.167,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela branca: whoosh",
+        "inicio": 15.547,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "id": "sfx08",
+        "tempo": 16.187,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela branca: estalo seco",
+        "inicio": 16.187,
+        "ganho_db": -18.7,
+        "dur": 6.814
+      },
+      {
+        "id": "sfx09",
+        "tempo": 16.187,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -2,
+        "evento": "tela branca: grave",
+        "inicio": 15.897,
+        "ganho_db": -9.8,
+        "dur": 3.317
+      },
+      {
+        "id": "sfx10",
+        "tempo": 22.85,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev002 card CONTRATO QUE ESFRIOU: swish da subida",
+        "inicio": 22.68,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx11",
+        "tempo": 22.9,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev002 card CONTRATO QUE ESFRIOU: clique na trava",
+        "inicio": 22.9,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx12",
+        "tempo": 24.27,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev003 card RESPOSTA QUE ATRASOU: swish da subida",
+        "inicio": 24.14,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "id": "sfx13",
+        "tempo": 24.32,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev003 card RESPOSTA QUE ATRASOU: clique na trava",
+        "inicio": 24.32,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx14",
+        "tempo": 25.35,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card CONTRATO QUE NÃO VEIO: swish da subida",
+        "inicio": 25.11,
+        "ganho_db": -18.4,
+        "dur": 1.06
+      },
+      {
+        "id": "sfx15",
+        "tempo": 25.4,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card CONTRATO QUE NÃO VEIO: clique na trava",
+        "inicio": 25.4,
+        "ganho_db": -12.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx16",
+        "tempo": 29.93,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev005 card +1.000 CONTRATOS: swish da subida",
+        "inicio": 29.56,
+        "ganho_db": -4.1,
+        "dur": 1.098
+      },
+      {
+        "id": "sfx17",
+        "tempo": 29.98,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev005 card +1.000 CONTRATOS: clique na trava",
+        "inicio": 29.98,
+        "ganho_db": -16.5,
+        "dur": 1.057
+      },
+      {
+        "id": "sfx18",
+        "tempo": 32.033,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "inicio": 31.553,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "id": "sfx19",
+        "tempo": 32.033,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "inicio": 31.473,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "id": "sfx20",
+        "tempo": 32.033,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "inicio": 31.543,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "id": "sfx21",
+        "tempo": 32.033,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "inicio": 31.833,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "id": "sfx22",
+        "tempo": 37.1,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Medium, Rustle By - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "fechamento: troca para plano fechado, whoosh",
+        "inicio": 36.82,
+        "ganho_db": -14.7,
+        "dur": 2.08
+      },
+      {
+        "id": "sfx23",
+        "tempo": 37.1,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "fechamento: batida leve",
+        "inicio": 37.1,
+        "ganho_db": -7.7,
+        "dur": 0.542
+      },
+      {
+        "id": "sfx24",
+        "tempo": 37.1,
+        "arquivo": "extras/extras_09_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "fechamento: estalo do flash",
+        "inicio": 37.1,
+        "ganho_db": -22.1,
+        "dur": 0.343
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v01.wav",
+      "versao": 1
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-14.71",
+      "input_tp": "0.59",
+      "input_lra": "5.10",
+      "input_thresh": "-24.98",
+      "output_i": "-14.34",
+      "output_tp": "-1.00",
+      "output_lra": "4.20",
+      "output_thresh": "-24.56",
+      "normalization_type": "dynamic",
+      "target_offset": "0.34"
+    }
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "4 tl.fromTo() calls target \"#mo02-d1\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-d1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.19s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "4 tl.fromTo() calls target \"#mo02-f1\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-f1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.37s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#mo02-d2\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-d2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 1.83s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#mo02-f2\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-f2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 2.01s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#mo02-d3\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-d3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 1.85s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#mo02-f3\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#mo02-f3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 2.03s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo03-mira\" for x, y between 3.00s and 3.03s.",
+        "selector": "#mo03-mira",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#mo04-bola\" for x between 0.50s and 0.60s.",
+        "selector": "#mo04-bola",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<line> is hidden with stroke-dasharray 100 and stroke-dashoffset 100 on pathLength 100, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#mo04-rastro",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo04.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"100 120\" with stroke-dashoffset 110), or keep the element visibility:hidden until its draw tween starts."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<path> is hidden with stroke-dasharray 100 and stroke-dashoffset 100 on pathLength 100, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#mo07-l1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"100 120\" with stroke-dashoffset 110), or keep the element visibility:hidden until its draw tween starts."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<path> is hidden with stroke-dasharray 100 and stroke-dashoffset 100 on pathLength 100, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#mo07-l2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"100 120\" with stroke-dashoffset 110), or keep the element visibility:hidden until its draw tween starts."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<path> is hidden with stroke-dasharray 100 and stroke-dashoffset 100 on pathLength 100, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#mo11-sl",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\deuse\\OneDrive\\Documentos\\edicao-video-ytb\\videos\\2026-11-23_isca-playbook-4770\\_CLAUDE\\motion\\hf\\compositions\\mo11.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"100 120\" with stroke-dashoffset 110), or keep the element visibility:hidden until its draw tween starts."
+      }
+    ],
+    "filesScanned": 12
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#mo04-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 353.3,
+          "y": 196,
+          "width": 373.39,
+          "height": 40
+        },
+        "time": 12.231,
+        "rect": {
+          "left": 353.3,
+          "top": 196,
+          "right": 726.69,
+          "bottom": 236,
+          "width": 373.39,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ONDE O CONTATO",
+        "message": "<div> \"ONDE O CONTATO\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.231,
+        "lastSeen": 12.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.231
+        ]
+      },
+      {
+        "selector": "#mo04-tit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 387.3,
+          "y": 252,
+          "width": 296.4,
+          "height": 102
+        },
+        "time": 12.231,
+        "rect": {
+          "left": 387.3,
+          "top": 252,
+          "right": 683.7,
+          "bottom": 354,
+          "width": 296.4,
+          "height": 102
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "se perde?",
+        "message": "<div> \"se perde?\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.231,
+        "lastSeen": 12.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.231
+        ]
+      },
+      {
+        "selector": "#mo04-n2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo04.html",
+        "bbox": {
+          "x": 787.5,
+          "y": 642,
+          "width": 165,
+          "height": 48
+        },
+        "time": 12.231,
+        "rect": {
+          "left": 787.5,
+          "top": 642,
+          "right": 952.5,
+          "bottom": 690,
+          "width": 165,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Contrato",
+        "message": "<span> \"Contrato\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.231,
+        "lastSeen": 12.231,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.231
+        ]
+      },
+      {
+        "selector": "#mo06-tB > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo06.html",
+        "bbox": {
+          "x": 176.75,
+          "y": 294,
+          "width": 726.48,
+          "height": 88
+        },
+        "time": 22.017,
+        "rect": {
+          "left": 176.75,
+          "top": 294,
+          "right": 903.23,
+          "bottom": 382,
+          "width": 726.48,
+          "height": 88
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Errando com o nosso",
+        "message": "<div> \"Errando com o nosso\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.017,
+        "lastSeen": 22.017,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.017
+        ]
+      },
+      {
+        "selector": "#mo07-k",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 144.64,
+          "y": 195.88,
+          "width": 790.72,
+          "height": 40
+        },
+        "time": 26.909,
+        "rect": {
+          "left": 144.64,
+          "top": 195.88,
+          "right": 935.36,
+          "bottom": 235.88,
+          "width": 790.72,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "HOJE, UMA DAS NOSSAS OPERAÇÕES",
+        "message": "<div> \"HOJE, UMA DAS NOSSAS OPERAÇÕES\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.909,
+        "lastSeen": 26.909,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.909
+        ]
+      },
+      {
+        "selector": "#mo07-hj",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 875.61,
+          "y": 871.88,
+          "width": 94.39,
+          "height": 36
+        },
+        "time": 26.909,
+        "rect": {
+          "left": 875.61,
+          "top": 871.88,
+          "right": 970,
+          "bottom": 907.88,
+          "width": 94.39,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "HOJE",
+        "message": "<div> \"HOJE\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.909,
+        "lastSeen": 26.909,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.909
+        ]
+      },
+      {
+        "selector": "#mo08-c4 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo08.html",
+        "bbox": {
+          "x": 687.13,
+          "y": 1167.06,
+          "width": 180.74,
+          "height": 58.58
+        },
+        "time": 31.802,
+        "rect": {
+          "left": 687.13,
+          "top": 1167.06,
+          "right": 867.87,
+          "bottom": 1225.64,
+          "width": 180.74,
+          "height": 58.58
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "pegadinha",
+        "message": "<span> \"pegadinha\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.802,
+        "lastSeen": 31.802,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.802
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 26.909,
+        "selector": "div.mo07-luz",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 781.06,
+          "top": 268.88,
+          "right": 1003.94,
+          "bottom": 520.88,
+          "width": 222.88,
+          "height": 252
+        },
+        "containerSelector": "#mo07-card",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 110,
+          "top": 289.88,
+          "right": 580,
+          "bottom": 499.88,
+          "width": 470,
+          "height": 210
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo07.html",
+        "bbox": {
+          "x": 781.06,
+          "y": 268.88,
+          "width": 222.88,
+          "height": 252
+        },
+        "firstSeen": 26.909,
+        "lastSeen": 26.909,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.909
+        ]
+      }
+    ],
+    "duration": 44.033,
+    "samples": [
+      2.446,
+      7.339,
+      12.231,
+      17.124,
+      22.017,
+      26.909,
+      31.802,
+      36.694,
+      41.587
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.446,
+      12.231,
+      22.017,
+      31.802,
+      41.587
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 44 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ficou até aqui\" (3 words) is on screen 0.47 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "ficou até aqui",
+        "selector": "#mo09-chip",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo09.html",
+        "bbox": {
+          "x": 424.3,
+          "y": 1263.65,
+          "width": 231.38000000000005,
+          "height": 45.430000000000064
+        },
+        "time": 35.636,
+        "words": 3,
+        "seconds": 0.468,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 35.301,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.426,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.551,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.675,
+            "opacity": 0.82,
+            "heightPx": 45
+          },
+          {
+            "time": 35.8,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 35.925,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 36.05,
+            "opacity": 1,
+            "heightPx": 48
+          },
+          {
+            "time": 36.174,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.299,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.424,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"+ contratos\" (1 word) is on screen 1.17 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "+ contratos",
+        "selector": "#mo11-chip",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 747,
+          "y": 247.09,
+          "width": 174.88,
+          "height": 40.00000000000003
+        },
+        "time": 42.871,
+        "words": 1,
+        "seconds": 1.166,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 42.536,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.661,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.786,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.91,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.035,
+            "opacity": 1,
+            "heightPx": 41
+          },
+          {
+            "time": 43.16,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.285,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.534,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.659,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.784,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 43.908,
+            "opacity": 1,
+            "heightPx": 40
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"seu escritório\" (2 words) is on screen 0.50 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "seu escritório",
+        "selector": "#mo11-et",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo11.html",
+        "bbox": {
+          "x": 445.5,
+          "y": 825.03,
+          "width": 274.35,
+          "height": 64
+        },
+        "time": 43.534,
+        "words": 2,
+        "seconds": 0.503,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 43.16,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.285,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.409,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.534,
+            "opacity": 0.53,
+            "heightPx": 64
+          },
+          {
+            "time": 43.659,
+            "opacity": 0.96,
+            "heightPx": 64
+          },
+          {
+            "time": 43.784,
+            "opacity": 1,
+            "heightPx": 64
+          },
+          {
+            "time": 43.908,
+            "opacity": 1,
+            "heightPx": 64
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 353
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

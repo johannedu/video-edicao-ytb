@@ -1,0 +1,110 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo01-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo01-c { position: absolute; inset: 0; }
+#mo01-k { position: absolute; left: 0; right: 0; top: 196px; text-align: center; font-weight: 900; font-size: 44px; letter-spacing: 0.12em; color: #245FDE; }
+#mo01-zoom { position: absolute; left: 50%; top: 290px; width: 0; height: 0; }
+#mo01-capa { position: absolute; left: -190px; top: 0; width: 380px; height: 538px; border-radius: 12px; overflow: hidden; box-shadow: 0 34px 70px rgba(17,17,17,.26), 0 6px 14px rgba(17,17,17,.12); }
+#mo01-capa img { width: 100%; height: 100%; display: block; }
+#mo01-tagw { position: absolute; left: 150px; top: 150px; width: 0; height: 0; }
+#mo01-tag { position: absolute; left: -40px; top: 0; width: 270px; height: 112px; }
+#mo01-fio { position: absolute; left: 38px; top: -64px; width: 4px; height: 76px; background: #111; border-radius: 2px; }
+#mo01-fr { position: absolute; inset: 0; background: #fff; border-radius: 20px; box-shadow: 0 16px 36px rgba(17,17,17,.28); display: flex; align-items: center; justify-content: center; gap: 4px; overflow: hidden; border: 3px solid #245FDE; }
+#mo01-furo { position: absolute; left: 30px; top: 46px; width: 18px; height: 18px; border-radius: 50%; background: #F5F3EE; border: 3px solid #245FDE; }
+#mo01-rs { font-weight: 900; font-size: 46px; color: #245FDE; margin-left: 40px; margin-right: 6px; }
+.mo01-d { width: 34px; height: 62px; overflow: hidden; position: relative; }
+.mo01-col { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; }
+.mo01-col span { height: 62px; line-height: 62px; font-weight: 900; font-size: 54px; color: #111; text-align: center; width: 34px; }
+#mo01-bk { position: absolute; inset: 0; opacity: 0; filter: drop-shadow(0 16px 30px rgba(22,62,153,.45)); }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="4.433" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo01-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo01-c">
+    <div id="mo01-k"><span class="lq-w" id="mo01-w1">ADVOGADO</span> <span class="lq-w" id="mo01-w2">TRABALHISTA</span></div>
+    <div id="mo01-zoom">
+      <div id="mo01-capa"><img src="assets/img/a01_capa.png"></div>
+      <div id="mo01-tagw"><div id="mo01-tag">
+        <div id="mo01-fio"></div>
+        <div id="mo01-fr"><div id="mo01-furo"></div><div id="mo01-rs">R$</div>
+          <div class="mo01-d"><div class="mo01-col" id="mo01-c1"><span>2</span><span>7</span><span>3</span><span>8</span><span>1</span><span>6</span><span>9</span><span>5</span><span>2</span><span>4</span></div></div>
+          <div class="mo01-d"><div class="mo01-col" id="mo01-c2"><span>5</span><span>1</span><span>8</span><span>3</span><span>6</span><span>0</span><span>4</span><span>7</span><span>2</span><span>9</span></div></div>
+          <div class="mo01-d"><div class="mo01-col" id="mo01-c3"><span>8</span><span>3</span><span>6</span><span>1</span><span>9</span><span>4</span><span>2</span><span>5</span><span>0</span><span>7</span></div></div>
+        </div>
+        <svg id="mo01-bk" viewBox="0 0 270 112"><rect x="0" y="0" width="270" height="112" rx="20" fill="#245FDE"/><circle cx="39" cy="55" r="9" fill="#F5F3EE"/><text x="152" y="76" text-anchor="middle" font-family="Creato" font-weight="900" font-size="60" fill="#fff">R$ 0</text></svg>
+      </div></div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.433;
+// frame 0 já em movimento: o kicker crava e a capa chega subindo
+tl.fromTo("#mo01-k", { y: -26, opacity: 0.3, filter: "blur(6px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo01-w1", { opacity: 0.16, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.2, ease: "expo.out", immediateRender: false }, 0.1);
+tl.fromTo("#mo01-w2", { opacity: 0.16, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.2, ease: "expo.out", immediateRender: false }, 0.7);
+tl.fromTo("#mo01-capa", { y: 90, rotation: -5, opacity: 0.4 }, { y: 0, rotation: -2, opacity: 1, duration: 0.4, ease: "expo.out" }, 0);
+// aproximação lenta na capa desde o frame 0 (câmera virtual)
+tl.set("#mo01-zoom", { transformOrigin: "0px 270px" }, 0);
+tl.fromTo("#mo01-zoom", { scale: 0.9 }, { scale: 1.06, duration: D, ease: "power1.out" }, 0);
+// "poderia": a etiqueta de preço entra balançando, presa à capa
+tl.set("#mo01-tag", { transformOrigin: "40px -64px" }, 2.1);
+tl.fromTo("#mo01-tag", { y: -70, opacity: 0, rotation: -28 }, { y: 0, opacity: 1, rotation: 0, duration: 0.55, ease: "elastic.out(1, 0.45)" }, 2.1);
+// dígitos girando e travando em 497 em "cobrar"
+[["#mo01-c1", 0.0], ["#mo01-c2", 0.06], ["#mo01-c3", 0.12]].forEach(([s, dl]) => {
+  tl.fromTo(s, { y: 0 }, { y: -558, duration: 0.9 - dl, ease: "power2.out" }, 2.1 + dl);
+});
+tl.fromTo("#mo01-tag", { scale: 1 }, { scale: 1.08, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.0);
+// "material": a etiqueta vira e mostra R$ 0
+tl.set("#mo01-tag", { transformOrigin: "135px 56px" }, 3.9);
+tl.fromTo("#mo01-tag", { scaleX: 1 }, { scaleX: 0, duration: 0.09, ease: "power2.in", immediateRender: false }, 3.9);
+tl.fromTo("#mo01-fr", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 3.99);
+tl.fromTo("#mo01-bk", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 3.99);
+tl.fromTo("#mo01-tag", { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "back.out(2)", immediateRender: false }, 4.0);
+// saída: conteúdo sobe; o fundo do painel fica parado até o corte
+tl.fromTo("#mo01-c", { y: 0, opacity: 1 }, { y: -160, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.18);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

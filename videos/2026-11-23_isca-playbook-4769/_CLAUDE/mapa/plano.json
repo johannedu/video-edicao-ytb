@@ -1,0 +1,409 @@
+{
+ "gancho_fim": 4.433,
+ "tipo": "anúncio",
+ "fechamento_inicio": 42.933,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.433,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA no painel e a capa do playbook; em 'poderia' uma etiqueta de preço balança e entra presa à capa com dígitos girando; em 'material' a etiqueta vira e mostra 'R$ 0' (gratuito)",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "poderia",
+     "tempo": 2.1
+    },
+    {
+     "palavra": "cobrar",
+     "tempo": 3.0
+    },
+    {
+     "palavra": "material",
+     "tempo": 3.9
+    }
+   ],
+   "saida": "painel sobe e sai no corte 4.433",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a01"
+   ],
+   "storyboard": {
+    "conceito": "material que valeria dinheiro, de graça",
+    "camadas": "fundo off-white; meio: capa do playbook; frente: etiqueta de preço",
+    "camera_virtual": "aproximação lenta na capa desde o frame 0",
+    "batidas": [
+     {
+      "tempo": 0.1,
+      "o_que": "kicker crava"
+     },
+     {
+      "tempo": 2.1,
+      "o_que": "etiqueta entra balançando"
+     },
+     {
+      "tempo": 3.9,
+      "o_que": "etiqueta vira: R$ 0"
+     }
+    ],
+    "heroi": "a etiqueta de preço",
+    "vida": "dígitos girando",
+    "saida": "painel sobe no corte 4,433"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.433,
+   "fim": 9.0,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: card de anúncio com cédulas escorrendo por um furo no rodapé; 'Onde o seu anúncio *perde dinheiro*' palavra a palavra; em 'sem você nem perceber' uma última cédula cai sem barulho",
+   "gatilhos": [
+    {
+     "palavra": "anúncio",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "perdendo",
+     "tempo": 6.7
+    },
+    {
+     "palavra": "dinheiro",
+     "tempo": 7.2
+    },
+    {
+     "palavra": "perceber",
+     "tempo": 8.4
+    }
+   ],
+   "saida": "speed ramp para cima no corte 9.0",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo03",
+   "inicio": 9.0,
+   "fim": 11.3,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Três páginas em leque sob a legenda, numeradas 4 · 6 · 12, abrindo em 'três páginas'",
+   "gatilhos": [
+    {
+     "palavra": "ler",
+     "tempo": 9.4
+    },
+    {
+     "palavra": "três",
+     "tempo": 9.8
+    },
+    {
+     "palavra": "páginas",
+     "tempo": 10.3
+    }
+   ],
+   "saida": "encolhe e some no corte 11.3",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo04",
+   "inicio": 11.3,
+   "fim": 17.833,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: a página 4 real do playbook, '4' gigante no canto; marca-texto amarelo passa sobre a frase no ritmo da leitura (briefing)",
+   "gatilhos": [
+    {
+     "palavra": "quatro",
+     "tempo": 11.7
+    },
+    {
+     "palavra": "classifique",
+     "tempo": 12.6
+    },
+    {
+     "palavra": "vencedor",
+     "tempo": 14.5
+    },
+    {
+     "palavra": "CPL",
+     "tempo": 16.4
+    },
+    {
+     "palavra": "CTR",
+     "tempo": 17.2
+    }
+   ],
+   "saida": "painel sobe e sai no corte 17.833",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a03"
+   ]
+  },
+  {
+   "id": "mo05",
+   "inicio": 17.833,
+   "fim": 24.667,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela cheia: a página 6 real, '6' gigante no canto; a câmera virtual desce pela página seguindo o marca-texto amarelo: 'envio teste' → 'contato chega' → 'anúncio certo'",
+   "gatilhos": [
+    {
+     "palavra": "seis",
+     "tempo": 18.2
+    },
+    {
+     "palavra": "envio",
+     "tempo": 19.3
+    },
+    {
+     "palavra": "teste",
+     "tempo": 19.7
+    },
+    {
+     "palavra": "chega",
+     "tempo": 21.7
+    },
+    {
+     "palavra": "certo",
+     "tempo": 24.3
+    }
+   ],
+   "saida": "speed ramp para cima no corte 24.667",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a04"
+   ]
+  },
+  {
+   "id": "mo06",
+   "inicio": 24.667,
+   "fim": 30.833,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: a página 12 real, '12' gigante no canto; marca-texto em 'registrada com evidências' e depois em 'lead ruim'",
+   "gatilhos": [
+    {
+     "palavra": "12",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "registrada",
+     "tempo": 26.9
+    },
+    {
+     "palavra": "evidências",
+     "tempo": 27.9
+    },
+    {
+     "palavra": "lead",
+     "tempo": 30.2
+    },
+    {
+     "palavra": "ruim",
+     "tempo": 30.5
+    }
+   ],
+   "saida": "painel sobe e sai no corte 30.833",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "assets": [
+    "a05"
+   ]
+  },
+  {
+   "id": "mo07",
+   "inicio": 30.833,
+   "fim": 34.067,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Balões de conversa de equipe empilham sob a legenda ('o lead era ruim…', 'ninguém respondeu?') em 'conversa' e 'equipe'",
+   "gatilhos": [
+    {
+     "palavra": "lembrou",
+     "tempo": 32.0
+    },
+    {
+     "palavra": "conversa",
+     "tempo": 32.7
+    },
+    {
+     "palavra": "equipe",
+     "tempo": 33.6
+    }
+   ],
+   "saida": "encolhe e some no corte 34.067",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo08",
+   "inicio": 34.067,
+   "fim": 36.633,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Pilha de páginas folheando com '+19' crava em 'dezenove' (Johann olha para a câmera; a peça fica pequena e baixa)",
+   "gatilhos": [
+    {
+     "palavra": "dezenove",
+     "tempo": 34.6
+    },
+    {
+     "palavra": "incomodar",
+     "tempo": 35.8
+    }
+   ],
+   "saida": "encolhe e some no corte 36.633",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo09",
+   "inicio": 36.633,
+   "fim": 42.933,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: fachada de escritório com balança (a advocacia) em 'advocacia'; de dentro dela sai uma pilha de contratos assinados que cresce e o número trava em '+1.000/mês'",
+   "gatilhos": [
+    {
+     "palavra": "material",
+     "tempo": 36.9
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 38.9
+    },
+    {
+     "palavra": "mil",
+     "tempo": 41.1
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 41.3
+    },
+    {
+     "palavra": "meses",
+     "tempo": 42.5
+    }
+   ],
+   "saida": "painel sobe e sai no corte 42.933",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo10",
+   "inicio": 42.933,
+   "fim": 47.633,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: seta para baixo em 'clica aqui embaixo', botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); formulário mini com campos se preenchendo em 'formulário'; capa do playbook + chip GRATUITO; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 43.2
+    },
+    {
+     "palavra": "embaixo",
+     "tempo": 43.4
+    },
+    {
+     "palavra": "preenche",
+     "tempo": 44.0
+    },
+    {
+     "palavra": "formulário",
+     "tempo": 44.6
+    },
+    {
+     "palavra": "playbook",
+     "tempo": 46.5
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 47.0
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [
+  {
+   "palavra": "incomodar",
+   "tempo": 35.8,
+   "o_que": "punch 1,08× (frase olhando para a câmera)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a03",
+   "tipo": "pdf",
+   "o_que": "página 4 do playbook (frase do CPL/CTR)",
+   "fonte": "Assets/playbook.pdf p.4",
+   "status": "tem"
+  },
+  {
+   "id": "a04",
+   "tipo": "pdf",
+   "o_que": "página 6 do playbook (envio teste)",
+   "fonte": "Assets/playbook.pdf p.6",
+   "status": "tem"
+  },
+  {
+   "id": "a05",
+   "tipo": "pdf",
+   "o_que": "página 12 do playbook (perda registrada)",
+   "fonte": "Assets/playbook.pdf p.12",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

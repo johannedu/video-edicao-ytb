@@ -1,0 +1,337 @@
+{
+ "gancho_fim": 4.5,
+ "tipo": "anúncio",
+ "fechamento_inicio": 37.067,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.5,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Desde o frame 0: kicker ADVOGADO TRABALHISTA; um funil com uma torneira em cima; em 'pedindo mais leads' a torneira abre e os leads (bolinhas) enchem o funil até transbordar",
+   "gatilhos": [
+    {
+     "palavra": "Advogado",
+     "tempo": 0.0
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 1.9
+    },
+    {
+     "palavra": "pedindo",
+     "tempo": 3.1
+    },
+    {
+     "palavra": "mais",
+     "tempo": 3.8
+    },
+    {
+     "palavra": "leads",
+     "tempo": 4.1
+    }
+   ],
+   "saida": "painel sobe e sai no corte 4.5",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white",
+   "storyboard": {
+    "conceito": "pedir mais é encher um funil furado",
+    "camadas": "fundo off-white; meio: funil e torneira; frente: kicker",
+    "camera_virtual": "aproximação lenta no funil",
+    "batidas": [
+     {
+      "tempo": 0.0,
+      "o_que": "kicker crava, torneira pingando"
+     },
+     {
+      "tempo": 3.1,
+      "o_que": "torneira abre"
+     },
+     {
+      "tempo": 4.1,
+      "o_que": "transborda"
+     }
+    ],
+    "heroi": "o funil transbordando",
+    "vida": "bolinhas caindo sem parar",
+    "saida": "painel sobe no corte 4,5"
+   }
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.5,
+   "fim": 7.833,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Grupo de ícones de pessoas aglomerado; em 'quantidade' ele ganha um ✗",
+   "gatilhos": [
+    {
+     "palavra": "problema",
+     "tempo": 5.0
+    },
+    {
+     "palavra": "quantidade",
+     "tempo": 6.8
+    },
+    {
+     "palavra": "pessoas",
+     "tempo": 7.3
+    }
+   ],
+   "saida": "encolhe e some no corte 7.833",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo03",
+   "inicio": 7.833,
+   "fim": 14.133,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: kicker DOS QUE JÁ CHEGAM; três losangos numerados com as perguntas: 1 'Quantos eram da sua área?' · 2 'Quantos foram respondidos?' · 3 'Quantos foram à reunião?'",
+   "gatilhos": [
+    {
+     "palavra": "chegam",
+     "tempo": 8.3
+    },
+    {
+     "palavra": "área",
+     "tempo": 10.4
+    },
+    {
+     "palavra": "respondidos",
+     "tempo": 11.3
+    },
+    {
+     "palavra": "reunião",
+     "tempo": 13.7
+    }
+   ],
+   "saida": "speed ramp para cima no corte 14.133",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo04",
+   "inicio": 14.133,
+   "fim": 19.6,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Funil furado: mais leads entram por cima e escapam pelos furos; em 'mais problemas' os furos acendem como alerta",
+   "gatilhos": [
+    {
+     "palavra": "trazer",
+     "tempo": 15.2
+    },
+    {
+     "palavra": "leads",
+     "tempo": 16.0
+    },
+    {
+     "palavra": "problemas",
+     "tempo": 17.4
+    },
+    {
+     "palavra": "resolve",
+     "tempo": 19.0
+    }
+   ],
+   "saida": "encolhe e some no corte 19.6",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   }
+  },
+  {
+   "id": "mo05",
+   "inicio": 19.6,
+   "fim": 23.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: caneta assinando contratos em sequência rápida, contador travando em '+1.000/mês'",
+   "gatilhos": [
+    {
+     "palavra": "operação",
+     "tempo": 19.8
+    },
+    {
+     "palavra": "mil",
+     "tempo": 21.6
+    },
+    {
+     "palavra": "contratos",
+     "tempo": 21.8
+    },
+    {
+     "palavra": "meses",
+     "tempo": 22.7
+    }
+   ],
+   "saida": "painel sobe e sai no corte 23.067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "azul"
+  },
+  {
+   "id": "mo06",
+   "inicio": 23.067,
+   "fim": 28.2,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: kicker A PERGUNTA NUNCA É; 'Quantos chegaram?' entra e é riscado; em 'mas sim' entra 'Onde eles *param*?' com o funil mostrando as bolinhas paradas numa etapa",
+   "gatilhos": [
+    {
+     "palavra": "pergunta",
+     "tempo": 23.2
+    },
+    {
+     "palavra": "nunca",
+     "tempo": 23.8
+    },
+    {
+     "palavra": "chegaram",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "sim",
+     "tempo": 26.0
+    },
+    {
+     "palavra": "parando",
+     "tempo": 27.7
+    }
+   ],
+   "saida": "speed ramp para cima no corte 28.2",
+   "camera": {
+    "antes": "acelera +10% para dentro do rosto nos 0,22 s antes da tela entrar",
+    "depois": "chega na direção da saída e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 28.2,
+   "fim": 33.767,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Capa do playbook com um balão 'Precisamos de mais leads' que é riscado em 'leads'; em 'melhor' a capa ganha brilho",
+   "gatilhos": [
+    {
+     "palavra": "playbook",
+     "tempo": 28.7
+    },
+    {
+     "palavra": "melhor",
+     "tempo": 30.7
+    },
+    {
+     "palavra": "precisamos",
+     "tempo": 32.6
+    },
+    {
+     "palavra": "leads",
+     "tempo": 33.4
+    }
+   ],
+   "saida": "encolhe e some no corte 33.767",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01"
+   ]
+  },
+  {
+   "id": "mo08",
+   "inicio": 33.767,
+   "fim": 37.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: etapas Contato → Resposta → Reunião → Contrato; em 'trava' uma etapa acende como o ponto de trava; em 'faz' entra uma ferramenta sobre ela",
+   "gatilhos": [
+    {
+     "palavra": "etapa",
+     "tempo": 34.0
+    },
+    {
+     "palavra": "trava",
+     "tempo": 34.6
+    },
+    {
+     "palavra": "faz",
+     "tempo": 36.3
+    }
+   ],
+   "saida": "painel sobe e sai no corte 37.067",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo",
+    "depois": "chega de baixo e freia"
+   },
+   "painel": "off-white"
+  },
+  {
+   "id": "mo09",
+   "inicio": 37.067,
+   "fim": 41.633,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Saiba Mais →' com o dedo tocando (afunda e volta com mola); aplicação mini; capa do playbook + chip GRATUITO; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "clica",
+     "tempo": 37.4
+    },
+    {
+     "palavra": "preencha",
+     "tempo": 38.1
+    },
+    {
+     "palavra": "aplicação",
+     "tempo": 38.8
+    },
+    {
+     "palavra": "material",
+     "tempo": 40.6
+    },
+    {
+     "palavra": "gratuito",
+     "tempo": 41.1
+    }
+   ],
+   "saida": "segura até o fim",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ]
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "pdf",
+   "o_que": "capa do playbook (renderizar do PDF)",
+   "fonte": "Assets/playbook.pdf",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ]
+}

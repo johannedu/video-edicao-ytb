@@ -1,0 +1,123 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #245FDE; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #245FDE; border-radius: 28px; box-shadow: 0 18px 44px rgba(22, 62, 153, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #245FDE; border-radius: 999px;
+  padding: 14px 30px; color: #245FDE; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(36,95,222,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(36,95,222,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #245FDE;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(36,95,222,0.55), 0 6px 22px rgba(36,95,222,0.35); }
+
+#mo02-c { position: absolute; inset: 0; }
+#mo02-t { position: absolute; left: 0; right: 0; top: 250px; text-align: center; color: #fff; font-weight: 900; text-shadow: 0 0 30px rgba(12,32,90,.55); }
+#mo02-l1 { font-size: 78px; line-height: 1.1; }
+#mo02-l2 { font-size: 78px; line-height: 1.2; }
+#mo02-l2 .lq-g { font-size: 124px; font-weight: 400; padding: 0 0.08em; text-shadow: 0 0 34px rgba(12,32,90,.6); }
+#mo02-ad { position: absolute; left: 50%; top: 560px; width: 700px; margin-left: -350px; z-index: 3; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 30px 70px rgba(8,24,80,.45); }
+#mo02-hd { height: 104px; display: flex; align-items: center; padding: 0 26px; gap: 18px; }
+#mo02-av { width: 66px; height: 66px; border-radius: 50%; background: #245FDE; flex: none; display: flex; align-items: center; justify-content: center; }
+#mo02-av svg { width: 38px; height: 38px; }
+#mo02-nm { flex: 1; }
+#mo02-nm b { display: block; font-weight: 800; font-size: 32px; color: #111; line-height: 1.1; }
+#mo02-nm span { display: block; font-weight: 500; font-size: 28px; color: rgba(17,17,17,.55); line-height: 1.2; }
+#mo02-ig { width: 50px; height: 50px; flex: none; }
+#mo02-md { position: relative; height: 420px; background: linear-gradient(160deg, #E4ECFC 0%, #C9D8F8 100%); display: flex; align-items: center; justify-content: center; }
+#mo02-md svg { width: 190px; height: 190px; }
+#mo02-ft { height: 104px; display: flex; align-items: center; padding: 0 26px; gap: 18px; border-top: 2px solid #EEF0F4; }
+#mo02-sm { font-weight: 800; font-size: 30px; color: #245FDE; white-space: nowrap; }
+#mo02-vb { flex: 1; display: flex; align-items: center; gap: 12px; }
+#mo02-vb span { font-weight: 700; font-size: 28px; color: rgba(17,17,17,.6); }
+#mo02-bar { flex: 1; height: 16px; border-radius: 8px; background: #EEF0F4; overflow: hidden; }
+#mo02-bari { width: 100%; height: 100%; background: #245FDE; border-radius: 8px; }
+#mo02-furo { position: absolute; left: 50%; top: 1176px; width: 130px; height: 30px; margin-left: -65px; border-radius: 50%; background: #111; z-index: 4; }
+.mo02-n { position: absolute; left: 50%; top: 1172px; width: 150px; height: 76px; margin-left: -75px; z-index: 2; }
+  </style>
+  <div id="root" data-composition-id="mo02" data-width="1080" data-height="1920">
+    <div id="mo02-cena" class="clip" data-start="0" data-duration="4.567" data-track-index="0" style="position:absolute;inset:0">
+<div class="lq-fundo-azul"></div>
+<div id="mo02-c">
+  <div id="mo02-t">
+    <div id="mo02-l1"><span class="lq-w" id="mo02-w1">Onde</span> <span class="lq-w" id="mo02-w2">o</span> <span class="lq-w" id="mo02-w3">seu</span> <span class="lq-w" id="mo02-w4">anúncio</span></div>
+    <div id="mo02-l2"><span class="lq-w lq-g" id="mo02-w5">perde dinheiro</span></div>
+  </div>
+  <svg class="mo02-n" id="mo02-n1" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n2" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n3" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n4" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n5" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n6" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n7" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <svg class="mo02-n" id="mo02-n8" viewBox="0 0 130 66"><rect x="2" y="2" width="126" height="62" rx="8" fill="#fff" stroke="#163E99" stroke-width="4"/><rect x="12" y="12" width="106" height="42" rx="5" fill="none" stroke="#245FDE" stroke-width="2" opacity=".5"/><circle cx="65" cy="33" r="13" fill="#245FDE"/></svg>
+  <div id="mo02-ad">
+    <div id="mo02-hd">
+      <div id="mo02-av"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg></div>
+      <div id="mo02-nm"><b>Seu escritório</b><span>Patrocinado</span></div>
+      <img id="mo02-ig" src="assets/img/a06_instagram.svg">
+    </div>
+    <div id="mo02-md"><svg viewBox="0 0 24 24" fill="none" stroke="#245FDE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M4 8h16M7 8l-3 6a3 3 0 0 0 6 0zM17 8l-3 6a3 3 0 0 0 6 0z"/></svg></div>
+    <div id="mo02-ft"><div id="mo02-sm">Saiba mais →</div><div id="mo02-vb"><span>verba</span><div id="mo02-bar"><div id="mo02-bari"></div></div></div></div>
+  </div>
+  <div id="mo02-furo"></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.567;
+// a tela entra já montada: o card de anúncio chega e assenta
+tl.fromTo("#mo02-ad", { y: 160, scale: 0.94 }, { y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+tl.fromTo("#mo02-t", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.02);
+tl.fromTo("#mo02-furo", { scaleX: 0 }, { scaleX: 1, duration: 0.25, ease: "back.out(2)" }, 0.35);
+// palavra a palavra
+[["#mo02-w1", 0.87], ["#mo02-w2", 1.17], ["#mo02-w3", 1.27], ["#mo02-w4", 1.47]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.16, y: 10 }, { opacity: 1, y: 0, duration: 0.18, ease: "power3.out", immediateRender: false }, t);
+});
+tl.fromTo("#mo02-w5", { opacity: 0.16, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.28, ease: "expo.out", immediateRender: false }, 2.27);
+// cédulas escorrendo pelo furo; aceleram em "perdendo"
+const mo02q = [["#mo02-n1", 0.55, -70, -22], ["#mo02-n2", 1.15, 60, 18], ["#mo02-n3", 1.75, -40, -14], ["#mo02-n4", 2.27, 80, 26], ["#mo02-n5", 2.5, -85, -30], ["#mo02-n6", 2.77, 50, 16], ["#mo02-n7", 3.0, -55, -20]];
+mo02q.forEach(([s, t, x, r]) => {
+  tl.fromTo(s, { x: 0, y: -70, rotation: 0 }, { x: x, y: 300, rotation: r, duration: 0.9, ease: "power2.in" }, t);
+  tl.fromTo(s, { opacity: 1 }, { opacity: 0, duration: 0.22, ease: "power1.in", immediateRender: false }, t + 0.68);
+});
+// "perceber": a última cédula cai devagar, sem barulho
+tl.fromTo("#mo02-n8", { x: 0, y: -70, rotation: 0 }, { x: 40, y: 260, rotation: 14, duration: 0.55, ease: "sine.in" }, 3.97);
+tl.fromTo("#mo02-n8", { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power1.in", immediateRender: false }, 4.37);
+// a verba esvazia
+tl.set("#mo02-bari", { transformOrigin: "0% 50%" }, 0.5);
+tl.fromTo("#mo02-bari", { scaleX: 1 }, { scaleX: 0.12, duration: 3.6, ease: "power1.in" }, 0.5);
+// saída: speed ramp para cima no corte
+tl.fromTo("#mo02-c", { y: 0 }, { y: -700, duration: 0.3, ease: "power4.in", immediateRender: false }, D - 0.3);
+    window.__timelines["mo02"] = tl;
+  </script>
+</template>

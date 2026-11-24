@@ -1,0 +1,119 @@
+{
+ "gancho_fim": 2.567,
+ "tipo": "anúncio",
+ "fechamento_inicio": 32.667,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 2.567,
+   "fim": 17.733,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca: os motivos para NÃO fechar. Palavra a palavra 'Não feche se você ainda está'; depois a pilha das condições (tranquilo, indicação, concorrente com o método) e o resultado",
+   "fases": {
+    "palavra": {
+     "texto": "Não feche se você ainda está",
+     "inicio": 2.567
+    },
+    "cards": [
+     {
+      "palavra": "tranquilo",
+      "tempo": 4.3,
+      "titulo": "TRANQUILO",
+      "descricao": "com os contratos que chegam hoje",
+      "icone": "armchair"
+     },
+     {
+      "palavra": "indicação",
+      "tempo": 7.1,
+      "titulo": "DEPENDE DE INDICAÇÃO",
+      "descricao": "e isso não te preocupa",
+      "icone": "users"
+     },
+     {
+      "palavra": "concorrente",
+      "tempo": 10.4,
+      "titulo": "CONCORRENTE COM O MÉTODO",
+      "descricao": "na mesma campanha dele",
+      "icone": "target"
+     },
+     {
+      "palavra": "mil",
+      "tempo": 16.1,
+      "titulo": "+1.000 CONTRATOS",
+      "descricao": "por mês, com esse método",
+      "icone": "trending-up"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 2.567
+    },
+    {
+     "palavra": "tranquilo",
+     "tempo": 4.3
+    },
+    {
+     "palavra": "indicação",
+     "tempo": 7.1
+    },
+    {
+     "palavra": "concorrente",
+     "tempo": 10.4
+    },
+    {
+     "palavra": "mil",
+     "tempo": 16.1
+    }
+   ],
+   "saida": "sai de uma vez com a pilha inteira no corte de 17.733 s, com flash de negativo (1 quadro branca invertida + 1 quadro vídeo invertido)",
+   "camera": {
+    "antes": "plano fechado parado até o corte (2 quadros pretos na entrada)",
+    "depois": "volta no plano aberto, parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [
+  {
+   "tempo": 0.0,
+   "palavra": "",
+   "o_que": "plano fechado (corte seco, câmera parada) · gancho"
+  },
+  {
+   "tempo": 2.567,
+   "palavra": "Não",
+   "o_que": "tela branca (mo01)"
+  },
+  {
+   "tempo": 17.733,
+   "palavra": "Agora",
+   "o_que": "plano aberto (câmera parada) · flash de saída"
+  },
+  {
+   "tempo": 32.667,
+   "palavra": "Então",
+   "o_que": "plano fechado (corte seco, câmera parada) · CTA · flash de negativo nos 2 quadros antes"
+  }
+ ],
+ "assets": [],
+ "storyboard_gancho": {
+  "conceito": "sem animação (perfil minimalista): plano fechado + legenda seguram o gancho",
+  "camadas": "só o apresentador em plano fechado (1,35×, rosto centrado) e a legenda branca no peito",
+  "camera_virtual": "parada",
+  "batidas": [
+   {
+    "tempo": 0.8,
+    "o_que": "som de abertura baixo"
+   }
+  ],
+  "heroi": "Advogado, não feche com a Laquila.",
+  "vida": "nenhuma",
+  "saida": "segue no fechado até 2.567 s"
+ }
+}
