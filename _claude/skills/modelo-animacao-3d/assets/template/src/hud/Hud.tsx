@@ -124,3 +124,56 @@ export const Chuva: React.FC<{t: number}> = ({t}) => (
     })}
   </div>
 );
+
+/** barra de busca genérica que digita o texto entre a e b (sem logo de buscador real) */
+export const Busca: React.FC<{t: number; texto: string; a: number; b: number; larg?: number}> = ({t, texto, a, b, larg = 820}) => {
+  const n = Math.round(texto.length * Math.min(1, Math.max(0, (t - a) / (b - a))));
+  const cursor = Math.floor(t * 3) % 2 === 0;
+  return (
+    <div style={{...base, position: 'relative', width: larg, display: 'flex', alignItems: 'center', gap: 22, background: C.papel, border: BORDA, borderRadius: 999,
+      padding: '22px 36px', boxShadow: SOMBRA, fontWeight: 800, fontSize: 52, whiteSpace: 'nowrap', overflow: 'hidden'}}>
+      <svg width="52" height="52" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5" fill="none" stroke={C.tinta} strokeWidth="3" /><path d="M15 15l6 6" stroke={C.tinta} strokeWidth="3.4" strokeLinecap="round" /></svg>
+      <span>{texto.slice(0, n)}<span style={{opacity: cursor ? 1 : 0, color: C.azul}}>|</span></span>
+    </div>
+  );
+};
+
+/** "leilão" de anúncios: n barras de lance; `ativos` diz quantas continuam (as outras somem); seta do preço do clique */
+export const Leilao: React.FC<{t: number; total?: number; ativos: number; corte: number; precoEm?: number; larg?: number; titulo?: string}> = ({t, total = 6, ativos, corte, precoEm, larg = 640, titulo = 'Leilão do anúncio'}) => {
+  const k = prog(t, corte, corte + 0.6);
+  const alturas = [0.95, 0.82, 0.74, 0.6, 0.5, 0.42];
+  return (
+    <Cartao larg={larg} faixa={titulo} corFaixa={C.amarelo} pad={26}>
+      <div style={{display: 'flex', alignItems: 'flex-end', gap: 18, height: 230}}>
+        {Array.from({length: total}, (_, i) => {
+          const sai_ = i >= ativos ? k : 0;
+          return <div key={i} style={{flex: 1, height: `${alturas[i % 6] * 100 * (1 - sai_ * 0.85)}%`, background: i === 0 ? C.azul : C.cinza, opacity: 1 - sai_ * 0.75,
+            border: `5px solid ${C.tinta}`, borderRadius: 12}} />;
+        })}
+      </div>
+      <div style={{display: 'flex', justifyContent: 'space-between', marginTop: 16, fontWeight: 800, fontSize: 36}}>
+        <span>{Math.round(total - (total - ativos) * k)} disputando</span>
+        {precoEm !== undefined && t >= precoEm && (
+          <span style={{color: C.verde, transform: `scale(${pop(t, precoEm)})`, display: 'inline-block'}}>clique ▼</span>
+        )}
+      </div>
+    </Cartao>
+  );
+};
+
+/** agenda do mês: grade de dias que vão sendo marcados (marcados[i] = segundo em que o dia i ganha consulta) */
+export const Agenda: React.FC<{t: number; mes: string; marcados: number[]; larg?: number}> = ({t, mes, marcados, larg = 700}) => (
+  <Cartao larg={larg} faixa={mes} corFaixa={C.azul} pad={22}>
+    <div style={{display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 10}}>
+      {Array.from({length: 28}, (_, i) => {
+        const em = marcados[i], s = em !== undefined ? pop(t, em, 0.25) : 0;
+        return (
+          <div key={i} style={{height: 64, border: `4px solid ${C.tinta}`, borderRadius: 10, position: 'relative', fontWeight: 800, fontSize: 24, padding: '2px 6px', color: '#666'}}>
+            {i + 1}
+            {s > 0 && <div style={{position: 'absolute', inset: 6, top: 26, background: C.verde, borderRadius: 6, transform: `scale(${s})`}} />}
+          </div>
+        );
+      })}
+    </div>
+  </Cartao>
+);

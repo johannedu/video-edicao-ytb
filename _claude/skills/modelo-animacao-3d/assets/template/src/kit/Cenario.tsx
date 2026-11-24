@@ -100,9 +100,10 @@ export const Casa: React.FC<Base & {larg?: number; prof?: number; alt?: number; 
     </G>
   );
 };
-/** fachada de loja/escritório com placa de texto (ex.: "ADVOCACIA", "FARMÁCIA", "MERCADINHO") */
-export const Fachada: React.FC<Base & {texto: string; larg?: number; alt?: number; prof?: number; cor?: string; corPlaca?: string; corTexto?: string; toldo?: string | null; fechada?: boolean}> = ({
-  texto, larg = 8, alt = 4, prof = 5, cor = '#1E5A4C', corPlaca = '#1E5A4C', corTexto = '#F4EBD0', toldo = null, fechada = false, ...b
+/** fachada de loja/escritório com placa de texto (ex.: "ADVOCACIA", "FARMÁCIA", "MERCADINHO").
+ *  porta: 0 = aberta, 1 = porta de aço toda descida (anime com prog(t, ...)); fechada = porta 1. luz: vitrine acesa (noite). */
+export const Fachada: React.FC<Base & {texto: string; larg?: number; alt?: number; prof?: number; cor?: string; corPlaca?: string; corTexto?: string; toldo?: string | null; fechada?: boolean; porta?: number; luz?: boolean}> = ({
+  texto, larg = 8, alt = 4, prof = 5, cor = '#1E5A4C', corPlaca = '#1E5A4C', corTexto = '#F4EBD0', toldo = null, fechada = false, porta, luz = false, ...b
 }) => {
   const tx = useTextura((g, w, h) => {
     g.fillStyle = corPlaca; g.fillRect(0, 0, w, h);
@@ -110,22 +111,52 @@ export const Fachada: React.FC<Base & {texto: string; larg?: number; alt?: numbe
     g.fillStyle = corTexto; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `800 ${Math.min(150, (w * 1.5) / Math.max(4, texto.length))}px ${FONTE}`;
     g.fillText(texto.toUpperCase(), w / 2, h / 2 + 6);
   }, 1024, 220, [texto, corPlaca, corTexto]);
+  const k = Math.min(1, Math.max(0, porta ?? (fechada ? 1 : 0)));
+  const vw = larg * 0.55, vh = 2.1, z = prof / 2;
+  const vidro = luz ? C.vidroNoite : C.vidro;
   return (
     <G {...b}>
       <Caixa p={[0, alt / 2, 0]} s={[larg, alt, prof]} cor={cor} />
-      <mesh position={[0, alt - 0.6, prof / 2 + 0.03]}><planeGeometry args={[larg * 0.78, larg * 0.78 * (220 / 1024)]} /><meshBasicMaterial map={tx} toneMapped={false} /></mesh>
-      {/* vitrine e porta (ou porta de aço fechada) */}
-      <Caixa p={[-larg * 0.15, 1.3, prof / 2 + 0.02]} s={[larg * 0.55, 2.1, 0.05]} cor={fechada ? '#B9BEC4' : C.vidro} />
-      {fechada && Array.from({length: 9}, (_, i) => <Caixa key={i} p={[-larg * 0.15, 0.35 + i * 0.22, prof / 2 + 0.05]} s={[larg * 0.55, 0.03, 0.02]} cor={'#9AA0A7'} sombra={false} />)}
-      <Caixa p={[larg * 0.3, 1.05, prof / 2 + 0.02]} s={[1, 2.1, 0.05]} cor={fechada ? '#9AA0A7' : '#DCE6EA'} />
+      <mesh position={[0, alt - 0.6, z + 0.03]}><planeGeometry args={[larg * 0.78, larg * 0.78 * (220 / 1024)]} /><meshBasicMaterial map={tx} toneMapped={false} /></mesh>
+      {/* vitrine e porta de vidro (acesas à noite) */}
+      <Caixa p={[-larg * 0.15, 1.3, z + 0.02]} s={[vw, vh, 0.05]} cor={vidro} emis={luz ? C.vidroNoite : undefined} />
+      <Caixa p={[larg * 0.3, 1.05, z + 0.02]} s={[1, 2.1, 0.05]} cor={luz ? C.vidroNoite : '#DCE6EA'} emis={luz ? C.vidroNoite : undefined} />
+      {luz && <pointLight position={[0, 1.6, z + 1.2]} intensity={5} distance={6} color={'#FFD27A'} />}
+      {/* porta de aço descendo do alto (cobre vitrine e porta) */}
+      {k > 0.001 && (
+        <group position={[0, 0, z + 0.07]}>
+          <Caixa p={[-larg * 0.15, 0.25 + vh + 0.05 - (vh * k) / 2, 0]} s={[vw + 0.1, vh * k, 0.04]} cor={'#B9BEC4'} />
+          <Caixa p={[larg * 0.3, 2.12 - (2.1 * k) / 2, 0]} s={[1.08, 2.1 * k, 0.04]} cor={'#B9BEC4'} />
+          {Array.from({length: Math.floor(9 * k)}, (_, i) => <Caixa key={i} p={[-larg * 0.15, 0.25 + vh + 0.05 - 0.12 - i * 0.22, 0.03]} s={[vw + 0.1, 0.03, 0.02]} cor={'#959BA3'} sombra={false} />)}
+        </group>
+      )}
       {toldo && Array.from({length: 8}, (_, i) => (
-        <mesh key={i} position={[-larg / 2 + larg / 16 + (i * larg) / 8, alt - 1.45, prof / 2 + 0.55]} rotation-x={0.5} castShadow material={mat(i % 2 ? '#FFFFFF' : toldo)}>
+        <mesh key={i} position={[-larg / 2 + larg / 16 + (i * larg) / 8, alt - 1.45, z + 0.55]} rotation-x={0.5} castShadow material={mat(i % 2 ? '#FFFFFF' : toldo)}>
           <boxGeometry args={[larg / 8, 0.06, 1.2]} />
         </mesh>
       ))}
     </G>
   );
 };
+/** pinheiro de Natal com estrela e bolinhas */
+export const Pinheiro: React.FC<Base & {alt?: number}> = ({alt = 2.2, ...b}) => (
+  <G {...b}>
+    <Caixa p={[0, 0.15, 0]} s={[0.25, 0.3, 0.25]} cor={C.tronco} />
+    {[0, 1, 2].map((i) => <mesh key={i} position={[0, 0.55 + i * alt * 0.24, 0]} castShadow material={mat(i % 2 ? C.folha2 : '#2F8A3A')}><coneGeometry args={[alt * (0.36 - i * 0.08), alt * 0.42, 7]} /></mesh>)}
+    <mesh position={[0, alt + 0.15, 0]} material={mat('#FFD21F', '#FFC400')}><octahedronGeometry args={[0.16, 0]} /></mesh>
+    {[[0.3, 0.8, 0.25, '#E5383B'], [-0.28, 1.2, 0.2, '#2F6FE4'], [0.15, 1.55, 0.18, '#FFD21F'], [-0.2, 0.75, 0.3, '#FFD21F']].map(([x, y, z, c], i) => (
+      <mesh key={i} position={[x as number, y as number, z as number]} material={mat(c as string)}><icosahedronGeometry args={[0.07, 0]} /></mesh>
+    ))}
+  </G>
+);
+/** caixa de papelão (mudança, demissão, arquivo) */
+export const CaixaPapelao: React.FC<Base> = (b) => (
+  <G {...b}>
+    <Caixa p={[0, 0.2, 0]} s={[0.6, 0.4, 0.45]} cor={'#C9965B'} />
+    <Caixa p={[0, 0.41, 0]} s={[0.62, 0.02, 0.1]} cor={'#B9844B'} sombra={false} />
+    <Caixa p={[0.1, 0.48, 0]} s={[0.2, 0.14, 0.04]} cor={'#3F7FA3'} />
+  </G>
+);
 export const Poste: React.FC<Base & {alt?: number}> = ({alt = 6, ...b}) => (
   <G {...b}>
     <mesh position={[0, alt / 2, 0]} castShadow material={mat('#8C7A66')}><cylinderGeometry args={[0.09, 0.12, alt, 6]} /></mesh>
