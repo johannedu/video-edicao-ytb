@@ -103,6 +103,15 @@ for k, (x, y) in enumerate(des):
     fl.append(f"[bB{k}]gblur=sigma=26,format=yuva420p,fade=t=in:st={x:.3f}:d=0.25:alpha=1,fade=t=out:st={y - 0.25:.3f}:d=0.25:alpha=1[bC{k}]")
     fl.append(f"[bA{k}][bC{k}]overlay=0:0:enable='between(t\\,{x:.3f}\\,{y:.3f})'[bD{k}]")
     cur = f"[bD{k}]"
+# chicote (perfil caixinha, 25/11): desfoque só na horizontal, 0,12 s antes até 0,10 s depois do início do item
+# (a pergunta da caixinha entra com a câmera "varrendo" de lado; ref Dfive8MR83X). Só age em item com "whip": true.
+whip = [it["inicio"] for it in itens if it.get("whip")]
+for k, x in enumerate(whip):
+    a0, a1 = max(0.0, x - 0.12), x + 0.10
+    fl.append(f"{cur}split=2[wA{k}][wB{k}]")
+    fl.append(f"[wB{k}]gblur=sigma=48:sigmaV=0.5[wC{k}]")
+    fl.append(f"[wA{k}][wC{k}]overlay=0:0:enable='between(t\\,{a0:.3f}\\,{a1:.3f})'[wD{k}]")
+    cur = f"[wD{k}]"
 # animações (camada com transparência)
 if render_motion:
     km = len(entradas) // 2

@@ -1,0 +1,26 @@
+<!-- Cena-modelo do caixinha (formato de fonte do motion_hf_build.py: blocos style/markup/script; tl e D já existem).
+     Copie para _CLAUDE/motion/hf/src/<id>.html, troque o id (moNN), a pergunta e os tempos.
+     Item no mapa: palco "caixinha", "whip": true se entra com chicote (não na 1ª, se o vídeo abre com ela).
+     O item vai do início da caixinha até o FIM do flash de saída (pico = D - 0.15). -->
+<style>
+</style>
+<markup>
+<div class="cx-caixa" id="moNN-cx">
+  <div class="cx-topo">Faça uma pergunta</div>
+  <div class="cx-pergunta">meu concorrente fala o básico e tem mais alcance do que eu, por que?</div>
+</div>
+<div class="cx-flash" id="moNN-fl"></div>
+</markup>
+<script>
+const CHICOTE = true;            // false na 1ª caixinha quando o vídeo abre nela
+const PICO = D - 0.15;           // pico do flash de saída (o corte cai aqui)
+if (CHICOTE) {
+  tl.fromTo("#moNN-cx", { x: 300, opacity: 1, filter: "blur(18px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "expo.out" }, 0);
+} else {
+  tl.fromTo("#moNN-cx", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.12, ease: "expo.out" }, 0);
+}
+// flash branco ~0,3 s: sobe 3 quadros, segura, cai 3 quadros; a caixinha some no pico
+tl.fromTo("#moNN-fl", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.in" }, PICO - 0.1);
+tl.set("#moNN-cx", { opacity: 0 }, PICO);
+tl.fromTo("#moNN-fl", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power2.out", immediateRender: false }, PICO + 0.05);
+</script>

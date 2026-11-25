@@ -1,0 +1,11 @@
+/* Peças-base do perfil caixinha — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Medidas da ref Dfive8MR83X (25/11/2026): caixinha de perguntas do Instagram e flash branco. Fonte copiada para assets/fonts/. */
+@font-face { font-family: "HN"; src: url("assets/fonts/HelveticaNeue-Bold.ttf"); font-weight: 700; }
+#root { position: absolute; inset: 0; font-family: "HN", sans-serif; font-weight: 700; }
+/* caixinha: 750 px, centrada, topo y 100, cantos 28 px */
+.cx-caixa { position: absolute; left: 165px; top: 100px; width: 750px; border-radius: 28px; overflow: hidden; background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25); opacity: 0; }
+.cx-topo { height: 108px; background: #262626; color: rgba(255,255,255,.85); font-size: 37px; display: flex; align-items: center; justify-content: center; letter-spacing: -0.01em; }
+.cx-pergunta { padding: 40px 50px 46px; color: #000; font-size: 50px; line-height: 1.1; letter-spacing: -0.02em; text-align: left; }
+/* flash branco de tela cheia */
+.cx-flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
