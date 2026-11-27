@@ -1,0 +1,582 @@
+[
+ {
+  "id": "sfx01",
+  "tempo": 0.0,
+  "arquivo": "riser/riser_04_inicio-metalico.mp3",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "evento": "abertura (riser de início)",
+  "antecipa": 0
+ },
+ {
+  "id": "sfx02",
+  "tempo": 2.5,
+  "arquivo": "extras/ES_User Interface, Alert, Notification, Video Game, Error, Wrong, Negative 02 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -5,
+  "max": 0.8,
+  "evento": "mo01 risca: 'ruim' é riscado em azul"
+ },
+ {
+  "id": "sfx03",
+  "tempo": 3.2,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo01 palavra_crava: 'ótimo' aparece por cima"
+ },
+ {
+  "id": "sfx04",
+  "tempo": 3.97,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo01 card_sai: card some no corte"
+ },
+ {
+  "id": "sfx05",
+  "tempo": 4.1,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "apoio",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo02 painel_chega: tela dividida abre com painel off-white"
+ },
+ {
+  "id": "sfx06",
+  "tempo": 5.4,
+  "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo02 gangorra_entra: gangorra oferta x demanda"
+ },
+ {
+  "id": "sfx07",
+  "tempo": 6.6,
+  "arquivo": "pop/pop_12_ui-popup.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo02 gangorra_pende: oferta sobe, demanda pesa"
+ },
+ {
+  "id": "sfx08",
+  "tempo": 9.1,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo02 card_chega: card custo por resultado chega"
+ },
+ {
+  "id": "sfx09",
+  "tempo": 10.8,
+  "arquivo": "extras/ES_Clocks, Tick, Designed, Ticking Clock, Speed, Fast, Loop - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo02 contador desce: custo cai de R$ 48 para R$ 19"
+ },
+ {
+  "id": "sfx10",
+  "tempo": 11.5,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.2,
+  "evento": "mo02 painel_sai: painel some no corte"
+ },
+ {
+  "id": "sfx11",
+  "tempo": 12.4,
+  "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo03 card_chega: card azul Laquila chega"
+ },
+ {
+  "id": "sfx12",
+  "tempo": 14.4,
+  "arquivo": "pop/pop_15_minimal.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo03 pop: chip estratégia de campanhas"
+ },
+ {
+  "id": "sfx13",
+  "tempo": 15.537,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo03 card_sai: card e chip somem"
+ },
+ {
+  "id": "sfx14",
+  "tempo": 15.667,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "apoio",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo04 painel_chega: painel azul da IA abre"
+ },
+ {
+  "id": "sfx15",
+  "tempo": 16.7,
+  "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo04 pop: leads caem no funil"
+ },
+ {
+  "id": "sfx16",
+  "tempo": 19.5,
+  "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo04 palavra_crava: 'IA' bate grande"
+ },
+ {
+  "id": "sfx17",
+  "tempo": 19.5,
+  "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo04 grave sob palavra_crava"
+ },
+ {
+  "id": "sfx18",
+  "tempo": 20.3,
+  "arquivo": "extras/extras_57_success-confirm.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.0,
+  "evento": "mo04 check_marca: ✓ Fechamento"
+ },
+ {
+  "id": "sfx19",
+  "tempo": 21.9,
+  "arquivo": "extras/extras_49_ding.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.0,
+  "evento": "mo04 check_marca: ✓ Documentos"
+ },
+ {
+  "id": "sfx20",
+  "tempo": 23.9,
+  "arquivo": "extras/extras_52_success.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.0,
+  "evento": "mo04 check_marca: ✓ Pasta"
+ },
+ {
+  "id": "sfx21",
+  "tempo": 25.0,
+  "arquivo": "extras/extras_53_success.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo04 check_marca: ✓ Peça pronta"
+ },
+ {
+  "id": "sfx22",
+  "tempo": 25.733,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.2,
+  "evento": "mo04 painel_sai: painel some no corte"
+ },
+ {
+  "id": "sfx23",
+  "tempo": 26.9,
+  "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo05 card_chega: card acompanhado pelo advogado"
+ },
+ {
+  "id": "sfx24",
+  "tempo": 28.58,
+  "arquivo": "click/ES_User Interface, Click, UI Buttons, Confirm, Menu - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.0,
+  "evento": "mo05 check_marca: ✓ responsável: você"
+ },
+ {
+  "id": "sfx25",
+  "tempo": 29.47,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo05 card_sai: card some"
+ },
+ {
+  "id": "sfx26",
+  "tempo": 29.6,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "apoio",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo06 tela_chega: tela off-white cheia"
+ },
+ {
+  "id": "sfx27",
+  "tempo": 30.3,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo06 palavra_crava: 'auxiliar' bate"
+ },
+ {
+  "id": "sfx28",
+  "tempo": 32.8,
+  "arquivo": "extras/ES_Objects, Office, Office Supplies, Rubber Stamp, Document - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -2,
+  "max": 1.0,
+  "evento": "mo06 selo_crava: escudo ÉTICA crava"
+ },
+ {
+  "id": "sfx29",
+  "tempo": 32.8,
+  "arquivo": "impact/impact_10_bass.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo06 grave sob selo_crava"
+ },
+ {
+  "id": "sfx30",
+  "tempo": 34.267,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.4,
+  "evento": "mo06 sai (corte seco) para o especialista"
+ },
+ {
+  "id": "sfx31",
+  "tempo": 34.3,
+  "arquivo": "pop/pop_12_ui-popup.wav",
+  "alinhar": "inicio",
+  "camada": "apoio",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo07 card_chega: gráfico chega"
+ },
+ {
+  "id": "sfx32",
+  "tempo": 34.437,
+  "arquivo": "whoosh/whoosh_01_acute.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo06 volta para o especialista (chegada)"
+ },
+ {
+  "id": "sfx33",
+  "tempo": 36.2,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.6,
+  "evento": "mo07 acelera para cima: linha dispara em 'render muito mais'"
+ },
+ {
+  "id": "sfx34",
+  "tempo": 37.27,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo07 card_sai: gráfico some"
+ },
+ {
+  "id": "sfx35",
+  "tempo": 37.4,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Tech, Data Transition 02 - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "apoio",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo08 painel_chega: painel off-white abre"
+ },
+ {
+  "id": "sfx36",
+  "tempo": 39.0,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo08 contador_trava: 30 cadeiras enchem a grade"
+ },
+ {
+  "id": "sfx37",
+  "tempo": 39.0,
+  "arquivo": "impact/impact_13_bass.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo08 grave sob contador_trava"
+ },
+ {
+  "id": "sfx38",
+  "tempo": 40.2,
+  "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -7,
+  "max": 0.8,
+  "evento": "mo08 pecas_somem: cadeiras se juntam no centro"
+ },
+ {
+  "id": "sfx39",
+  "tempo": 40.75,
+  "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo08 palavra_crava: chip IA aparece"
+ },
+ {
+  "id": "sfx40",
+  "tempo": 40.75,
+  "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo08 grave sob palavra_crava"
+ },
+ {
+  "id": "sfx41",
+  "tempo": 42.533,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 1.2,
+  "evento": "mo08 painel_sai: painel some no corte"
+ },
+ {
+  "id": "sfx42",
+  "tempo": 44.8,
+  "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Thud 01 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo09 palavra_crava: 'IA' bate"
+ },
+ {
+  "id": "sfx43",
+  "tempo": 44.8,
+  "arquivo": "impact/impact_07_bass.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo09 grave sob palavra_crava"
+ },
+ {
+  "id": "sfx44",
+  "tempo": 45.8,
+  "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo09 palavra_crava: 'resultado' bate"
+ },
+ {
+  "id": "sfx45",
+  "tempo": 49.4,
+  "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo10 card_chega: fileira de ícones chega"
+ },
+ {
+  "id": "sfx46",
+  "tempo": 51.5,
+  "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 0.6,
+  "evento": "mo10 pop: ícone família"
+ },
+ {
+  "id": "sfx47",
+  "tempo": 53.4,
+  "arquivo": "extras/extras_34_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 0.8,
+  "evento": "mo10 acende: ▶ continua"
+ },
+ {
+  "id": "sfx48",
+  "tempo": 54.1,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": -6,
+  "max": 1.2,
+  "evento": "mo10 card_sai: fileira some"
+ },
+ {
+  "id": "sfx49",
+  "tempo": 54.233,
+  "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "apoio",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo11 tela_chega: tela azul cheia"
+ },
+ {
+  "id": "sfx50",
+  "tempo": 54.7,
+  "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo11 palavra_crava: 'solução' bate"
+ },
+ {
+  "id": "sfx51",
+  "tempo": 54.7,
+  "arquivo": "impact/impact_10_bass.wav",
+  "alinhar": "inicio",
+  "camada": "grave",
+  "ganho": -2,
+  "max": 1.4,
+  "evento": "mo11 grave sob palavra_crava"
+ },
+ {
+  "id": "sfx52",
+  "tempo": 56.0,
+  "arquivo": "click/click_37_ui-pack.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo11 toque: dedo toca: clique em qualquer lugar da tela"
+ },
+ {
+  "id": "sfx53",
+  "tempo": 57.3,
+  "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.4,
+  "evento": "mo11 sai (corte seco) para o especialista"
+ },
+ {
+  "id": "sfx54",
+  "tempo": 57.4,
+  "arquivo": "click/ES_User Interface, Click, UI Buttons, Glassy, Touch - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "apoio",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo12 botao chega: botão falar com especialista sobe"
+ },
+ {
+  "id": "sfx55",
+  "tempo": 57.47,
+  "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+  "alinhar": "pico",
+  "camada": "principal",
+  "ganho": 0,
+  "max": 1.0,
+  "evento": "mo11 volta para o especialista (chegada)"
+ },
+ {
+  "id": "sfx56",
+  "tempo": 58.0,
+  "arquivo": "click/click_40_ui-pack.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -3,
+  "max": 0.6,
+  "evento": "mo12 toque: dedo toca o botão"
+ },
+ {
+  "id": "sfx57",
+  "tempo": 61.5,
+  "arquivo": "extras/extras_35_plim.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 0.8,
+  "evento": "mo12 acende: chip melhor ano acende"
+ },
+ {
+  "id": "sfx58",
+  "tempo": 62.7,
+  "arquivo": "extras/ES_Magic, Shimmer, Shing, Ringing Chime - Epidemic Sound.wav",
+  "alinhar": "inicio",
+  "camada": "principal",
+  "ganho": -9,
+  "max": 1.2,
+  "evento": "mo12 brilho: logo Laquila aparece no topo"
+ }
+]

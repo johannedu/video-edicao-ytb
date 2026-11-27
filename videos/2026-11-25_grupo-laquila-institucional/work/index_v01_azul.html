@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "PlayI"; src: url("assets/fonts/PlayfairItalic.ttf"); font-style: italic; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050B24; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Creato", sans-serif; }
+.abs { position: absolute; }
+.full { position: absolute; inset: 0; }
+.cena { position: absolute; inset: 0; opacity: 0; transform-origin: 50% 45%; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 45%; }
+.w { display: inline-block; opacity: 0; }
+
+/* ---------- fundos ---------- */
+#bgEsc { background: radial-gradient(90% 55% at 50% 38%, #10235E 0%, #081438 45%, #040A1F 100%); }
+#bgAzul { opacity: 0; background: radial-gradient(120% 80% at 50% 30%, #2A6CFA 0%, #0150F0 45%, #0838B8 100%); }
+#bgClaro { opacity: 0; background: radial-gradient(90% 60% at 50% 45%, #FFFFFF 0%, #EEF3FC 60%, #DDE6F7 100%); }
+.bola { position: absolute; border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(255,255,255,0.16), rgba(255,255,255,0.03) 70%); }
+.brilho { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(60,120,255,0.35), rgba(60,120,255,0) 70%); }
+.anel { position: absolute; border-radius: 50%; border: 2px solid rgba(1,80,240,0.07); }
+.grade { position: absolute; inset: 0; background-image: linear-gradient(rgba(120,160,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(120,160,255,0.06) 1px, transparent 1px); background-size: 90px 90px; }
+.vinheta { position: absolute; inset: 0; box-shadow: inset 0 0 240px rgba(0,10,50,0.45); }
+
+/* ---------- tipografia ---------- */
+.linha { position: absolute; left: 50px; right: 50px; text-align: center; white-space: nowrap; }
+.peq { font-weight: 400; font-size: 48px; letter-spacing: -0.01em; }
+.med { font-weight: 700; font-size: 64px; letter-spacing: -0.03em; }
+.gra { font-weight: 800; font-size: 112px; letter-spacing: -0.035em; line-height: 1.0; }
+.it { font-family: "PlayI", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.gra.it { font-size: 118px; }
+.cAzul { color: #FFFFFF; } .cAzul.peq { color: rgba(255,255,255,0.86); }
+.cClaro { color: #0B1B3F; } .cClaro.peq { color: #3A4766; }
+.cEsc { color: #FFFFFF; } .cEsc.peq { color: rgba(220,230,255,0.72); }
+.dAzul { color: #B9CEFF; } .dClaro { color: #0150F0; } .dEsc { color: #6E9BFF; }
+
+/* ---------- peças ---------- */
+.ico { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.vidro { background: linear-gradient(160deg, rgba(255,255,255,0.24), rgba(255,255,255,0.10)); border: 2px solid rgba(255,255,255,0.38);
+  box-shadow: 0 18px 40px rgba(0,25,90,0.28), inset 0 1px 0 rgba(255,255,255,0.4); }
+.vidroEsc { background: linear-gradient(160deg, #18306F, #0E1F52); border: 2px solid rgba(120,160,255,0.28); box-shadow: 0 18px 40px rgba(0,0,20,0.45); }
+.branco { background: #FFFFFF; box-shadow: 0 24px 60px rgba(1,60,180,0.16); }
+.tile { border-radius: 22px; background: linear-gradient(150deg, #2A6CFA, #0150F0 60%, #0838B8); position: relative; }
+.tile .m { position: absolute; inset: 14%; background: #fff; -webkit-mask: url("assets/logo.png") center / contain no-repeat; mask: url("assets/logo.png") center / contain no-repeat; }
+.tileB { border-radius: 22px; background: #fff; position: relative; }
+.tileB .m { position: absolute; inset: 16%; background: #0150F0; -webkit-mask: url("assets/logo.png") center / contain no-repeat; mask: url("assets/logo.png") center / contain no-repeat; }
+svg.full { width: 1080px; height: 1920px; overflow: visible; }
+
+/* cena 1: prédios */
+.predio { position: absolute; width: 180px; height: 180px; border-radius: 40px; display: flex; align-items: center; justify-content: center; color: #8FB0FF; opacity: 0; }
+.predio .tint { position: absolute; inset: 0; border-radius: 40px; background: linear-gradient(150deg, #2A6CFA, #0150F0); opacity: 0; }
+.predio svg { position: relative; }
+
+/* cena 3: celular */
+#cel { left: 250px; top: 760px; width: 580px; height: 1240px; border-radius: 96px; border: 7px solid rgba(255,255,255,0.9);
+  background: linear-gradient(180deg, #2563F6 0%, #0A44D0 60%, #0838B8 100%); box-shadow: 0 40px 90px rgba(0,20,90,0.45); opacity: 0; }
+#cel .notch { position: absolute; left: 50%; top: 26px; width: 170px; height: 46px; border-radius: 30px; background: #061F6B; transform: translateX(-50%); }
+#cel .vazio { position: absolute; left: 0; right: 0; top: 520px; text-align: center; color: rgba(255,255,255,0.45); font-weight: 500; font-size: 30px; }
+.bolha { position: absolute; left: 300px; top: 960px; width: 500px; padding: 26px 30px; border-radius: 34px 34px 34px 10px; background: #fff; opacity: 0;
+  box-shadow: 0 30px 70px rgba(0,20,90,0.40); }
+.bolha .de { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 28px; color: #0150F0; margin-bottom: 10px; }
+.bolha .av { width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(135deg, #B9CEFF, #5C8DFF); }
+.bolha .tx { font-weight: 500; font-size: 32px; color: #0B1B3F; line-height: 1.25; }
+.contador { position: absolute; left: 50%; top: 1560px; transform: translateX(-50%); padding: 16px 34px; border-radius: 40px; color: #fff; font-weight: 500; font-size: 32px; white-space: nowrap; opacity: 0; }
+.contador b { font-weight: 800; }
+
+/* cena 4: pilha de casos */
+.caso { position: absolute; left: 190px; width: 700px; height: 88px; white-space: nowrap; border-radius: 26px; background: #fff; display: flex; align-items: center; gap: 22px; padding: 0 30px;
+  box-shadow: 0 14px 34px rgba(1,60,180,0.16); opacity: 0; font-weight: 700; font-size: 32px; color: #0B1B3F; }
+.caso .ic { width: 60px; height: 60px; border-radius: 18px; background: #E8EEFD; color: #0150F0; display: flex; align-items: center; justify-content: center; }
+.caso .st { margin-left: auto; font-weight: 500; font-size: 28px; color: #C2410C; background: #FFEDD5; padding: 6px 16px; border-radius: 20px; }
+.fila { position: absolute; left: 50%; top: 700px; transform: translateX(-50%); padding: 14px 32px; border-radius: 40px; background: #0B1B3F; color: #fff; font-weight: 500; font-size: 32px; opacity: 0; white-space: nowrap; }
+.fila b { font-weight: 800; color: #FFB57A; }
+
+/* cena 5: rede */
+.no { position: absolute; width: 250px; height: 96px; margin-left: -125px; margin-top: -48px; border-radius: 48px; background: #fff; border: 3px solid #0150F0;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 32px; color: #0150F0; opacity: 0; box-shadow: 0 14px 34px rgba(1,60,180,0.14); }
+#voce { position: absolute; left: 540px; top: 1160px; width: 170px; height: 170px; margin-left: -85px; margin-top: -85px; border-radius: 50%; background: #0B1B3F; color: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-weight: 700; font-size: 28px; opacity: 0; box-shadow: 0 20px 50px rgba(11,27,63,0.35); }
+#voceAnel { position: absolute; left: 540px; top: 1160px; width: 170px; height: 170px; margin-left: -85px; margin-top: -85px; border-radius: 50%; border: 5px solid #0150F0; opacity: 0; }
+#logoRede { position: absolute; left: 540px; top: 1110px; width: 300px; height: 300px; margin-left: -150px; margin-top: -150px; border-radius: 80px; opacity: 0;
+  box-shadow: 0 0 0 18px rgba(255,255,255,0.14), 0 50px 110px rgba(0,20,90,0.5); }
+.onda { position: absolute; border-radius: 50%; border: 4px solid rgba(255,255,255,0.85); opacity: 0; }
+
+/* cena 7: quatro frentes */
+.frente { position: absolute; width: 300px; height: 300px; margin-left: -150px; margin-top: -150px; border-radius: 64px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 18px; color: #fff; opacity: 0; background: linear-gradient(160deg, #4F88FB, #2C68F5) !important; }
+.frente span { font-weight: 700; font-size: 40px; }
+#hub { position: absolute; left: 540px; top: 1080px; width: 210px; height: 210px; margin-left: -105px; margin-top: -105px; border-radius: 56px; opacity: 0;
+  box-shadow: 0 0 0 14px rgba(255,255,255,0.12), 0 40px 90px rgba(0,20,90,0.45); }
+
+/* cena 8: três cartões */
+.cartao { position: absolute; left: 90px; width: 900px; height: 340px; border-radius: 48px; background: #fff; box-shadow: 0 30px 70px rgba(1,60,180,0.14); opacity: 0; overflow: hidden; }
+.cartao .num { position: absolute; left: 54px; top: 50px; width: 64px; height: 64px; border-radius: 20px; background: #E8EEFD; color: #0150F0; font-weight: 800; font-size: 34px;
+  display: flex; align-items: center; justify-content: center; }
+.cartao .l1 { position: absolute; left: 54px; top: 150px; font-weight: 400; font-size: 44px; color: #3A4766; white-space: nowrap; }
+.cartao .l2 { position: absolute; left: 54px; top: 206px; font-weight: 800; font-size: 66px; letter-spacing: -0.03em; color: #0150F0; white-space: nowrap; }
+.cartao svg { position: absolute; right: 40px; top: 30px; width: 300px; height: 280px; overflow: visible; }
+
+/* cena 9: semana */
+.dia { position: absolute; top: 1290px; width: 116px; height: 150px; margin-left: -58px; border-radius: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  font-weight: 700; font-size: 28px; color: rgba(220,230,255,0.8); opacity: 0; }
+.dia .ok { width: 52px; height: 52px; border-radius: 50%; border: 3px solid rgba(120,160,255,0.45); display: flex; align-items: center; justify-content: center; color: #fff; position: relative; }
+.dia .ok .f { position: absolute; inset: -3px; border-radius: 50%; background: #2A6CFA; opacity: 0; }
+.dia .ok svg { position: relative; opacity: 0; }
+
+/* cena 10: advogado ↔ advogado */
+.pessoa { position: absolute; top: 1150px; width: 230px; height: 230px; margin-left: -115px; margin-top: -115px; border-radius: 50%; background: #fff; color: #0150F0;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 24px 60px rgba(1,60,180,0.18); border: 4px solid #0150F0; opacity: 0; }
+#balanca { position: absolute; left: 540px; top: 1150px; width: 130px; height: 130px; margin-left: -65px; margin-top: -65px; border-radius: 40px; background: #0150F0; color: #fff;
+  display: flex; align-items: center; justify-content: center; opacity: 0; box-shadow: 0 18px 44px rgba(1,80,240,0.35); }
+
+/* cena 11: assinatura */
+#logoFim { position: absolute; left: 395px; top: 640px; width: 290px; height: 290px; border-radius: 78px; opacity: 0; box-shadow: 0 0 0 16px rgba(255,255,255,0.12), 0 50px 110px rgba(0,20,90,0.5); }
+.tags { position: absolute; left: 0; right: 0; top: 1560px; text-align: center; font-weight: 500; font-size: 32px; color: rgba(255,255,255,0.8); letter-spacing: 0.04em; white-space: nowrap; }
+.tags i { font-style: normal; display: inline-block; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="47.483" data-width="1080" data-height="1920" data-motion-blur="on" data-motion-blur-tier="filter">
+
+  <!-- ========== fundos ========== -->
+  <div id="bgEsc" class="full">
+    <div class="grade" id="grade"></div>
+    <div id="br1" class="brilho" style="left:-200px; top:200px; width:900px; height:900px"></div>
+    <div id="br2" class="brilho" style="left:420px; top:1100px; width:1000px; height:1000px"></div>
+    <div class="vinheta"></div>
+  </div>
+  <div id="bgAzul" class="full">
+    <div id="bola1" class="bola" style="left:-260px; top:980px; width:900px; height:900px"></div>
+    <div id="bola2" class="bola" style="left:560px; top:-160px; width:720px; height:720px"></div>
+    <div class="vinheta" style="box-shadow: inset 0 0 220px rgba(0,20,80,0.35)"></div>
+  </div>
+  <div id="bgClaro" class="full">
+    <div id="aneis" class="full">
+      <div class="anel" style="left:140px; top:640px; width:800px; height:800px"></div>
+      <div class="anel" style="left:-60px; top:440px; width:1200px; height:1200px"></div>
+      <div class="anel" style="left:-260px; top:240px; width:1600px; height:1600px"></div>
+    </div>
+  </div>
+
+  <!-- ========== 1 · gancho (escuro) ========== -->
+  <div id="s1" class="cena" style="opacity:1"><div class="cam" id="c1">
+    <div id="t1"></div>
+    <div id="predios"></div>
+    <svg class="full abs" viewBox="0 0 1080 1920" style="left:0;top:0">
+      <path id="circulo1" d="M 645 952 C 790 950, 838 1040, 832 1122 C 824 1230, 730 1290, 640 1288 C 520 1284, 452 1206, 458 1112 C 466 1010, 560 958, 680 962"
+        fill="none" stroke="#6E9BFF" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg>
+  </div></div>
+
+  <!-- ========== 2 · nasceu na advocacia (claro) ========== -->
+  <div id="s2" class="cena"><div class="cam" id="c2">
+    <div id="t2"></div>
+    <svg class="abs" viewBox="0 0 400 360" style="left:240px; top:1060px; width:600px; height:540px; overflow:visible" fill="none" stroke="#0150F0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path class="tr" d="M120 340 H280" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <path class="tr" d="M200 340 V70" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <circle class="tr" cx="200" cy="56" r="13" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <g id="travessa">
+        <path class="tr" d="M60 92 H340" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="tr" d="M60 92 L22 205 M60 92 L98 205" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="tr" d="M340 92 L302 205 M340 92 L378 205" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="tr" d="M14 205 H106 A46 32 0 0 1 14 205 Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="tr" d="M294 205 H386 A46 32 0 0 1 294 205 Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      </g>
+    </svg>
+  </div></div>
+
+  <!-- ========== 3 · indicação (azul) ========== -->
+  <div id="s3" class="cena"><div class="cam" id="c3">
+    <div id="t3"></div>
+    <div id="cel" class="abs"><div class="notch"></div><div class="vazio" id="vazio">nenhuma mensagem nova</div></div>
+    <div id="bolha" class="bolha"><div class="de"><div class="av"></div>Carlos</div><div class="tx">Oi! O Dr. Paulo me indicou você. Pode me ajudar?</div></div>
+    <div id="cont3" class="contador vidro">conversas este mês: <b>1</b></div>
+  </div></div>
+
+  <!-- ========== 4 · demanda (claro) ========== -->
+  <div id="s4" class="cena"><div class="cam" id="c4">
+    <div id="t4"></div>
+    <div id="fila" class="fila">na fila: <b id="filaN">0</b></div>
+    <div id="pilha"></div>
+  </div></div>
+
+  <!-- ========== 5 · você na sala → nasce a Laquila ========== -->
+  <div id="s5" class="cena"><div class="cam" id="c5">
+    <div id="t5a"></div>
+    <div id="t5b"></div>
+    <svg class="full abs" viewBox="0 0 1080 1920" style="left:0;top:0" id="rede"></svg>
+    <div id="nos"></div>
+    <div id="voceAnel"></div>
+    <div id="voce"><svg class="ico" width="58" height="58" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>você</div>
+    <div id="ondas5"></div>
+    <div id="logoRede" class="tileB"><div class="m"></div></div>
+    <div id="marca5"></div>
+  </div></div>
+
+  <!-- ========== 6 · grupo empresarial (azul) ========== -->
+  <div id="s6" class="cena"><div class="cam" id="c6">
+    <div id="logo6" class="tileB abs" style="left:465px; top:300px; width:150px; height:150px; border-radius:42px; opacity:0"><div class="m"></div></div>
+    <div id="t6"></div>
+    <div id="pilula6" class="abs" style="left:50%; top:1120px; transform:translateX(-50%); padding:22px 50px; border-radius:60px; background:#fff; color:#0150F0;
+      font-weight:800; font-size:64px; letter-spacing:-0.03em; white-space:nowrap; opacity:0; box-shadow:0 30px 70px rgba(0,20,90,0.35)">mercado jurídico.</div>
+  </div></div>
+
+  <!-- ========== 7 · quatro frentes (azul) ========== -->
+  <div id="s7" class="cena"><div class="cam" id="c7">
+    <div id="t7"></div>
+    <svg class="full abs" viewBox="0 0 1080 1920" style="left:0;top:0">
+      <circle id="orbita7" cx="540" cy="1080" r="330" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg>
+    <div id="frentes"></div>
+    <div id="hub" class="tileB"><div class="m"></div></div>
+  </div></div>
+
+  <!-- ========== 8 · atrair, ritmo, estrutura (claro) ========== -->
+  <div id="s8" class="cena"><div class="cam" id="c8">
+    <div id="t8"></div>
+    <div id="k1" class="cartao" style="top:440px">
+      <div class="num">1</div><div class="l1" id="k1a"></div><div class="l2" id="k1b"></div>
+      <svg viewBox="0 0 300 280" id="viz1">
+        <path d="M40 40 H260 L175 150 V230 H125 V150 Z" fill="#EEF3FC" stroke="#B9CEFF" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div id="k2" class="cartao" style="top:820px">
+      <div class="num">2</div><div class="l1" id="k2a"></div><div class="l2" id="k2b"></div>
+      <svg viewBox="0 0 300 280" id="viz2">
+        <line x1="30" y1="140" x2="270" y2="140" stroke="#E1E8F7" stroke-width="10" stroke-linecap="round"/>
+        <line id="ritmoL" x1="30" y1="140" x2="270" y2="140" stroke="#0150F0" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      </svg>
+    </div>
+    <div id="k3" class="cartao" style="top:1200px">
+      <div class="num">3</div><div class="l1" id="k3a"></div><div class="l2" id="k3b"></div>
+      <svg viewBox="0 0 300 280" id="viz3">
+        <line x1="20" y1="250" x2="280" y2="250" stroke="#B9CEFF" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div></div>
+
+  <!-- ========== 9 · não é teoria (escuro) ========== -->
+  <div id="s9" class="cena"><div class="cam" id="c9">
+    <div id="t9a"></div>
+    <svg class="full abs" viewBox="0 0 1080 1920" style="left:0;top:0">
+      <line id="risco" x1="540" y1="512" x2="860" y2="512" stroke="#FF6B6B" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    </svg>
+    <div id="t9b"></div>
+    <div id="semana"></div>
+  </div></div>
+
+  <!-- ========== 10 · de advogado pra advogado (claro) ========== -->
+  <div id="s10" class="cena"><div class="cam" id="c10">
+    <div id="t10"></div>
+    <svg class="full abs" viewBox="0 0 1080 1920" style="left:0;top:0">
+      <line id="ponte" x1="300" y1="1150" x2="780" y2="1150" stroke="#0150F0" stroke-width="6" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1" pathLength="1"/>
+      <circle id="pulsoA" cx="300" cy="1150" r="12" fill="#0150F0" opacity="0"/>
+      <circle id="pulsoB" cx="780" cy="1150" r="12" fill="#0150F0" opacity="0"/>
+    </svg>
+    <div id="adv1" class="pessoa" style="left:250px"><svg class="ico" width="110" height="110" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
+    <div id="adv2" class="pessoa" style="left:830px"><svg class="ico" width="110" height="110" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></div>
+    <div id="balanca"><svg class="ico" width="70" height="70" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
+  </div></div>
+
+  <!-- ========== 11 · prazer, Grupo Laquila (azul) ========== -->
+  <div id="s11" class="cena"><div class="cam" id="c11">
+    <div id="ondas11"></div>
+    <div id="logoFim" class="tileB"><div class="m"></div></div>
+    <div id="t11"></div>
+    <div class="tags" id="tags"><i>Negócios</i>  ·  <i>Educação</i>  ·  <i>Marketing</i>  ·  <i>Tecnologia</i></div>
+  </div></div>
+</div>
+
+<script>
+(function () {
+  const tl = gsap.timeline({ paused: true });
+  const O = 0.3;            // atraso da narração no vídeo
+  const T = 47.483;
+  const F = 1 / 30;
+  // início (s) de cada palavra da narração (ElevenLabs Scribe)
+  const W = [0.1,0.4,0.5,0.92,1.38,2.24,2.34,2.56,2.96,3.36,3.5,3.94,4.08,4.96,5.06,5.28,5.86,6.16,6.22,7.5,7.66,7.74,7.92,8.06,8.58,8.66,9.62,9.74,9.84,10.18,
+    10.56,10.88,11.28,11.38,11.44,11.5,11.8,12.0,12.74,12.84,13.12,13.18,13.22,13.78,14.02,14.34,14.58,14.94,15.18,15.34,16.239,16.379,16.98,17.18,17.3,17.68,17.98,18.66,18.78,19.2,
+    19.38,19.68,20.72,21.16,21.4,21.54,21.74,22.54,22.84,22.96,23.04,23.46,24.4,24.86,25.64,26.56,27.16,27.32,28.2,28.44,28.58,29.26,29.4,29.46,29.5,30.1,30.44,30.56,31.06,31.74,
+    32.14,32.34,32.64,33.2,33.42,33.8,33.92,35.06,35.22,35.32,35.68,35.78,35.96,36.12,36.32,36.94,36.98,37.04,37.14,37.22,37.54,37.98,38.36,39.08,39.18,40.02,40.14,41.2,42.0,42.22,
+    42.52,42.68,43.0,43.9,44.56,44.7,45.18,45.28];
+  const v = i => W[i] + O;   // tempo no vídeo da palavra i
+
+  // ---------- helpers ----------
+  function ft(sel, from, to, t) { tl.fromTo(sel, from, Object.assign({ lazy: false, immediateRender: false }, to), t); }
+  function palavra(el, t) {
+    ft(el, { opacity: 0, y: 18, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 6 * F, ease: "power2.out" }, t - 0.04);
+  }
+  // linha de texto: itens = [[texto, índice da palavra, classe extra]]
+  function L(host, top, cls, itens) {
+    const d = document.createElement("div"); d.className = "linha " + cls; d.style.top = top + "px";
+    itens.forEach((it, k) => {
+      const s = document.createElement("span"); s.className = "w" + (it[2] ? " " + it[2] : ""); s.textContent = it[0];
+      d.appendChild(s); if (k < itens.length - 1) d.appendChild(document.createTextNode(" "));
+      palavra(s, v(it[1]));
+    });
+    document.getElementById(host).appendChild(d); return d;
+  }
+  function el(host, html) { const t = document.createElement("div"); t.innerHTML = html.trim(); const n = t.firstChild; document.getElementById(host).appendChild(n); return n; }
+  function sobe(sel, t, dy, dur) { ft(sel, { opacity: 0, y: dy || 120, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: dur || 0.45, ease: "expo.out" }, t); }
+  function pop(sel, t, d) { ft(sel, { opacity: 0, scale: 0.4, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: d || 0.45, ease: "back.out(1.7)" }, t); }
+  function desenha(sel, t, d, ease) { ft(sel, { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: d, ease: ease || "power2.inOut" }, t); }
+  function cena(n, ini, fim, saida) {
+    if (n > 1) tl.set("#s" + n, { opacity: 1 }, ini);
+    tl.set("#c" + n, { transformOrigin: "50% 45%" }, ini);
+    ft("#c" + n, { scale: 1 }, { scale: 1.04, duration: fim - ini, ease: "none" }, ini);
+    if (saida) {
+      tl.set("#s" + n, { transformOrigin: "50% 45%" }, fim - 0.3);
+      ft("#s" + n, { scale: 1, opacity: 1, filter: "blur(0px)" }, { scale: 1.16, opacity: 0, filter: "blur(26px)", duration: 0.3, ease: "power2.in" }, fim - 0.3);
+    }
+  }
+  const BG = { esc: "#bgEsc", azul: "#bgAzul", claro: "#bgClaro" }; let bgAtual = "esc";
+  function fundo(n, t) {
+    if (n === bgAtual) return;
+    ft(BG[n], { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power1.inOut" }, t);
+    ft(BG[bgAtual], { opacity: 1 }, { opacity: 0, duration: 0.24, ease: "power1.inOut" }, t);
+    bgAtual = n;
+  }
+  const ICO = {
+    predio: '<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/>',
+    doc: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8M16 17H8M10 9H8"/>',
+    pasta: '<rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+    capelo: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>',
+    mega: '<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+    chip: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/>',
+    check: '<path d="M20 6 9 17l-5-5"/>'
+  };
+  const svgI = (k, s, sw) => `<svg class="ico" width="${s}" height="${s}" viewBox="0 0 24 24" style="stroke-width:${sw || 1.8}">${ICO[k]}</svg>`;
+
+  // ---------- fundos vivos ----------
+  ft("#br1", { x: 0, y: 0 }, { x: 120, y: 160, duration: T, ease: "none" }, 0);
+  ft("#br2", { x: 0, y: 0 }, { x: -140, y: -120, duration: T, ease: "none" }, 0);
+  ft("#grade", { y: 0 }, { y: -90, duration: T, ease: "none" }, 0);
+  ft("#bola1", { x: 0, y: 0 }, { x: 90, y: -160, duration: T, ease: "none" }, 0);
+  ft("#bola2", { x: 0, y: 0 }, { x: -80, y: 140, duration: T, ease: "none" }, 0);
+  tl.set("#aneis", { transformOrigin: "50% 54%" }, 0);
+  ft("#aneis", { scale: 0.9 }, { scale: 1.1, duration: T, ease: "none" }, 0);
+
+  // =====================================================================
+  // 1 · "Antes de ajudar qualquer escritório, a gente precisou resolver os problemas do nosso."  (0 – 5.15)
+  // =====================================================================
+  cena(1, 0, 5.15, true);
+  L("t1", 300, "peq cEsc", [["Antes", 0], ["de", 1], ["ajudar", 2], ["qualquer", 3], ["escritório,", 4]]);
+  L("t1", 380, "med cEsc", [["a", 5], ["gente", 6], ["precisou", 7], ["resolver", 8]]);
+  L("t1", 480, "gra cEsc", [["os", 9], ["problemas", 10]]);
+  L("t1", 600, "gra it dEsc", [["do", 11], ["nosso.", 12]]);
+  const P = [];
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) {
+    const p = el("predios", `<div class="predio vidroEsc" style="left:${135 + c * 210}px; top:${820 + r * 210}px"><div class="tint"></div>${svgI("predio", 84, 1.6)}</div>`);
+    P.push(p);
+  }
+  const ESC = 6; // o "nosso"
+  P.forEach((p, i) => {
+    const t = v(3) - 0.05 + ((i * 7) % 12) * 0.045;
+    ft(p, { opacity: 0, scale: 0.6, y: 40, filter: "blur(12px)" }, { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "back.out(1.5)" }, t);
+    ft(p, { y: 0 }, { y: (i % 2 ? -12 : 12), duration: 2.4, ease: "sine.inOut" }, t + 0.45);
+  });
+  // "problemas": pequenos tremores
+  P.forEach((p, i) => { if (i !== ESC) ft(p, { x: 0 }, { keyframes: { x: [0, -6, 6, -4, 3, 0] }, duration: 0.3, ease: "none" }, v(10) + (i % 4) * 0.03); });
+  // "do nosso": só o nosso fica
+  P.forEach((p, i) => {
+    if (i === ESC) return;
+    ft(p, { opacity: 1, filter: "blur(0px)" }, { opacity: 0.16, filter: "blur(3px)", duration: 0.35, ease: "power2.out" }, v(11));
+  });
+  const pe = P[ESC];
+  tl.set(pe, { zIndex: 5 }, v(11));
+  ft(pe, { scale: 1 }, { scale: 1.32, duration: 0.45, ease: "back.out(2)" }, v(11));
+  ft(pe.querySelector(".tint"), { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none" }, v(11));
+  ft(pe, { color: "#8FB0FF" }, { color: "#FFFFFF", duration: 0.25, ease: "none" }, v(11));
+  desenha("#circulo1", v(12) - 0.05, 0.55, "power2.out");
+
+  // =====================================================================
+  // 2 · "A gente nasceu dentro da advocacia."  (5.15 – 7.7)
+  // =====================================================================
+  fundo("claro", 4.95);
+  cena(2, 5.15, 7.7, true);
+  L("t2", 600, "med cClaro", [["A", 13], ["gente", 14], ["nasceu", 15]]);
+  L("t2", 700, "gra cClaro", [["dentro", 16], ["da", 17]]);
+  L("t2", 830, "gra it dClaro", [["advocacia.", 18]]);
+  document.querySelectorAll("#s2 .tr").forEach((p, i) => desenha(p, v(15) - 0.1 + i * 0.13, 0.5));
+  tl.set("#travessa", { transformOrigin: "200px 92px" }, v(18));
+  ft("#travessa", { rotation: 0 }, { keyframes: { rotation: [0, -6, 4, -2, 0] }, duration: 1.2, ease: "sine.inOut" }, v(18));
+
+  // =====================================================================
+  // 3 · "Sabe o que é depender de indicação,"  (7.7 – 9.85)
+  // =====================================================================
+  fundo("azul", 7.5);
+  cena(3, 7.7, 9.85, true);
+  L("t3", 300, "peq cAzul", [["Sabe", 19], ["o", 20], ["que", 21], ["é", 22]]);
+  L("t3", 380, "gra cAzul", [["depender", 23], ["de", 24]]);
+  L("t3", 500, "gra it dAzul", [["indicação,", 25]]);
+  sobe("#cel", 7.75, 520, 0.6);
+  ft("#vazio", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 8.3);
+  ft("#vazio", { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "none" }, v(25) - 0.1);
+  ft("#bolha", { opacity: 0, y: 80, scale: 0.9, filter: "blur(14px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, v(25) - 0.05);
+  sobe("#cont3", v(25) + 0.35, 40, 0.4);
+
+  // =====================================================================
+  // 4 · "ver a demanda chegar mais rápido do que a equipe dá conta,"  (9.85 – 12.95)
+  // =====================================================================
+  fundo("claro", 9.65);
+  cena(4, 9.85, 12.95, true);
+  L("t4", 270, "peq cClaro", [["ver", 26], ["a", 27], ["demanda", 28], ["chegar", 29]]);
+  L("t4", 350, "gra dClaro", [["mais", 30], ["rápido", 31]]);
+  L("t4", 480, "med cClaro", [["do", 32], ["que", 33], ["a", 34], ["equipe", 35], ["dá", 36], ["conta,", 37]]);
+  sobe("#fila", v(28), 30, 0.35);
+  const nomes = ["Rescisão indireta", "Horas extras", "Auxílio-doença", "Aposentadoria", "Pensão por morte", "Dano moral", "Revisão de benefício", "Vínculo empregatício", "Insalubridade"];
+  const NC = nomes.length;
+  const n0 = v(29) - 0.05, n1 = v(37);
+  nomes.forEach((nm, i) => {
+    const top = 1600 - i * 96;
+    const c = el("pilha", `<div class="caso" style="top:${top}px; z-index:${i}">
+      <div class="ic">${svgI("doc", 34)}</div>${nm}<div class="st">aguardando</div></div>`);
+    const t = n0 + (n1 - n0) * (i / NC);
+    const rot = ((i * 37) % 7) - 3;
+    ft(c, { opacity: 0, y: -520, rotation: rot * 2 }, { opacity: 1, y: 0, rotation: rot, duration: 0.32, ease: "power3.in" }, t);
+    ft(c, { scaleY: 1 }, { keyframes: { scaleY: [1, 0.9, 1.02, 1] }, duration: 0.2, ease: "none" }, t + 0.32);
+  });
+  const cnt = { n: 0 };
+  ft(cnt, { n: 0 }, { n: 27, duration: n1 - n0 + 0.3, ease: "power1.in", onUpdate: () => { document.getElementById("filaN").textContent = Math.round(cnt.n); } }, n0);
+  ft("#pilha", { x: 0 }, { keyframes: { x: [0, -10, 9, -6, 4, 0] }, duration: 0.4, ease: "none" }, v(36));
+
+  // =====================================================================
+  // 5 · "e sentir que o escritório só anda quando você está na sala?"
+  //     "Foi resolvendo isso no nosso próprio escritório que nasceu o Grupo Laquila."  (12.95 – 20.95)
+  // =====================================================================
+  cena(5, 12.95, 20.95, true);
+  const la = [L("t5a", 270, "peq cClaro", [["e", 38], ["sentir", 39], ["que", 40], ["o", 41], ["escritório", 42]]),
+              L("t5a", 350, "gra cClaro", [["só", 43], ["anda", 44], ["quando", 45]]),
+              L("t5a", 470, "med it dClaro", [["você", 46], ["está", 47], ["na", 48], ["sala?", 49]])];
+  tl.set(la[2], { fontSize: "92px" }, 0);
+  ft("#t5a", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(14px)", duration: 0.25, ease: "power2.in" }, v(50) - 0.2);
+  const lb = [L("t5b", 270, "peq cClaro", [["Foi", 50], ["resolvendo", 51], ["isso", 52], ["no", 53], ["nosso", 54]]),
+              L("t5b", 350, "med cClaro", [["próprio", 55], ["escritório", 56]]),
+              L("t5b", 440, "peq cClaro", [["que", 57], ["nasceu", 58], ["o", 59]])];
+  const CX = 540, CY = 1160, R = 340;
+  const ang = [-90, -18, 54, 126, 198];
+  const rot = ["atendimento", "comercial", "financeiro", "jurídico", "marketing"];
+  const pos = ang.map(a => [CX + R * Math.cos(a * Math.PI / 180), CY + R * Math.sin(a * Math.PI / 180)]);
+  const rede = document.getElementById("rede");
+  const NS = "http://www.w3.org/2000/svg";
+  function linhaSVG(x1, y1, x2, y2, cor, w) {
+    const l = document.createElementNS(NS, "line");
+    [["x1", x1], ["y1", y1], ["x2", x2], ["y2", y2], ["stroke", cor], ["stroke-width", w], ["stroke-linecap", "round"], ["pathLength", 1], ["stroke-dasharray", 1], ["stroke-dashoffset", 1]]
+      .forEach(a => l.setAttribute(a[0], a[1]));
+    rede.appendChild(l); return l;
+  }
+  function bolinha(cor) { const c = document.createElementNS(NS, "circle"); c.setAttribute("r", 10); c.setAttribute("fill", cor); c.setAttribute("opacity", 0); rede.appendChild(c); return c; }
+  const raios = pos.map(p => linhaSVG(CX, CY, p[0], p[1], "#0150F0", 4));
+  const anel = pos.map((p, i) => { const q = pos[(i + 1) % 5]; return linhaSVG(p[0], p[1], q[0], q[1], "#0150F0", 4); });
+  const NOS = pos.map((p, i) => el("nos", `<div class="no" style="left:${p[0]}px; top:${p[1]}px">${rot[i]}</div>`));
+  const tN = v(42) - 0.1;
+  pop("#voce", tN - 0.1, 0.45);
+  raios.forEach((l, i) => desenha(l, tN + 0.1 + i * 0.06, 0.35));
+  NOS.forEach((n, i) => pop(n, tN + 0.25 + i * 0.07, 0.4));
+  // "só anda quando você...": tudo passa pelo centro
+  for (let k = 0; k < 3; k++) raios.forEach((l, i) => {
+    const b = bolinha("#0150F0"); const t = v(43) + k * 0.55 + i * 0.05;
+    ft(b, { attr: { cx: CX, cy: CY, opacity: 1 } }, { attr: { cx: pos[i][0], cy: pos[i][1], opacity: 1 }, duration: 0.45, ease: "power1.inOut" }, t);
+    ft(b, { attr: { opacity: 1 } }, { attr: { opacity: 0 }, duration: 0.08, ease: "none" }, t + 0.45);
+  });
+  ft("#voceAnel", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.9, duration: 0.7, ease: "power2.out" }, v(46));
+  ft("#voce", { scale: 1 }, { keyframes: { scale: [1, 1.12, 1] }, duration: 0.35, ease: "none" }, v(46));
+  // você sai da sala → tudo para
+  const tSai = v(49) + 0.35;
+  ft("#voce", { y: 0, opacity: 1 }, { y: 700, opacity: 0, duration: 0.55, ease: "power3.in" }, tSai);
+  raios.forEach(l => ft(l, { attr: { stroke: "#0150F0", "stroke-opacity": 1 } }, { attr: { stroke: "#A8B3C9", "stroke-opacity": 0.6 }, duration: 0.3, ease: "none" }, tSai + 0.3));
+  NOS.forEach((n, i) => ft(n, { color: "#0150F0", borderColor: "#0150F0", y: 0 }, { color: "#A8B3C9", borderColor: "#D3DAE8", y: 10, duration: 0.3, ease: "power2.out" }, tSai + 0.35 + i * 0.03));
+  // "Foi resolvendo isso": a equipe se conecta sem depender do centro
+  const tRes = v(51);
+  raios.forEach(l => ft(l, { attr: { "stroke-opacity": 0.6 } }, { attr: { "stroke-opacity": 0 }, duration: 0.3, ease: "none" }, tRes));
+  anel.forEach((l, i) => desenha(l, tRes + i * 0.08, 0.4));
+  NOS.forEach((n, i) => ft(n, { color: "#A8B3C9", borderColor: "#D3DAE8", y: 10 }, { color: "#0150F0", borderColor: "#0150F0", y: 0, duration: 0.3, ease: "back.out(2)" }, tRes + 0.15 + i * 0.08));
+  for (let k = 0; k < 2; k++) anel.forEach((l, i) => {
+    const b = bolinha("#0150F0"); const q = pos[(i + 1) % 5]; const t = tRes + 0.7 + k * 0.6 + i * 0.04;
+    ft(b, { attr: { cx: pos[i][0], cy: pos[i][1], opacity: 1 } }, { attr: { cx: q[0], cy: q[1], opacity: 1 }, duration: 0.55, ease: "none" }, t);
+    ft(b, { attr: { opacity: 1 } }, { attr: { opacity: 0 }, duration: 0.08, ease: "none" }, t + 0.55);
+  });
+  // "nasceu": tudo converge
+  const tNas = v(58);
+  NOS.forEach((n, i) => ft(n, { x: 0, y: 0, scale: 1, opacity: 1 }, { x: CX - pos[i][0], y: CY - pos[i][1], scale: 0.2, opacity: 0, duration: 0.5, ease: "expo.in" }, tNas));
+  anel.forEach(l => ft(l, { attr: { "stroke-opacity": 1 } }, { attr: { "stroke-opacity": 0 }, duration: 0.3, ease: "none" }, tNas + 0.1));
+  // "o Grupo Laquila": marca nasce, fundo vira azul
+  const tMarca = v(60) - 0.12;
+  fundo("azul", tMarca - 0.05);
+  lb.forEach(d => ft(d, { color: "#3A4766" }, { color: "#FFFFFF", duration: 0.24, ease: "none" }, tMarca - 0.05));
+  ft("#logoRede", { opacity: 0, scale: 0.2, rotation: -25, filter: "blur(18px)" }, { opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.6, ease: "back.out(1.8)" }, tMarca);
+  for (let k = 0; k < 3; k++) {
+    const o = el("ondas5", `<div class="onda" style="left:${CX - 160}px; top:${1110 - 160}px; width:320px; height:320px"></div>`);
+    ft(o, { opacity: 0.9, scale: 0.9 }, { opacity: 0, scale: 3.2, duration: 1.1, ease: "power2.out" }, tMarca + 0.15 + k * 0.18);
+  }
+  const mk = L("marca5", 1330, "gra cAzul", [["Grupo", 60], ["Laquila", 61]]);
+  ft("#logoRede", { y: 0 }, { y: -18, duration: 1.2, ease: "sine.inOut" }, tMarca + 0.6);
+
+  // =====================================================================
+  // 6 · "Hoje, somos um grupo empresarial feito para o mercado jurídico."  (20.95 – 24.62)
+  // =====================================================================
+  cena(6, 20.95, 24.62, true);
+  ft("#logo6", { opacity: 0, scale: 0.6, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)" }, 20.98);
+  L("t6", 560, "peq cAzul", [["Hoje,", 62], ["somos", 63]]);
+  L("t6", 640, "gra cAzul", [["um", 64], ["grupo", 65]]);
+  L("t6", 760, "gra dAzul", [["empresarial", 66]]);
+  L("t6", 920, "med cAzul", [["feito", 67], ["para", 68], ["o", 69]]);
+  ft("#pilula6", { opacity: 0, scale: 0.6, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.8)" }, v(70) - 0.05);
+  tl.set("#pilula6", { transformOrigin: "50% 50%" }, v(70) - 0.05);
+
+  // =====================================================================
+  // 7 · "Reunimos negócios, educação, marketing e tecnologia num só lugar,"  (24.62 – 29.5)
+  // =====================================================================
+  cena(7, 24.62, 29.5, true);
+  L("t7", 300, "peq cAzul", [["Reunimos", 72]]);
+  L("t7", 1560, "gra cAzul", [["num", 78], ["só", 79], ["lugar,", 80]]);
+  const FR = [["negócios", "pasta", 73, 330, 760], ["educação", "capelo", 74, 750, 760], ["marketing", "mega", 75, 330, 1400], ["tecnologia", "chip", 77, 750, 1400]];
+  const alvo = [[540, 750], [870, 1080], [210, 1080], [540, 1410]];
+  FR.forEach((f, i) => {
+    const d = el("frentes", `<div class="frente vidro" style="left:${f[3]}px; top:${f[4]}px">${svgI(f[1], 96, 1.7)}<span>${f[0]}</span></div>`);
+    pop(d, v(f[2]) - 0.08, 0.45);
+    ft(d, { y: 0 }, { y: (i % 2 ? -14 : 14), duration: 1.4, ease: "sine.inOut" }, v(f[2]) + 0.4);
+    ft(d, { x: 0, y: (i % 2 ? -14 : 14), scale: 1 }, { x: alvo[i][0] - f[3], y: alvo[i][1] - f[4], scale: 0.66, duration: 0.55, ease: "expo.inOut" }, v(78) - 0.15);
+  });
+  pop("#hub", v(78) + 0.25, 0.5);
+  desenha("#orbita7", v(78) + 0.3, 0.7, "power2.out");
+
+  // =====================================================================
+  // 8 · "para que o escritório atraia as demandas certas, trabalhe com mais ritmo e cresça com estrutura."  (29.5 – 35.3)
+  // =====================================================================
+  fundo("claro", 29.3);
+  cena(8, 29.5, 35.3, true);
+  L("t8", 270, "med cClaro", [["para", 81], ["que", 82], ["o", 83], ["escritório", 84]]);
+  function cartao(k, t, a, b) {
+    sobe("#k" + k, t - 0.15, 110, 0.5);
+    const A = document.getElementById("k" + k + "a"), B = document.getElementById("k" + k + "b");
+    a.forEach((it, j) => { const s = document.createElement("span"); s.className = "w"; s.textContent = it[0]; A.appendChild(s); if (j < a.length - 1) A.appendChild(document.createTextNode(" ")); palavra(s, v(it[1])); });
+    b.forEach((it, j) => { const s = document.createElement("span"); s.className = "w"; s.textContent = it[0]; B.appendChild(s); if (j < b.length - 1) B.appendChild(document.createTextNode(" ")); palavra(s, v(it[1])); });
+  }
+  cartao(1, v(85), [["atraia", 85], ["as", 86]], [["demandas", 87], ["certas,", 88]]);
+  cartao(2, v(89), [["trabalhe", 89], ["com", 90]], [["mais", 91], ["ritmo", 92]]);
+  cartao(3, v(94), [["e", 93], ["cresça", 94], ["com", 95]], [["estrutura.", 96]]);
+  // viz 1: funil filtra — muitos entram, os certos saem
+  const v1 = document.getElementById("viz1");
+  for (let i = 0; i < 9; i++) {
+    const certo = i % 3 === 1;
+    const c = document.createElementNS(NS, "circle"); c.setAttribute("r", 13); c.setAttribute("fill", certo ? "#0150F0" : "#C9D3E6"); c.setAttribute("opacity", 0); v1.appendChild(c);
+    const x0 = 70 + (i * 53) % 170, t = v(85) + 0.1 + i * 0.12;
+    ft(c, { attr: { cx: x0, cy: -20, opacity: 1 } }, { attr: { cx: certo ? 150 : x0, cy: certo ? 140 : 70, opacity: 1 }, duration: 0.35, ease: "power2.in" }, t);
+    if (certo) {
+      ft(c, { attr: { cy: 140 } }, { attr: { cy: 262 }, duration: 0.3, ease: "power2.in" }, t + 0.35);
+      ft(c, { attr: { r: 13 } }, { attr: { r: 18 }, duration: 0.15, ease: "back.out(3)" }, t + 0.65);
+    } else ft(c, { attr: { opacity: 1 } }, { attr: { opacity: 0 }, duration: 0.25, ease: "none" }, t + 0.35);
+  }
+  // viz 2: etapas acendendo em ritmo
+  const v2 = document.getElementById("viz2");
+  desenha("#ritmoL", v(89) + 0.1, 1.1, "none");
+  for (let i = 0; i < 5; i++) {
+    const x = 30 + i * 60;
+    const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", x); c.setAttribute("cy", 140); c.setAttribute("r", 16); c.setAttribute("fill", "#fff"); c.setAttribute("stroke", "#C9D3E6"); c.setAttribute("stroke-width", 6); v2.appendChild(c);
+    ft(c, { attr: { fill: "#fff", stroke: "#C9D3E6", r: 16 } }, { attr: { fill: "#0150F0", stroke: "#0150F0", r: 20 }, duration: 0.14, ease: "back.out(3)" }, v(89) + 0.1 + i * 0.26);
+  }
+  // viz 3: colunas sobem e a viga fecha a estrutura
+  const v3 = document.getElementById("viz3");
+  const hs = [90, 130, 170, 210];
+  hs.forEach((h, i) => {
+    const r = document.createElementNS(NS, "rect"); r.setAttribute("x", 35 + i * 62); r.setAttribute("width", 44); r.setAttribute("rx", 10); r.setAttribute("fill", "#0150F0");
+    r.setAttribute("y", 246); r.setAttribute("height", 0); v3.appendChild(r);
+    ft(r, { attr: { y: 246, height: 0 } }, { attr: { y: 246 - h, height: h }, duration: 0.4, ease: "back.out(1.6)" }, v(94) + 0.05 + i * 0.14);
+  });
+  const viga = document.createElementNS(NS, "line");
+  [["x1", 30], ["y1", 20], ["x2", 270], ["y2", 20], ["stroke", "#0B1B3F"], ["stroke-width", 10], ["stroke-linecap", "round"], ["pathLength", 1], ["stroke-dasharray", 1], ["stroke-dashoffset", 1]].forEach(a => viga.setAttribute(a[0], a[1]));
+  v3.appendChild(viga);
+  desenha(viga, v(96) + 0.25, 0.4, "power2.out");
+
+  // =====================================================================
+  // 9 · "Não é teoria de quem olha de fora. É o que a gente vive todo dia,"  (35.3 – 39.32)
+  // =====================================================================
+  fundo("esc", 35.1);
+  cena(9, 35.3, 39.32, true);
+  const n9 = [L("t9a", 450, "gra cEsc", [["Não", 97], ["é", 98], ["teoria", 99]]),
+              L("t9a", 590, "med cEsc", [["de", 100], ["quem", 101], ["olha", 102], ["de", 103], ["fora.", 104]])];
+  tl.set(n9[1], { color: "rgba(220,230,255,0.6)" }, 0);
+  desenha("#risco", v(99) + 0.35, 0.3, "power2.out");
+  ft("#t9a", { y: 0, opacity: 1 }, { y: -170, opacity: 0.35, duration: 0.45, ease: "power3.inOut" }, v(105) - 0.15);
+  ft("#risco", { y: 0, opacity: 1 }, { y: -170, opacity: 0.35, duration: 0.45, ease: "power3.inOut" }, v(105) - 0.15);
+  L("t9b", 820, "med cEsc", [["É", 105], ["o", 106], ["que", 107], ["a", 108], ["gente", 109]]);
+  L("t9b", 910, "gra dEsc", [["vive", 110], ["todo", 111], ["dia,", 112]]);
+  const dias = ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"];
+  dias.forEach((d, i) => {
+    const x = 540 + (i - 3) * 132;
+    const e = el("semana", `<div class="dia vidroEsc" style="left:${x}px">${d}<div class="ok"><div class="f"></div>${svgI("check", 30, 3)}</div></div>`);
+    sobe(e, v(110) - 0.1 + i * 0.04, 60, 0.35);
+    const t = v(111) + i * 0.11;
+    ft(e.querySelector(".f"), { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.16, ease: "back.out(2.5)" }, t);
+    ft(e.querySelector("svg"), { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, t + 0.05);
+    ft(e, { color: "rgba(220,230,255,0.8)" }, { color: "#FFFFFF", duration: 0.1, ease: "none" }, t);
+  });
+
+  // =====================================================================
+  // 10 · "de advogado pra advogado."  (39.32 – 41.45)
+  // =====================================================================
+  fundo("claro", 39.12);
+  cena(10, 39.32, 41.45, true);
+  L("t10", 560, "gra cClaro", [["de", 113], ["advogado", 114]]);
+  L("t10", 700, "gra it dClaro", [["pra", 115], ["advogado.", 116]]);
+  pop("#adv1", v(114) - 0.05, 0.45);
+  pop("#adv2", v(116) - 0.05, 0.45);
+  desenha("#ponte", v(116) + 0.1, 0.35, "power2.out");
+  pop("#balanca", v(116) + 0.3, 0.4);
+  ft("#pulsoA", { attr: { cx: 300, opacity: 1 } }, { attr: { cx: 780, opacity: 1 }, duration: 0.6, ease: "power1.inOut" }, v(116) + 0.45);
+  ft("#pulsoB", { attr: { cx: 780, opacity: 1 } }, { attr: { cx: 300, opacity: 1 }, duration: 0.6, ease: "power1.inOut" }, v(116) + 0.45);
+  ft("#pulsoA", { attr: { opacity: 1 } }, { attr: { opacity: 0 }, duration: 0.1, ease: "none" }, v(116) + 1.05);
+  ft("#pulsoB", { attr: { opacity: 1 } }, { attr: { opacity: 0 }, duration: 0.1, ease: "none" }, v(116) + 1.05);
+
+  // =====================================================================
+  // 11 · "Prazer, nós somos o Grupo Laquila, construindo o futuro da advocacia."  (41.45 – fim)
+  // =====================================================================
+  fundo("azul", 41.25);
+  cena(11, 41.45, T, false);
+  L("t11", 500, "peq cAzul", [["Prazer,", 117], ["nós", 118], ["somos", 119], ["o", 120]]);
+  ft("#logoFim", { opacity: 0, scale: 0.3, rotation: -20, filter: "blur(18px)" }, { opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.6, ease: "back.out(1.7)" }, v(121) - 0.2);
+  for (let k = 0; k < 2; k++) {
+    const o = el("ondas11", `<div class="onda" style="left:${540 - 150}px; top:${785 - 150}px; width:300px; height:300px"></div>`);
+    ft(o, { opacity: 0.85, scale: 0.9 }, { opacity: 0, scale: 3, duration: 1.1, ease: "power2.out" }, v(121) + k * 0.2);
+  }
+  const g = L("t11", 990, "gra cAzul", [["Grupo", 121], ["Laquila,", 122]]);
+  tl.set(g, { fontSize: "128px" }, 0);
+  L("t11", 1180, "peq cAzul", [["construindo", 123], ["o", 124], ["futuro", 125]]);
+  L("t11", 1250, "med it dAzul", [["da", 126], ["advocacia.", 127]]);
+  document.querySelectorAll("#tags i").forEach((e, i) => ft(e, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, v(127) + 0.6 + i * 0.12));
+  ft("#logoFim", { y: 0 }, { y: -14, duration: 3, ease: "sine.inOut" }, v(122) + 0.4);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

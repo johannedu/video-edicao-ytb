@@ -1,0 +1,118 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+/* palco 2 (azul): "tecnologia" no topo; leads caem no funil em "volume"; etapas acendem com ✓ na fala */
+#mo07-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo07-c { position: absolute; inset: 0; }
+#mo07-k { position: absolute; left: 0; right: 0; top: 198px; text-align: center; font-weight: 800; font-size: 34px; letter-spacing: 0.12em; color: #fff; opacity: 0; }
+#mo07-k .lq-w { opacity: 0.3; }
+#mo07-t { position: absolute; left: 0; right: 0; top: 238px; text-align: center; font-size: 132px; line-height: 1.05; color: #fff; opacity: 0; }
+#mo07-t span { display: inline-block; padding: 0 0.12em; text-shadow: 0 6px 30px rgba(8,24,80,.35); }
+#mo07-f { position: absolute; left: 70px; top: 420px; width: 400px; height: 460px; opacity: 0; }
+#mo07-f svg { position: absolute; inset: 0; width: 400px; height: 460px; overflow: visible; }
+#mo07-lab { position: absolute; left: 0; right: 0; top: 112px; text-align: center; font-weight: 900; font-size: 38px; letter-spacing: 0.12em; color: #fff; opacity: 0; }
+.mo07-dot { position: absolute; left: 0; top: 0; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #fff; box-shadow: 0 0 12px rgba(255,255,255,.5); opacity: 0; }
+.mo07-s { position: absolute; left: 520px; width: 500px; height: 96px; border-radius: 22px; background: #fff; box-shadow: 0 14px 34px rgba(8,24,80,.3); opacity: 0; }
+.mo07-s .ck { position: absolute; left: 22px; top: 20px; width: 56px; height: 56px; border-radius: 50%; border: 4px solid #C9D6F5; }
+.mo07-s .ok { position: absolute; left: 22px; top: 20px; width: 56px; height: 56px; border-radius: 50%; background: #0150F0; opacity: 0; display: flex; align-items: center; justify-content: center; }
+.mo07-s .ok svg { width: 34px; height: 34px; }
+.mo07-s .tx { position: absolute; left: 100px; top: 0; height: 96px; display: flex; align-items: center; font-weight: 800; font-size: 40px; color: #111; }
+  </style>
+  <div id="root" data-composition-id="mo07" data-width="1080" data-height="1920">
+    <div id="mo07-cena" class="clip" data-start="0" data-duration="7.5" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo07-p">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo07-c">
+    <div id="mo07-k"><span class="lq-w" id="mo07-k1">FASE</span> <span class="lq-w" id="mo07-k2">PRÉ-PROCESSUAL</span></div>
+    <div id="mo07-t"><span class="lq-g">IA</span></div>
+    <div id="mo07-f">
+      <svg viewBox="0 0 400 460"><path d="M10 70 L390 70 L235 300 L235 400 L165 400 L165 300 Z" fill="rgba(255,255,255,0.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg>
+      <div id="mo07-lab">CASOS</div>
+      <div id="mo07-dots"></div>
+    </div>
+    <div class="mo07-s" id="mo07-s1" style="top:432px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Fechamento</div></div>
+    <div class="mo07-s" id="mo07-s2" style="top:546px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Entrevista</div></div>
+    <div class="mo07-s" id="mo07-s3" style="top:660px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Documentos</div></div>
+    <div class="mo07-s" id="mo07-s4" style="top:774px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Peça pronta</div></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 7.5;
+const S0 = 26.633, T = t => t - S0;
+tl.fromTo("#mo07-k", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.05);
+tl.fromTo("#mo07-k1", { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, T(27.8));
+tl.fromTo("#mo07-k2", { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, T(28.2));
+tl.set("#mo07-t", { transformOrigin: "50% 60%" }, T(27.2));
+tl.fromTo("#mo07-t", { scale: 1.35, opacity: 0, filter: "blur(10px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out" }, T(27.2));
+tl.fromTo("#mo07-f", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, Math.min(T(27.2), T(28.45)) - 0.15 > 0.1 ? Math.min(T(27.2), T(28.45)) - 0.15 : 0.12);
+["#mo07-s1","#mo07-s2","#mo07-s3","#mo07-s4"].forEach((s, n) => {
+  tl.fromTo(s, { x: 60, opacity: 0 }, { x: 0, opacity: 0.45, duration: 0.28, ease: "expo.out" }, Math.min(T(27.2), T(28.45)) + n * 0.07);
+});
+function mo07Acende(n, t) {
+  const s = "#mo07-s" + n;
+  tl.fromTo(s, { opacity: 0.45 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, t);
+  tl.set(s, { transformOrigin: "50% 50%" }, t);
+  tl.fromTo(s, { scale: 1 }, { scale: 1.06, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, t);
+  tl.set(s + " .ok", { transformOrigin: "50% 50%" }, t);
+  tl.fromTo(s + " .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, t);
+}
+let mo07seed = 7;
+const mo07r = () => { mo07seed = (mo07seed * 16807) % 2147483647; return (mo07seed - 1) / 2147483646; };
+const mo07box = document.querySelector("#mo07-dots");
+for (let i = 0; i < 28; i++) {
+  const d = document.createElement("div");
+  d.className = "mo07-dot";
+  mo07box.appendChild(d);
+  const x0 = 40 + mo07r() * 320, y0 = -30 + mo07r() * 60, t0 = T(28.45) + mo07r() * 0.6;
+  tl.fromTo(d, { x: x0, y: y0, opacity: 0, scale: 0.6 }, { x: 200 + (mo07r() - 0.5) * 40, y: 300, opacity: 1, scale: 1, duration: 0.5, ease: "power2.in" }, t0);
+  tl.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "none", immediateRender: false }, t0 + 0.5);
+}
+tl.fromTo("#mo07-lab", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, T(28.9));
+mo07Acende(1, T(29.4));
+mo07Acende(2, T(31.2));
+mo07Acende(3, T(32.3));
+mo07Acende(4, T(33.4));
+    window.__timelines["mo07"] = tl;
+  </script>
+</template>

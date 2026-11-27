@@ -1,0 +1,81 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+/* palco 1: folha de dezembro sob a legenda; faixa azul do recesso cobre do dia 20 em diante */
+#mo01-cd { position: absolute; left: 50%; top: 1080px; width: 860px; height: 236px; margin-left: -430px; overflow: hidden; opacity: 0; }
+#mo01-mes { position: absolute; left: 40px; top: 22px; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; color: #0150F0; }
+#mo01-ano { position: absolute; right: 40px; top: 22px; font-weight: 700; font-size: 30px; color: #8A93A6; }
+#mo01-faixa { position: absolute; left: 470px; top: 76px; width: 420px; height: 84px; background: #0150F0; border-radius: 20px 0 0 20px; transform-origin: 0% 50%; transform: scaleX(0); }
+#mo01-dias { position: absolute; left: 40px; top: 76px; height: 84px; display: flex; }
+.mo01-d { width: 86px; height: 84px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 40px; color: #111; }
+#mo01-per { position: absolute; left: 40px; top: 178px; font-weight: 600; font-size: 28px; color: #8A93A6; opacity: 0; }
+#mo01-lab { position: absolute; left: 470px; top: 174px; font-weight: 800; font-size: 32px; letter-spacing: 0.05em; color: #0150F0; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo01" data-width="1080" data-height="1920">
+    <div id="mo01-cena" class="clip" data-start="0" data-duration="3.367" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo01-cd" class="lq-card">
+  <div id="mo01-mes">DEZEMBRO</div><div id="mo01-ano">2026</div>
+  <div id="mo01-faixa"></div>
+  <div id="mo01-dias">
+    <div class="mo01-d">15</div><div class="mo01-d">16</div><div class="mo01-d">17</div><div class="mo01-d">18</div><div class="mo01-d">19</div>
+    <div class="mo01-d mo01-r">20</div><div class="mo01-d mo01-r">21</div><div class="mo01-d mo01-r">22</div><div class="mo01-d mo01-r">23</div>
+  </div>
+  <div id="mo01-per">20/12 → 20/01</div>
+  <div id="mo01-lab">RECESSO FORENSE</div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.367;
+// a folha de dezembro chega seca sob a legenda
+tl.fromTo("#mo01-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, 0.05);
+// "recesso" (1,0): a faixa azul varre do dia 20 até a borda; os dias ficam brancos
+tl.fromTo("#mo01-faixa", { scaleX: 0 }, { scaleX: 1, duration: 0.32, ease: "expo.out" }, 0.95);
+tl.fromTo(".mo01-r", { color: "#111111" }, { color: "#ffffff", duration: 0.12, ease: "power2.out", stagger: 0.04 }, 0.97);
+// "forense" (1,4): o rótulo e o período entram
+tl.fromTo("#mo01-lab", { x: -20, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 1.35);
+tl.fromTo("#mo01-per", { x: -20, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 1.42);
+// saída seca no corte
+tl.fromTo("#mo01-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+    window.__timelines["mo01"] = tl;
+  </script>
+</template>

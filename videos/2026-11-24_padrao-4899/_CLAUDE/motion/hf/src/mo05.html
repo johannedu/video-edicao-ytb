@@ -1,0 +1,31 @@
+<style>
+/* palco 1: card "Acompanhado pelo advogado" com checklist que acende na fala */
+#mo05-cd { position: absolute; left: 50%; top: 1085px; width: 860px; height: 214px; margin-left: -430px; opacity: 0; }
+#mo05-av { position: absolute; left: 36px; top: 26px; width: 76px; height: 76px; border-radius: 50%; background: #E8EEFD; overflow: hidden; }
+#mo05-av::before { content: ""; position: absolute; left: 24px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #0150F0; }
+#mo05-av::after { content: ""; position: absolute; left: 12px; top: 44px; width: 52px; height: 40px; border-radius: 26px 26px 0 0; background: #0150F0; }
+#mo05-tit { position: absolute; left: 132px; top: 30px; font-weight: 800; font-size: 40px; color: #111; }
+#mo05-sub { position: absolute; left: 132px; top: 80px; font-weight: 600; font-size: 28px; color: #8A93A6; }
+.mo05-pl { position: absolute; top: 124px; height: 66px; border-radius: 20px; background: #F5F3EE; display: flex; align-items: center; gap: 12px; padding: 0 16px; font-weight: 800; font-size: 30px; color: #111; opacity: 0; white-space: nowrap; }
+.mo05-pl .ok { width: 44px; height: 44px; border-radius: 50%; background: #0150F0; display: flex; align-items: center; justify-content: center; flex: none; opacity: 0; }
+.mo05-pl .ok svg { width: 28px; height: 28px; }
+</style>
+<markup>
+<div id="mo05-cd" class="lq-card">
+  <div id="mo05-av"></div>
+  <div id="mo05-tit">Acompanhado pelo advogado</div>
+  <div id="mo05-sub">a IA auxilia, você decide</div>
+  <div class="mo05-pl" id="mo05-p1" style="left:36px;width:386px"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>acompanhado</span></div><div class="mo05-pl" id="mo05-p2" style="left:438px;width:386px"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>responsável: você</span></div>
+</div>
+</markup>
+<script>
+const S0 = 25.733, T = t => t - S0;
+tl.fromTo("#mo05-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, T(26.9));
+tl.fromTo("#mo05-p1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(26.9));
+tl.set("#mo05-p1 .ok", { transformOrigin: "50% 50%" }, T(26.9) + 0.08);
+tl.fromTo("#mo05-p1 .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, T(26.9) + 0.08);
+tl.fromTo("#mo05-p2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(28.5));
+tl.set("#mo05-p2 .ok", { transformOrigin: "50% 50%" }, T(28.5) + 0.08);
+tl.fromTo("#mo05-p2 .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, T(28.5) + 0.08);
+tl.fromTo("#mo05-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+</script>

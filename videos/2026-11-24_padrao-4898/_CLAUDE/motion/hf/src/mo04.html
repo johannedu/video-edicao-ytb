@@ -1,0 +1,34 @@
+<style>
+/* palco 3 (azul, tela cheia): CONSEQUENTEMENTE / mais chances / boas métricas / boas oportunidades */
+#mo04-c { position: absolute; inset: 0; }
+#mo04-k { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font-weight: 800; font-size: 38px; letter-spacing: 0.16em; color: #fff; opacity: 0.3; }
+#mo04-t { position: absolute; left: 0; right: 0; top: 640px; text-align: center; font-weight: 800; color: #fff; text-shadow: 0 0 30px rgba(8,24,80,.35); }
+.mo04-l { font-size: 100px; line-height: 1.15; letter-spacing: -0.01em; }
+.mo04-l .lq-g { font-size: 118px; padding: 0 0.1em; }
+#mo04-t .lq-w { opacity: 0.16; }
+</style>
+<markup>
+<div class="lq-fundo-azul"></div>
+<div id="mo04-c">
+  <div id="mo04-k">CONSEQUENTEMENTE</div>
+  <div id="mo04-t">
+    <div class="mo04-l"><span class="lq-w" id="mo04-w1">mais</span> <span class="lq-w lq-g" id="mo04-w2">chances</span></div>
+    <div class="mo04-l"><span class="lq-w" id="mo04-w3">boas</span> <span class="lq-w lq-g" id="mo04-w4">métricas</span></div>
+    <div class="mo04-l"><span class="lq-w" id="mo04-w5">boas</span> <span class="lq-w lq-g" id="mo04-w6">oportunidades</span></div>
+  </div>
+</div>
+</markup>
+<script>
+const S0 = 14.233, T = t => t - S0;
+tl.set("#mo04-c", { transformOrigin: "540px 900px" }, 0);
+tl.fromTo("#mo04-c", { scale: 1.06 }, { scale: 1, duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo04-k", { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, T(14.3));
+[["#mo04-w1", 15.6], ["#mo04-w3", 16.6], ["#mo04-w5", 17.7]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.16, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(t));
+});
+[["#mo04-w2", 15.9], ["#mo04-w4", 16.9], ["#mo04-w6", 18.0]].forEach(([s, t]) => {
+  tl.set(s, { transformOrigin: "50% 60%" }, T(t));
+  tl.fromTo(s, { opacity: 0.16, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(t));
+});
+tl.fromTo("#mo04-t", { y: 0 }, { y: 10, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, T(18.05));
+</script>

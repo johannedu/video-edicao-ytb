@@ -1,0 +1,59 @@
+<style>
+/* palco 2 (off-white): RECESSO FORENSE / "maior oportunidade"; em "clientes" 3 clientes chegam num card "pela internet" */
+#mo02-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo02-c { position: absolute; inset: 0; }
+#mo02-k { position: absolute; left: 0; right: 0; top: 250px; text-align: center; font-weight: 800; font-size: 36px; letter-spacing: 0.14em; color: #0150F0; opacity: 0; }
+#mo02-t { position: absolute; left: 0; right: 0; top: 302px; text-align: center; font-weight: 800; color: #111; }
+.mo02-l1 { font-size: 92px; line-height: 1.08; }
+.mo02-l2 { font-size: 136px; line-height: 1.0; }
+#mo02-t .lq-w { opacity: 0.14; }
+#mo02-w3 { color: #0150F0; padding: 0 0.1em; }
+#mo02-cd { position: absolute; left: 50%; top: 610px; width: 760px; height: 250px; margin-left: -380px; opacity: 0; }
+#mo02-cd .tit { position: absolute; left: 36px; top: 28px; font-weight: 800; font-size: 36px; color: #111; }
+#mo02-cd .sub { position: absolute; left: 36px; top: 76px; font-weight: 600; font-size: 28px; color: #8A93A6; }
+#mo02-web { position: absolute; right: 36px; top: 26px; width: 74px; height: 74px; border-radius: 20px; background: #0150F0; display: flex; align-items: center; justify-content: center; }
+#mo02-web svg { width: 46px; height: 46px; }
+.mo02-av { position: absolute; top: 132px; width: 92px; height: 92px; border-radius: 50%; background: #E8EEFD; border: 4px solid #fff; box-shadow: 0 8px 20px rgba(1,80,240,.25); opacity: 0; overflow: hidden; }
+.mo02-av::before { content: ""; position: absolute; left: 28px; top: 16px; width: 36px; height: 36px; border-radius: 50%; background: #0150F0; }
+.mo02-av::after { content: ""; position: absolute; left: 14px; top: 56px; width: 64px; height: 50px; border-radius: 32px 32px 0 0; background: #0150F0; }
+#mo02-plus { position: absolute; left: 400px; top: 150px; font-weight: 900; font-size: 52px; color: #0150F0; opacity: 0; }
+</style>
+<markup>
+<div id="mo02-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo02-c">
+    <div id="mo02-k">RECESSO FORENSE</div>
+    <div id="mo02-t">
+      <div class="mo02-l1"><span class="lq-w" id="mo02-w1">o</span> <span class="lq-w" id="mo02-w2">maior</span></div>
+      <div class="mo02-l2"><span class="lq-w lq-g" id="mo02-w3">oportunidade</span></div>
+    </div>
+    <div id="mo02-cd" class="lq-card">
+      <div class="tit">Aquisição de clientes</div>
+      <div class="sub">pela internet</div>
+      <div id="mo02-web"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div>
+      <div class="mo02-av" id="mo02-a1" style="left:36px"></div>
+      <div class="mo02-av" id="mo02-a2" style="left:136px"></div>
+      <div class="mo02-av" id="mo02-a3" style="left:236px"></div>
+      <div id="mo02-plus">+</div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+const S0 = 3.367, T = t => t - S0;
+// o painel já está parado; o conteúdo chega
+tl.fromTo("#mo02-k", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.05);
+tl.fromTo("#mo02-t", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.1);
+tl.fromTo("#mo02-w1", { opacity: 0.14 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, T(3.8));
+tl.fromTo("#mo02-w2", { opacity: 0.14, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(4.4));
+// "oportunidade": bate grande em Garamond azul
+tl.set("#mo02-w3", { transformOrigin: "50% 60%" }, T(4.9));
+tl.fromTo("#mo02-w3", { opacity: 0.14, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(4.9));
+// "aquisição": o card chega
+tl.fromTo("#mo02-cd", { y: 60, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, T(7.2));
+// "clientes": 3 clientes caem no card, em cascata
+["#mo02-a1", "#mo02-a2", "#mo02-a3"].forEach((s, i) => {
+  tl.fromTo(s, { y: -40, scale: 0.5, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, T(8.0) + i * 0.08);
+});
+tl.fromTo("#mo02-plus", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2.4)" }, T(8.3));
+</script>

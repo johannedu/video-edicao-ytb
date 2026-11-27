@@ -1,0 +1,41 @@
+<style>
+/* palco 3 (azul, tela cheia): tipografia palavra a palavra */
+#mo12-c { position: absolute; inset: 0; }
+#mo12-t { position: absolute; left: 40px; right: 40px; top: 560px; text-align: center; font-weight: 800; color: #fff; text-shadow: 0 0 30px rgba(8,24,80,.35); }
+.mo12-l { font-size: 100px; line-height: 1.15; letter-spacing: -0.01em; }
+.mo12-l .lq-g { font-size: 136px; padding: 0 0.1em; }
+#mo12-t .lq-w { opacity: 0.16; }
+
+
+</style>
+<markup>
+<div class="lq-fundo-azul"></div>
+<div id="mo12-c">
+  <div id="mo12-t">
+    <div class="mo12-l" id="mo12-L1"><span class="lq-w" id="mo12-w1">Quem</span> <span class="lq-w" id="mo12-w2">sair</span> <span class="lq-w" id="mo12-w3">na</span> <span class="lq-w" id="mo12-w4">frente</span></div>
+    <div class="mo12-l" id="mo12-L2"><span class="lq-w" id="mo12-w5">com</span> <span class="lq-w lq-g" id="mo12-w6">tecnologia,</span></div>
+    <div class="mo12-l" id="mo12-L3"><span class="lq-w" id="mo12-w7">com</span> <span class="lq-w lq-g" id="mo12-w8">estratégia,</span></div>
+    <div class="mo12-l" id="mo12-L4"><span class="lq-w" id="mo12-w9">2027</span> <span class="lq-w lq-g" id="mo12-w10">lucrativo</span></div>
+  </div>
+  
+</div>
+</markup>
+<script>
+const S0 = 57.467, T = t => t - S0, OP = 0.16;
+tl.set("#mo12-c", { transformOrigin: "540px 900px" }, 0);
+tl.fromTo("#mo12-c", { scale: 1.06 }, { scale: 1, duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo12-w1", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(57.5));
+tl.fromTo("#mo12-w2", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(57.7));
+tl.fromTo("#mo12-w3", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(57.9));
+tl.fromTo("#mo12-w4", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(58.1));
+tl.fromTo("#mo12-w5", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(58.3));
+tl.set("#mo12-w6", { transformOrigin: "50% 60%" }, T(58.5));
+tl.fromTo("#mo12-w6", { opacity: OP, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(58.5));
+tl.fromTo("#mo12-w7", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(59.1));
+tl.set("#mo12-w8", { transformOrigin: "50% 60%" }, T(59.15));
+tl.fromTo("#mo12-w8", { opacity: OP, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(59.15));
+tl.fromTo("#mo12-w9", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(60.4));
+tl.set("#mo12-w10", { transformOrigin: "50% 60%" }, T(62.0));
+tl.fromTo("#mo12-w10", { opacity: OP, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(62.0));
+
+</script>

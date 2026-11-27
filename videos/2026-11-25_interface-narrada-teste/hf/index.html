@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0150F0; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Creato", sans-serif; }
+.abs { position: absolute; }
+.full { position: absolute; inset: 0; }
+.cena { position: absolute; inset: 0; opacity: 0; transform-origin: 50% 45%; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 45%; }
+.w { display: inline-block; opacity: 0; }
+
+/* fundos */
+#bgAzul { background: radial-gradient(120% 80% at 50% 30%, #2A6CFA 0%, #0150F0 45%, #0838B8 100%); }
+#bgClaro { opacity: 0; background: radial-gradient(90% 60% at 50% 45%, #FFFFFF 0%, #EEF3FC 60%, #DDE6F7 100%); }
+.bola { position: absolute; border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(255,255,255,0.16), rgba(255,255,255,0.03) 70%); }
+.anel { position: absolute; border-radius: 50%; border: 2px solid rgba(1,80,240,0.07); }
+.vinheta { position: absolute; inset: 0; box-shadow: inset 0 0 220px rgba(0,20,80,0.35); }
+
+/* tipografia em dois níveis */
+.linha { position: absolute; left: 60px; right: 60px; text-align: center; white-space: nowrap; }
+.peq { font-weight: 400; font-size: 48px; letter-spacing: -0.01em; }
+.gra { font-weight: 800; font-size: 116px; letter-spacing: -0.035em; line-height: 1.0; }
+.med { font-weight: 700; font-size: 66px; letter-spacing: -0.03em; }
+.sobreAzul { color: #FFFFFF; }
+.sobreAzul.peq { color: rgba(255,255,255,0.86); }
+.dAzul { color: #B9CEFF; }
+.sobreClaro { color: #0B1B3F; }
+.sobreClaro.peq { color: #3A4766; }
+.dClaro { color: #0150F0; }
+
+/* vidro sobre azul (cor sólida translúcida, sem backdrop-filter) */
+.vidro { background: linear-gradient(160deg, rgba(255,255,255,0.24), rgba(255,255,255,0.10)); border: 2px solid rgba(255,255,255,0.38);
+  box-shadow: 0 18px 40px rgba(0,25,90,0.28), inset 0 1px 0 rgba(255,255,255,0.4); }
+.ico { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.pilula { position: absolute; left: 50%; top: 280px; transform: translateX(-50%); padding: 12px 30px; border-radius: 40px;
+  font-weight: 500; font-size: 30px; color: #fff; white-space: nowrap; opacity: 0; }
+.flut { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; opacity: 0; }
+
+/* celular */
+#cel { left: 250px; top: 730px; width: 580px; height: 1320px; border-radius: 96px; border: 7px solid rgba(255,255,255,0.9);
+  background: linear-gradient(180deg, #2563F6 0%, #0A44D0 60%, #0838B8 100%); box-shadow: 0 40px 90px rgba(0,20,90,0.45); opacity: 0; }
+#cel .notch { position: absolute; left: 50%; top: 26px; width: 170px; height: 46px; border-radius: 30px; background: #061F6B; transform: translateX(-50%); }
+#cel .perfil { position: absolute; left: 50px; top: 110px; display: flex; align-items: center; gap: 18px; color: rgba(255,255,255,0.9); font-weight: 700; font-size: 30px; }
+#cel .av { width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(135deg, #fff, #B9CEFF); }
+.post { position: absolute; left: 150px; width: 520px; height: 86px; border-radius: 26px; display: flex; align-items: center; gap: 20px;
+  padding: 0 26px; color: #fff; font-weight: 500; font-size: 32px; opacity: 0; background: linear-gradient(160deg, #4F88FB, #2C68F5) !important; }
+.post .ic { width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; }
+.post .n { margin-left: auto; display: flex; align-items: center; gap: 8px; opacity: 0.85; }
+.notif { position: absolute; left: 290px; top: 1122px; width: 600px; height: 124px; border-radius: 34px; background: #FFFFFF;
+  display: flex; align-items: center; gap: 24px; padding: 0 30px; box-shadow: 0 30px 70px rgba(0,20,90,0.40); opacity: 0; }
+.notif .ic { width: 80px; height: 80px; border-radius: 22px; background: #E8EEFD; color: #0150F0; display: flex; align-items: center; justify-content: center; }
+.notif .t1 { font-weight: 700; font-size: 34px; color: #0B1B3F; }
+.notif .t2 { font-weight: 400; font-size: 28px; color: #5A6788; margin-top: 4px; }
+.notif .zero { margin-left: auto; font-weight: 800; font-size: 64px; color: #0150F0; }
+
+/* card branco (cena 2) */
+.chip { position: absolute; left: 50%; top: 660px; transform: translateX(-50%); display: flex; align-items: center; gap: 16px; padding: 16px 32px 16px 18px;
+  border-radius: 50px; background: #fff; box-shadow: 0 14px 34px rgba(1,80,240,0.16); font-weight: 500; font-size: 30px; color: #3A4766; white-space: nowrap; opacity: 0; }
+.chip .ic { width: 52px; height: 52px; border-radius: 50%; background: #E8EEFD; color: #0150F0; display: flex; align-items: center; justify-content: center; }
+#card { left: 160px; top: 780px; width: 760px; height: 500px; border-radius: 44px; background: #FFFFFF;
+  box-shadow: 0 40px 80px rgba(1,60,180,0.20), 0 2px 0 rgba(255,255,255,1) inset; opacity: 0; }
+#card .topo { position: absolute; left: 46px; right: 46px; top: 42px; display: flex; align-items: center; gap: 18px; font-weight: 700; font-size: 30px; color: #0B1B3F; }
+.tile { border-radius: 22px; background: linear-gradient(150deg, #2A6CFA, #0150F0 60%, #0838B8); position: relative; }
+.tile .m { position: absolute; inset: 12%; background: #fff; -webkit-mask: url("assets/logo.png") center / contain no-repeat; mask: url("assets/logo.png") center / contain no-repeat; }
+#card .agora { margin-left: auto; font-weight: 500; font-size: 28px; color: #0150F0; background: #E8EEFD; padding: 8px 20px; border-radius: 30px; }
+#card .tit { position: absolute; left: 46px; top: 150px; font-weight: 800; font-size: 50px; letter-spacing: -0.02em; color: #0B1B3F; }
+#card .sub { position: absolute; left: 46px; top: 222px; font-weight: 400; font-size: 32px; color: #5A6788; }
+#card .quando { position: absolute; left: 46px; top: 284px; display: flex; align-items: center; gap: 14px; font-weight: 500; font-size: 32px; color: #0B1B3F; }
+#card .quando .ic { color: #0150F0; }
+.bt { position: absolute; top: 364px; height: 96px; width: 320px; border-radius: 26px; display: flex; align-items: center; justify-content: center; gap: 12px; font-weight: 700; font-size: 32px; }
+#btVer { left: 46px; background: #EEF2FA; color: #3A4766; }
+#btOk { left: 394px; background: #0150F0; color: #fff; overflow: hidden; }
+#btOk .verde { position: absolute; inset: 0; background: #16A34A; opacity: 0; display: flex; align-items: center; justify-content: center; gap: 12px; }
+
+/* toque (cursor) */
+.toque { position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%; background: rgba(255,255,255,0.92);
+  border: 3px solid rgba(11,27,63,0.15); box-shadow: 0 10px 30px rgba(0,20,90,0.30); opacity: 0; }
+.onda { position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%; border: 4px solid rgba(255,255,255,0.9); opacity: 0; }
+.ondaAzul { border-color: rgba(1,80,240,0.6); }
+
+/* cena 3: hub */
+.peca { position: absolute; left: -125px; top: -110px; width: 250px; height: 220px; background: linear-gradient(160deg, #4F88FB, #2C68F5) !important; border-radius: 52px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; color: #fff; opacity: 0; }
+.peca span { font-weight: 700; font-size: 38px; }
+#hub { left: 440px; top: 840px; width: 200px; height: 200px; border-radius: 54px; background: #fff; opacity: 0;
+  box-shadow: 0 0 0 14px rgba(255,255,255,0.12), 0 40px 90px rgba(0,20,90,0.45); }
+#hub .m { position: absolute; inset: 16%; background: #0150F0; -webkit-mask: url("assets/logo.png") center / contain no-repeat; mask: url("assets/logo.png") center / contain no-repeat; }
+#rede { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+/* cena 4 */
+#logoFim { left: 405px; top: 430px; width: 270px; height: 270px; border-radius: 72px; opacity: 0; box-shadow: 0 40px 90px rgba(1,80,240,0.35); }
+#botao { left: 250px; top: 1110px; width: 580px; height: 124px; border-radius: 64px; background: linear-gradient(150deg, #2A6CFA, #0150F0 60%, #0838B8);
+  color: #fff; font-weight: 700; font-size: 42px; display: flex; align-items: center; justify-content: center; gap: 16px; opacity: 0;
+  box-shadow: 0 26px 60px rgba(1,80,240,0.40); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.483" data-width="1080" data-height="1920" data-motion-blur="on" data-motion-blur-tier="filter">
+
+  <!-- fundos -->
+  <div id="bgAzul" class="full">
+    <div id="bola1" class="bola" style="left:-260px; top:980px; width:900px; height:900px"></div>
+    <div id="bola2" class="bola" style="left:560px; top:-160px; width:720px; height:720px"></div>
+    <div class="vinheta"></div>
+  </div>
+  <div id="bgClaro" class="full">
+    <div id="aneis" class="full">
+      <div class="anel" style="left:140px; top:640px; width:800px; height:800px"></div>
+      <div class="anel" style="left:-60px; top:440px; width:1200px; height:1200px"></div>
+      <div class="anel" style="left:-260px; top:240px; width:1600px; height:1600px"></div>
+    </div>
+  </div>
+
+  <!-- ===== CENA 1 : dor ===== -->
+  <div id="s1" class="cena" style="opacity:1"><div class="cam" id="c1">
+    <div id="tag1" class="pilula vidro">para advogados</div>
+    <div id="f1" class="flut vidro" style="left:70px; top:360px; width:118px; height:118px">
+      <svg class="ico" width="54" height="54" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+    <div id="f2" class="flut vidro" style="left:900px; top:330px; width:86px; height:86px">
+      <svg class="ico" width="40" height="40" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+
+    <div class="linha gra sobreAzul" style="top:370px"><span class="w" id="a0">cansado</span></div>
+    <div class="linha peq sobreAzul" style="top:512px"><span class="w" id="a1">de</span> <span class="w" id="a2">postar</span> <span class="w" id="a3">todo</span> <span class="w" id="a4">dia…</span></div>
+    <div class="linha med sobreAzul" style="top:582px"><span class="w" id="a5">e</span> <span class="w" id="a6">o</span> <span class="w" id="a7">telefone</span> <span class="w dAzul" id="a8">não</span> <span class="w dAzul" id="a9">tocar?</span></div>
+
+    <div id="cel" class="abs"><div class="notch"></div></div>
+    <div id="p1" class="post vidro" style="top:820px"><div class="ic"><svg class="ico" width="30" height="30" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></div>post de segunda<div class="n"><svg class="ico" width="28" height="28" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>4</div></div>
+    <div id="p2" class="post vidro" style="top:918px"><div class="ic"><svg class="ico" width="30" height="30" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></div>post de terça<div class="n"><svg class="ico" width="28" height="28" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>2</div></div>
+    <div id="p3" class="post vidro" style="top:1016px"><div class="ic"><svg class="ico" width="30" height="30" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></div>post de quarta<div class="n"><svg class="ico" width="28" height="28" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>3</div></div>
+    <div id="notif" class="notif">
+      <div class="ic"><svg class="ico" width="40" height="40" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div><div class="t1">Ligações hoje</div><div class="t2">nenhum cliente novo</div></div><div class="zero">0</div>
+    </div>
+  </div></div>
+
+  <!-- ===== CENA 2 : virada ===== -->
+  <div id="s2" class="cena"><div class="cam" id="c2">
+    <div class="linha peq sobreClaro" style="top:300px"><span class="w" id="b0">a</span> <span class="w" id="b1" style="font-weight:700;color:#0150F0">Laquila</span> <span class="w" id="b2">transforma</span> <span class="w" id="b3">o</span> <span class="w" id="b4">seu</span> <span class="w" id="b5">Instagram</span></div>
+    <div class="linha gra sobreClaro" style="top:376px"><span class="w" id="b6">em</span> <span class="w dClaro" id="b7">consulta</span></div>
+    <div class="linha gra sobreClaro" style="top:494px"><span class="w dClaro" id="b8">marcada.</span></div>
+    <div id="chip" class="chip"><div class="ic"><svg class="ico" width="30" height="30" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg></div>12 comentários pedindo ajuda</div>
+    <div id="card" class="abs">
+      <div class="topo"><div class="tile" style="width:64px;height:64px;border-radius:18px"><div class="m"></div></div>Laquila · agenda<div class="agora">agora</div></div>
+      <div class="tit">Nova consulta marcada</div>
+      <div class="sub">Maria Souza · rescisão indireta</div>
+      <div class="quando"><svg class="ico" width="36" height="36" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>quinta-feira, 14h</div>
+      <div id="btVer" class="bt">ver conversa</div>
+      <div id="btOk" class="bt">confirmar<div class="verde"><svg class="ico" width="36" height="36" viewBox="0 0 24 24" style="stroke-width:2.6"><path d="M20 6 9 17l-5-5"/></svg>confirmada</div></div>
+    </div>
+    <div id="onda2" class="onda ondaAzul"></div>
+    <div id="toque2" class="toque"></div>
+  </div></div>
+
+  <!-- ===== CENA 3 : tudo num lugar ===== -->
+  <div id="s3" class="cena"><div class="cam" id="c3">
+    <div class="linha peq sobreAzul" style="top:300px"><span class="w" id="d0">conteúdo,</span> <span class="w" id="d1">anúncio</span> <span class="w" id="d2">e</span> <span class="w" id="d3">atendimento,</span></div>
+    <div class="linha gra sobreAzul" style="top:376px"><span class="w" id="d4">num</span> <span class="w dAzul" id="d5">lugar</span> <span class="w dAzul" id="d6">só.</span></div>
+    <svg id="rede" viewBox="0 0 1080 1920">
+      <circle id="orbita" cx="540" cy="940" r="260" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="3" stroke-dasharray="1634" stroke-dashoffset="1634"/>
+      <line id="l1" x1="540" y1="940" x2="315" y2="810" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-dasharray="260" stroke-dashoffset="260"/>
+      <line id="l2" x1="540" y1="940" x2="765" y2="810" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-dasharray="260" stroke-dashoffset="260"/>
+      <line id="l3" x1="540" y1="940" x2="540" y2="1180" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-dasharray="260" stroke-dashoffset="260"/>
+    </svg>
+    <div id="q1" class="peca vidro"><svg class="ico" width="76" height="76" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg><span>conteúdo</span></div>
+    <div id="q2" class="peca vidro"><svg class="ico" width="76" height="76" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>anúncio</span></div>
+    <div id="q3" class="peca vidro"><svg class="ico" width="76" height="76" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>atendimento</span></div>
+    <div id="hub" class="abs"><div class="m"></div></div>
+  </div></div>
+
+  <!-- ===== CENA 4 : marca + CTA ===== -->
+  <div id="s4" class="cena"><div class="cam" id="c4">
+    <div id="logoFim" class="abs tile"><div class="m"></div></div>
+    <div class="linha sobreClaro" style="top:740px; font-weight:800; font-size:150px; letter-spacing:-0.045em"><span class="w" id="e0">Laquila</span></div>
+    <div class="linha peq sobreClaro" style="top:960px"><span class="w" id="e1">clique</span> <span class="w" id="e2">e</span> <span class="w" id="e3" style="font-weight:700;color:#0150F0">agende</span> <span class="w" id="e4" style="font-weight:700;color:#0150F0">uma</span> <span class="w" id="e5" style="font-weight:700;color:#0150F0">conversa</span></div>
+    <div id="botao" class="abs">agendar conversa<svg class="ico" width="44" height="44" viewBox="0 0 24 24" style="stroke-width:2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div id="onda4" class="onda"></div>
+    <div id="toque4" class="toque"></div>
+  </div></div>
+</div>
+
+<script>
+(function () {
+  const tl = gsap.timeline({ paused: true });
+  const O = 0.3;           // atraso da narração no vídeo
+  const T = 14.483;
+  const F = 1 / 30;
+
+  // helpers ------------------------------------------------------------
+  function ft(sel, from, to, t) {
+    tl.fromTo(sel, from, Object.assign({ lazy: false, immediateRender: false }, to), t);
+  }
+  // palavra entra saindo do desfoque (4–6 quadros), na hora em que é falada
+  function palavra(id, tVoz) {
+    ft("#" + id, { opacity: 0, y: 16, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 6 * F, ease: "power2.out" }, tVoz + O - 0.04);
+  }
+  // objeto sobe de baixo com desfoque
+  function sobe(sel, t, dy, dur) {
+    ft(sel, { opacity: 0, y: dy || 120, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: dur || 0.45, ease: "expo.out" }, t);
+  }
+  // cena: deriva lenta + saída com zoom/desfoque
+  function cena(n, ini, fim, saida) {
+    if (n > 1) tl.set("#s" + n, { opacity: 1 }, ini);
+    tl.set("#c" + n, { transformOrigin: "50% 45%" }, ini);
+    ft("#c" + n, { scale: 1 }, { scale: 1.045, duration: fim - ini, ease: "none" }, ini);
+    if (saida) {
+      tl.set("#s" + n, { transformOrigin: "50% 45%" }, fim - 0.32);
+      ft("#s" + n, { scale: 1, opacity: 1, filter: "blur(0px)" },
+                   { scale: 1.16, opacity: 0, filter: "blur(26px)", duration: 0.32, ease: "power2.in" }, fim - 0.32);
+    }
+  }
+  function fundo(claro, t) {
+    ft("#bgClaro", { opacity: claro ? 0 : 1 }, { opacity: claro ? 1 : 0, duration: 0.22, ease: "power1.inOut" }, t);
+  }
+  function toque(id, onda, x0, y0, x1, y1, tIn, tClick) {
+    ft(id, { opacity: 0, x: x0, y: y0, scale: 1.3 }, { opacity: 1, x: x0, y: y0, scale: 1, duration: 0.18, ease: "power2.out" }, tIn);
+    ft(id, { x: x0, y: y0 }, { x: x1, y: y1, duration: tClick - tIn - 0.26, ease: "power3.inOut" }, tIn + 0.14);
+    ft(id, { scale: 1 }, { scale: 0.78, duration: 0.08, ease: "power2.out" }, tClick);
+    ft(id, { scale: 0.78 }, { scale: 1, duration: 0.18, ease: "power2.out" }, tClick + 0.08);
+    tl.set(onda, { x: x1, y: y1 }, tClick);
+    ft(onda, { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 2.6, duration: 0.5, ease: "power2.out" }, tClick + 0.02);
+  }
+
+  // fundo vivo
+  ft("#bola1", { x: 0, y: 0 }, { x: 90, y: -140, duration: T, ease: "none" }, 0);
+  ft("#bola2", { x: 0, y: 0 }, { x: -70, y: 120, duration: T, ease: "none" }, 0);
+  tl.set("#aneis", { transformOrigin: "50% 54%" }, 0);
+  ft("#aneis", { scale: 0.92 }, { scale: 1.08, duration: T, ease: "none" }, 0);
+
+  // ===== CENA 1 (0 – 3.55) =====
+  cena(1, 0, 3.55, true);
+  ft("#tag1", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.05);
+  ft("#f1", { opacity: 0, scale: 0.5, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.6)" }, 0.15);
+  ft("#f2", { opacity: 0, scale: 0.5, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.6)" }, 0.28);
+  ft("#f1", { y: 0 }, { y: -26, duration: 3.1, ease: "sine.inOut" }, 0.6);
+  ft("#f2", { y: 0 }, { y: 22, duration: 3.1, ease: "sine.inOut" }, 0.6);
+  [["a0",0.0],["a1",0.453],["a2",0.546],["a3",0.801],["a4",1.01],["a5",1.672],["a6",1.788],["a7",1.834],["a8",2.171],["a9",2.287]].forEach(p => palavra(p[0], p[1]));
+  sobe("#cel", 0.55, 520, 0.6);
+  [["#p1",1.08],["#p2",1.26],["#p3",1.44]].forEach(p =>
+    ft(p[0], { opacity: 0, x: -90, filter: "blur(12px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, p[1]));
+  ft("#notif", { opacity: 0, y: 70, scale: 0.92, filter: "blur(14px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 2.12);
+  ft("#notif", { x: 0 }, { keyframes: { x: [0, -14, 12, -8, 5, 0] }, duration: 0.36, ease: "none" }, 2.6);
+
+  // ===== CENA 2 (3.5 – 6.5) =====
+  fundo(true, 3.3);
+  cena(2, 3.5, 6.5, true);
+  [["b0",3.228],["b1",3.332],["b2",3.646],["b3",3.959],["b4",4.017],["b5",4.122],["b6",4.528],["b7",4.644],["b8",5.027]].forEach(p => palavra(p[0], p[1]));
+  ft("#chip", { opacity: 0, y: 30, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 4.42);
+  sobe("#card", 4.92, 160, 0.55);
+  toque("#toque2", "#onda2", 900, 1560, 714, 1192, 5.3, 5.9);
+  ft("#btOk", { scale: 1 }, { scale: 0.95, duration: 0.08, ease: "power2.out" }, 5.9);
+  ft("#btOk", { scale: 0.95 }, { scale: 1, duration: 0.2, ease: "back.out(2)" }, 5.98);
+  ft("#btOk .verde", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 5.94);
+  ft("#toque2", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none" }, 6.12);
+
+  // ===== CENA 3 (6.5 – 9.85) =====
+  fundo(false, 6.3);
+  cena(3, 6.5, 9.85, true);
+  [["d0",6.304],["d1",7.198],["d2",7.709],["d3",7.814],["d4",8.348],["d5",8.464],["d6",8.719]].forEach(p => palavra(p[0], p[1]));
+  const pecas = [["#q1", 300, 660, 315, 810, 6.304], ["#q2", 780, 720, 765, 810, 7.198], ["#q3", 650, 1150, 540, 1180, 7.814]];
+  pecas.forEach(p => {
+    ft(p[0], { opacity: 0, x: p[1], y: p[2] + 90, scale: 0.7, filter: "blur(14px)" },
+             { opacity: 1, x: p[1], y: p[2], scale: 1, filter: "blur(0px)", duration: 0.42, ease: "back.out(1.4)", }, p[5] + O - 0.04);
+    ft(p[0], { x: p[1], y: p[2], scale: 1 }, { x: p[3], y: p[4], scale: 0.74, duration: 0.5, ease: "expo.inOut" }, 8.348 + O);
+  });
+  ft("#hub", { opacity: 0, scale: 0.4, filter: "blur(16px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.7)" }, 8.348 + O + 0.18);
+  ft("#orbita", { attr: { "stroke-dashoffset": 1634 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.7, ease: "power2.out" }, 8.348 + O + 0.2);
+  ["#l1", "#l2", "#l3"].forEach((l, i) => ft(l, { attr: { "stroke-dashoffset": 260 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.35, ease: "power2.out" }, 8.348 + O + 0.38 + i * 0.05));
+
+  // ===== CENA 4 (9.85 – fim) =====
+  fundo(true, 9.65);
+  cena(4, 9.85, T, false);
+  ft("#logoFim", { opacity: 0, scale: 0.5, y: 40, filter: "blur(16px)" }, { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "back.out(1.6)" }, 9.613 + O - 0.12);
+  palavra("e0", 9.613 + 0.06);
+  [["e1",10.995],["e2",11.494],["e3",11.622],["e4",11.912],["e5",12.04]].forEach(p => palavra(p[0], p[1]));
+  sobe("#botao", 10.995 + O, 90, 0.5);
+  toque("#toque4", "#onda4", 880, 1560, 540, 1172, 11.75, 12.55);
+  ft("#botao", { scale: 1 }, { scale: 0.95, duration: 0.08, ease: "power2.out" }, 12.55);
+  ft("#botao", { scale: 0.95 }, { scale: 1, duration: 0.24, ease: "back.out(2)" }, 12.63);
+  ft("#toque4", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "none" }, 13.3);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

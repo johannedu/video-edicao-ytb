@@ -1,0 +1,44 @@
+<style>
+/* palco 1: logos reais Meta e Google; gangorra OFERTA × DEMANDA; em "menos pessoas anunciando" a oferta sobe (fica leve) */
+#mo03-cd { position: absolute; left: 50%; top: 1080px; width: 860px; height: 250px; margin-left: -430px; opacity: 0; }
+.mo03-lg { position: absolute; top: 22px; height: 64px; display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 36px; color: #111; opacity: 0; }
+.mo03-lg img { height: 56px; width: auto; }
+#mo03-m { left: 40px; }
+#mo03-g { left: 330px; }
+#mo03-lei { position: absolute; right: 36px; top: 34px; font-weight: 700; font-size: 28px; color: #8A93A6; opacity: 0; }
+#mo03-gg { position: absolute; left: 130px; top: 112px; width: 600px; height: 120px; opacity: 0; }
+#mo03-base { position: absolute; left: 270px; top: 70px; width: 0; height: 0; border-left: 30px solid transparent; border-right: 30px solid transparent; border-bottom: 46px solid #111; }
+#mo03-bar { position: absolute; left: 0; top: 60px; width: 600px; height: 12px; border-radius: 6px; background: #111; transform-origin: 300px 6px; }
+.mo03-pe { position: absolute; top: -52px; height: 56px; padding: 0 22px; border-radius: 999px; display: flex; align-items: center; font-weight: 800; font-size: 30px; letter-spacing: 0.06em; }
+#mo03-of { left: 0; border: 3px solid #0150F0; color: #0150F0; background: #fff; }
+#mo03-de { right: 0; background: #0150F0; color: #fff; }
+</style>
+<markup>
+<div id="mo03-cd" class="lq-card">
+  <div class="mo03-lg" id="mo03-m"><img src="assets/img/a01_meta.svg"><span>Meta</span></div>
+  <div class="mo03-lg" id="mo03-g"><img src="assets/img/a02_google.svg"><span>Google</span></div>
+  <div id="mo03-lei">oferta e demanda</div>
+  <div id="mo03-gg">
+    <div id="mo03-base"></div>
+    <div id="mo03-bar">
+      <div class="mo03-pe" id="mo03-of">OFERTA</div>
+      <div class="mo03-pe" id="mo03-de">DEMANDA</div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+const S0 = 9.533, T = t => t - S0;
+tl.fromTo("#mo03-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, 0.05);
+// "Meta" · "Google": os logos entram na palavra
+tl.fromTo("#mo03-m", { y: 20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, T(9.8));
+tl.fromTo("#mo03-g", { y: 20, scale: 0.6, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2)" }, T(10.5));
+// "oferta": a gangorra aparece equilibrada
+tl.fromTo("#mo03-gg", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(11.3));
+tl.fromTo("#mo03-lei", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, T(11.4));
+tl.fromTo("#mo03-de", { scale: 1 }, { scale: 1.1, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, T(11.8));
+// "menos pessoas anunciando": a oferta fica leve e sobe; a demanda pesa
+tl.fromTo("#mo03-bar", { rotation: 0 }, { rotation: 9, duration: 0.5, ease: "back.out(1.6)" }, T(12.8));
+tl.fromTo("#mo03-of", { opacity: 1 }, { opacity: 0.55, duration: 0.3, ease: "power2.out", immediateRender: false }, T(13.1));
+tl.fromTo("#mo03-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+</script>

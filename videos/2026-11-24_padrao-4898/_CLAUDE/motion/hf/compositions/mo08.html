@@ -1,0 +1,80 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+/* palco 1: card "Advogado no controle" com checklist que acende na fala */
+#mo08-cd { position: absolute; left: 50%; top: 1085px; width: 860px; height: 214px; margin-left: -430px; opacity: 0; }
+#mo08-av { position: absolute; left: 36px; top: 26px; width: 76px; height: 76px; border-radius: 50%; background: #E8EEFD; overflow: hidden; }
+#mo08-av::before { content: ""; position: absolute; left: 24px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: #0150F0; }
+#mo08-av::after { content: ""; position: absolute; left: 12px; top: 44px; width: 52px; height: 40px; border-radius: 26px 26px 0 0; background: #0150F0; }
+#mo08-tit { position: absolute; left: 132px; top: 30px; font-weight: 800; font-size: 40px; color: #111; }
+#mo08-sub { position: absolute; left: 132px; top: 80px; font-weight: 600; font-size: 28px; color: #8A93A6; }
+.mo08-pl { position: absolute; top: 124px; height: 66px; border-radius: 20px; background: #F5F3EE; display: flex; align-items: center; gap: 12px; padding: 0 16px; font-weight: 800; font-size: 30px; color: #111; opacity: 0; white-space: nowrap; }
+.mo08-pl .ok { width: 44px; height: 44px; border-radius: 50%; background: #0150F0; display: flex; align-items: center; justify-content: center; flex: none; opacity: 0; }
+.mo08-pl .ok svg { width: 28px; height: 28px; }
+  </style>
+  <div id="root" data-composition-id="mo08" data-width="1080" data-height="1920">
+    <div id="mo08-cena" class="clip" data-start="0" data-duration="6.634" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo08-cd" class="lq-card">
+  <div id="mo08-av"></div>
+  <div id="mo08-tit">Advogado no controle</div>
+  <div id="mo08-sub">a IA auxilia, você decide</div>
+  <div class="mo08-pl" id="mo08-p1" style="left:36px;width:252px"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>acompanhar</span></div><div class="mo08-pl" id="mo08-p2" style="left:304px;width:252px"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>estar junto</span></div><div class="mo08-pl" id="mo08-p3" style="left:572px;width:252px"><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>a decisão</span></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.634;
+const S0 = 34.133, T = t => t - S0;
+tl.fromTo("#mo08-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, T(35.4));
+tl.fromTo("#mo08-p1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(36.9));
+tl.set("#mo08-p1 .ok", { transformOrigin: "50% 50%" }, T(36.9) + 0.08);
+tl.fromTo("#mo08-p1 .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, T(36.9) + 0.08);
+tl.fromTo("#mo08-p2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(38.3));
+tl.set("#mo08-p2 .ok", { transformOrigin: "50% 50%" }, T(38.3) + 0.08);
+tl.fromTo("#mo08-p2 .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, T(38.3) + 0.08);
+tl.fromTo("#mo08-p3", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, T(40.1));
+tl.set("#mo08-p3 .ok", { transformOrigin: "50% 50%" }, T(40.1) + 0.08);
+tl.fromTo("#mo08-p3 .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, T(40.1) + 0.08);
+tl.fromTo("#mo08-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+    window.__timelines["mo08"] = tl;
+  </script>
+</template>

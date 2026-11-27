@@ -1,0 +1,26 @@
+<style>
+/* ênfase sobre o apresentador desfocado (o desfoque é do montar.py) */
+#mo09-c { position: absolute; left: 40px; right: 40px; top: 560px; text-align: center; color: #fff; font-weight: 800;
+  text-shadow: 0 0 30px rgba(12,32,90,.6), 0 4px 18px rgba(12,32,90,.5); }
+.mo09-l { font-size: 96px; line-height: 1.15; opacity: 0; }
+.mo09-l .lq-g { font-size: 140px; padding: 0 0.1em; }
+#mo09-c .lq-w { opacity: 0.3; }
+</style>
+<markup>
+<div id="mo09-c">
+    <div class="mo09-l" id="mo09-L1"><span class="lq-w" id="mo09-w1">Mesmo</span> <span class="lq-w" id="mo09-w2">no</span> <span class="lq-w lq-g" id="mo09-w3">recesso</span></div>
+    <div class="mo09-l" id="mo09-L2"><span class="lq-w" id="mo09-w4">grandes</span> <span class="lq-w lq-g" id="mo09-w5">oportunidades</span></div>
+</div>
+</markup>
+<script>
+const S0 = 42.867, T = t => t - S0, OP = 0.3;
+tl.fromTo("#mo09-L1", { y: 30, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.08);
+tl.fromTo("#mo09-L2", { y: 30, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, T(46.6) - 0.12);
+tl.fromTo("#mo09-w1", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(44.1));
+tl.fromTo("#mo09-w2", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(44.4));
+tl.set("#mo09-w3", { transformOrigin: "50% 60%" }, T(44.6));
+tl.fromTo("#mo09-w3", { opacity: OP, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(44.6));
+tl.fromTo("#mo09-w4", { opacity: OP, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, T(46.6));
+tl.set("#mo09-w5", { transformOrigin: "50% 60%" }, T(46.9));
+tl.fromTo("#mo09-w5", { opacity: OP, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, T(46.9));
+</script>

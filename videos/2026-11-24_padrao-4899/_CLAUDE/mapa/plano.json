@@ -1,0 +1,368 @@
+{
+ "gancho_fim": 4.1,
+ "tipo": "anúncio (CTA: clicar em qualquer lugar da tela e falar com um especialista)",
+ "fechamento_inicio": 57.3,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.1,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Card DEZEMBRO: 'mês ruim para anúncio?'; em 'não' a palavra 'ruim' é riscada em azul",
+   "gatilhos": [
+    {
+     "palavra": "dezembro",
+     "tempo": 1.8
+    },
+    {
+     "palavra": "não",
+     "tempo": 2.5
+    },
+    {
+     "palavra": "ruim",
+     "tempo": 3.2
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {
+    "durante": "rosto sobe 50 px por causa do card"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.1,
+   "fim": 11.5,
+   "palco": 2,
+   "painel": "off-white",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel off-white: gangorra OFERTA × DEMANDA; poucos anúncios; em 'custo menor' etiqueta de custo por resultado cai (R$ 48 → R$ 19, números ilustrativos)",
+   "gatilhos": [
+    {
+     "palavra": "oferta",
+     "tempo": 5.4
+    },
+    {
+     "palavra": "demanda",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "poucas",
+     "tempo": 6.6
+    },
+    {
+     "palavra": "resultado",
+     "tempo": 10.1
+    },
+    {
+     "palavra": "menor",
+     "tempo": 11.1
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 11.5,
+   "fim": 15.667,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Card azul com logo Laquila em 'Laquila'; depois chip ESTRATÉGIA DE CAMPANHAS",
+   "gatilhos": [
+    {
+     "palavra": "Laquila",
+     "tempo": 12.5
+    },
+    {
+     "palavra": "estratégia",
+     "tempo": 14.4
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 15.667,
+   "fim": 25.733,
+   "palco": 2,
+   "painel": "azul",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: leads caem no funil; 'IA' em Garamond; etapas com ✓: Fechamento · Documentos · Entrevista · Pasta · Peça pronta",
+   "gatilhos": [
+    {
+     "palavra": "leads",
+     "tempo": 17.3
+    },
+    {
+     "palavra": "IA",
+     "tempo": 19.5
+    },
+    {
+     "palavra": "fechamento",
+     "tempo": 20.3
+    },
+    {
+     "palavra": "documentos",
+     "tempo": 21.9
+    },
+    {
+     "palavra": "entrevistas",
+     "tempo": 22.4
+    },
+    {
+     "palavra": "pasta",
+     "tempo": 23.9
+    },
+    {
+     "palavra": "peça",
+     "tempo": 25.0
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 25.733,
+   "fim": 29.6,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Card 'Advogado': ✓ acompanhado · responsável: você",
+   "gatilhos": [
+    {
+     "palavra": "acompanhado",
+     "tempo": 26.9
+    },
+    {
+     "palavra": "responsável",
+     "tempo": 28.5
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 29.6,
+   "fim": 34.267,
+   "palco": 3,
+   "painel": "off-white",
+   "legenda": "some",
+   "ideia": "Tela off-white: 'A IA é apenas um *auxiliar*' + escudo ✓ ÉTICA em 'ética'",
+   "gatilhos": [
+    {
+     "palavra": "IA",
+     "tempo": 29.7
+    },
+    {
+     "palavra": "auxiliar",
+     "tempo": 30.3
+    },
+    {
+     "palavra": "ética",
+     "tempo": 32.8
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo07",
+   "inicio": 34.267,
+   "fim": 37.4,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Gráfico: linha reta que dispara em 'render muito mais'",
+   "gatilhos": [
+    {
+     "palavra": "render",
+     "tempo": 36.2
+    },
+    {
+     "palavra": "mais",
+     "tempo": 37.0
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 37.4,
+   "fim": 42.533,
+   "palco": 2,
+   "painel": "off-white",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel off-white: grade de 30 cadeiras aparece em '30'; no 2º '30 cadeiras' elas se juntam num chip azul IA; rótulo 'Laquila Advogados'",
+   "gatilhos": [
+    {
+     "palavra": "substituída",
+     "tempo": 38.3
+    },
+    {
+     "palavra": "30",
+     "tempo": 39.0
+    },
+    {
+     "palavra": "30",
+     "tempo": 40.1
+    },
+    {
+     "palavra": "Laquila",
+     "tempo": 41.6
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 42.533,
+   "fim": 47.967,
+   "palco": "enfase",
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Ênfase desfocada: 'Supervisionando a *IA*' / 'esse nível de resultado'",
+   "gatilhos": [
+    {
+     "palavra": "supervisionar",
+     "tempo": 43.8
+    },
+    {
+     "palavra": "IA",
+     "tempo": 44.8
+    },
+    {
+     "palavra": "resultado",
+     "tempo": 45.8
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo10",
+   "inicio": 47.967,
+   "fim": 54.233,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "Fileira de ícones estilo app que se completa: pé no freio · família · viagem; em 'parem' um ▶ 'continua rodando'",
+   "gatilhos": [
+    {
+     "palavra": "pé",
+     "tempo": 49.7
+    },
+    {
+     "palavra": "família",
+     "tempo": 51.5
+    },
+    {
+     "palavra": "viajando",
+     "tempo": 52.0
+    },
+    {
+     "palavra": "parem",
+     "tempo": 53.9
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo11",
+   "inicio": 54.233,
+   "fim": 57.3,
+   "palco": 3,
+   "painel": "azul",
+   "legenda": "some",
+   "ideia": "Tela azul: 'Nós temos a *solução*' e kicker 'CLIQUE EM QUALQUER LUGAR DA TELA' com um dedo que toca",
+   "gatilhos": [
+    {
+     "palavra": "solução",
+     "tempo": 54.7
+    },
+    {
+     "palavra": "clicar",
+     "tempo": 56.0
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo12",
+   "inicio": 57.3,
+   "fim": 65.033,
+   "palco": 1,
+   "painel": null,
+   "legenda": "normal",
+   "ideia": "CTA: botão 'Falar com especialista →' tocado; em 'melhor ano' chip 2027; logo Laquila pequeno no topo no fim",
+   "gatilhos": [
+    {
+     "palavra": "falar",
+     "tempo": 57.4
+    },
+    {
+     "palavra": "especialistas",
+     "tempo": 58.0
+    },
+    {
+     "palavra": "melhor",
+     "tempo": 61.5
+    },
+    {
+     "palavra": "Bora",
+     "tempo": 62.7
+    }
+   ],
+   "storyboard": "",
+   "saida": "seca no corte",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "padrao: alterna aberto/fechado nos cortes, punch nas ênfases"
+}

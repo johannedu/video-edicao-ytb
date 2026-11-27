@@ -1,0 +1,35 @@
+<style>
+/* palco 1: folha de dezembro sob a legenda; faixa azul do recesso cobre do dia 20 em diante */
+#mo01-cd { position: absolute; left: 50%; top: 1080px; width: 860px; height: 236px; margin-left: -430px; overflow: hidden; opacity: 0; }
+#mo01-mes { position: absolute; left: 40px; top: 22px; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; color: #0150F0; }
+#mo01-ano { position: absolute; right: 40px; top: 22px; font-weight: 700; font-size: 30px; color: #8A93A6; }
+#mo01-faixa { position: absolute; left: 470px; top: 76px; width: 420px; height: 84px; background: #0150F0; border-radius: 20px 0 0 20px; transform-origin: 0% 50%; transform: scaleX(0); }
+#mo01-dias { position: absolute; left: 40px; top: 76px; height: 84px; display: flex; }
+.mo01-d { width: 86px; height: 84px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 40px; color: #111; }
+#mo01-per { position: absolute; left: 40px; top: 178px; font-weight: 600; font-size: 28px; color: #8A93A6; opacity: 0; }
+#mo01-lab { position: absolute; left: 470px; top: 174px; font-weight: 800; font-size: 32px; letter-spacing: 0.05em; color: #0150F0; opacity: 0; }
+</style>
+<markup>
+<div id="mo01-cd" class="lq-card">
+  <div id="mo01-mes">DEZEMBRO</div><div id="mo01-ano">2026</div>
+  <div id="mo01-faixa"></div>
+  <div id="mo01-dias">
+    <div class="mo01-d">15</div><div class="mo01-d">16</div><div class="mo01-d">17</div><div class="mo01-d">18</div><div class="mo01-d">19</div>
+    <div class="mo01-d mo01-r">20</div><div class="mo01-d mo01-r">21</div><div class="mo01-d mo01-r">22</div><div class="mo01-d mo01-r">23</div>
+  </div>
+  <div id="mo01-per">20/12 → 20/01</div>
+  <div id="mo01-lab">RECESSO FORENSE</div>
+</div>
+</markup>
+<script>
+// a folha de dezembro chega seca sob a legenda
+tl.fromTo("#mo01-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, 0.05);
+// "recesso" (1,0): a faixa azul varre do dia 20 até a borda; os dias ficam brancos
+tl.fromTo("#mo01-faixa", { scaleX: 0 }, { scaleX: 1, duration: 0.32, ease: "expo.out" }, 0.95);
+tl.fromTo(".mo01-r", { color: "#111111" }, { color: "#ffffff", duration: 0.12, ease: "power2.out", stagger: 0.04 }, 0.97);
+// "forense" (1,4): o rótulo e o período entram
+tl.fromTo("#mo01-lab", { x: -20, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 1.35);
+tl.fromTo("#mo01-per", { x: -20, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 1.42);
+// saída seca no corte
+tl.fromTo("#mo01-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+</script>
