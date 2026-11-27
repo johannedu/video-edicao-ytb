@@ -235,3 +235,40 @@ export const Estante: React.FC<Base> = (b) => {
     </G>
   );
 };
+
+// ---------- peças do vídeo da gestante ----------
+/** escudo de proteção: bolha azul translúcida em volta de alguém (k: 0 → 1 cresce com pop) */
+export const Escudo: React.FC<Base & {k?: number; raio?: number; cor?: string}> = ({k = 1, raio = 1.2, cor = '#4FA3FF', ...b}) => {
+  const m = useMemo(() => new THREE.MeshStandardMaterial({color: cor, transparent: true, opacity: 0.22, flatShading: true, roughness: 0.4, depthWrite: false}), [cor]);
+  const anel = useMemo(() => new THREE.MeshStandardMaterial({color: cor, emissive: new THREE.Color(cor), emissiveIntensity: 0.5, flatShading: true}), [cor]);
+  if (k <= 0.001) return null;
+  return (
+    <G {...b}>
+      <group scale={k}>
+        <mesh position={[0, raio * 0.75, 0]} material={m}><icosahedronGeometry args={[raio, 1]} /></mesh>
+        <mesh position={[0, 0.03, 0]} rotation-x={-Math.PI / 2} material={anel}><ringGeometry args={[raio * 0.92, raio * 1.02, 16]} /></mesh>
+      </group>
+    </G>
+  );
+};
+/** berço de grade (bebê dentro: use <Bebe /> do Boneco) */
+export const Berco: React.FC<Base & {cor?: string}> = ({cor = '#F1EADA', ...b}) => (
+  <G {...b}>
+    <Caixa p={[0, 0.45, 0]} s={[1.2, 0.08, 0.7]} cor={cor} />
+    <Caixa p={[0, 0.52, 0]} s={[1.1, 0.06, 0.6]} cor={'#BFE0F5'} sombra={false} />
+    {[-1, 1].map((l) => <Caixa key={'p' + l} p={[l * 0.58, 0.55, 0]} s={[0.06, 1.1, 0.7]} cor={cor} />)}
+    {[-1, 1].map((l) => <Caixa key={'c' + l} p={[0, 0.95, l * 0.33]} s={[1.2, 0.05, 0.05]} cor={cor} />)}
+    {Array.from({length: 9}, (_, i) => [-1, 1].map((l) => <Caixa key={i + 'g' + l} p={[-0.48 + i * 0.12, 0.72, l * 0.33]} s={[0.03, 0.46, 0.03]} cor={cor} sombra={false} />))}
+  </G>
+);
+/** pilha de notas de dinheiro (genérica, verde) que cresce com k */
+export const Notas: React.FC<Base & {k?: number; n?: number}> = ({k = 1, n = 8, ...b}) => (
+  <G {...b}>
+    {Array.from({length: Math.round(n * k)}, (_, i) => (
+      <group key={i} position={[(i % 2) * 0.05 - 0.02, 0.03 + i * 0.045, ((i * 37) % 5) * 0.01]} rotation={[0, ((i * 53) % 20 - 10) * 0.01, 0]}>
+        <Caixa p={[0, 0, 0]} s={[0.6, 0.04, 0.3]} cor={'#4FB06D'} />
+        <Caixa p={[0, 0.021, 0]} s={[0.12, 0.004, 0.12]} cor={'#2E7D4A'} sombra={false} />
+      </group>
+    ))}
+  </G>
+);
