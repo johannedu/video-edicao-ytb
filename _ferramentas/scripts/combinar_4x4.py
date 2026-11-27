@@ -1,6 +1,6 @@
 """Monta uma combinação HOOK + BODY + CTA do lote 4x4 com música única, sons de emenda e −14 LUFS.
 
-Uso: python combinar_4x4.py <h> <b> <c> [--versao 01] [--musica_db -26] [--revisao]
+Uso: python combinar_4x4.py <h> <b> <c> [--versao 01] [--hook_v 02] [--musica_db -26] [--revisao]
 Lê:  entrega videos/24-11 LEVA RECESSO/HOOK h_v01.mp4, BODY b_v01.mp4, CTA c_v01.mp4 (finais aprovados, sem música),
      musicas/YTSave.to_YouTube_Media_i1ovX-WiC-M_Reprise-Class-Act_007_vbr.mp3, _ferramentas/sfx_catalogo.json (pico de cada som).
 Grava: videos/2026-11-24_4x4-combinacoes/Renders/H{h}-B{b}-C{c}_vNN.mp4 (1080×1920, 30 fps, −14 LUFS, TP −1).
@@ -20,10 +20,11 @@ ES = "Epidemic Sound"
 ap = argparse.ArgumentParser()
 ap.add_argument("h"); ap.add_argument("b"); ap.add_argument("c")
 ap.add_argument("--versao", default="01")
+ap.add_argument("--hook_v", default="01", help="versão do HOOK na entrega (02 = hook forte, 26/11)")
 ap.add_argument("--musica_db", type=float, default=-26.0, help="loudness alvo da música antes do abaixamento (LUFS)")
 a = ap.parse_args()
 
-pecas = [os.path.join(ENT, f"{n} {x}_v01.mp4") for n, x in (("HOOK", a.h), ("BODY", a.b), ("CTA", a.c))]
+pecas = [os.path.join(ENT, f"{n} {x}_v{v}.mp4") for n, x, v in (("HOOK", a.h, a.hook_v), ("BODY", a.b, "01"), ("CTA", a.c, "01"))]
 
 
 def frames(p):
