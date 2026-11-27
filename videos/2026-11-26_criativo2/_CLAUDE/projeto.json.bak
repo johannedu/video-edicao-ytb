@@ -1,0 +1,696 @@
+{
+  "projeto": "2026-11-26_criativo2",
+  "perfil": "minimalista",
+  "criado_em": "2026-11-26",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "nao_precisa",
+    "assets": "nao_precisa",
+    "motion": "nao_precisa",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "2be88ca4242c"
+    },
+    "legendas": {
+      "cortes": "84be9351479a",
+      "motions.itens": "97d170e1550e"
+    },
+    "camera": {
+      "cortes": "84be9351479a",
+      "motions.itens": "97d170e1550e"
+    },
+    "som": {
+      "cortes": "84be9351479a",
+      "motions.itens": "97d170e1550e",
+      "camera": "9e1f8371ec2e"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/criativo 2 c1.mp4",
+      "Brutos/criativo 2 c2.mp4",
+      "Brutos/criativo 2 c3.mp4",
+      "Brutos/criativo 2 c4.mp4",
+      "Brutos/criativo 2 c5.mp4"
+    ],
+    "normalizado": "_CLAUDE/midia/criativo2_cenas_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/criativo2_cenas_16k.wav"
+  },
+  "cortes": {
+    "versao": 2,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 0,
+        "fim": 3.5333,
+        "texto": "Caminhoneiro, não pule esse vídeo.",
+        "de": "w0001",
+        "ate": "w0005"
+      },
+      {
+        "id": "s002",
+        "inicio": 4.0,
+        "fim": 6.2,
+        "texto": "Quando foram as suas últimas férias de verdade?",
+        "de": "w0006",
+        "ate": "w0013"
+      },
+      {
+        "id": "s003",
+        "inicio": 6.3333,
+        "fim": 9.0667,
+        "texto": "Férias não é favor, é obrigação da empresa.",
+        "de": "w0014",
+        "ate": "w0021"
+      },
+      {
+        "id": "s004",
+        "inicio": 9.2333,
+        "fim": 13.0667,
+        "texto": "E quando ela não concede no prazo, esse período pode ser pago em dobro.",
+        "de": "w0022",
+        "ate": "w0035"
+      },
+      {
+        "id": "s005",
+        "inicio": 13.3,
+        "fim": 18.4333,
+        "texto": "Um período de férias com salário de três mil reais, somado o terço, dá quatro mil reais.",
+        "de": "w0036",
+        "ate": "w0052"
+      },
+      {
+        "id": "s006",
+        "inicio": 18.5,
+        "fim": 20.2667,
+        "texto": "São oito mil reais só de um ano.",
+        "de": "w0053",
+        "ate": "w0060"
+      },
+      {
+        "id": "s007",
+        "inicio": 20.8,
+        "fim": 23.9667,
+        "texto": "Dois anos sem férias e esse número dobra.",
+        "de": "w0061",
+        "ate": "w0068"
+      },
+      {
+        "id": "s008",
+        "inicio": 25.4333,
+        "fim": 32.2667,
+        "texto": "Se você, caminhoneiro, passou por isso ou conhece alguém que passou, fale com um dos nossos especialistas pelo link abaixo.",
+        "de": "w0069",
+        "ate": "w0088"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.48,
+      "ar": 0.14,
+      "limiar_db": -37.9
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "itens": [],
+    "plano": {
+      "segurar_fim": 0
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx02",
+        "tempo": 1.6197,
+        "arquivo": "click/click_47_tecla-01.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "hook: tecla em 'caminhoneiro'",
+        "inicio": 1.6197,
+        "ganho_db": -10.5,
+        "dur": 0.06
+      },
+      {
+        "id": "sfx03",
+        "tempo": 1.6197,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "hook: primeira palavra",
+        "inicio": 1.6197,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "id": "sfx04",
+        "tempo": 2.3397,
+        "arquivo": "click/click_48_tecla-02.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "hook: tecla em 'não'",
+        "inicio": 2.3397,
+        "ganho_db": 155.0,
+        "dur": 0.06
+      },
+      {
+        "id": "sfx05",
+        "tempo": 2.5397,
+        "arquivo": "click/click_49_tecla-03.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "hook: tecla em 'pule'",
+        "inicio": 2.5397,
+        "ganho_db": 155.0,
+        "dur": 0.09
+      },
+      {
+        "id": "sfx06",
+        "tempo": 2.7397,
+        "arquivo": "click/click_50_tecla-04.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "hook: tecla em 'esse'",
+        "inicio": 2.7397,
+        "ganho_db": 155.0,
+        "dur": 0.1
+      },
+      {
+        "id": "sfx07",
+        "tempo": 2.9997,
+        "arquivo": "click/click_51_tecla-05.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "hook: tecla em 'vídeo'",
+        "inicio": 2.9997,
+        "ganho_db": 155.0,
+        "dur": 0.1
+      },
+      {
+        "id": "sfx08",
+        "tempo": 4.8737,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "FÉRIAS dourado: pop",
+        "inicio": 4.8737,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx09",
+        "tempo": 4.8737,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": -4,
+        "evento": "FÉRIAS dourado: plim",
+        "inicio": 4.8737,
+        "ganho_db": -28.3,
+        "dur": 4.518
+      },
+      {
+        "id": "sfx10",
+        "tempo": 5.6667,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "troca de cena c1→c2: batida no flash",
+        "inicio": 5.6667,
+        "ganho_db": -11.9,
+        "dur": 0.823
+      },
+      {
+        "id": "sfx11",
+        "tempo": 5.6667,
+        "arquivo": "extras/extras_09_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "troca de cena c1→c2: estalo do flash",
+        "inicio": 5.6667,
+        "ganho_db": -22.1,
+        "dur": 0.343
+      },
+      {
+        "id": "sfx12",
+        "tempo": 5.7334,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "troca de cena c1→c2: whoosh com pico no corte",
+        "inicio": 5.4034,
+        "ganho_db": -13.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx13",
+        "tempo": 7.2597,
+        "arquivo": "extras/ES_Office Supplies, Rubber Stamp, Document 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "OBRIGAÇÃO dourado: carimbo",
+        "inicio": 7.2597,
+        "ganho_db": -1.9,
+        "dur": 0.205
+      },
+      {
+        "id": "sfx14",
+        "tempo": 11.8937,
+        "arquivo": "whoosh/whoosh_01_acute.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "'dobro' azul no alto: swish",
+        "inicio": 11.0537,
+        "ganho_db": -12.7,
+        "dur": 0.854
+      },
+      {
+        "id": "sfx15",
+        "tempo": 11.8937,
+        "arquivo": "pop/pop_03_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "'dobro' azul: pop",
+        "inicio": 11.8937,
+        "ganho_db": -4.2,
+        "dur": 0.589
+      },
+      {
+        "id": "sfx16",
+        "tempo": 12.2333,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "troca de cena c2→c3: batida no flash",
+        "inicio": 12.2333,
+        "ganho_db": -7.7,
+        "dur": 0.542
+      },
+      {
+        "id": "sfx17",
+        "tempo": 12.2333,
+        "arquivo": "extras/extras_06_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "troca de cena c2→c3: estalo do flash",
+        "inicio": 12.2333,
+        "ganho_db": -23.2,
+        "dur": 0.416
+      },
+      {
+        "id": "sfx18",
+        "tempo": 12.3,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Medium, Rustle By - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "troca de cena c2→c3: whoosh com pico no corte",
+        "inicio": 12.02,
+        "ganho_db": -14.7,
+        "dur": 2.08
+      },
+      {
+        "id": "sfx19",
+        "tempo": 14.0797,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "R$ 3 MIL sobe: swish",
+        "inicio": 14.0297,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx20",
+        "tempo": 14.0797,
+        "arquivo": "extras/extras_01_cash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "R$ 3 MIL: dinheiro",
+        "inicio": 14.0797,
+        "ganho_db": -15.5,
+        "dur": 2.272
+      },
+      {
+        "id": "sfx21",
+        "tempo": 16.3997,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "R$ 4 MIL sobe: swish",
+        "inicio": 16.2297,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx22",
+        "tempo": 16.3997,
+        "arquivo": "extras/ES_Objects, Coin, Money, Drop Coins - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "R$ 4 MIL: moedas",
+        "inicio": 16.3997,
+        "ganho_db": -16.9,
+        "dur": 0.282
+      },
+      {
+        "id": "sfx23",
+        "tempo": 17.7537,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "R$ 8 MIL sobe: swish",
+        "inicio": 17.5137,
+        "ganho_db": -18.4,
+        "dur": 1.06
+      },
+      {
+        "id": "sfx24",
+        "tempo": 17.7537,
+        "arquivo": "extras/ES_Cash Register, Kaching, Money - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "R$ 8 MIL: caixa registradora",
+        "inicio": 17.7537,
+        "ganho_db": -11.6,
+        "dur": 2.24
+      },
+      {
+        "id": "sfx25",
+        "tempo": 17.7537,
+        "arquivo": "impact/impact_06_bass.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -4,
+        "evento": "R$ 8 MIL: grave (ápice do valor)",
+        "inicio": 17.7537,
+        "ganho_db": -21.6,
+        "dur": 3.899
+      },
+      {
+        "id": "sfx26",
+        "tempo": 19.1333,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "troca de cena c3→c4: batida no flash",
+        "inicio": 19.1333,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      },
+      {
+        "id": "sfx27",
+        "tempo": 19.1333,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "troca de cena c3→c4: estalo do flash",
+        "inicio": 19.1333,
+        "ganho_db": -23.7,
+        "dur": 3.872
+      },
+      {
+        "id": "sfx28",
+        "tempo": 19.2,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "troca de cena c3→c4: whoosh com pico no corte",
+        "inicio": 18.64,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "id": "sfx29",
+        "tempo": 19.7597,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Airy, Short - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "'anos' azul: swish",
+        "inicio": 18.9197,
+        "ganho_db": -23.0,
+        "dur": 11.28
+      },
+      {
+        "id": "sfx30",
+        "tempo": 19.7597,
+        "arquivo": "click/click_33_confirm-tap.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "'anos' azul: toque",
+        "inicio": 19.7597,
+        "ganho_db": -16.5,
+        "dur": 1.057
+      },
+      {
+        "id": "sfx31",
+        "tempo": 21.7797,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "'dobra' azul: swish",
+        "inicio": 21.4097,
+        "ganho_db": -4.1,
+        "dur": 1.098
+      },
+      {
+        "id": "sfx32",
+        "tempo": 21.7797,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "'dobra' azul: pop",
+        "inicio": 21.7797,
+        "ganho_db": -2.7,
+        "dur": 1.308
+      },
+      {
+        "id": "sfx33",
+        "tempo": 22.3,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "troca de cena c4→c5: batida no flash",
+        "inicio": 22.3,
+        "ganho_db": -17.7,
+        "dur": 6.814
+      },
+      {
+        "id": "sfx34",
+        "tempo": 22.3,
+        "arquivo": "extras/extras_10_camera.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "troca de cena c4→c5: estalo do flash",
+        "inicio": 22.3,
+        "ganho_db": -20.2,
+        "dur": 0.203
+      },
+      {
+        "id": "sfx35",
+        "tempo": 22.3667,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "troca de cena c4→c5: whoosh com pico no corte",
+        "inicio": 21.7467,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "id": "sfx36",
+        "tempo": 23.1137,
+        "arquivo": "pop/pop_05_pop.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "CAMINHONEIRO dourado: pop",
+        "inicio": 23.1137,
+        "ganho_db": -9.6,
+        "dur": 2.138
+      },
+      {
+        "id": "sfx37",
+        "tempo": 27.4137,
+        "arquivo": "extras/ES_Musical, Chime, Twinkle, Wood, Positive 04 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": -3,
+        "evento": "ESPECIALISTAS dourado: chime positivo",
+        "inicio": 27.4137,
+        "ganho_db": -12.6,
+        "dur": 1.804
+      },
+      {
+        "id": "sfx38",
+        "tempo": 28.6937,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Snare - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "'abaixo' azul: swish",
+        "inicio": 28.0737,
+        "ganho_db": -15.2,
+        "dur": 2.126
+      },
+      {
+        "id": "sfx39",
+        "tempo": 28.6937,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Confirm, Menu - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "'abaixo' azul: clique (link)",
+        "inicio": 28.6937,
+        "ganho_db": 2.8,
+        "dur": 0.636
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v02.wav",
+      "versao": 2
+    }
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "camera": {
+    "flashes": [
+      [
+        5.6334,
+        5.7284
+      ],
+      [
+        12.2,
+        12.295
+      ],
+      [
+        19.1,
+        19.195
+      ],
+      [
+        22.2667,
+        22.3617
+      ]
+    ]
+  },
+  "musica": {
+    "arquivo": "C:/Users/deuse/OneDrive/Documentos/edicao-video-ytb/musicas/ES_Seth - Martin Landstrom.mp3",
+    "inicio": 0,
+    "volume_db": -12,
+    "fade_out": 1.5,
+    "limiar": 0.02,
+    "razao": 6,
+    "por_que": "criativo 2: variando as músicas"
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-15.56",
+      "input_tp": "2.79",
+      "input_lra": "2.40",
+      "input_thresh": "-25.64",
+      "output_i": "-14.69",
+      "output_tp": "-1.00",
+      "output_lra": "1.90",
+      "output_thresh": "-24.73",
+      "normalization_type": "dynamic",
+      "target_offset": "0.69"
+    }
+  },
+  "entrega": "entrega videos/26-11 - CAMINHONEIRO FERIAS/criativo 2.mp4"
+}
