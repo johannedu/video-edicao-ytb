@@ -17,8 +17,15 @@ Copie do PC antigo para os mesmos lugares:
 - `entrega videos\`
 - de cada vídeo em `videos\`: `Brutos\`, `Renders\`, `_CLAUDE\midia\` e os vídeos/áudios dentro de `_CLAUDE\` (motion, câmera, legendas, som)
 - `_ferramentas\perfis\*\referencias\` (vídeos de referência dos perfis)
+- `assets\animacoes\`, `assets\linhas\`, `assets\letterings\`, `assets\ambientacoes\` (pacotes comprados, ~2 GB; o catálogo `assets\CATALOGO.md` e as miniaturas já vêm pelo Git)
 
 Sem eles as ferramentas funcionam e o estado de todo vídeo está aqui; só não dá para re-renderizar um vídeo antigo.
+Os quadros do hook forte (`videos\*\_CLAUDE\motion\hook_forte\quadros`, `comp`, `mascaras_*`) não precisam ser copiados: saem de novo com `_ferramentas\scripts\hook_forte.py`.
+
+## 2b. Recorte na placa de vídeo (opcional, 26/11)
+O recorte preciso (`hook_forte.py remascara`, modelo birefnet) roda na placa NVIDIA. No `.venv`:
+`_ferramentas\.venv\Scripts\python.exe -m pip install "onnxruntime-gpu[cuda,cudnn]==1.25.1" "nvidia-cudnn-cu12==9.10.2.21"`
+(antes, `pip uninstall onnxruntime`). Versões mais novas pedem CUDA 13 (driver ≥ 580) ou falham no cuDNN. Sem placa, o script roda no processador, só que mais devagar.
 
 ## 3. Atenção
 - Os caminhos gravados usam `C:\Users\deuse\OneDrive\Documentos\edicao-video-ytb\`. Se o usuário do Windows no PC novo não for `johan`, peça ao Claude para ajustar.

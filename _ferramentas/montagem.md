@@ -5,6 +5,7 @@ Fase atual: concluída · teste e fechamento em 19/11/2026 · Atualizado em 18/1
 ## Ambiente
 - Sistema: Windows 11 · Python: 3.11.9 e 3.14.7 · FFmpeg: 9.0.2 · Node.js: 26.13 · Git: 2.56 · GPU: Intel Iris Xe (sem NVIDIA)
 - Instalado nesta montagem: nada ainda
+- **Atualização 26/11:** o PC atual tem placa **NVIDIA RTX 3050 6 GB** (driver 577); o `.venv` ganhou `onnxruntime-gpu 1.25.1` + CUDA 12 + cuDNN 9.10 para o recorte preciso. Scripts criados depois do teste: índice completo em `_ferramentas/scripts/README.md`; mapa das pastas em `ESTRUTURA.md`.
 
 ## Decisões
 - Revisão: vídeo pronto (só assistindo; correções pelo chat)

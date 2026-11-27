@@ -32,3 +32,16 @@ __pycache__/
 *.pyc
 node_modules/
 _lixo/
+
+# hook forte (26/11): quadros, máscaras e composições são gerados de novo por _ferramentas/scripts/hook_forte.py
+videos/**/hook_forte/quadros/
+videos/**/hook_forte/comp/
+videos/**/hook_forte/mascaras_*/
+videos/**/hook_forte/placa*.png
+
+# pacotes de assets comprados (animações, linhas, letterings, ambientações): pesados, ficam só no disco/HD.
+# No GitHub vai só o catálogo (assets/CATALOGO.md e as miniaturas em assets/_catalogo/).
+assets/animacoes/
+assets/linhas/
+assets/letterings/
+assets/ambientacoes/
