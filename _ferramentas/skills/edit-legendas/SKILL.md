@@ -18,6 +18,7 @@ Antes de começar, leia `~/.claude/skills/edit/regras-comuns.md` (uma vez por se
 
 ## Ofício
 - **Legenda única (regra de todos os estilos, 24/11, pedido de Johann):** a do minimalista — Helvetica Neue Bold branca, minúscula, **uma palavra por tela** com pop, sem pontuação; hook (1ª frase) e oferta ("40% off") em Playfair SemiBold Italic azul **#0150F0** (`legendas_destaques.py`). Cada perfil só ajusta o `y` (padrao e organico-padrao em 1000, por causa da tela dividida) e, nos orgânicos, a palavra-chave dourada. O `legendas_blocos.py` já lê do perfil quantas palavras por tela. Os itens abaixo sobre blocos de 2–5 palavras, Creato e Garamond valiam até 23/11 e ficam para perfil que um dia pedir outra legenda.
+- **Fonte azul, regra (Johann, 26/11):** texto azul (#0150F0) nunca leva sombra/brilho branco nem sombra escura pesada; só uma sombra leve em azul mais claro: `0 2px 10px rgba(110,160,255,0.35)` (já nos `legenda.json` de todos os perfis).
 - **Blocos curtos:** 2–5 palavras por bloco (1–2 linhas), quebrando em fronteira de frase/ideia, nunca deixando artigo ou preposição sozinho no fim da linha.
 - **Palavra por palavra:** cada palavra entra no tempo dela (transcrição); a linha se recentraliza a cada palavra (~0,5 s, `power3.out`) ou a linha inteira aparece apagada e cada palavra acende. Nunca revelar sem recentralizar.
 - **Estilo da legenda vem do perfil do vídeo** (`identidade.md` e `estilo-motion.md` §9 de `perfis\<perfil>\`): fontes, cor, tamanho, posição, se tem palavra-chave e como ela aparece. Os números abaixo são do `padrao`.
