@@ -1,0 +1,2 @@
+- [ ] motion · hook forte: quando o hook envolve um objeto (livro), ele tem de aparecer: sem zoom no fundo preto, mesa e livros reais embaixo, livro na mão preservado no recorte (Johann, leva2) · 26/11
+- [ ] camera · não dar zoom que corte o livro do hook; o plano fechado 1,35× do lote tira o livro (Johann, leva2) · 26/11

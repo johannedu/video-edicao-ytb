@@ -1,0 +1,112 @@
+{
+ "corte": 0,
+ "volta": 191,
+ "blocos": [
+  {
+   "f": 13,
+   "topo": [
+    [
+     "ADVOGADO",
+     -2
+    ]
+   ],
+   "grande": {
+    "t": "TRABALHISTA,",
+    "f": 13,
+    "fonte": "hel",
+    "passo": 1
+   }
+  },
+  {
+   "f": 30,
+   "topo": [
+    [
+     "VAMOS",
+     30
+    ],
+    [
+     "PROCURAR",
+     37
+    ]
+   ],
+   "grande": {
+    "t": "o artigo",
+    "f": 82,
+    "fonte": "play",
+    "passo": 1
+   },
+   "rotulo": {
+    "t": "VADE MECUM",
+    "f": 48
+   }
+  },
+  {
+   "f": 108,
+   "topo": [
+    [
+     "QUE",
+     108
+    ],
+    [
+     "ATENDE",
+     121
+    ],
+    [
+     "TEU",
+     134
+    ],
+    [
+     "CLIENTE",
+     140
+    ]
+   ],
+   "grande": {
+    "t": "02:00",
+    "f": 152,
+    "fonte": "hel",
+    "passo": 2
+   },
+   "rotulo": {
+    "t": "DA MANHÃ",
+    "f": 177
+   }
+  }
+ ],
+ "mesa": {
+  "y": 1400
+ },
+ "ty": 720,
+ "grande_max": 380,
+ "placa": true,
+ "placa_area": [
+  860,
+  760,
+  1080,
+  1060
+ ],
+ "placa_trecho": [
+  0,
+  9.0
+ ],
+ "modelo": "birefnet-portrait",
+ "janela_temporal": 0,
+ "remendos": [
+  {
+   "de": 126,
+   "ate": 154,
+   "usar": [
+    155,
+    156,
+    157,
+    158
+   ],
+   "area": [
+    700,
+    740,
+    1080,
+    1120
+   ],
+   "encolher": 15
+  }
+ ]
+}

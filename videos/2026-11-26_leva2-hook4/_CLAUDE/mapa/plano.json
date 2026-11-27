@@ -1,0 +1,42 @@
+{
+ "gancho_fim": 4.567,
+ "tipo": "anúncio",
+ "fechamento_inicio": null,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.0,
+   "fim": 4.567,
+   "palco": "hook_forte",
+   "painel": "preto quadriculado #060606 com luz azul #0150F0 do alto; pessoa recortada",
+   "legenda": "some",
+   "ideia": "ADVOGADO (real) → preto: TRABALHISTA, → ESTES LIVROS AQUI + (TE) ENSINARAM gigante → A GANHAR + 'a causa' itálica",
+   "gatilhos": [
+    {
+     "palavra": "(fundo preto)",
+     "tempo": 0.467
+    },
+    {
+     "palavra": "ESTES",
+     "tempo": 1.367
+    },
+    {
+     "palavra": "A",
+     "tempo": 3.567
+    }
+   ],
+   "storyboard": "1ª palavra gigante letra a letra no fundo real (plano fechado 1,35×); corte seco para o preto com a pessoa recortada (~1,30×, tronco sai pela borda); linha de cima Helvetica Bold caixa alta; palavra/número gigante atrás da cabeça; troca de bloco rolando para cima com desfoque; payoff em Playfair itálica branca letra a letra. Config: _CLAUDE/motion/hook_forte/hook_forte.json (_ferramentas/scripts/hook_forte.py).",
+   "saida": "flash de negativo nos 2 últimos quadros e volta ao fundo real, legenda normal",
+   "camera": {
+    "antes": "plano fechado 1,35× desde o 1º quadro",
+    "durante": "câmera do hook forte (fixa no script)",
+    "depois": "volta no fechado 1,35× com deriva lenta"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano fechado 1,35× do começo ao fim, deriva lenta; os 2 últimos quadros da peça com flash de negativo (emenda hook→body, regra do lote)"
+}

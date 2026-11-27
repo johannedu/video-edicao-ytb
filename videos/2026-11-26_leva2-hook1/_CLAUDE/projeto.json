@@ -1,0 +1,178 @@
+{
+ "projeto": "2026-11-26_leva2-hook1",
+ "perfil": "minimalista",
+ "criado_em": "2026-11-26",
+ "ferramentas": {},
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "concluido",
+  "mapa": "concluido",
+  "assets": "nao_precisa",
+  "motion": "aguardando_aprovacao",
+  "legendas": "pendente",
+  "camera": "pendente",
+  "som": "pendente"
+ },
+ "pendencias": [
+  {
+   "id": "p01",
+   "etapa": "camera",
+   "texto": "Não usar o fechado 1,35× que corta o livro: enquadrar mantendo o livro visível (pedido de Johann 26/11)",
+   "aberta": true,
+   "criada": "2026-11-26T18:53"
+  }
+ ],
+ "assinaturas": {
+  "cortes": {
+   "transcricao": "09b736fb3753"
+  },
+  "mapa": {
+   "cortes": "916162c83473"
+  }
+ },
+ "midia": {
+  "brutos": [
+   "Brutos/hook 1.MOV"
+  ],
+  "normalizado": "_CLAUDE/midia/hook 1_30fps.mp4",
+  "audio_16k": "_CLAUDE/midia/hook 1_16k.wav",
+  "info": {
+   "duracao": 16.1,
+   "largura": 1080,
+   "altura": 1920,
+   "fps": 30,
+   "vfr": false,
+   "hdr": true,
+   "rotacao": -90,
+   "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+  }
+ },
+ "docs": {
+  "briefing": "Docs/briefing.md"
+ },
+ "lote": {
+  "nome": "leva2",
+  "parte": "hook",
+  "numero": 1,
+  "regras": "mesma estrutura da leva 4x4x4 (24/11): hooks minimalista com hook forte (fundo preto quadriculado); bodies padrao; CTAs texto em volta; sem musica na peca; abre e fecha em quadro limpo"
+ },
+ "transcricao": {
+  "servico": "elevenlabs scribe_v2",
+  "raw": "_CLAUDE/transcricao/scribe_raw.json",
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "frases_json": "_CLAUDE/transcricao/frases.json",
+  "pausas": "_CLAUDE/transcricao/pausas.json",
+  "voz_principal": "speaker_0",
+  "nivel_db": {
+   "speaker_0": -19.4
+  },
+  "n_palavras": 30,
+  "n_frases": 3,
+  "estrutura": "só o apresentador; 3 frases seguidas, sem bastidor",
+  "custo_usd_aprox": 0.002
+ },
+ "notas_edicao": [],
+ "cortes": {
+  "versao": 1,
+  "segmentos": [
+   {
+    "id": "s001",
+    "inicio": 1.5667,
+    "fim": 5.7667,
+    "texto": "Advogado trabalhista, cinco anos estudando pra você terminar assim?",
+    "de": "w0001",
+    "ate": "w0009"
+   },
+   {
+    "id": "s002",
+    "inicio": 6.3667,
+    "fim": 9.7,
+    "texto": "Todo dia mandando mensagem pra cliente, pedindo documentos.",
+    "de": "w0010",
+    "ate": "w0017"
+   },
+   {
+    "id": "s003",
+    "inicio": 10.3667,
+    "fim": 14.8667,
+    "texto": "Esse celular que você tem tá te transformando na secretária do teu escritório",
+    "de": "w0018",
+    "ate": "w0030"
+   }
+  ],
+  "parametros": {
+   "folga_ini": 0.06,
+   "folga_fim": 0.1,
+   "pausa_max": 0.48,
+   "ar": 0.14,
+   "limiar_db": -37.4
+  }
+ },
+ "marcadores": [],
+ "motions": {
+  "plano": {
+   "gancho_fim": 4.2,
+   "tipo": "anúncio",
+   "fechamento_inicio": null,
+   "versao_cortes": 1
+  },
+  "itens": [
+   {
+    "id": "mo01",
+    "inicio": 0.0,
+    "fim": 4.2,
+    "palco": "hook_forte",
+    "painel": "preto quadriculado #060606 com luz azul #0150F0 do alto; pessoa recortada",
+    "legenda": "some",
+    "ideia": "ADVOGADO (fundo real) → preto: TRABALHISTA, gigante → ESTUDANDO + 5 ANOS gigante → PRA VOCÊ TERMINAR + 'assim?' itálica",
+    "gatilhos": [
+     {
+      "palavra": "(fundo preto)",
+      "tempo": 0.433
+     },
+     {
+      "palavra": "ESTUDANDO",
+      "tempo": 1.267
+     },
+     {
+      "palavra": "PRA",
+      "tempo": 3.067
+     }
+    ],
+    "storyboard": "1ª palavra gigante letra a letra no fundo real (plano fechado 1,35×); corte seco para o preto com a pessoa recortada (~1,30×, tronco sai pela borda); linha de cima Helvetica Bold caixa alta; palavra/número gigante atrás da cabeça; troca de bloco rolando para cima com desfoque; payoff em Playfair itálica branca letra a letra. Config: _CLAUDE/motion/hook_forte/hook_forte.json (_ferramentas/scripts/hook_forte.py).",
+    "saida": "flash de negativo, volta ao fundo real",
+    "camera": {
+     "antes": "plano fechado 1,35× desde o 1º quadro",
+     "durante": "câmera do hook forte (fixa no script)",
+     "depois": "volta no fechado 1,35× com deriva lenta"
+    },
+    "assets": [],
+    "desfocar_camera": false,
+    "status": "aguardando_aprovacao",
+    "render": "_CLAUDE/motion/hook_forte/comp/c%03d.png",
+    "versao": 2,
+    "aplicacao": "hook_forte.py montar sobre o render (substitui os quadros 0..volta-1; whooshes já mixados)",
+    "volta_quadro": 126
+   }
+  ],
+  "revisao": "Renders/2026-11-26_leva2-hook1_motion_v02.mp4",
+  "eventos": "_CLAUDE/motion/eventos.json"
+ },
+ "camera": {
+  "intencoes": {
+   "itens": {
+    "mo01": {
+     "antes": "plano fechado 1,35× desde o 1º quadro",
+     "durante": "câmera do hook forte (fixa no script)",
+     "depois": "volta no fechado 1,35× com deriva lenta"
+    }
+   },
+   "batidas": []
+  }
+ },
+ "assets": {
+  "itens": []
+ }
+}
