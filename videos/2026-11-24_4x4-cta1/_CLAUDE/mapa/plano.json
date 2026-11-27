@@ -1,0 +1,65 @@
+{
+ "gancho_fim": null,
+ "tipo": "anúncio",
+ "fechamento_inicio": 0.0,
+ "estilo": "texto em volta (referência Docs/referencia-texto-em-volta.mp4 + teste aprovado _CLAUDE/teste_recorte_v03.mp4), não o motion minimalista: a CTA inteira vira legenda cinética em volta da cabeça; cada palavra cai no lugar na hora em que é falada; o grupo inteiro sai seco quando começa o próximo; palavras grandes em azul #0150F0 passam atrás da pessoa (recorte rembg u2net_human_seg); resto branco Helvetica Neue Bold com sombra; arco sobre a cabeça como no teste ('CLIQUE NO')",
+ "itens": [
+  {
+   "id": "mo01", "inicio": 0.1, "fim": 1.2, "palco": "texto_em_volta", "legenda": "some",
+   "ideia": "'pra dar esse' em arco sobre a cabeça; 'PRIMEIRO PASSO' grande azul atrás, na altura do pescoço; 'E' pequeno à esquerda",
+   "destaques": ["primeiro passo"],
+   "gatilhos": [{"palavra": "E", "tempo": 0.1}, {"palavra": "primeiro", "tempo": 0.6}, {"palavra": "passo", "tempo": 0.9}],
+   "saida": "sai seco em 'vai' (1,2 s)",
+   "camera": {"durante": "plano aberto 1,0× quase parado: o texto fica ancorado na cabeça"},
+   "assets": [], "desfocar_camera": false
+  },
+  {
+   "id": "mo02", "inicio": 1.2, "fim": 2.8, "palco": "texto_em_volta", "legenda": "some",
+   "ideia": "'vai clicar em' em arco; 'QUALQUER LUGAR' grande branco atrás; 'dessa tela' pequeno na frente, sobre o peito; 'clicar' e 'tela' em azul",
+   "destaques": ["clicar", "tela"],
+   "gatilhos": [{"palavra": "vai", "tempo": 1.2}, {"palavra": "clicar", "tempo": 1.3}, {"palavra": "qualquer", "tempo": 1.7}, {"palavra": "tela", "tempo": 2.5}],
+   "saida": "sai seco em 'falar' (2,8 s)",
+   "camera": {"durante": "parado"},
+   "assets": [], "desfocar_camera": false
+  },
+  {
+   "id": "mo03", "inicio": 2.8, "fim": 4.4, "palco": "texto_em_volta", "legenda": "some",
+   "ideia": "'falar com um de nossos' em arco; 'ESPECIALISTAS' grande azul atrás, no pescoço",
+   "destaques": ["especialistas"],
+   "gatilhos": [{"palavra": "falar", "tempo": 2.8}, {"palavra": "especialistas", "tempo": 3.6}],
+   "saida": "sai seco em 'que' (4,4 s)",
+   "camera": {"durante": "parado"},
+   "assets": [], "desfocar_camera": false
+  },
+  {
+   "id": "mo04", "inicio": 4.4, "fim": 5.4, "palco": "texto_em_volta", "legenda": "some",
+   "ideia": "respiro: 'que eu tenho' pequeno em arco, 'CERTEZA' grande branco na frente, sobre o peito",
+   "destaques": [],
+   "gatilhos": [{"palavra": "que", "tempo": 4.4}, {"palavra": "certeza", "tempo": 4.8}],
+   "saida": "sai seco em 'que' (5,4 s)",
+   "camera": {"durante": "parado"},
+   "assets": [], "desfocar_camera": false
+  },
+  {
+   "id": "mo05", "inicio": 5.4, "fim": 7.933, "palco": "texto_em_volta", "legenda": "some",
+   "ideia": "'o próximo ano será' em arco; 'MELHOR ANO' grande azul atrás, no pescoço; 'da sua advocacia' pequeno na frente, acima do botão",
+   "destaques": ["melhor ano"],
+   "gatilhos": [{"palavra": "que", "tempo": 5.4}, {"palavra": "melhor", "tempo": 6.5}, {"palavra": "ano", "tempo": 6.9}, {"palavra": "advocacia", "tempo": 7.2}],
+   "saida": "fica até o fim da peça (é o fim do anúncio)",
+   "camera": {"durante": "parado"},
+   "assets": [], "desfocar_camera": false
+  },
+  {
+   "id": "mo06", "inicio": 5.6, "fim": 7.933, "palco": "botao", "legenda": "some",
+   "ideia": "botão azul 'Clique no link ↓' sobe até a altura do Mac e pulsa até o fim (igual ao teste v03)",
+   "destaques": [],
+   "gatilhos": [{"palavra": "próximo", "tempo": 5.6}],
+   "saida": "fica até o fim",
+   "camera": {"durante": "parado"},
+   "assets": [], "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano aberto 1,0× quase parado do começo ao fim, para o texto em volta ficar preso na cabeça; sem punch nem flash de negativo; os 3 primeiros quadros limpos (emenda com o body)"
+}

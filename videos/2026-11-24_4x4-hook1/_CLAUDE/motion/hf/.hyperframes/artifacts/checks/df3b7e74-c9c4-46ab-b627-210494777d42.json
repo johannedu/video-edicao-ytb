@@ -1,0 +1,509 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 2
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#mo01-w00",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 363.88,
+          "y": 1181,
+          "width": 352.25,
+          "height": 95
+        },
+        "time": 5.031,
+        "rect": {
+          "left": 363.88,
+          "top": 1181,
+          "right": 716.13,
+          "bottom": 1276,
+          "width": 352.25,
+          "height": 95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "estratégia",
+        "message": "<div> \"estratégia\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.031,
+        "lastSeen": 5.031,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.031
+        ]
+      },
+      {
+        "selector": "#mo01-w01",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 379.59,
+          "y": 1181,
+          "width": 320.82,
+          "height": 95
+        },
+        "time": 5.946,
+        "rect": {
+          "left": 379.59,
+          "top": 1181,
+          "right": 700.41,
+          "bottom": 1276,
+          "width": 320.82,
+          "height": 95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "estrutura",
+        "message": "<div> \"estrutura\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.946,
+        "lastSeen": 6.861,
+        "occurrences": 2,
+        "heldMs": 915,
+        "times": [
+          5.946,
+          6.861
+        ]
+      },
+      {
+        "selector": "#mo01-w04",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 348.55,
+          "y": 1181,
+          "width": 382.89,
+          "height": 95
+        },
+        "time": 7.776,
+        "rect": {
+          "left": 348.55,
+          "top": 1181,
+          "right": 731.44,
+          "bottom": 1276,
+          "width": 382.89,
+          "height": 95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "necessária",
+        "message": "<div> \"necessária\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.776,
+        "lastSeen": 7.776,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.776
+        ]
+      }
+    ],
+    "duration": 8.233,
+    "samples": [
+      0.457,
+      1.372,
+      2.287,
+      3.202,
+      4.117,
+      5.031,
+      5.946,
+      6.861,
+      7.776
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.457,
+      2.287,
+      4.117,
+      5.946,
+      7.776
+    ],
+    "checked": 12,
+    "passed": 12
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.74 s (0.00–4.74 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "seconds": 4.74,
+        "floorSeconds": 3,
+        "until": 4.74
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"e\" (1 word) is on screen 0.16 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "e",
+        "selector": "#mo01-w02",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 518.11,
+          "y": 1181,
+          "width": 43.76999999999998,
+          "height": 95
+        },
+        "time": 6.939,
+        "words": 1,
+        "seconds": 0.163,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 6.611,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.736,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.861,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.986,
+            "opacity": 1,
+            "heightPx": 95
+          },
+          {
+            "time": 7.11,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.235,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.36,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"TECNOLOGIA\" (1 word) is on screen 1.13 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "TECNOLOGIA",
+        "selector": "#mo01-c2 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 273,
+          "y": 1047.31,
+          "width": 336.04999999999995,
+          "height": 60
+        },
+        "time": 7.102,
+        "words": 1,
+        "seconds": 1.135,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 6.736,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.861,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.986,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.11,
+            "opacity": 0.75,
+            "heightPx": 60
+          },
+          {
+            "time": 7.235,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 7.36,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 7.485,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 7.734,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 7.859,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 7.984,
+            "opacity": 1,
+            "heightPx": 60
+          },
+          {
+            "time": 8.108,
+            "opacity": 1,
+            "heightPx": 60
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"IA de ponta a ponta\" (5 words) is on screen 1.10 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "IA de ponta a ponta",
+        "selector": "#mo01-c2 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 273,
+          "y": 1032.08,
+          "width": 290.98,
+          "height": 40
+        },
+        "time": 7.133,
+        "words": 5,
+        "seconds": 1.103,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 6.861,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.986,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.11,
+            "opacity": 0.45,
+            "heightPx": 40
+          },
+          {
+            "time": 7.235,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.36,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.485,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.609,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.734,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.859,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 7.984,
+            "opacity": 0.6,
+            "heightPx": 40
+          },
+          {
+            "time": 8.108,
+            "opacity": 0.6,
+            "heightPx": 40
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"necessária\" (1 word) is on screen 0.46 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "necessária",
+        "selector": "#mo01-w04",
+        "dataAttributes": {},
+        "sourceFile": "compositions/mo01.html",
+        "bbox": {
+          "x": 348.55,
+          "y": 1181,
+          "width": 382.89000000000004,
+          "height": 95
+        },
+        "time": 7.773,
+        "words": 1,
+        "seconds": 0.464,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 7.485,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.609,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.734,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.859,
+            "opacity": 1,
+            "heightPx": 95
+          },
+          {
+            "time": 7.984,
+            "opacity": 1,
+            "heightPx": 95
+          },
+          {
+            "time": 8.108,
+            "opacity": 1,
+            "heightPx": 95
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 66
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

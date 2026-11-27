@@ -1,0 +1,670 @@
+{
+  "projeto": "2026-11-24_4x4-cta2",
+  "perfil": "minimalista",
+  "criado_em": "2026-11-24",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "nao_precisa",
+    "camera": "nao_precisa",
+    "som": "aguardando_aprovacao"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "d54c9d0b1a7e"
+    },
+    "mapa": {
+      "cortes": "5e71bfa2c484"
+    },
+    "motion": {
+      "cortes": "5e71bfa2c484",
+      "motions.plano": "2c825cbfc9ac"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/cta 2.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/cta 2_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/cta 2_16k.wav",
+    "info": {
+      "duracao": 12.167,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "cta",
+    "numero": 2,
+    "regras": "hooks/CTAs minimalista com azul #0150F0; bodies padrao; sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao nas bordas, abre e fecha em quadro limpo; enquadramento das bordas casado com o body"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -27.4
+    },
+    "n_palavras": 44,
+    "n_frases": 2,
+    "estrutura": "só o apresentador, take único",
+    "custo_usd_aprox": 0.0007
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 1.4667,
+        "fim": 11.7333,
+        "texto": "Cê vai clicar em qualquer lugar dessa tela, falar com os nossos especialistas e vai entender o nível de solução e de sofisticação que você pode trazer pro seu escritório contando com o grupo Laquila. Bora que eu te espero do lado de cá",
+        "de": "w0001",
+        "ate": "w0044"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.45,
+      "ar": 0.14,
+      "limiar_db": -45.5
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "plano": {
+      "gancho_fim": null,
+      "tipo": "anúncio",
+      "fechamento_inicio": 0.0,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 0.1,
+        "fim": 1.8,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'cê vai clicar em' em arco; 'QUALQUER LUGAR' grande branco atrás; 'dessa tela' pequeno na frente; 'clicar' e 'tela' em azul",
+        "destaques": [
+          "clicar",
+          "tela"
+        ],
+        "gatilhos": [
+          {
+            "palavra": "Cê",
+            "tempo": 0.1
+          },
+          {
+            "palavra": "clicar",
+            "tempo": 0.3
+          },
+          {
+            "palavra": "qualquer",
+            "tempo": 0.7
+          },
+          {
+            "palavra": "tela",
+            "tempo": 1.5
+          }
+        ],
+        "saida": "sai seco em 1,8 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 1.8,
+        "fim": 3.5,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'falar com os nossos' em arco; 'ESPECIALISTAS' grande azul atrás, no pescoço",
+        "destaques": [
+          "especialistas"
+        ],
+        "gatilhos": [
+          {
+            "palavra": "falar",
+            "tempo": 1.8
+          },
+          {
+            "palavra": "especialistas",
+            "tempo": 2.4
+          }
+        ],
+        "saida": "sai seco em 3,5 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 3.5,
+        "fim": 4.3,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "respiro: 'e vai' pequeno; 'ENTENDER' grande branco na frente, no peito",
+        "destaques": [],
+        "gatilhos": [
+          {
+            "palavra": "e",
+            "tempo": 3.5
+          },
+          {
+            "palavra": "entender",
+            "tempo": 3.8
+          }
+        ],
+        "saida": "sai seco em 4,3 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 4.3,
+        "fim": 6.1,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'o nível de' em arco; 'SOLUÇÃO' grande azul atrás; 'e de sofisticação' na frente",
+        "destaques": [
+          "solução"
+        ],
+        "gatilhos": [
+          {
+            "palavra": "o",
+            "tempo": 4.3
+          },
+          {
+            "palavra": "solução",
+            "tempo": 4.9
+          },
+          {
+            "palavra": "sofisticação",
+            "tempo": 5.5
+          }
+        ],
+        "saida": "sai seco em 6,1 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 6.1,
+        "fim": 7.8,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'que você pode trazer' em arco; 'pro seu' pequeno; 'ESCRITÓRIO' grande branco atrás",
+        "destaques": [],
+        "gatilhos": [
+          {
+            "palavra": "que",
+            "tempo": 6.1
+          },
+          {
+            "palavra": "escritório",
+            "tempo": 7.0
+          }
+        ],
+        "saida": "sai seco em 7,8 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 7.8,
+        "fim": 9.1,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'contando com o grupo' em arco; 'LAQUILA' grande azul atrás (marca sempre assim)",
+        "destaques": [
+          "Laquila"
+        ],
+        "gatilhos": [
+          {
+            "palavra": "contando",
+            "tempo": 7.8
+          },
+          {
+            "palavra": "Laquila",
+            "tempo": 8.6
+          }
+        ],
+        "saida": "sai seco em 9,1 s, quando começa o próximo grupo",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 9.1,
+        "fim": 10.267,
+        "palco": "texto_em_volta",
+        "legenda": "some",
+        "ideia": "'bora' grande branco na frente; 'que eu te espero' em arco; 'do lado de cá' pequeno, acima do botão",
+        "destaques": [],
+        "gatilhos": [
+          {
+            "palavra": "Bora",
+            "tempo": 9.1
+          },
+          {
+            "palavra": "espero",
+            "tempo": 9.5
+          },
+          {
+            "palavra": "cá",
+            "tempo": 10.1
+          }
+        ],
+        "saida": "fica até o fim da peça (é o fim do anúncio)",
+        "camera": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 8.6,
+        "fim": 10.267,
+        "palco": "botao",
+        "legenda": "some",
+        "ideia": "botão azul 'Clique no link ↓' sobe até a altura do Mac e pulsa até o fim (igual ao CTA 1 e ao teste v03)",
+        "destaques": [],
+        "gatilhos": [
+          {
+            "palavra": "Laquila",
+            "tempo": 8.6
+          }
+        ],
+        "saida": "fica até o fim",
+        "camera": {
+          "durante": "parado"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 308,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo02": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo03": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo04": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo05": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo06": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo07": {
+          "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+        },
+        "mo08": {
+          "durante": "parado"
+        }
+      },
+      "batidas": []
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0.1,
+        "arquivo": "click/click_48_tecla-02.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo01-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 0.0667,
+        "ganho_db": 155.0,
+        "dur": 0.06
+      },
+      {
+        "id": "sfx02",
+        "tempo": 0.763,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo01-e1-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 0.393,
+        "ganho_db": -6.1,
+        "dur": 0.9
+      },
+      {
+        "id": "sfx03",
+        "tempo": 1.233,
+        "arquivo": "click/click_49_tecla-03.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo01-e2-w0 cai",
+        "max": 0.2,
+        "inicio": 1.1997,
+        "ganho_db": 155.0,
+        "dur": 0.09
+      },
+      {
+        "id": "sfx04",
+        "tempo": 1.8,
+        "arquivo": "click/click_50_tecla-04.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo02-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 1.7667,
+        "ganho_db": 155.0,
+        "dur": 0.1
+      },
+      {
+        "id": "sfx05",
+        "tempo": 2.423,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo02-e1-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 2.373,
+        "ganho_db": -13.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx06",
+        "tempo": 3.533,
+        "arquivo": "click/click_51_tecla-05.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo03-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 3.4997,
+        "ganho_db": 155.0,
+        "dur": 0.1
+      },
+      {
+        "id": "sfx07",
+        "tempo": 3.863,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo03-e1-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 3.623,
+        "ganho_db": -20.4,
+        "dur": 0.9
+      },
+      {
+        "id": "sfx08",
+        "tempo": 4.333,
+        "arquivo": "click/click_52_tecla-06.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo04-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 4.2997,
+        "ganho_db": 155.0,
+        "dur": 0.12
+      },
+      {
+        "id": "sfx09",
+        "tempo": 4.883,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo04-e1-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 4.593,
+        "ganho_db": -16.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx10",
+        "tempo": 5.293,
+        "arquivo": "click/click_53_tecla-07.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo04-e2-w0 cai",
+        "max": 0.2,
+        "inicio": 5.2597,
+        "ganho_db": 155.0,
+        "dur": 0.12
+      },
+      {
+        "id": "sfx11",
+        "tempo": 6.113,
+        "arquivo": "click/click_54_tecla-08.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo05-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 6.0797,
+        "ganho_db": 155.0,
+        "dur": 0.12
+      },
+      {
+        "id": "sfx12",
+        "tempo": 6.593,
+        "arquivo": "click/click_55_tecla-09.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo05-e0-w3 cai",
+        "max": 0.2,
+        "inicio": 6.5597,
+        "ganho_db": 155.0,
+        "dur": 0.12
+      },
+      {
+        "id": "sfx13",
+        "tempo": 7.043,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Designed, Swoosh, Light - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo05-e2-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 6.673,
+        "ganho_db": -6.1,
+        "dur": 0.9
+      },
+      {
+        "id": "sfx14",
+        "tempo": 7.8,
+        "arquivo": "click/click_47_tecla-01.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo06-e0-w0 cai",
+        "max": 0.2,
+        "inicio": 7.7667,
+        "ganho_db": -10.5,
+        "dur": 0.06
+      },
+      {
+        "id": "sfx15",
+        "tempo": 8.213,
+        "arquivo": "click/click_48_tecla-02.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo06-e0-w1 cai",
+        "max": 0.2,
+        "inicio": 8.1797,
+        "ganho_db": 155.0,
+        "dur": 0.06
+      },
+      {
+        "id": "sfx16",
+        "tempo": 8.623,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo06-e1-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 8.573,
+        "ganho_db": -13.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx17",
+        "tempo": 8.72,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -7,
+        "evento": "botão sobe",
+        "max": 0.9,
+        "inicio": 8.48,
+        "ganho_db": -25.4,
+        "dur": 0.9
+      },
+      {
+        "id": "sfx18",
+        "tempo": 8.85,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Simple, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -2,
+        "evento": "botão assenta",
+        "max": 0.3,
+        "inicio": 8.8167,
+        "ganho_db": -0.1,
+        "dur": 0.193
+      },
+      {
+        "id": "sfx19",
+        "tempo": 9.163,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "evento": "mo07-e0-w0 palavra grande chega",
+        "max": 0.9,
+        "inicio": 8.873,
+        "ganho_db": -16.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx20",
+        "tempo": 9.693,
+        "arquivo": "click/click_49_tecla-03.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo07-e2-w0 cai",
+        "max": 0.2,
+        "inicio": 9.6597,
+        "ganho_db": 155.0,
+        "dur": 0.09
+      },
+      {
+        "id": "sfx21",
+        "tempo": 10.053,
+        "arquivo": "click/click_50_tecla-04.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "mo07-e2-w3 cai",
+        "max": 0.2,
+        "inicio": 10.0197,
+        "ganho_db": 155.0,
+        "dur": 0.1
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v03.wav",
+      "versao": 3
+    }
+  },
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-23.01",
+      "input_tp": "-4.31",
+      "input_lra": "3.60",
+      "input_thresh": "-33.17",
+      "output_i": "-15.35",
+      "output_tp": "-1.00",
+      "output_lra": "1.80",
+      "output_thresh": "-25.44",
+      "normalization_type": "dynamic",
+      "target_offset": "1.35"
+    }
+  }
+}

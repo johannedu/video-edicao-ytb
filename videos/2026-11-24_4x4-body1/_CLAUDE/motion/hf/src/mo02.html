@@ -1,0 +1,70 @@
+<style>
+/* palco 2 (off-white): pista com 3 escritórios; em "frente" um dispara e cruza a faixa 2027 em "ano" */
+#mo02-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo02-c { position: absolute; inset: 0; }
+#mo02-k { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-weight: 900; font-size: 40px; letter-spacing: 0.14em; color: #0150F0; opacity: 0; }
+#mo02-k .lq-w { opacity: 0.25; }
+#mo02-pista { position: absolute; left: 60px; top: 310px; width: 960px; height: 560px; opacity: 0; }
+#mo02-in { position: absolute; inset: 0; border-radius: 28px; overflow: hidden; }
+.mo02-sep { position: absolute; left: 30px; right: 30px; height: 0; border-top: 4px dashed #D5D9E2; }
+#mo02-chegada { position: absolute; left: 780px; top: 0; width: 36px; height: 560px;
+  background-image: linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%), linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%);
+  background-size: 36px 36px; background-position: 0 0, 18px 18px; opacity: 0.85; }
+#mo02-ano { position: absolute; left: 718px; top: -36px; width: 160px; height: 68px; border-radius: 999px; background: #0150F0; color: #fff; font-weight: 900; font-size: 42px; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(1,80,240,.35); z-index: 3; }
+.mo02-ic { position: absolute; left: 40px; width: 124px; height: 124px; border-radius: 32px; background: #E6ECFA; opacity: 0; z-index: 2; }
+.mo02-ic > svg { position: absolute; left: 22px; top: 22px; width: 80px; height: 80px; }
+#mo02-azul { position: absolute; inset: 0; border-radius: 32px; background: #0150F0; opacity: 0; box-shadow: 0 14px 30px rgba(1,80,240,.45); }
+#mo02-azul svg { position: absolute; left: 22px; top: 22px; width: 80px; height: 80px; }
+.mo02-rastro { position: absolute; right: 140px; height: 8px; border-radius: 4px; background: #0150F0; opacity: 0; transform-origin: 100% 50%; }
+</style>
+<markup>
+<div id="mo02-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo02-c">
+    <div id="mo02-k"><span class="lq-w" id="mo02-k1">QUEM</span> <span class="lq-w" id="mo02-k2">SAI</span> <span class="lq-w" id="mo02-k3">NA</span> <span class="lq-w" id="mo02-k4">FRENTE</span></div>
+    <div id="mo02-pista">
+      <div id="mo02-in" class="lq-card">
+        <div class="mo02-sep" style="top:184px"></div><div class="mo02-sep" style="top:372px"></div>
+        <div id="mo02-chegada"></div>
+        <div class="mo02-ic" id="mo02-i1" style="top:30px"><svg viewBox="0 0 24 24" fill="#0150F0"><path d="M12 2.5L2.5 7.5v1.6h19V7.5z"/><rect x="4" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="8.5" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="13.1" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="17.6" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="2.5" y="19.2" width="19" height="2.3" rx=".5"/></svg></div>
+        <div class="mo02-ic" id="mo02-i2" style="top:218px"><svg viewBox="0 0 24 24" fill="#0150F0"><path d="M12 2.5L2.5 7.5v1.6h19V7.5z"/><rect x="4" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="8.5" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="13.1" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="17.6" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="2.5" y="19.2" width="19" height="2.3" rx=".5"/></svg>
+          <div id="mo02-azul"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5L2.5 7.5v1.6h19V7.5z"/><rect x="4" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="8.5" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="13.1" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="17.6" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="2.5" y="19.2" width="19" height="2.3" rx=".5"/></svg></div>
+          <div class="mo02-rastro" style="top:34px; width:90px"></div><div class="mo02-rastro" style="top:58px; width:140px"></div><div class="mo02-rastro" style="top:82px; width:70px"></div>
+        </div>
+        <div class="mo02-ic" id="mo02-i3" style="top:406px"><svg viewBox="0 0 24 24" fill="#0150F0"><path d="M12 2.5L2.5 7.5v1.6h19V7.5z"/><rect x="4" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="8.5" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="13.1" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="17.6" y="10.5" width="2.4" height="7.5" rx=".4"/><rect x="2.5" y="19.2" width="19" height="2.3" rx=".5"/></svg></div>
+      </div>
+      <div id="mo02-ano">2027</div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// o painel já está parado; a pista e o kicker chegam no corte
+tl.fromTo("#mo02-pista", { y: 60, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.0);
+tl.fromTo("#mo02-k", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.03);
+// kicker acende na fala: quem · sair · na · frente
+[["#mo02-k1", 0.067], ["#mo02-k2", 1.367], ["#mo02-k3", 1.567], ["#mo02-k4", 1.787]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.25 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, t);
+});
+// "escritórios" (4,72): os três prédios pulam na largada, em cascata
+["#mo02-i1", "#mo02-i2", "#mo02-i3"].forEach((s, n) => {
+  tl.set(s, { transformOrigin: "50% 50%" }, 0.587 + n * 0.07);
+  tl.fromTo(s, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.26, ease: "back.out(1.8)" }, 0.587 + n * 0.07);
+});
+// todos andam devagar
+tl.fromTo("#mo02-i1", { x: 0 }, { x: 170, duration: D - 0.95, ease: "power1.out", immediateRender: false }, 0.95);
+tl.fromTo("#mo02-i3", { x: 0 }, { x: 120, duration: D - 0.95, ease: "power1.out", immediateRender: false }, 0.95);
+tl.fromTo("#mo02-i2", { x: 0 }, { x: 70, duration: 0.837, ease: "power1.out", immediateRender: false }, 0.95);
+// "frente" (5,92): o do meio fica azul e dispara
+tl.fromTo("#mo02-azul", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 1.787);
+tl.fromTo("#mo02-i2", { x: 70 }, { x: 470, duration: 0.46, ease: "expo.out", immediateRender: false }, 1.787);
+tl.fromTo(".mo02-rastro", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 0.6, duration: 0.12, ease: "expo.out", stagger: 0.03 }, 1.787);
+tl.fromTo(".mo02-rastro", { opacity: 0.6 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 2.02);
+// "próximo" → "ano" (6,80): arranca de novo e cruza a faixa 2027 exatamente em "ano"
+tl.fromTo("#mo02-i2", { x: 470 }, { x: 790, duration: 0.59, ease: "power2.in", immediateRender: false }, 2.247);
+tl.fromTo(".mo02-rastro", { scaleX: 0.6, opacity: 0 }, { scaleX: 1.2, opacity: 0.6, duration: 0.18, ease: "power2.in", stagger: 0.03, immediateRender: false }, 2.45);
+tl.set("#mo02-ano", { transformOrigin: "50% 50%" }, 2.667);
+tl.fromTo("#mo02-ano", { scale: 1 }, { scale: 1.25, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.667);
+tl.fromTo("#mo02-chegada", { opacity: 0.85 }, { opacity: 0.3, duration: 0.12, ease: "expo.out", immediateRender: false }, 2.667);
+// sai seca no corte (o painel some junto)
+</script>

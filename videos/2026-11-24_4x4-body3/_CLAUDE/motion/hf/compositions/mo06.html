@@ -1,0 +1,142 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+#mo06-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo06-c { position: absolute; inset: 0; }
+#mo06-k { position: absolute; left: 0; right: 0; top: 186px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #0150F0; }
+#mo06-k .lq-w { opacity: 0.22; }
+#mo06-cd { position: absolute; left: 130px; top: 250px; width: 820px; height: 566px; }
+#mo06-hd { position: absolute; left: 36px; right: 30px; top: 22px; height: 50px; display: flex; align-items: center; justify-content: space-between; }
+#mo06-tt { font-weight: 800; font-size: 36px; color: #111; }
+#mo06-selo { font-weight: 700; font-size: 28px; color: #6B7280; border: 2px solid #D5D9E2; border-radius: 999px; padding: 4px 16px; }
+.mo06-rk { position: absolute; left: 28px; width: 84px; height: 100px; line-height: 100px; text-align: center; font-weight: 900; font-size: 44px; color: #8A93A6; }
+#mo06-rk1 { color: #0150F0; }
+.mo06-ln { position: absolute; left: 120px; width: 672px; height: 100px; border-radius: 22px; background: #F3F4F7; display: flex; align-items: center; padding: 0 26px; gap: 22px; }
+.mo06-av { width: 60px; height: 60px; border-radius: 50%; background: #C9CED8; flex: none; display: flex; align-items: center; justify-content: center; }
+.mo06-av svg { width: 38px; height: 38px; }
+.mo06-nm { flex: 1; font-weight: 800; font-size: 36px; color: #111; }
+.mo06-lc { position: relative; width: 170px; height: 40px; flex: none; text-align: right; }
+.mo06-lc span { position: absolute; right: 0; top: 0; font-weight: 700; font-size: 32px; line-height: 40px; color: #374151; white-space: nowrap; }
+.mo06-lc .ps { opacity: 0; color: #6B7280; font-weight: 800; }
+#mo06-eu { background: #0150F0; box-shadow: 0 14px 30px rgba(1,80,240,.35); }
+#mo06-eu .mo06-av { background: #fff; }
+#mo06-eu .mo06-nm, #mo06-eu .mo06-lc span { color: #fff; }
+#mo06-mt { position: absolute; left: 150px; top: 785px; width: 168px; height: 168px; opacity: 0; }
+#mo06-mt svg { width: 168px; height: 168px; overflow: visible; }
+#mo06-bl { position: absolute; left: 232px; top: 930px; width: 120px; height: 24px; border-radius: 50%; background: #111; opacity: 0; }
+#mo06-im { position: absolute; left: 292px; top: 930px; width: 130px; height: 130px; margin: -65px 0 0 -65px; opacity: 0; }
+#mo06-topo { position: absolute; left: 0; right: 0; top: 850px; display: flex; justify-content: center; }
+#mo06-tp { font-size: 38px; padding: 12px 30px; opacity: 0; }
+#mo06-tp .lq-g { font-size: 52px; font-weight: 400; line-height: 0.8; }
+  </style>
+  <div id="root" data-composition-id="mo06" data-width="1080" data-height="1920">
+    <div id="mo06-cena" class="clip" data-start="0" data-duration="6.033" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo06-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo06-c">
+    <div id="mo06-k"><span class="lq-w" id="mo06-k1">LEILÃO DE ANÚNCIOS</span> <span class="lq-w" id="mo06-k2">· DEZEMBRO</span></div>
+    <div id="mo06-cd" class="lq-card">
+      <div id="mo06-hd"><div id="mo06-tt">Ranking do leilão</div><div id="mo06-selo">números ilustrativos</div></div>
+      <div class="mo06-rk" id="mo06-rk1" style="top:92px">1º</div>
+      <div class="mo06-rk" style="top:208px">2º</div>
+      <div class="mo06-rk" style="top:324px">3º</div>
+      <div class="mo06-rk" style="top:440px">4º</div>
+      <div id="mo06-ls"></div>
+    </div>
+    <div id="mo06-mt"><svg viewBox="0 0 210 210"><rect x="4" y="111" width="156" height="18" rx="9" fill="#111"/><rect x="146" y="52" width="60" height="136" rx="14" fill="#111"/><rect x="146" y="104" width="60" height="32" fill="#0150F0"/></svg></div>
+    <div id="mo06-bl"></div>
+    <svg id="mo06-im" viewBox="0 0 130 130"><g stroke="#0150F0" stroke-width="8" stroke-linecap="round"><path d="M65 8v22M65 100v22M8 65h22M100 65h22M25 25l15 15M90 90l15 15M105 25l-15 15M40 90l-15 15"/></g></svg>
+    <div id="mo06-topo"><div class="lq-chip" id="mo06-tp">topo do <span class="lq-g">mercado</span></div></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 6.033;
+// slots das linhas dentro do card (topo de cada posição)
+const mo06Y = [92, 208, 324, 440];
+const mo06pess = '<svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg>';
+const mo06eu = '<svg viewBox="0 0 24 24" fill="#0150F0"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg>';
+const mo06L = [["mo06-a", "Costa &amp; Lima", "R$ 4,80"], ["mo06-b", "Silva Advogados", "R$ 4,10"], ["mo06-d", "Mendes Advocacia", "R$ 3,60"], ["mo06-eu", "Seu escritório", "R$ 2,90"]];
+document.querySelector("#mo06-ls").innerHTML = mo06L.map(([id, n, v], i) =>
+  `<div class="mo06-ln" id="${id}" style="top:${mo06Y[i]}px"><div class="mo06-av">${id === "mo06-eu" ? mo06eu : mo06pess}</div><div class="mo06-nm">${n}</div><div class="mo06-lc"><span class="vl">${v}</span>${id === "mo06-eu" ? "" : '<span class="ps">pausado</span>'}</div></div>`).join("");
+// "É surfando": kicker e card chegam; as linhas entram em cascata
+tl.fromTo("#mo06-k", { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0.03);
+tl.fromTo("#mo06-k1", { opacity: 0.22 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 0.22);
+tl.fromTo("#mo06-cd", { y: 80, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 0.1);
+["#mo06-a", "#mo06-b", "#mo06-d", "#mo06-eu"].forEach((s, i) => {
+  tl.fromTo(s, { x: 80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 0.22 + i * 0.07);
+});
+// "mês": DEZEMBRO acende
+tl.fromTo("#mo06-k2", { opacity: 0.22 }, { opacity: 1, duration: 0.18, ease: "power3.out", immediateRender: false }, 1.14);
+// "pode se alocar": os concorrentes pausam (lance vira "pausado", linha apaga)
+["#mo06-a", "#mo06-b", "#mo06-d"].forEach((s, i) => {
+  const t = 1.94 + i * 0.08;
+  tl.fromTo(s + " .vl", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.out", immediateRender: false }, t);
+  tl.fromTo(s + " .ps", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.18, ease: "expo.out" }, t + 0.06);
+  tl.fromTo(s + " .mo06-nm, " + s + " .mo06-av", { opacity: 1 }, { opacity: 0.4, duration: 0.2, ease: "power2.out", immediateRender: false }, t);
+});
+// "campanhas": o seu anúncio sobe uma posição
+tl.fromTo("#mo06-eu", { y: 0 }, { y: mo06Y[2] - mo06Y[3], duration: 0.3, ease: "power3.out", immediateRender: false }, 3.17);
+tl.fromTo("#mo06-d", { y: 0 }, { y: mo06Y[3] - mo06Y[2], duration: 0.3, ease: "power3.out", immediateRender: false }, 3.17);
+// "leilão": o martelo bate e o seu anúncio salta para o 1º lugar
+tl.set("#mo06-mt", { transformOrigin: "8px 96px" }, 3.45);
+tl.fromTo("#mo06-mt", { opacity: 0, rotation: -70, x: -40 }, { opacity: 1, rotation: -40, x: 0, duration: 0.16, ease: "expo.out" }, 3.45);
+tl.fromTo("#mo06-mt", { rotation: -40 }, { rotation: 8, duration: 0.12, ease: "power4.in", immediateRender: false }, 3.61);
+tl.fromTo("#mo06-mt", { rotation: 8 }, { rotation: 0, duration: 0.15, ease: "power2.out", immediateRender: false }, 3.73);
+tl.set("#mo06-im", { transformOrigin: "50% 50%" }, 3.73);
+tl.fromTo("#mo06-im", { scale: 0.4, opacity: 1 }, { scale: 1.3, opacity: 0, duration: 0.35, ease: "expo.out", immediateRender: false }, 3.73);
+tl.fromTo("#mo06-cd", { y: 0 }, { y: 8, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.73);
+tl.fromTo("#mo06-eu", { y: mo06Y[2] - mo06Y[3], scale: 1 }, { y: mo06Y[0] - mo06Y[3], scale: 1.04, duration: 0.34, ease: "expo.out", immediateRender: false }, 3.73);
+tl.fromTo(["#mo06-a", "#mo06-b"], { y: 0 }, { y: mo06Y[1] - mo06Y[0], duration: 0.34, ease: "power3.out", immediateRender: false }, 3.76);
+tl.fromTo("#mo06-bl", { opacity: 0, scaleX: 0.5 }, { opacity: 1, scaleX: 1, duration: 0.16, ease: "expo.out" }, 3.45);
+tl.fromTo(["#mo06-mt", "#mo06-bl"], { opacity: 1, y: 0 }, { opacity: 0, y: 30, duration: 0.2, ease: "power3.in", immediateRender: false }, 4.5);
+tl.fromTo("#mo06-eu", { scale: 1.04 }, { scale: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, 4.07);
+// "mercado": fica no topo (chip crava embaixo e o 1º pulsa)
+tl.set("#mo06-tp", { transformOrigin: "50% 50%" }, 5.49);
+tl.fromTo("#mo06-tp", { y: 30, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 5.49);
+tl.set("#mo06-rk1", { transformOrigin: "50% 50%" }, 5.49);
+tl.fromTo("#mo06-rk1", { scale: 1 }, { scale: 1.25, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.49);
+// sai seca no corte (o fundo do painel fica)
+    window.__timelines["mo06"] = tl;
+  </script>
+</template>

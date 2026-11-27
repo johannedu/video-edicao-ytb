@@ -1,0 +1,59 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "tipo": "sobe",
+   "de": 2.7,
+   "ate": 5.933,
+   "dy": -50,
+   "nota": "peça embaixo (mo01)",
+   "id": "cam01"
+  },
+  {
+   "tipo": "acelera",
+   "ate": 10.933,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo03)",
+   "id": "cam02"
+  },
+  {
+   "tipo": "chega",
+   "desde": 13.133,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo03 saiu no corte 13.133",
+   "id": "cam03"
+  },
+  {
+   "tipo": "sobe",
+   "de": 13.133,
+   "ate": 21.1,
+   "dy": -50,
+   "nota": "peça embaixo (mo04)",
+   "id": "cam04"
+  },
+  {
+   "tipo": "chega",
+   "desde": 29.1,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo05 saiu no corte 29.1",
+   "id": "cam05"
+  },
+  {
+   "tipo": "sobe",
+   "de": 29.1,
+   "ate": 33.967,
+   "dy": -50,
+   "nota": "peça embaixo (mo06)",
+   "id": "cam06"
+  }
+ ],
+ "nota": "lote 4x4x4: o 1º segmento abre no ABERTO (emenda com o hook que fecha no fechado)"
+}

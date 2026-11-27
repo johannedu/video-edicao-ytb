@@ -1,0 +1,81 @@
+<style>
+#mo09-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo09-c { position: absolute; inset: 0; }
+/* otimizações: título + três chaves que ligam */
+#mo09-ot { position: absolute; left: 0; right: 0; top: 196px; height: 250px; }
+#mo09-tt { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-weight: 900; font-size: 30px; letter-spacing: 0.16em; color: #0150F0; opacity: 0; }
+#mo09-sw { position: absolute; left: 50%; top: 70px; width: 720px; margin-left: -360px; display: flex; justify-content: space-between; }
+.mo09-s { width: 216px; height: 150px; display: flex; align-items: center; justify-content: center; opacity: 0; }
+.mo09-tg { position: relative; width: 140px; height: 76px; border-radius: 38px; background: #C9CFDA; }
+.mo09-tg i { position: absolute; left: 8px; top: 8px; width: 60px; height: 60px; border-radius: 50%; background: #fff; box-shadow: 0 4px 10px rgba(17,17,17,0.18); }
+/* cards de baixo */
+.mo09-cd { position: absolute; top: 490px; width: 440px; height: 420px; left: 50%; margin-left: -220px; opacity: 0; overflow: hidden; }
+.mo09-lb { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-weight: 800; font-size: 40px; color: #111; }
+.mo09-lb .lq-g { display: inline-block; font-weight: 700; font-size: 70px; color: #0150F0; padding: 0 0.1em; margin: 0 -0.1em; }
+#mo09-pena { position: absolute; left: 50%; top: 40px; width: 150px; height: 220px; margin-left: -75px; }
+#mo09-pena svg { width: 150px; height: 220px; }
+#mo09-ch { position: absolute; left: 70px; right: 70px; top: 50px; height: 230px; border-bottom: 4px solid #E3E7EF; display: flex; align-items: flex-end; justify-content: space-between; }
+.mo09-b { width: 56px; border-radius: 12px 12px 0 0; background: #0150F0; transform-origin: 50% 100%; transform: scaleY(0); }
+#mo09-sb { position: absolute; left: 40px; top: 34px; width: 70px; height: 70px; opacity: 0; }
+#mo09-sb svg { width: 70px; height: 70px; }
+</style>
+<markup>
+<div id="mo09-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo09-c">
+    <div id="mo09-ot">
+      <div id="mo09-tt">OTIMIZAÇÕES</div>
+      <div id="mo09-sw">
+        <div class="mo09-s lq-card" id="mo09-s1"><div class="mo09-tg"><i></i></div></div>
+        <div class="mo09-s lq-card" id="mo09-s2"><div class="mo09-tg"><i></i></div></div>
+        <div class="mo09-s lq-card" id="mo09-s3"><div class="mo09-tg"><i></i></div></div>
+      </div>
+    </div>
+    <div class="mo09-cd lq-card" id="mo09-cl">
+      <div id="mo09-pena"><svg viewBox="0 0 150 220" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M112 10 C 60 26, 30 80, 34 150 L 42 168 C 96 150, 128 90, 112 10 Z" fill="#DCE6FD" stroke="#0150F0" stroke-width="6"/>
+        <path d="M108 22 C 86 70, 62 120, 26 212" stroke="#0150F0" stroke-width="6"/>
+        <path d="M92 62 L 66 58 M 84 92 L 52 92 M 76 122 L 46 126 M 98 86 L 112 70 M 88 116 L 104 106" stroke="#0150F0" stroke-width="4"/>
+      </svg></div>
+      <div class="mo09-lb">mais <span class="lq-g">leveza</span></div>
+    </div>
+    <div class="mo09-cd lq-card" id="mo09-cr">
+      <div id="mo09-ch">
+        <div class="mo09-b" style="height:50px"></div>
+        <div class="mo09-b" style="height:100px"></div>
+        <div class="mo09-b" style="height:160px"></div>
+        <div class="mo09-b" style="height:226px"></div>
+      </div>
+      <div id="mo09-sb"><svg viewBox="0 0 24 24" fill="none" stroke="#0150F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l6-6 4 4 7-8M15 8h6v6"/></svg></div>
+      <div class="mo09-lb">mais <span class="lq-g">escala</span></div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// "otimizações": o título e as três chaves chegam e ligam uma a uma até "possíveis"
+tl.fromTo("#mo09-tt", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.25);
+["#mo09-s1", "#mo09-s2", "#mo09-s3"].forEach((s, i) => {
+  tl.fromTo(s, { y: 40, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.28, ease: "expo.out" }, 1.08 + i * 0.07);
+  const t = 1.5 + i * 0.22;
+  tl.fromTo(s + " .mo09-tg", { backgroundColor: "#C9CFDA" }, { backgroundColor: "#0150F0", duration: 0.18, ease: "power2.out", immediateRender: false }, t);
+  tl.fromTo(s + " .mo09-tg i", { x: 0 }, { x: 64, duration: 0.2, ease: "back.out(1.8)", immediateRender: false }, t);
+});
+// "leveza": o card da leveza chega no centro e a pena desce balançando
+tl.fromTo("#mo09-ot", { opacity: 1 }, { opacity: 0.35, duration: 0.25, ease: "power1.inOut", immediateRender: false }, 4.0);
+tl.fromTo("#mo09-cl", { x: 0, y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { x: 0, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.07);
+tl.set("#mo09-pena", { transformOrigin: "50% 10%" }, 4.07);
+tl.fromTo("#mo09-pena", { y: -200 }, { y: 0, duration: 1.2, ease: "power2.out" }, 4.07);
+tl.fromTo("#mo09-pena", { rotation: -16 }, { rotation: 14, duration: 0.42, ease: "sine.inOut", yoyo: true, repeat: 3 }, 4.07);
+// "e com mais": o grupo recentraliza e o card da escala chega
+tl.fromTo("#mo09-cl", { x: 0 }, { x: -235, duration: 0.4, ease: "power3.out", immediateRender: false }, 4.62);
+tl.fromTo("#mo09-cr", { x: 235, y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { x: 235, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.62);
+tl.fromTo("#mo09-cl", { opacity: 1 }, { opacity: 0.55, duration: 0.25, ease: "power1.inOut", immediateRender: false }, 5.3);
+// "escala": as barras crescem em escada
+document.querySelectorAll("#mo09-ch .mo09-b").forEach((e, i) => {
+  tl.fromTo(e, { scaleY: 0 }, { scaleY: 1, duration: 0.28, ease: "expo.out" }, (i === 0 ? 4.84 : 5.32 + (i - 1) * 0.07));
+});
+tl.set("#mo09-sb", { transformOrigin: "50% 50%" }, 5.5);
+tl.fromTo("#mo09-sb", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2.4)" }, 5.5);
+// sai seca no corte (último trecho fica limpo)
+</script>

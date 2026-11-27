@@ -1,0 +1,71 @@
+{
+ "gancho_fim": 9.867,
+ "tipo": "anúncio",
+ "fechamento_inicio": null,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 3.933,
+   "fim": 9.367,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca com os 3 ganhos do recesso: acelerar, família e prioridade (opcional: sobra só 0,5 s de rosto no fim)",
+   "fases": {
+    "cards": [
+     {
+      "palavra": "acelerar",
+      "tempo": 3.993,
+      "titulo": "ACELERAR",
+      "descricao": "a sua advocacia",
+      "icone": "trending-up"
+     },
+     {
+      "palavra": "família",
+      "tempo": 7.113,
+      "titulo": "FAMÍLIA",
+      "descricao": "tempo para quem importa",
+      "icone": "heart"
+     },
+     {
+      "palavra": "prioridade",
+      "tempo": 8.913,
+      "titulo": "PRIORIDADE",
+      "descricao": "foco no que importa para você",
+      "icone": "star"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "cor": "cards em azul da marca #0150F0 (regra do lote 4x4x4, no lugar do #042440)",
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 3.933
+    },
+    {
+     "palavra": "acelerar",
+     "tempo": 3.993
+    },
+    {
+     "palavra": "família",
+     "tempo": 7.113
+    },
+    {
+     "palavra": "prioridade",
+     "tempo": 8.913
+    }
+   ],
+   "saida": "sai inteira depois de 'prioridade' (9,367 s), com flash de negativo; 'pra você' fecha com o rosto",
+   "camera": {
+    "antes": "plano fechado 1,35× com deriva lenta",
+    "depois": "volta no fechado (ainda é o bloco do gancho)"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano fechado 1,35× do começo ao fim, deriva lenta (~2,5%/s, máx. 8%); fecha no plano fechado; os 2 últimos quadros com flash de negativo (a emenda hook→body vira a troca fechado→aberto do perfil; o body abre no aberto 1,0×)"
+}

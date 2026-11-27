@@ -1,0 +1,252 @@
+{
+ "gancho_fim": 0,
+ "tipo": "anúncio",
+ "fechamento_inicio": 38.333,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 2.2,
+   "fim": 4.133,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Folha de calendário de dezembro: uma faixa azul RECESSO FORENSE cobre do dia 20 em diante",
+   "gatilhos": [
+    {
+     "palavra": "recesso",
+     "tempo": 2.3
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.133,
+   "fim": 7.067,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Pista de corrida com 3 escritórios (prédio com balança); em 'frente' um deles dispara e cruza a faixa 2027",
+   "gatilhos": [
+    {
+     "palavra": "escritórios",
+     "tempo": 4.7
+    },
+    {
+     "palavra": "frente",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "ano",
+     "tempo": 6.8
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo03",
+   "inicio": 7.067,
+   "fim": 11.233,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Chips em pílula que entram na palavra: ESTRATÉGIA · ASSESSORIA",
+   "gatilhos": [
+    {
+     "palavra": "estratégia",
+     "tempo": 8.7
+    },
+    {
+     "palavra": "assessoria",
+     "tempo": 10.0
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 11.233,
+   "fim": 19.4,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: TECNOLOGIA no topo; muitos leads (pontinhos) caem num funil em 'volume'; as etapas acendem com ✓ uma a uma: Qualificação · Fechamento · Entrevista · Documentos",
+   "gatilhos": [
+    {
+     "palavra": "tecnologia",
+     "tempo": 13.6
+    },
+    {
+     "palavra": "qualificar",
+     "tempo": 15.3
+    },
+    {
+     "palavra": "volume",
+     "tempo": 16.2
+    },
+    {
+     "palavra": "fechamentos",
+     "tempo": 17.2
+    },
+    {
+     "palavra": "entrevistas",
+     "tempo": 17.8
+    },
+    {
+     "palavra": "documentos",
+     "tempo": 18.8
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "azul"
+  },
+  {
+   "id": "mo05",
+   "inicio": 19.4,
+   "fim": 21.7,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Documento 'Petição' com linhas se escrevendo sozinhas em 'confecção'; selo 'peça' no canto",
+   "gatilhos": [
+    {
+     "palavra": "confecção",
+     "tempo": 20.6
+    },
+    {
+     "palavra": "peças",
+     "tempo": 21.4
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 21.7,
+   "fim": 23.933,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: 'Você não vai estar no *jogo* em 2027', palavra a palavra",
+   "gatilhos": [
+    {
+     "palavra": "você",
+     "tempo": 21.8
+    },
+    {
+     "palavra": "jogo",
+     "tempo": 22.8
+    },
+    {
+     "palavra": "2027",
+     "tempo": 23.2
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "antes": "acelera para dentro do rosto até o corte"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "azul"
+  },
+  {
+   "id": "mo07",
+   "inicio": 23.933,
+   "fim": 28.567,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Gráfico de linha pequeno: anda reto em 'diferencial', em 'exponencial' dispara para cima com o rótulo 2027",
+   "gatilhos": [
+    {
+     "palavra": "diferencial",
+     "tempo": 24.3
+    },
+    {
+     "palavra": "exponencial",
+     "tempo": 27.8
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 28.567,
+   "fim": 33.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: escudo com balança e ✓ 'Respeitando a ética' em 'ética'; em 'substituir' a palavra SUBSTITUIR aparece e é riscada; o card 'Advogado' fica",
+   "gatilhos": [
+    {
+     "palavra": "ética",
+     "tempo": 30.9
+    },
+    {
+     "palavra": "substituir",
+     "tempo": 32.2
+    },
+    {
+     "palavra": "advogado",
+     "tempo": 33.2
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo09",
+   "inicio": 33.733,
+   "fim": 38.333,
+   "palco": "enfase",
+   "legenda": "normal",
+   "ideia": "Ênfase sobre o apresentador desfocado: 'Mais *otimização*' e embaixo 'com a sua fiscalização' (lupa)",
+   "gatilhos": [
+    {
+     "palavra": "otimização",
+     "tempo": 35.4
+    },
+    {
+     "palavra": "fiscalização",
+     "tempo": 36.8
+    }
+   ],
+   "saida": "o desfoque sai junto com o texto no corte 38.333",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": true
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "abre no plano ABERTO 1,0× e sem animação até ~1 s (emenda com o hook); último trecho limpo, sem animação"
+}

@@ -1,0 +1,31 @@
+<style>
+/* palco 1: chips em pílula que entram na palavra — ESTRATÉGIA · ASSESSORIA (grupo sempre centrado) */
+#mo03-g { position: absolute; left: 0; right: 0; top: 1110px; height: 100px; }
+.mo03-ch { position: absolute; left: 50%; top: 0; height: 96px; justify-content: center; gap: 16px; padding: 0 28px; opacity: 0;
+  box-shadow: 0 14px 34px rgba(17,17,17,.16); letter-spacing: 0.04em; font-weight: 800; }
+#mo03-c1 { width: 410px; margin-left: -205px; }
+#mo03-c2 { width: 430px; margin-left: -215px; }
+.mo03-ic { width: 58px; height: 58px; border-radius: 50%; background: #0150F0; display: flex; align-items: center; justify-content: center; flex: none; }
+.mo03-ic svg { width: 36px; height: 36px; }
+</style>
+<markup>
+<div id="mo03-g">
+  <div class="lq-chip mo03-ch" id="mo03-c1"><div class="mo03-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="3.6"/><path d="M11 13l9-9M16 4h4v4"/></svg></div><span>ESTRATÉGIA</span></div>
+  <div class="lq-chip mo03-ch" id="mo03-c2"><div class="mo03-ic" id="mo03-ic2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M15.5 12.5l2.2 2.2 4.3-4.6"/></svg></div><span>ASSESSORIA</span></div>
+</div>
+</markup>
+<script>
+// "estratégia" (8,727): o 1º chip nasce no centro
+tl.set("#mo03-c1", { transformOrigin: "50% 50%" }, 1.66);
+tl.fromTo("#mo03-c1", { x: 0, y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { x: 0, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 1.66);
+// "assessoria" (10,007): o grupo recentraliza e o 2º chip chega ao lado
+tl.fromTo("#mo03-c1", { x: 0 }, { x: -224, duration: 0.4, ease: "power3.out", immediateRender: false }, 2.94);
+tl.set("#mo03-c2", { transformOrigin: "50% 50%" }, 2.94);
+tl.fromTo("#mo03-c2", { x: 214, y: 40, scale: 0.7, opacity: 0, filter: "blur(8px)" }, { x: 214, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "expo.out" }, 2.94);
+// "auxiliando" (10,687): a assessoria acende em azul, com punch
+tl.fromTo("#mo03-c2", { backgroundColor: "#ffffff", color: "#0150F0" }, { backgroundColor: "#0150F0", color: "#ffffff", duration: 0.14, ease: "power2.out", immediateRender: false }, 3.62);
+tl.fromTo("#mo03-ic2", { backgroundColor: "#0150F0" }, { backgroundColor: "#4F86FF", duration: 0.14, ease: "power2.out", immediateRender: false }, 3.62);
+tl.fromTo("#mo03-c2", { scale: 1 }, { scale: 1.08, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.62);
+// saída seca no corte
+tl.fromTo("#mo03-g", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+</script>

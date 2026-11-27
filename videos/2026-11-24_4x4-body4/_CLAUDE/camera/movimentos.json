@@ -1,0 +1,90 @@
+{
+ "aberto": 1.0,
+ "fechado": 1.2,
+ "push": 0.04,
+ "olhos_y": 0.35,
+ "split_escala": 1.15,
+ "split_alvo_y": 680,
+ "movs": [
+  {
+   "tipo": "sobe",
+   "de": 1.0,
+   "ate": 3.567,
+   "dy": -50,
+   "nota": "peça embaixo (mo01)",
+   "id": "cam01"
+  },
+  {
+   "tipo": "chega",
+   "desde": 10.0,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo02 saiu no corte 10.0",
+   "id": "cam02"
+  },
+  {
+   "tipo": "sobe",
+   "de": 10.0,
+   "ate": 15.833,
+   "dy": -50,
+   "nota": "peça embaixo (mo03)",
+   "id": "cam03"
+  },
+  {
+   "tipo": "acelera",
+   "ate": 15.833,
+   "dur": 0.22,
+   "forca": 0.1,
+   "nota": "entra na tela cheia (mo04)",
+   "id": "cam04"
+  },
+  {
+   "tipo": "chega",
+   "desde": 18.933,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo04 saiu no corte 18.933",
+   "id": "cam05"
+  },
+  {
+   "tipo": "sobe",
+   "de": 18.933,
+   "ate": 25.333,
+   "dy": -50,
+   "nota": "peça embaixo (mo05)",
+   "id": "cam06"
+  },
+  {
+   "tipo": "chega",
+   "desde": 34.167,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo06 saiu no corte 34.167",
+   "id": "cam07"
+  },
+  {
+   "tipo": "sobe",
+   "de": 34.167,
+   "ate": 38.567,
+   "dy": -50,
+   "nota": "peça embaixo (mo07)",
+   "id": "cam08"
+  },
+  {
+   "tipo": "punch",
+   "tempo": 40.1,
+   "alvo": 1.08,
+   "nota": "ênfase (mo08): 'advogado'",
+   "id": "cam09"
+  },
+  {
+   "tipo": "chega",
+   "desde": 46.433,
+   "dir": "baixo",
+   "dur": 0.5,
+   "nota": "mo09 saiu no corte 46.433",
+   "id": "cam10"
+  }
+ ],
+ "nota": "lote 4x4x4: o 1º segmento abre no ABERTO (emenda com o hook que fecha no fechado)"
+}

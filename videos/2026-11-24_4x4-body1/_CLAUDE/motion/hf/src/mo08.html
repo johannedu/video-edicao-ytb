@@ -1,0 +1,67 @@
+<style>
+/* palco 2 (off-white): escudo com balança e ✓ "Respeitando a ética"; SUBSTITUIR é riscado; o card Advogado fica */
+#mo08-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo08-c { position: absolute; inset: 0; }
+#mo08-esc { position: absolute; left: 50%; top: 196px; width: 200px; height: 230px; margin-left: -100px; opacity: 0; }
+#mo08-esc > svg { position: absolute; inset: 0; width: 200px; height: 230px; filter: drop-shadow(0 16px 26px rgba(1,80,240,.35)); }
+#mo08-ok { position: absolute; left: 140px; top: 150px; width: 84px; height: 84px; border-radius: 50%; background: #16A34A; border: 6px solid #F5F3EE; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#mo08-ok svg { width: 46px; height: 46px; }
+#mo08-fr { position: absolute; left: 0; right: 0; top: 446px; text-align: center; font-weight: 800; font-size: 62px; color: #111; opacity: 0; }
+#mo08-fr .lq-w { opacity: 0.2; }
+#mo08-w3 { font-size: 92px; color: #0150F0; padding: 0 0.1em; }
+#mo08-sub { position: absolute; left: 0; right: 0; top: 600px; text-align: center; opacity: 0; }
+#mo08-subw { position: relative; display: inline-block; font-weight: 900; font-size: 78px; letter-spacing: 0.04em; color: #111; }
+#mo08-risco { position: absolute; left: -16px; right: -16px; top: 50%; height: 12px; margin-top: -6px; border-radius: 6px; background: #E0393E; transform-origin: 0% 50%; transform: scaleX(0); }
+#mo08-adv { position: absolute; left: 50%; top: 742px; width: 540px; height: 156px; margin-left: -270px; opacity: 0; }
+#mo08-anel { position: absolute; inset: -6px; border-radius: 34px; border: 6px solid #0150F0; opacity: 0; }
+#mo08-av { position: absolute; left: 30px; top: 30px; width: 96px; height: 96px; border-radius: 50%; background: #0150F0; display: flex; align-items: center; justify-content: center; }
+#mo08-av svg { width: 60px; height: 60px; }
+#mo08-nm { position: absolute; left: 150px; top: 0; height: 156px; display: flex; align-items: center; font-weight: 800; font-size: 58px; color: #111; }
+</style>
+<markup>
+<div id="mo08-p">
+  <div class="lq-fundo-off-grade"></div>
+  <div id="mo08-c">
+    <div id="mo08-esc">
+      <svg viewBox="0 0 100 115"><path d="M50 4 L92 18 V54 C92 82 74 100 50 111 C26 100 8 82 8 54 V18 Z" fill="#0150F0"/>
+        <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M50 30 V82 M36 82 H64 M28 40 H72"/><path d="M28 40 L19 60 H37 Z M72 40 L63 60 H81 Z" stroke-linejoin="round"/></g>
+        <circle cx="50" cy="28" r="4.5" fill="#fff"/></svg>
+      <div id="mo08-ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    </div>
+    <div id="mo08-fr"><span class="lq-w" id="mo08-w1">Respeitando</span> <span class="lq-w" id="mo08-w2">a</span> <span class="lq-w lq-g" id="mo08-w3">ética</span></div>
+    <div id="mo08-sub"><span id="mo08-subw">SUBSTITUIR<span id="mo08-risco"></span></span></div>
+    <div id="mo08-adv" class="lq-card">
+      <div id="mo08-anel"></div>
+      <div id="mo08-av"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="7.5" r="4.2"/><path d="M3.5 21.5a8.5 8.5 0 0 1 17 0z"/><path d="M12 13.2l-1.6 2.3 1.6 4.3 1.6-4.3z" fill="#0150F0"/></svg></div>
+      <div id="mo08-nm">Advogado</div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+// o painel já está parado; o escudo chega no corte e a frase aparece apagada
+tl.set("#mo08-esc", { transformOrigin: "50% 50%" }, 0);
+tl.fromTo("#mo08-esc", { y: 50, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.0);
+tl.fromTo("#mo08-fr", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.08);
+// "respeitando" (29,73) · "a" (30,43)
+tl.fromTo("#mo08-w1", { opacity: 0.2 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 1.166);
+tl.fromTo("#mo08-w2", { opacity: 0.2 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 1.866);
+// "ética" (30,89): a palavra bate e o ✓ pula no escudo
+tl.set("#mo08-w3", { transformOrigin: "50% 60%" }, 2.326);
+tl.fromTo("#mo08-w3", { opacity: 0.2, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 2.326);
+tl.set("#mo08-ok", { transformOrigin: "50% 50%" }, 2.326);
+tl.fromTo("#mo08-ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.6)" }, 2.326);
+tl.fromTo("#mo08-esc", { scale: 1 }, { scale: 1.06, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.326);
+// "substituir" (32,21): a palavra crava e o card Advogado chega embaixo
+tl.set("#mo08-sub", { transformOrigin: "50% 50%" }, 3.646);
+tl.fromTo("#mo08-sub", { scale: 1.5, opacity: 0, filter: "blur(8px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 3.646);
+tl.fromTo("#mo08-adv", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "expo.out" }, 3.76);
+// fim de "substituir": o risco vermelho passa e a palavra apaga
+tl.fromTo("#mo08-risco", { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: "power3.out" }, 4.18);
+tl.fromTo("#mo08-subw", { color: "#111111" }, { color: "#9AA3B2", duration: 0.15, ease: "power2.out", immediateRender: false }, 4.24);
+// "advogado" (33,19): o card fica, com anel azul e punch
+tl.fromTo("#mo08-anel", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 4.626);
+tl.set("#mo08-adv", { transformOrigin: "50% 50%" }, 4.626);
+tl.fromTo("#mo08-adv", { scale: 1 }, { scale: 1.07, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.626);
+// sai seca no corte (o painel some junto)
+</script>

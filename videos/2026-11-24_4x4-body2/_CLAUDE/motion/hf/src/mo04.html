@@ -1,0 +1,55 @@
+<style>
+#mo04-g { position: absolute; left: 0; right: 0; top: 1082px; height: 250px; }
+#mo04-tw { position: absolute; left: 0; right: 0; top: 0; text-align: center; }
+#mo04-t { display: inline-flex; align-items: center; gap: 16px; padding: 18px 34px; border-radius: 26px; font-weight: 800; font-size: 40px; color: #111; opacity: 0; }
+#mo04-t .lq-g { color: #0150F0; font-size: 50px; padding: 0 0.06em; }
+#mo04-fat { display: inline-block; opacity: 0.25; }
+#mo04-up { width: 54px; height: 54px; border-radius: 15px; background: #0150F0; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 18px rgba(1,52,158,.3); }
+#mo04-up svg { width: 36px; height: 36px; }
+/* chips: largura fixa para o grupo se recentralizar com conta exata */
+.mo04-ch { position: absolute; left: 50%; top: 128px; height: 68px; justify-content: center; padding: 0 20px; font-size: 30px; font-weight: 800; letter-spacing: 0.05em; opacity: 0; box-shadow: 0 10px 24px rgba(17,17,17,.14); }
+#mo04-c1 { width: 290px; margin-left: -145px; }
+#mo04-c2 { width: 290px; margin-left: -145px; }
+#mo04-c3 { width: 350px; margin-left: -175px; background: #0150F0; color: #fff; border-color: #0150F0; box-shadow: 0 10px 26px rgba(1,52,158,.4); }
+#mo04-c3 svg { width: 34px; height: 34px; }
+</style>
+<markup>
+<div id="mo04-g">
+  <div id="mo04-tw"><div id="mo04-t" class="lq-card">
+    <span>Escritórios que vão <span class="lq-g" id="mo04-fat">faturar</span></span>
+    <div id="mo04-up"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div>
+  </div></div>
+  <div class="mo04-ch lq-chip" id="mo04-c1">ESTRATÉGIA</div>
+  <div class="mo04-ch lq-chip" id="mo04-c2">TECNOLOGIA</div>
+  <div class="mo04-ch lq-chip" id="mo04-c3">ANTECIPAÇÃO <svg id="mo04-seta" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+</div>
+</markup>
+<script>
+// "Escritórios": o card do título chega
+tl.fromTo("#mo04-t", { y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.067);
+// "faturar": a palavra acende com punch e a seta de crescimento salta
+tl.set("#mo04-fat", { transformOrigin: "50% 60%" }, 1.007);
+tl.fromTo("#mo04-fat", { opacity: 0.25, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 1.007);
+tl.fromTo("#mo04-up", { scale: 0.6, opacity: 0.35, rotation: -15 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, 1.04);
+// chips: cada um entra na palavra e o grupo se recentraliza
+function mo04Entra(s, x, t) {
+  tl.fromTo(s, { x: x, y: 40, scale: 0.6, opacity: 0, filter: "blur(6px)" }, { x: x, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "back.out(1.7)" }, t);
+}
+function mo04Move(s, x0, x1, t) {
+  tl.fromTo(s, { x: x0 }, { x: x1, duration: 0.4, ease: "power3.out", immediateRender: false }, t);
+}
+// "estratégia"
+mo04Entra("#mo04-c1", 0, 3.127);
+// "tecnologia"
+mo04Move("#mo04-c1", 0, -154, 3.967);
+mo04Entra("#mo04-c2", 154, 3.967);
+// "antecipação": o chip azul com a seta à frente
+mo04Move("#mo04-c1", -154, -338, 6.154);
+mo04Move("#mo04-c2", 154, -30, 6.154);
+mo04Entra("#mo04-c3", 308, 6.154);
+tl.fromTo("#mo04-seta", { x: 0 }, { x: 8, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 6.5);
+// "agora": o chip da antecipação bate
+tl.fromTo("#mo04-c3", { scale: 1 }, { scale: 1.1, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 7.494);
+// saída: o grupo encolhe e some no corte
+tl.fromTo("#mo04-g", { scale: 1, opacity: 1 }, { scale: 0.82, opacity: 0, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+</script>

@@ -1,0 +1,1 @@
+- [ ] motion · a marca em tela é "Laquila", nunca "L'Aquila" (pílula do mo03 corrigida) · 24/11

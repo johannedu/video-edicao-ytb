@@ -1,0 +1,228 @@
+{
+  "projeto": "2026-11-24_4x4-hook2",
+  "perfil": "minimalista",
+  "criado_em": "2026-11-24",
+  "ferramentas": {},
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "nao_precisa",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "99e4d515b0ac"
+    },
+    "mapa": {
+      "cortes": "0519344a90b4"
+    },
+    "legendas": {
+      "cortes": "0519344a90b4",
+      "motions.itens": "97d170e1550e"
+    },
+    "camera": {
+      "cortes": "0519344a90b4",
+      "motions.itens": "97d170e1550e"
+    },
+    "som": {
+      "cortes": "0519344a90b4",
+      "motions.itens": "97d170e1550e",
+      "camera": "839c870b80d8"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/hook 2.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/hook 2_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/hook 2_16k.wav",
+    "info": {
+      "duracao": 12.033,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "hook",
+    "numero": 2,
+    "regras": "hooks/CTAs minimalista com azul #0150F0; bodies padrao; sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao nas bordas, abre e fecha em quadro limpo; enquadramento das bordas casado com o body"
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -25.8
+    },
+    "n_palavras": 32,
+    "n_frases": 1,
+    "estrutura": "só o apresentador, take único",
+    "custo_usd_aprox": 0.001
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 1.0333,
+        "fim": 11.5333,
+        "texto": "Advogado, o ano ainda não acabou e você tem agora a última chance de fazer sua advocacia ser diferente e o ponto é: ainda dá tempo de salvar 2026 através dessa atitude",
+        "de": "w0001",
+        "ate": "w0032"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.48,
+      "ar": 0.14,
+      "limiar_db": -43.8
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "plano": {
+      "gancho_fim": 10.5,
+      "tipo": "anúncio",
+      "fechamento_inicio": null,
+      "versao_cortes": 1
+    },
+    "itens": []
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {},
+      "batidas": []
+    },
+    "flashes": [
+      [
+        10.433,
+        10.5
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v02.mp4",
+      "versao": 2,
+      "quadros": 315
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "zoom_entrada",
+        "tempo": 0.0,
+        "de": 1.0,
+        "dur": 0.4
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.35,
+      "push": 0,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "planos": [
+        {
+          "de": 0.0,
+          "plano": "fechado"
+        }
+      ],
+      "deriva": {
+        "vel": 0.025,
+        "max": 0.08
+      }
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico, mais alto",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx03",
+        "tempo": 0.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "abertura: zoom brusco de entrada (cam01)",
+        "inicio": 0.0,
+        "ganho_db": -17.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx02",
+        "tempo": 0.06,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "abertura: primeira legenda",
+        "inicio": 0.06,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v01.wav",
+      "versao": 1
+    }
+  },
+  "musica": null,
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-21.28",
+      "input_tp": "0.08",
+      "input_lra": "4.90",
+      "input_thresh": "-31.44",
+      "output_i": "-15.82",
+      "output_tp": "-1.00",
+      "output_lra": "3.10",
+      "output_thresh": "-25.90",
+      "normalization_type": "dynamic",
+      "target_offset": "1.82"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<style>
+/* palco 1: gráfico de linha pequeno; anda reto desde "diferencial" e dispara em "exponencial" até 2027 */
+#mo07-cd { position: absolute; left: 50%; top: 1078px; width: 800px; height: 252px; margin-left: -400px; opacity: 0; }
+#mo07-tit { position: absolute; left: 32px; top: 20px; font-weight: 800; font-size: 32px; color: #111; }
+#mo07-svg { position: absolute; left: 30px; top: 40px; width: 740px; height: 160px; overflow: visible; }
+#mo07-hoje { position: absolute; left: 32px; top: 202px; font-weight: 700; font-size: 28px; color: #8A93A6; }
+#mo07-ano { position: absolute; left: 670px; top: 196px; width: 120px; height: 44px; border-radius: 999px; border: 3px solid #C9D6F5; color: #8A93A6; font-weight: 900; font-size: 30px; display: flex; align-items: center; justify-content: center; background: #fff; }
+#mo07-dot { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #0150F0; box-shadow: 0 0 0 7px rgba(1,80,240,.18); opacity: 0; }
+</style>
+<markup>
+<div id="mo07-cd" class="lq-card">
+  <div id="mo07-tit">Crescimento</div>
+  <svg id="mo07-svg" viewBox="0 0 740 160">
+    <path d="M10 60 H730 M10 100 H730 M10 140 H730" stroke="#EEF1F6" stroke-width="3"/>
+    <path id="mo07-reto" d="M10 140 L120 137 L230 140 L340 135 L470 133" fill="none" stroke="#0150F0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="mo07-exp" d="M470 133 C 580 130, 650 100, 700 14" fill="none" stroke="#0150F0" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+  <div id="mo07-dot"></div>
+  <div id="mo07-hoje">hoje</div>
+  <div id="mo07-ano">2027</div>
+</div>
+</markup>
+<script>
+// as duas partes da linha começam escondidas (traço recolhido)
+const mo07a = document.querySelector("#mo07-reto"), mo07b = document.querySelector("#mo07-exp");
+const mo07la = mo07a.getTotalLength(), mo07lb = mo07b.getTotalLength();
+mo07a.style.strokeDasharray = mo07la; mo07a.style.strokeDashoffset = mo07la;
+mo07b.style.strokeDasharray = mo07lb; mo07b.style.strokeDashoffset = mo07lb;
+// a ponta segue a linha (svg em 30,40 dentro do card; escala 1:1)
+function mo07Ponta(p, l, f) { const q = p.getPointAtLength(l * f); return { x: 30 + q.x, y: 40 + q.y }; }
+// o card chega sob a legenda
+tl.fromTo("#mo07-cd", { y: 50, scale: 0.94, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "expo.out" }, 0.05);
+// "diferencial" (24,35): a linha anda quase reta, devagar, até "exponencial"
+tl.fromTo("#mo07-dot", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.15, ease: "back.out(2)" }, 0.414);
+const mo07pa = { f: 0 };
+tl.fromTo(mo07pa, { f: 0 }, { f: 1, duration: 3.45, ease: "none", onUpdate: () => {
+  mo07a.style.strokeDashoffset = mo07la * (1 - mo07pa.f);
+  const q = mo07Ponta(mo07a, mo07la, mo07pa.f);
+  gsap.set("#mo07-dot", { left: q.x, top: q.y });
+} }, 0.414);
+// "exponencial" (27,84): dispara para cima até a coluna de 2027
+const mo07pb = { f: 0 };
+tl.fromTo(mo07pb, { f: 0 }, { f: 1, duration: 0.32, ease: "power2.out", onUpdate: () => {
+  mo07b.style.strokeDashoffset = mo07lb * (1 - mo07pb.f);
+  const q = mo07Ponta(mo07b, mo07lb, mo07pb.f);
+  gsap.set("#mo07-dot", { left: q.x, top: q.y });
+} }, 3.907);
+// o rótulo 2027 acende quando a linha chega
+tl.fromTo("#mo07-ano", { backgroundColor: "#ffffff", color: "#8A93A6", borderColor: "#C9D6F5" }, { backgroundColor: "#0150F0", color: "#ffffff", borderColor: "#0150F0", duration: 0.12, ease: "power2.out", immediateRender: false }, 4.15);
+tl.set("#mo07-ano", { transformOrigin: "50% 50%" }, 4.15);
+tl.fromTo("#mo07-ano", { scale: 1 }, { scale: 1.2, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.15);
+tl.fromTo("#mo07-dot", { scale: 1 }, { scale: 1.5, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.2);
+// saída seca no corte
+tl.fromTo("#mo07-cd", { scale: 1, opacity: 1 }, { scale: 0.9, opacity: 0, duration: 0.13, ease: "power3.in", immediateRender: false }, D - 0.13);
+</script>

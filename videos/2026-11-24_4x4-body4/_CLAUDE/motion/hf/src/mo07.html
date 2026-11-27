@@ -1,0 +1,53 @@
+<style>
+#mo07-doc { position: absolute; left: 50%; top: 1086px; width: 250px; height: 240px; margin-left: -125px; padding: 26px 26px 0; opacity: 0; overflow: hidden; }
+#mo07-doc .tt { height: 22px; width: 130px; border-radius: 11px; background: #0150F0; margin-bottom: 20px; }
+.mo07-ln { position: relative; height: 16px; border-radius: 8px; background: #E3E7EF; margin-bottom: 18px; overflow: hidden; }
+.mo07-ln i { position: absolute; inset: 0; border-radius: 8px; background: rgba(1,80,240,0.35); transform-origin: 0 50%; transform: scaleX(0); }
+#mo07-lupa { position: absolute; left: 50%; top: 1110px; width: 130px; height: 130px; margin-left: -65px; opacity: 0; }
+#mo07-lupa svg { width: 130px; height: 130px; overflow: visible; }
+#mo07-adv { position: absolute; left: 50%; top: 1106px; width: 480px; height: 200px; margin-left: -240px; opacity: 0; }
+#mo07-av { position: absolute; left: 26px; top: 40px; width: 120px; height: 120px; border-radius: 50%; background: #E4EAF8; display: flex; align-items: center; justify-content: center; }
+#mo07-av svg { width: 78px; height: 78px; }
+#mo07-ok { position: absolute; left: 106px; top: 112px; width: 58px; height: 58px; border-radius: 50%; background: #0150F0; border: 5px solid #fff; display: flex; align-items: center; justify-content: center; opacity: 0; }
+#mo07-ok svg { width: 34px; height: 34px; }
+#mo07-tx { position: absolute; left: 172px; top: 50px; right: 18px; }
+#mo07-tx b { display: block; font-weight: 900; font-size: 44px; line-height: 1.05; color: #111; }
+#mo07-tx span { display: inline-block; font-family: "Garamond", serif; font-style: italic; font-weight: 700; font-size: 54px; line-height: 1.05; color: #0150F0; padding: 0 0.1em; margin: 0 -0.1em; }
+</style>
+<markup>
+<div id="mo07-doc" class="lq-card">
+  <div class="tt"></div>
+  <div class="mo07-ln" style="width:198px"><i></i></div>
+  <div class="mo07-ln" style="width:170px"><i></i></div>
+  <div class="mo07-ln" style="width:190px"><i></i></div>
+  <div class="mo07-ln" style="width:140px"><i></i></div>
+  <div class="mo07-ln" style="width:180px"><i></i></div>
+</div>
+<div id="mo07-lupa"><svg viewBox="0 0 130 130"><circle cx="54" cy="54" r="40" fill="rgba(255,255,255,0.25)" stroke="#111" stroke-width="12"/><path d="M84 84l34 34" stroke="#111" stroke-width="16" stroke-linecap="round"/></svg></div>
+<div id="mo07-adv" class="lq-card">
+  <div id="mo07-av"><svg viewBox="0 0 24 24" fill="#0150F0"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg></div>
+  <div id="mo07-ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+  <div id="mo07-tx"><b>Advogado</b><span id="mo07-resp">responsável</span></div>
+</div>
+</markup>
+<script>
+// "Obviamente": o documento feito pela tecnologia chega sob a legenda
+tl.fromTo("#mo07-doc", { x: 0, y: 50, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { x: 0, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.08);
+// "fiscalizado": a lupa entra e varre o documento de cima a baixo, marcando as linhas
+tl.fromTo("#mo07-lupa", { x: 60, y: -10, scale: 0.6, opacity: 0 }, { x: 40, y: -10, scale: 1, opacity: 1, duration: 0.22, ease: "expo.out" }, 1.62);
+tl.fromTo("#mo07-lupa", { x: 40, y: -10 }, { x: -20, y: 90, duration: 0.95, ease: "power2.inOut", immediateRender: false }, 1.84);
+document.querySelectorAll("#mo07-doc .mo07-ln i").forEach((e, i) => {
+  tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "power2.out" }, 1.85 + i * 0.16);
+});
+tl.fromTo("#mo07-lupa", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.7, duration: 0.18, ease: "power3.in", immediateRender: false }, 2.85);
+// "advogado": o documento abre espaço e o card do advogado chega ao lado (grupo centrado)
+tl.fromTo("#mo07-doc", { x: 0 }, { x: -255, duration: 0.4, ease: "power3.out", immediateRender: false }, 3.26);
+tl.fromTo("#mo07-adv", { x: 140, y: 40, scale: 0.85, opacity: 0, filter: "blur(8px)" }, { x: 140, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 3.26);
+// "responsável": o ✓ carimba no avatar
+tl.set("#mo07-ok", { transformOrigin: "50% 50%" }, 3.72);
+tl.fromTo("#mo07-ok", { scale: 2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "expo.out" }, 3.72);
+tl.set("#mo07-resp", { transformOrigin: "0% 60%" }, 3.72);
+tl.fromTo("#mo07-resp", { scale: 1.15 }, { scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 3.72);
+tl.fromTo("#mo07-adv", { scale: 1 }, { scale: 1.04, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.77);
+// sai seca no corte
+</script>

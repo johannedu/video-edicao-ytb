@@ -1,0 +1,128 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+/* palco 2 (azul): "tecnologia" no topo; leads caem no funil em "volume"; etapas acendem com ✓ na fala */
+#mo04-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo04-c { position: absolute; inset: 0; }
+#mo04-k { position: absolute; left: 0; right: 0; top: 198px; text-align: center; font-weight: 800; font-size: 34px; letter-spacing: 0.12em; color: #fff; opacity: 0; }
+#mo04-k .lq-w { opacity: 0.3; }
+#mo04-t { position: absolute; left: 0; right: 0; top: 238px; text-align: center; font-size: 132px; line-height: 1.05; color: #fff; opacity: 0; }
+#mo04-t span { display: inline-block; padding: 0 0.12em; text-shadow: 0 6px 30px rgba(8,24,80,.35); }
+#mo04-f { position: absolute; left: 70px; top: 420px; width: 400px; height: 460px; opacity: 0; }
+#mo04-f svg { position: absolute; inset: 0; width: 400px; height: 460px; overflow: visible; }
+#mo04-lab { position: absolute; left: 0; right: 0; top: 112px; text-align: center; font-weight: 900; font-size: 38px; letter-spacing: 0.12em; color: #fff; opacity: 0; }
+.mo04-dot { position: absolute; left: 0; top: 0; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #fff; box-shadow: 0 0 12px rgba(255,255,255,.5); opacity: 0; }
+.mo04-s { position: absolute; left: 520px; width: 500px; height: 96px; border-radius: 22px; background: #fff; box-shadow: 0 14px 34px rgba(8,24,80,.3); opacity: 0; }
+.mo04-s .ck { position: absolute; left: 22px; top: 20px; width: 56px; height: 56px; border-radius: 50%; border: 4px solid #C9D6F5; }
+.mo04-s .ok { position: absolute; left: 22px; top: 20px; width: 56px; height: 56px; border-radius: 50%; background: #0150F0; opacity: 0; display: flex; align-items: center; justify-content: center; }
+.mo04-s .ok svg { width: 34px; height: 34px; }
+.mo04-s .tx { position: absolute; left: 100px; top: 0; height: 96px; display: flex; align-items: center; font-weight: 800; font-size: 40px; color: #111; }
+  </style>
+  <div id="root" data-composition-id="mo04" data-width="1080" data-height="1920">
+    <div id="mo04-cena" class="clip" data-start="0" data-duration="8.167" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo04-p">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo04-c">
+    <div id="mo04-k"><span class="lq-w" id="mo04-k1">GERANDO</span> <span class="lq-w" id="mo04-k2">BOAS</span> <span class="lq-w" id="mo04-k3">OPORTUNIDADES</span></div>
+    <div id="mo04-t"><span class="lq-g">tecnologia</span></div>
+    <div id="mo04-f">
+      <svg viewBox="0 0 400 460"><path d="M10 70 L390 70 L235 300 L235 400 L165 400 L165 300 Z" fill="rgba(255,255,255,0.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg>
+      <div id="mo04-lab">LEADS</div>
+      <div id="mo04-dots"></div>
+    </div>
+    <div class="mo04-s" id="mo04-s1" style="top:432px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Qualificação</div></div>
+    <div class="mo04-s" id="mo04-s2" style="top:546px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Fechamento</div></div>
+    <div class="mo04-s" id="mo04-s3" style="top:660px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Entrevista</div></div>
+    <div class="mo04-s" id="mo04-s4" style="top:774px"><div class="ck"></div><div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="tx">Documentos</div></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 8.167;
+// o painel azul já está parado; o kicker acende na fala ("gerando boas oportunidades")
+tl.fromTo("#mo04-k", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 0.0);
+[["#mo04-k1", 0.087], ["#mo04-k2", 0.407], ["#mo04-k3", 0.627]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, t);
+});
+// "tecnologia" (13,58): a palavra bate grande em Garamond
+tl.set("#mo04-t", { transformOrigin: "50% 60%" }, 2.347);
+tl.fromTo("#mo04-t", { scale: 1.35, opacity: 0, filter: "blur(10px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.28, ease: "expo.out" }, 2.347);
+// o funil e as etapas (apagadas) chegam logo depois, em cascata
+tl.fromTo("#mo04-f", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 2.6);
+["#mo04-s1", "#mo04-s2", "#mo04-s3", "#mo04-s4"].forEach((s, n) => {
+  tl.fromTo(s, { x: 60, opacity: 0 }, { x: 0, opacity: 0.45, duration: 0.28, ease: "expo.out" }, 2.66 + n * 0.07);
+});
+// acender uma etapa: card cheio, ✓ pula, punch
+function mo04Acende(n, t) {
+  const s = "#mo04-s" + n;
+  tl.fromTo(s, { opacity: 0.45 }, { opacity: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, t);
+  tl.set(s, { transformOrigin: "50% 50%" }, t);
+  tl.fromTo(s, { scale: 1 }, { scale: 1.06, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, t);
+  tl.set(s + " .ok", { transformOrigin: "50% 50%" }, t);
+  tl.fromTo(s + " .ok", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "back.out(2.4)" }, t);
+}
+// "qualificar" (15,34)
+mo04Acende(1, 4.107);
+// "volume" (16,22): muitos leads caem no funil (sorteio de semente fixa)
+let mo04seed = 7;
+const mo04r = () => { mo04seed = (mo04seed * 16807) % 2147483647; return (mo04seed - 1) / 2147483646; };
+const mo04box = document.querySelector("#mo04-dots");
+for (let i = 0; i < 28; i++) {
+  const d = document.createElement("div");
+  d.className = "mo04-dot";
+  mo04box.appendChild(d);
+  const x0 = 40 + mo04r() * 320, y0 = -30 + mo04r() * 60, t0 = 4.987 + mo04r() * 0.6;
+  tl.fromTo(d, { x: x0, y: y0, opacity: 0, scale: 0.6 }, { x: 200 + (mo04r() - 0.5) * 40, y: 300, opacity: 1, scale: 1, duration: 0.5, ease: "power2.in" }, t0);
+  tl.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "none", immediateRender: false }, t0 + 0.5);
+}
+// "leads" (16,62): o rótulo aparece dentro do funil
+tl.fromTo("#mo04-lab", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "expo.out" }, 5.387);
+tl.fromTo("#mo04-f", { scale: 1 }, { scale: 1.04, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.387);
+// "fechamentos" (17,18) · "entrevistas" (17,82) · "documentos" (18,80)
+mo04Acende(2, 5.947);
+mo04Acende(3, 6.587);
+mo04Acende(4, 7.567);
+// sai seca no corte (o painel some junto)
+    window.__timelines["mo04"] = tl;
+  </script>
+</template>

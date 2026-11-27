@@ -1,0 +1,77 @@
+<style>
+#mo03-p { position: absolute; left: 0; top: 0; width: 1080px; height: 960px; overflow: hidden; }
+#mo03-c { position: absolute; inset: 0; }
+#mo03-k { position: absolute; left: 0; right: 0; top: 190px; text-align: center; font-weight: 900; font-size: 34px; letter-spacing: 0.14em; color: #fff; }
+#mo03-lista { position: absolute; left: 150px; top: 262px; width: 780px; height: 520px; }
+.mo03-cd { position: absolute; left: 0; width: 780px; height: 150px; display: flex; align-items: center; padding: 0 30px; gap: 26px; }
+.mo03-ic { width: 92px; height: 92px; border-radius: 24px; background: #E4ECFE; display: flex; align-items: center; justify-content: center; flex: none; }
+.mo03-ic svg { width: 56px; height: 56px; }
+.mo03-tx { flex: 1; }
+.mo03-nm { font-weight: 800; font-size: 40px; color: #111; line-height: 1.1; }
+.mo03-sb { font-weight: 500; font-size: 28px; color: #6B7280; margin-top: 6px; }
+.mo03-st { position: relative; width: 196px; height: 58px; flex: none; }
+.mo03-on, .mo03-off { position: absolute; inset: 0; border-radius: 999px; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 28px; }
+.mo03-on { background: #DCFCE7; color: #15803D; }
+.mo03-on i { width: 14px; height: 14px; border-radius: 50%; background: #16A34A; display: block; }
+.mo03-off { background: #111; color: #fff; opacity: 0; }
+.mo03-off svg { width: 26px; height: 26px; }
+/* velocímetro */
+#mo03-vel { position: absolute; left: 190px; top: 250px; width: 700px; height: 560px; opacity: 0; }
+#mo03-vel svg { position: absolute; left: 0; top: 0; width: 700px; height: 420px; overflow: visible; }
+#mo03-ag { position: absolute; left: 342px; top: 70px; width: 16px; height: 300px; }
+#mo03-ag div { position: absolute; left: 0; top: 0; width: 16px; height: 300px; border-radius: 8px; background: linear-gradient(180deg, #fff 0%, #fff 70%, rgba(255,255,255,0) 100%); }
+#mo03-cen { position: absolute; left: 315px; top: 335px; width: 70px; height: 70px; border-radius: 50%; background: #fff; box-shadow: 0 8px 22px rgba(0,20,80,.35); }
+#mo03-vl { position: absolute; left: 0; right: 0; top: 440px; text-align: center; font-weight: 900; font-size: 40px; letter-spacing: 0.14em; color: #fff; }
+</style>
+<markup>
+<div id="mo03-p">
+  <div class="lq-fundo-azul"></div>
+  <div id="mo03-c">
+    <div id="mo03-k">CAMPANHAS DE DEZEMBRO</div>
+    <div id="mo03-lista"></div>
+    <div id="mo03-vel">
+      <svg viewBox="0 0 700 420">
+        <path d="M80 370 A270 270 0 0 1 620 370" stroke="rgba(255,255,255,0.22)" stroke-width="44" fill="none" stroke-linecap="round"/>
+        <path id="mo03-arc" d="M80 370 A270 270 0 0 1 620 370" stroke="#fff" stroke-width="44" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="8"/>
+        <g stroke="#0150F0" stroke-width="6" stroke-linecap="round">
+          <path d="M101 370h30"/><path d="M168 179l21 21"/><path d="M350 121v30"/><path d="M532 179l-21 21"/><path d="M599 370h-30"/>
+        </g>
+      </svg>
+      <div id="mo03-ag"><div></div></div>
+      <div id="mo03-cen"></div>
+      <div id="mo03-vl">ACELERADOR</div>
+    </div>
+  </div>
+</div>
+</markup>
+<script>
+const mo03nomes = [["Silva Advogados", "Campanha · Google Ads"], ["Costa &amp; Lima", "Campanha · Meta Ads"], ["Mendes Advocacia", "Campanha · Google Ads"]];
+const mo03bal = '<svg viewBox="0 0 24 24" fill="none" stroke="#0150F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M4 7h16M7 7l-3 6a3 3 0 0 0 6 0zM17 7l-3 6a3 3 0 0 0 6 0z"/></svg>';
+const mo03pause = '<svg viewBox="0 0 24 24" fill="#fff"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>';
+document.querySelector("#mo03-lista").innerHTML = mo03nomes.map(([n, s], i) =>
+  `<div class="mo03-cd lq-card" id="mo03-c${i + 1}" style="top:${i * 178}px"><div class="mo03-ic">${mo03bal}</div><div class="mo03-tx"><div class="mo03-nm">${n}</div><div class="mo03-sb">${s}</div></div><div class="mo03-st"><div class="mo03-on"><i></i>Ativa</div><div class="mo03-off" id="mo03-o${i + 1}">${mo03pause}Pausada</div></div></div>`).join("");
+// "momento": o kicker chega; "escritórios": os cards entram em cascata
+tl.fromTo("#mo03-k", { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 0.08);
+["#mo03-c1", "#mo03-c2", "#mo03-c3"].forEach((s, i) => {
+  tl.fromTo(s, { x: 120, opacity: 0, filter: "blur(8px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.73 + i * 0.08);
+});
+// "pausando" … "campanhas": um a um, o selo vira PAUSADA e o card apaga
+[[1, 1.43], [2, 1.66], [3, 1.89]].forEach(([n, t]) => {
+  tl.set("#mo03-o" + n, { transformOrigin: "50% 50%" }, t);
+  tl.fromTo("#mo03-o" + n, { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.18, ease: "expo.out" }, t);
+  tl.fromTo("#mo03-c" + n + " .mo03-on", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power2.out", immediateRender: false }, t);
+  tl.fromTo("#mo03-c" + n + " .mo03-tx, #mo03-c" + n + " .mo03-ic", { opacity: 1 }, { opacity: 0.38, duration: 0.2, ease: "power2.out", immediateRender: false }, t);
+  tl.fromTo("#mo03-c" + n, { x: 0 }, { x: -10, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, t);
+});
+// corte (2,467) "que estão tirando": a lista sai para a esquerda e o velocímetro chega, no alto
+tl.fromTo(["#mo03-lista", "#mo03-k"], { x: 0, opacity: 1 }, { x: -700, opacity: 0, duration: 0.26, ease: "power4.in", immediateRender: false }, 2.2);
+tl.fromTo("#mo03-vel", { x: 560, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, 2.467);
+tl.set("#mo03-ag", { transformOrigin: "8px 300px" }, 0);
+tl.fromTo("#mo03-ag", { rotation: 60 }, { rotation: 72, duration: 0.07, yoyo: true, repeat: 7, ease: "sine.inOut" }, 2.47);
+// "acelerador": o ponteiro despenca e o arco esvazia
+tl.fromTo("#mo03-ag", { rotation: 60 }, { rotation: -86, duration: 0.42, ease: "power3.in", immediateRender: false }, 3.08);
+tl.fromTo("#mo03-ag", { rotation: -86 }, { rotation: -78, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.5);
+tl.fromTo("#mo03-arc", { strokeDashoffset: 8 }, { strokeDashoffset: 96, duration: 0.42, ease: "power3.in", immediateRender: false }, 3.08);
+tl.fromTo("#mo03-vl", { scale: 1 }, { scale: 1.12, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.35);
+// sai seca no corte (o fundo do painel fica)
+</script>

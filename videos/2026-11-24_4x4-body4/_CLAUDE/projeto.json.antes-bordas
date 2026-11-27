@@ -1,0 +1,563 @@
+{
+  "projeto": "2026-11-24_4x4-body4",
+  "perfil": "padrao",
+  "criado_em": "2026-11-24",
+  "ferramentas": {
+    "hyperframes": "0.9.86"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "concluido",
+    "motion": "concluido",
+    "legendas": "pendente",
+    "camera": "pendente",
+    "som": "pendente"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "09e0db4c6c2b"
+    },
+    "mapa": {
+      "cortes": "cf896d6606f8"
+    },
+    "motion": {
+      "cortes": "cf896d6606f8",
+      "motions.plano": "8604b38b0272"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/body 4.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/body 4_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/body 4_16k.wav",
+    "info": {
+      "duracao": 65.24,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "body",
+    "numero": 4,
+    "regras": "body no padrao; abre no plano ABERTO 1,0x (emenda com o hook que fecha no fechado com flash); sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao atravessa inicio/fim, abre e fecha em quadro limpo"
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -25.4
+    },
+    "n_palavras": 205,
+    "n_frases": 14,
+    "estrutura": "só o apresentador; take errado com \"de novo\" e retomada; tropeços \"pa--\", \"re--\"",
+    "custo_usd_aprox": 0.004
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 12.5333,
+        "fim": 16.1,
+        "texto": "Advogado, o recesso forense é o mês de maior oportunidade pra sua advocacia.",
+        "de": "w0031",
+        "ate": "w0043"
+      },
+      {
+        "id": "s002",
+        "inicio": 16.3667,
+        "fim": 19.5333,
+        "texto": "Enquanto todos estão pensando em pausar, você pode acelerar",
+        "de": "w0044",
+        "ate": "w0052"
+      },
+      {
+        "id": "s003",
+        "inicio": 19.7,
+        "fim": 22.9667,
+        "texto": "e começar seu 2027 já em dezembro de 2026.",
+        "de": "w0053",
+        "ate": "w0061"
+      },
+      {
+        "id": "s004",
+        "inicio": 23.2667,
+        "fim": 27.1,
+        "texto": "Eu digo isso por quê? Nós conseguimos te auxiliar hoje, por meio da nossa assessoria de marketing",
+        "de": "w0062",
+        "ate": "w0078"
+      },
+      {
+        "id": "s005",
+        "inicio": 27.3,
+        "fim": 29.3,
+        "texto": "e por meio da nossa empresa de tecnologia,",
+        "de": "w0079",
+        "ate": "w0086"
+      },
+      {
+        "id": "s006",
+        "inicio": 29.5667,
+        "fim": 32.6667,
+        "texto": "a fazer esse dezembro ser um mês completamente exponencial,",
+        "de": "w0087",
+        "ate": "w0095"
+      },
+      {
+        "id": "s007",
+        "inicio": 32.8667,
+        "fim": 35.0667,
+        "texto": "a correr atrás de tudo aquilo que você acredita que ficou",
+        "de": "w0096",
+        "ate": "w0106"
+      },
+      {
+        "id": "s008",
+        "inicio": 35.2667,
+        "fim": 36.6667,
+        "texto": "faltando em 2026,",
+        "de": "w0107",
+        "ate": "w0109"
+      },
+      {
+        "id": "s009",
+        "inicio": 36.8667,
+        "fim": 39.6667,
+        "texto": "cê pode fazer agora nesses meses finais. De que forma?",
+        "de": "w0110",
+        "ate": "w0119"
+      },
+      {
+        "id": "s010",
+        "inicio": 39.8667,
+        "fim": 41.9333,
+        "texto": "Contando com a assessoria pra gerar leads pra você",
+        "de": "w0120",
+        "ate": "w0128"
+      },
+      {
+        "id": "s011",
+        "inicio": 42.1333,
+        "fim": 47.3667,
+        "texto": "e contando com a nossa tecnologia pra qualificar, pra fechar esses leads, pra fechar as pacs, pra fazer entrevista,",
+        "de": "w0129",
+        "ate": "w0147"
+      },
+      {
+        "id": "s012",
+        "inicio": 47.6,
+        "fim": 48.0667,
+        "texto": "pra te",
+        "de": "w0148",
+        "ate": "w0149"
+      },
+      {
+        "id": "s013",
+        "inicio": 47.9333,
+        "fim": 49.3,
+        "texto": "entregar uma peça pronta.",
+        "de": "w0151",
+        "ate": "w0154"
+      },
+      {
+        "id": "s014",
+        "inicio": 49.6,
+        "fim": 52.8333,
+        "texto": "Obviamente que isso precisa ser acompanhado e fiscalizado por você, você é",
+        "de": "w0155",
+        "ate": "w0166"
+      },
+      {
+        "id": "s015",
+        "inicio": 52.9333,
+        "fim": 54.3,
+        "texto": "o advogado responsável.",
+        "de": "w0170",
+        "ate": "w0172"
+      },
+      {
+        "id": "s016",
+        "inicio": 54.6333,
+        "fim": 56.6667,
+        "texto": "Nossa intenção não é substituir o advogado,",
+        "de": "w0173",
+        "ate": "w0179"
+      },
+      {
+        "id": "s017",
+        "inicio": 56.8667,
+        "fim": 61.4333,
+        "texto": "mas tornar as otimizações possíveis pra que você possa fazer isso com muito mais leveza",
+        "de": "w0180",
+        "ate": "w0194"
+      },
+      {
+        "id": "s018",
+        "inicio": 61.6667,
+        "fim": 62.9333,
+        "texto": "e com muito mais escala.",
+        "de": "w0195",
+        "ate": "w0199"
+      },
+      {
+        "id": "s019",
+        "inicio": 63.2,
+        "fim": 64.4667,
+        "texto": "Então se você quer entender isso",
+        "de": "w0200",
+        "ate": "w0205"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -43.4
+    }
+  },
+  "marcadores": [
+    {
+      "tipo": "duvida_take",
+      "tempo": 0.8,
+      "texto": "take 1 (Advogado, dezembro é o melhor mês… acelerar como nunca) foi descartado pelo de novo; usado o último take",
+      "id": "m001"
+    }
+  ],
+  "motions": {
+    "plano": {
+      "gancho_fim": 0,
+      "tipo": "anúncio",
+      "fechamento_inicio": 46.933,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 1.0,
+        "fim": 3.567,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Selo MAIOR OPORTUNIDADE sobre a folha do recesso em 'oportunidade'",
+        "gatilhos": [
+          {
+            "palavra": "oportunidade",
+            "tempo": 2.0
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 3.567,
+        "fim": 10.0,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: duas pistas; na de cima todos com ⏸ em 'pausar'; na de baixo a sua seta dispara em 'acelerar'; em '2027' a seta cruza a faixa DEZ/2026 → 2027",
+        "gatilhos": [
+          {
+            "palavra": "pausar",
+            "tempo": 5.1
+          },
+          {
+            "palavra": "acelerar",
+            "tempo": 6.1
+          },
+          {
+            "palavra": "2027",
+            "tempo": 7.7
+          },
+          {
+            "palavra": "dezembro",
+            "tempo": 8.6
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 10.0,
+        "fim": 15.833,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Dois cards lado a lado: ASSESSORIA DE MARKETING (megafone) em 'assessoria' e EMPRESA DE TECNOLOGIA (chip IA) em 'tecnologia'",
+        "gatilhos": [
+          {
+            "palavra": "assessoria",
+            "tempo": 12.9
+          },
+          {
+            "palavra": "tecnologia",
+            "tempo": 15.2
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 15.833,
+        "fim": 18.933,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela azul: 'Um dezembro *exponencial*', palavra a palavra",
+        "gatilhos": [
+          {
+            "palavra": "dezembro",
+            "tempo": 16.6
+          },
+          {
+            "palavra": "exponencial",
+            "tempo": 18.1
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 18.933,
+        "fim": 25.333,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Checklist 2026: três linhas vazias em 'faltando'; em 'agora' elas se marcam ✓; em 'De que forma?' um ponto de interrogação",
+        "gatilhos": [
+          {
+            "palavra": "faltando",
+            "tempo": 21.2
+          },
+          {
+            "palavra": "agora",
+            "tempo": 23.2
+          },
+          {
+            "palavra": "forma",
+            "tempo": 25.0
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 25.333,
+        "fim": 34.467,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: ASSESSORIA gera leads → TECNOLOGIA: Qualificar · Fechar · Pastas · Entrevista · Peça pronta, cada etapa acende na palavra",
+        "gatilhos": [
+          {
+            "palavra": "assessoria",
+            "tempo": 25.8
+          },
+          {
+            "palavra": "leads",
+            "tempo": 26.7
+          },
+          {
+            "palavra": "tecnologia",
+            "tempo": 28.2
+          },
+          {
+            "palavra": "qualificar",
+            "tempo": 29.1
+          },
+          {
+            "palavra": "fechar",
+            "tempo": 29.8
+          },
+          {
+            "palavra": "pastas",
+            "tempo": 31.3
+          },
+          {
+            "palavra": "entrevista",
+            "tempo": 32.0
+          },
+          {
+            "palavra": "peça",
+            "tempo": 33.7
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 34.467,
+        "fim": 39.067,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Lupa passa sobre o documento em 'fiscalizado'; card ADVOGADO RESPONSÁVEL com ✓ em 'responsável'",
+        "gatilhos": [
+          {
+            "palavra": "fiscalizado",
+            "tempo": 36.2
+          },
+          {
+            "palavra": "responsável",
+            "tempo": 38.4
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 39.067,
+        "fim": 41.1,
+        "palco": "enfase",
+        "legenda": "normal",
+        "ideia": "Ênfase: 'Não é *substituir* o advogado'",
+        "gatilhos": [
+          {
+            "palavra": "substituir",
+            "tempo": 40.0
+          },
+          {
+            "palavra": "advogado",
+            "tempo": 40.6
+          }
+        ],
+        "saida": "o desfoque sai no corte 41.1",
+        "camera": {},
+        "assets": [],
+        "desfocar_camera": true,
+        "status": "construido"
+      },
+      {
+        "id": "mo09",
+        "inicio": 41.1,
+        "fim": 46.933,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: em 'leveza' uma pena desce; em 'escala' barras crescem em escada",
+        "gatilhos": [
+          {
+            "palavra": "otimizações",
+            "tempo": 42.2
+          },
+          {
+            "palavra": "leveza",
+            "tempo": 45.2
+          },
+          {
+            "palavra": "escala",
+            "tempo": 46.4
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 1408,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo02": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo03": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo04": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "mo05": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo06": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo07": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo08": {},
+        "mo09": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        }
+      },
+      "batidas": []
+    }
+  },
+  "assets": {
+    "itens": []
+  }
+}

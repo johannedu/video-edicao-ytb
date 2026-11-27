@@ -1,0 +1,40 @@
+<style>
+#mo04-g { position: absolute; left: 0; right: 0; top: 1080px; height: 250px; }
+#mo04-fo { position: absolute; left: 270px; top: 8px; width: 540px; height: 236px; border-radius: 14px; overflow: hidden; }
+#mo04-fo .tp { position: absolute; left: 0; right: 0; top: 0; height: 16px; background: #0150F0; }
+#mo04-ano { position: absolute; left: 40px; top: 40px; font-weight: 900; font-size: 84px; letter-spacing: -0.03em; line-height: 1; color: #111; }
+#mo04-sub { position: absolute; left: 44px; top: 146px; font-weight: 700; font-size: 30px; color: #6B7280; }
+.mo04-ln { position: absolute; left: 44px; height: 12px; border-radius: 6px; background: #E3E7EF; }
+#mo04-ca { position: absolute; left: 520px; top: 40px; width: 310px; height: 150px; border: 7px solid #0150F0; border-radius: 22px; color: #0150F0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; background: rgba(255,255,255,0.92); }
+#mo04-ca .a { font-weight: 800; font-size: 34px; letter-spacing: 0.14em; line-height: 1; }
+#mo04-ca .b { font-weight: 900; font-size: 60px; letter-spacing: 0.06em; line-height: 1; margin-top: 6px; display: flex; align-items: center; gap: 10px; }
+#mo04-ca svg { width: 44px; height: 44px; }
+</style>
+<markup>
+<div id="mo04-g">
+  <div id="mo04-fo" class="lq-card">
+    <div class="tp"></div>
+    <div id="mo04-ano">2026</div>
+    <div id="mo04-sub">Planejamento do ano</div>
+    <div class="mo04-ln" style="top:196px; width:260px"></div>
+    <div class="mo04-ln" style="top:196px; left:322px; width:120px"></div>
+  </div>
+  <div id="mo04-ca"><div class="a">2026</div><div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="#0150F0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>SALVO</div></div>
+</div>
+</markup>
+<script>
+// "oportunidade": a folha de 2026 sobe e assenta
+tl.set("#mo04-fo", { transformOrigin: "50% 100%" }, 0.53);
+tl.fromTo("#mo04-fo", { y: 60, scale: 0.8, rotation: -3, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, rotation: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.53);
+// "quer": a folha balança de leve, ainda sem dono
+tl.fromTo("#mo04-fo", { rotation: 0 }, { rotation: 1.2, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 1.2);
+// "salvar": o carimbo desce grande e bate; a folha afunda
+tl.set("#mo04-ca", { transformOrigin: "50% 50%" }, 1.83);
+tl.fromTo("#mo04-ca", { scale: 2.4, rotation: -2, opacity: 0 }, { scale: 1, rotation: -9, opacity: 1, duration: 0.16, ease: "power4.in" }, 1.71);
+tl.fromTo("#mo04-fo", { scale: 1 }, { scale: 0.96, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.87);
+tl.fromTo("#mo04-ca", { scale: 1 }, { scale: 1.06, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 1.87);
+// "2026": o ano da folha acende em azul
+tl.fromTo("#mo04-ano", { color: "#111111" }, { color: "#0150F0", duration: 0.2, ease: "power2.out" }, 2.27);
+// saída: encolhe e some no corte
+tl.fromTo("#mo04-g", { scale: 1, opacity: 1 }, { scale: 0.85, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.18);
+</script>

@@ -1,0 +1,197 @@
+{
+ "gancho_fim": 0,
+ "tipo": "anúncio",
+ "fechamento_inicio": 34.0,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 2.7,
+   "fim": 5.933,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Folha de calendário vira de NOVEMBRO para DEZEMBRO em 'Dezembro'; troféu pequeno 'melhor mês' em 'melhor'",
+   "gatilhos": [
+    {
+     "palavra": "Dezembro",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "melhor",
+     "tempo": 3.5
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 5.933,
+   "fim": 10.933,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: leilão de anúncios com vários anunciantes (avatares); em 'menos pessoas anunciando' eles somem um a um e o preço do clique cai; em 'acelerador' um velocímetro sobe",
+   "gatilhos": [
+    {
+     "palavra": "oferta",
+     "tempo": 6.6
+    },
+    {
+     "palavra": "demanda",
+     "tempo": 7.0
+    },
+    {
+     "palavra": "anunciando",
+     "tempo": 8.1
+    },
+    {
+     "palavra": "acelerador",
+     "tempo": 10.3
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo03",
+   "inicio": 10.933,
+   "fim": 13.133,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela azul: 'Comece seu *2027* agora', palavra a palavra",
+   "gatilhos": [
+    {
+     "palavra": "começar",
+     "tempo": 11.1
+    },
+    {
+     "palavra": "2027",
+     "tempo": 11.9
+    },
+    {
+     "palavra": "agora",
+     "tempo": 12.7
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "antes": "acelera para dentro do rosto até o corte"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 13.133,
+   "fim": 21.1,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Card 'Escritórios que vão faturar' com chips que entram: ESTRATÉGIA · TECNOLOGIA · ANTECIPAÇÃO (seta à frente)",
+   "gatilhos": [
+    {
+     "palavra": "faturar",
+     "tempo": 14.1
+    },
+    {
+     "palavra": "estratégia",
+     "tempo": 16.3
+    },
+    {
+     "palavra": "tecnologia",
+     "tempo": 17.1
+    },
+    {
+     "palavra": "antecipação",
+     "tempo": 19.3
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 21.1,
+   "fim": 29.1,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: notificações de lead chegando no celular do escritório em 'leads'; em 'tecnologia' a lista ganha ✓: Qualificação · Fechamento · Fechamento de pastas",
+   "gatilhos": [
+    {
+     "palavra": "trás",
+     "tempo": 22.2
+    },
+    {
+     "palavra": "leads",
+     "tempo": 23.4
+    },
+    {
+     "palavra": "tecnologia",
+     "tempo": 24.7
+    },
+    {
+     "palavra": "qualificação",
+     "tempo": 26.3
+    },
+    {
+     "palavra": "fechamento",
+     "tempo": 27.1
+    },
+    {
+     "palavra": "pastas",
+     "tempo": 28.5
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "azul"
+  },
+  {
+   "id": "mo06",
+   "inicio": 29.1,
+   "fim": 33.967,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Documento 'peça pronta' com selo ✓; em 'sem substituir o advogado' o card do advogado fica e uma engrenagem 'otimizando' gira ao lado",
+   "gatilhos": [
+    {
+     "palavra": "peça",
+     "tempo": 29.2
+    },
+    {
+     "palavra": "substituir",
+     "tempo": 31.3
+    },
+    {
+     "palavra": "otimizando",
+     "tempo": 32.7
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "abre no plano ABERTO 1,0× e sem animação até ~1 s (emenda com o hook); último trecho limpo, sem animação"
+}

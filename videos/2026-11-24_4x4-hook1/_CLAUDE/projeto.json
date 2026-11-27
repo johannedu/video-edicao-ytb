@@ -1,0 +1,504 @@
+{
+  "projeto": "2026-11-24_4x4-hook1",
+  "perfil": "minimalista",
+  "criado_em": "2026-11-24",
+  "ferramentas": {
+    "hyperframes": "0.9.85"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "nao_precisa",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "concluido"
+  },
+  "pendencias": [
+    {
+      "id": "p01",
+      "etapa": "som",
+      "texto": "lote 4x4x4: o som da emenda (whoosh + batida + estalo no flash do fim do hook) vai na montagem de cada combinação, atravessando o corte hook→body",
+      "aberta": true,
+      "criada": "2026-11-24T12:32"
+    }
+  ],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "c90338521059"
+    },
+    "mapa": {
+      "cortes": "0f5cfb4f82af"
+    },
+    "motion": {
+      "cortes": "0f5cfb4f82af",
+      "motions.plano": "8503a0843448"
+    },
+    "legendas": {
+      "cortes": "0f5cfb4f82af",
+      "motions.itens": "9583155ec5b5"
+    },
+    "camera": {
+      "cortes": "0f5cfb4f82af",
+      "motions.itens": "9583155ec5b5"
+    },
+    "som": {
+      "cortes": "0f5cfb4f82af",
+      "motions.itens": "9583155ec5b5",
+      "camera": "4ea9a9f8e560"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/hook 1.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/hook 1_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/hook 1_16k.wav",
+    "info": {
+      "duracao": 18.402,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "hook",
+    "numero": 1,
+    "regras": "hooks/CTAs minimalista com azul #0150F0; bodies padrao; sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao nas bordas, abre e fecha em quadro limpo; enquadramento das bordas casado com o body"
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -24.2
+    },
+    "n_palavras": 35,
+    "n_frases": 2,
+    "estrutura": "só o apresentador; take errado seguido de \"não, de novo\" e retomada",
+    "custo_usd_aprox": 0.001
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 7.8,
+        "fim": 18.0,
+        "texto": "Advogado, 2027 começa é agora, é no recesso que você vai conseguir aplicar estratégia, estrutura e tecnologia necessária pra que 2027 seja um ano diferente",
+        "de": "w0011",
+        "ate": "w0035"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.48,
+      "ar": 0.14,
+      "limiar_db": -42.2
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "plano": {
+      "gancho_fim": 10.2,
+      "tipo": "anúncio",
+      "fechamento_inicio": null,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 4.833,
+        "fim": 8.233,
+        "palco": "branca",
+        "painel": "branco #FFFFFF",
+        "legenda": "some",
+        "ideia": "Tela branca com a lista falada: estratégia, estrutura e tecnologia viram 3 cards que sobem na palavra",
+        "fases": {
+          "cards": [
+            {
+              "palavra": "estratégia",
+              "tempo": 4.88,
+              "titulo": "ESTRATÉGIA",
+              "descricao": "o plano para 2027",
+              "icone": "target"
+            },
+            {
+              "palavra": "estrutura",
+              "tempo": 5.9,
+              "titulo": "ESTRUTURA",
+              "descricao": "o escritório pronto para crescer",
+              "icone": "briefcase"
+            },
+            {
+              "palavra": "tecnologia",
+              "tempo": 7.08,
+              "titulo": "TECNOLOGIA",
+              "descricao": "IA de ponta a ponta",
+              "icone": "bot"
+            }
+          ],
+          "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+        },
+        "cor": "cards em azul da marca #0150F0 (regra do lote 4x4x4, no lugar do #042440)",
+        "gatilhos": [
+          {
+            "palavra": "(2 quadros pretos)",
+            "tempo": 4.833
+          },
+          {
+            "palavra": "estratégia",
+            "tempo": 4.88
+          },
+          {
+            "palavra": "estrutura",
+            "tempo": 5.9
+          },
+          {
+            "palavra": "tecnologia",
+            "tempo": 7.08
+          }
+        ],
+        "saida": "sai inteira depois de 'necessária', antes de 'pra que 2027' (8,233 s), com flash de negativo; 'pra que 2027 seja um ano diferente' fecha com o rosto",
+        "camera": {
+          "antes": "plano fechado 1,35× com deriva lenta",
+          "depois": "volta no fechado (ainda é o bloco do gancho)"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v01.mov",
+      "versao": 1,
+      "frames": 247,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "antes": "plano fechado 1,35× com deriva lenta",
+          "depois": "volta no fechado (ainda é o bloco do gancho)"
+        }
+      },
+      "batidas": []
+    },
+    "flashes": [
+      [
+        8.2,
+        8.266
+      ],
+      [
+        10.133,
+        10.2
+      ]
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v02.mp4",
+      "versao": 2,
+      "quadros": 306
+    },
+    "movimentos": [
+      {
+        "id": "cam01",
+        "tipo": "zoom_entrada",
+        "tempo": 0.0,
+        "de": 1.0,
+        "dur": 0.4
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.35,
+      "push": 0,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "planos": [
+        {
+          "de": 0.0,
+          "plano": "fechado"
+        }
+      ],
+      "deriva": {
+        "vel": 0.025,
+        "max": 0.08
+      }
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v02.mov",
+      "versao": 2
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 0.0,
+        "arquivo": "riser/riser_04_inicio-metalico.mp3",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 5,
+        "evento": "abertura: riser metálico, mais alto",
+        "inicio": 0.0,
+        "ganho_db": -14.0,
+        "dur": 1.53
+      },
+      {
+        "id": "sfx03",
+        "tempo": 0.0,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "abertura: zoom brusco de entrada (cam01)",
+        "inicio": 0.0,
+        "ganho_db": -17.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx02",
+        "tempo": 0.06,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "abertura: primeira legenda",
+        "inicio": 0.06,
+        "ganho_db": -26.5,
+        "dur": 1.012
+      },
+      {
+        "id": "sfx04",
+        "tempo": 4.833,
+        "arquivo": "riser/riser_02_riser.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela branca: riser que corta seco na entrada",
+        "inicio": 3.133,
+        "ganho_db": -22.7,
+        "dur": 1.707
+      },
+      {
+        "id": "sfx05",
+        "tempo": 4.833,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "tela branca: whoosh",
+        "inicio": 4.213,
+        "ganho_db": -7.0,
+        "dur": 1.781
+      },
+      {
+        "id": "sfx06",
+        "tempo": 4.853,
+        "arquivo": "impact/impact_21_tapa.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "tela branca: estalo seco",
+        "inicio": 4.853,
+        "ganho_db": -18.7,
+        "dur": 6.347
+      },
+      {
+        "id": "sfx07",
+        "tempo": 4.853,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": -2,
+        "evento": "tela branca: grave",
+        "inicio": 4.563,
+        "ganho_db": -9.8,
+        "dur": 3.317
+      },
+      {
+        "id": "sfx08",
+        "tempo": 4.93,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev002 card ESTRATÉGIA: swish da subida",
+        "inicio": 4.88,
+        "ganho_db": -11.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx09",
+        "tempo": 4.98,
+        "arquivo": "click/click_37_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev002 card ESTRATÉGIA: clique na trava",
+        "inicio": 4.98,
+        "ganho_db": 1.3,
+        "dur": 0.081
+      },
+      {
+        "id": "sfx10",
+        "tempo": 5.95,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev003 card ESTRUTURA: swish da subida",
+        "inicio": 5.78,
+        "ganho_db": -16.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx11",
+        "tempo": 6.0,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev003 card ESTRUTURA: clique na trava",
+        "inicio": 6.0,
+        "ganho_db": -18.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx12",
+        "tempo": 7.13,
+        "arquivo": "whoosh/whoosh_02_acute.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "ev004 card TECNOLOGIA: swish da subida",
+        "inicio": 7.0,
+        "ganho_db": -22.5,
+        "dur": 3.16
+      },
+      {
+        "id": "sfx13",
+        "tempo": 7.18,
+        "arquivo": "click/click_40_ui-pack.wav",
+        "alinhar": "inicio",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "ev004 card TECNOLOGIA: clique na trava",
+        "inicio": 7.18,
+        "ganho_db": -1.4,
+        "dur": 0.163
+      },
+      {
+        "id": "sfx14",
+        "tempo": 8.233,
+        "arquivo": "riser/ES_Designed, Riser, Metal Hit, Reverse, Build, Crescendo - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "doce",
+        "ganho": 0,
+        "evento": "volta: riser metálico reverso até o flash",
+        "inicio": 7.753,
+        "ganho_db": -25.6,
+        "dur": 0.543
+      },
+      {
+        "id": "sfx15",
+        "tempo": 8.233,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "principal",
+        "ganho": 0,
+        "evento": "volta: whoosh",
+        "inicio": 7.673,
+        "ganho_db": -18.1,
+        "dur": 2.63
+      },
+      {
+        "id": "sfx16",
+        "tempo": 8.233,
+        "arquivo": "extras/extras_05_camera-flash.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "apoio",
+        "ganho": 0,
+        "evento": "volta: flash de câmera",
+        "inicio": 7.743,
+        "ganho_db": -23.7,
+        "dur": 3.457
+      },
+      {
+        "id": "sfx17",
+        "tempo": 8.233,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "antecipa": 0,
+        "camada": "grave",
+        "ganho": 0,
+        "evento": "volta: batida glitch",
+        "inicio": 8.033,
+        "ganho_db": -15.0,
+        "dur": 1.039
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v01.wav",
+      "versao": 1
+    }
+  },
+  "musica": null,
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-20.72",
+      "input_tp": "-2.34",
+      "input_lra": "2.40",
+      "input_thresh": "-30.72",
+      "output_i": "-15.06",
+      "output_tp": "-1.00",
+      "output_lra": "1.30",
+      "output_thresh": "-25.06",
+      "normalization_type": "dynamic",
+      "target_offset": "1.06"
+    }
+  }
+}

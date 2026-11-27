@@ -1,0 +1,232 @@
+{
+ "gancho_fim": null,
+ "tipo": "anúncio",
+ "fechamento_inicio": 0.0,
+ "estilo": "texto em volta (referência Docs/referencia-texto-em-volta.mp4 + teste aprovado _CLAUDE/teste_recorte_v03.mp4), não o motion minimalista: a CTA inteira vira legenda cinética em volta da cabeça; cada palavra cai no lugar na hora em que é falada; o grupo inteiro sai seco quando começa o próximo; palavras grandes em azul #0150F0 passam atrás da pessoa (recorte rembg u2net_human_seg); resto branco Helvetica Neue Bold com sombra; arco sobre a cabeça como no teste ('CLIQUE NO')",
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.1,
+   "fim": 1.8,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'cê vai clicar em' em arco; 'QUALQUER LUGAR' grande branco atrás; 'dessa tela' pequeno na frente; 'clicar' e 'tela' em azul",
+   "destaques": [
+    "clicar",
+    "tela"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "Cê",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "clicar",
+     "tempo": 0.3
+    },
+    {
+     "palavra": "qualquer",
+     "tempo": 0.7
+    },
+    {
+     "palavra": "tela",
+     "tempo": 1.5
+    }
+   ],
+   "saida": "sai seco em 1,8 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 1.8,
+   "fim": 3.5,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'falar com os nossos' em arco; 'ESPECIALISTAS' grande azul atrás, no pescoço",
+   "destaques": [
+    "especialistas"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "falar",
+     "tempo": 1.8
+    },
+    {
+     "palavra": "especialistas",
+     "tempo": 2.4
+    }
+   ],
+   "saida": "sai seco em 3,5 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 3.5,
+   "fim": 4.3,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "respiro: 'e vai' pequeno; 'ENTENDER' grande branco na frente, no peito",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "e",
+     "tempo": 3.5
+    },
+    {
+     "palavra": "entender",
+     "tempo": 3.8
+    }
+   ],
+   "saida": "sai seco em 4,3 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 4.3,
+   "fim": 6.1,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'o nível de' em arco; 'SOLUÇÃO' grande azul atrás; 'e de sofisticação' na frente",
+   "destaques": [
+    "solução"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "o",
+     "tempo": 4.3
+    },
+    {
+     "palavra": "solução",
+     "tempo": 4.9
+    },
+    {
+     "palavra": "sofisticação",
+     "tempo": 5.5
+    }
+   ],
+   "saida": "sai seco em 6,1 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 6.1,
+   "fim": 7.8,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'que você pode trazer' em arco; 'pro seu' pequeno; 'ESCRITÓRIO' grande branco atrás",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "que",
+     "tempo": 6.1
+    },
+    {
+     "palavra": "escritório",
+     "tempo": 7.0
+    }
+   ],
+   "saida": "sai seco em 7,8 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 7.8,
+   "fim": 9.1,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'contando com o grupo' em arco; 'LAQUILA' grande azul atrás (marca sempre assim)",
+   "destaques": [
+    "Laquila"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "contando",
+     "tempo": 7.8
+    },
+    {
+     "palavra": "Laquila",
+     "tempo": 8.6
+    }
+   ],
+   "saida": "sai seco em 9,1 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo07",
+   "inicio": 9.1,
+   "fim": 10.267,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'bora' grande branco na frente; 'que eu te espero' em arco; 'do lado de cá' pequeno, acima do botão",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "Bora",
+     "tempo": 9.1
+    },
+    {
+     "palavra": "espero",
+     "tempo": 9.5
+    },
+    {
+     "palavra": "cá",
+     "tempo": 10.1
+    }
+   ],
+   "saida": "fica até o fim da peça (é o fim do anúncio)",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 8.6,
+   "fim": 10.267,
+   "palco": "botao",
+   "legenda": "some",
+   "ideia": "botão azul 'Clique no link ↓' sobe até a altura do Mac e pulsa até o fim (igual ao CTA 1 e ao teste v03)",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "Laquila",
+     "tempo": 8.6
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano aberto 1,0× quase parado do começo ao fim; sem punch nem flash de negativo; os 3 primeiros quadros limpos (emenda com o body)"
+}

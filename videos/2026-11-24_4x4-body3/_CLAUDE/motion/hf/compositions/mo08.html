@@ -1,0 +1,88 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+#mo08-c { position: absolute; inset: 0; }
+#mo08-kw { position: absolute; left: 0; right: 0; top: 500px; display: flex; justify-content: center; }
+#mo08-k { padding: 12px 30px; border-radius: 999px; background: #0150F0; color: #fff; font-weight: 900; font-size: 36px; letter-spacing: 0.14em; box-shadow: 0 12px 30px rgba(12,32,90,.45); opacity: 0; }
+#mo08-k .lq-w { opacity: 0.35; }
+#mo08-t { position: absolute; left: 0; right: 0; top: 592px; text-align: center; color: #fff; font-weight: 900; text-shadow: 0 0 26px rgba(12,32,90,.8), 0 4px 18px rgba(12,32,90,.6); }
+#mo08-l1 { font-size: 104px; line-height: 1.1; }
+#mo08-l1 .lq-g { font-size: 148px; font-weight: 400; padding: 0 0.14em; margin: 0 -0.08em; }
+#mo08-l2 { font-size: 104px; line-height: 1.05; position: relative; margin-top: 24px; }
+#mo08-sw { position: absolute; left: 420px; top: 728px; width: 520px; height: 40px; overflow: visible; }
+#mo08-t .lq-w { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mo08" data-width="1080" data-height="1920">
+    <div id="mo08-cena" class="clip" data-start="0" data-duration="3.266" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo08-c">
+  <div id="mo08-kw"><div id="mo08-k"><span class="lq-w" id="mo08-k1">O MELHOR</span> <span class="lq-w" id="mo08-k2">DE TUDO</span></div></div>
+  <svg id="mo08-sw" viewBox="0 0 560 40"><path id="mo08-swp" d="M10 26 C 150 10, 330 8, 550 20" stroke="#0150F0" stroke-width="14" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/></svg>
+  <div id="mo08-t">
+    <div id="mo08-l1"><span class="lq-w" id="mo08-w1">Pode</span> <span class="lq-w lq-g" id="mo08-w2">tirar</span> <span class="lq-w lq-g" id="mo08-w3">o</span> <span class="lq-w lq-g" id="mo08-w4">pé</span></div>
+    <div id="mo08-l2"><span class="lq-w" id="mo08-w5">do</span> <span class="lq-w" id="mo08-w6">acelerador</span></div>
+  </div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 3.266;
+// "melhor de tudo": o kicker azul chega e acende no tempo da fala
+tl.set("#mo08-k", { transformOrigin: "50% 50%" }, 0.14);
+tl.fromTo("#mo08-k", { y: 24, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "expo.out" }, 0.14);
+tl.fromTo("#mo08-k1", { opacity: 0.35 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 0.2);
+tl.fromTo("#mo08-k2", { opacity: 0.35 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 0.7);
+// "cê pode": a frase aparece apagada; cada palavra acende quando é dita
+tl.fromTo("#mo08-t .lq-w", { opacity: 0 }, { opacity: 0.22, duration: 0.2, ease: "power2.out" }, 1.5);
+[["#mo08-w1", 1.72], ["#mo08-w3", 2.38], ["#mo08-w5", 2.58]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.22, y: 10 }, { opacity: 1, y: 0, duration: 0.16, ease: "power3.out", immediateRender: false }, t);
+});
+[["#mo08-w2", 2.2], ["#mo08-w4", 2.48], ["#mo08-w6", 2.64]].forEach(([s, t]) => {
+  tl.set(s, { transformOrigin: "50% 60%" }, t);
+  tl.fromTo(s, { opacity: 0.22, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out", immediateRender: false }, t);
+});
+// "pé": o traço azul risca embaixo de "tirar o pé"
+tl.fromTo("#mo08-swp", { strokeDashoffset: 110 }, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 2.48);
+// saída: tudo some rápido junto com o desfoque, no corte
+tl.fromTo("#mo08-c", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.96, duration: 0.15, ease: "power3.in", immediateRender: false }, D - 0.15);
+    window.__timelines["mo08"] = tl;
+  </script>
+</template>

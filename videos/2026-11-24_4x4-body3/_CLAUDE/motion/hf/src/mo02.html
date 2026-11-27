@@ -1,0 +1,48 @@
+<style>
+#mo02-cal { position: absolute; left: 200px; top: 1078px; width: 680px; height: 252px; overflow: hidden; }
+#mo02-cab { position: absolute; left: 0; right: 0; top: 0; height: 52px; background: #0150F0; color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+#mo02-mes { font-weight: 900; font-size: 30px; letter-spacing: 0.12em; }
+#mo02-ano { font-weight: 500; font-size: 28px; opacity: 0.8; }
+#mo02-gr { position: absolute; left: 22px; top: 60px; width: 636px; height: 186px; }
+.mo02-d { position: absolute; width: 84px; height: 33px; border-radius: 9px; font-weight: 700; font-size: 28px; line-height: 33px; text-align: center; color: #111; }
+.mo02-d.ac { background: #0150F0; color: #fff; }
+#mo02-rec { position: absolute; left: 14px; top: 166px; width: 652px; height: 80px; border-radius: 14px; background: #111; display: flex; align-items: center; justify-content: center; gap: 16px; }
+#mo02-rec span { font-weight: 900; font-size: 36px; letter-spacing: 0.1em; color: #fff; }
+#mo02-rec svg { width: 40px; height: 40px; }
+</style>
+<markup>
+<div id="mo02-cal" class="lq-card">
+  <div id="mo02-cab"><div id="mo02-mes">DEZEMBRO</div><div id="mo02-ano">2026</div></div>
+  <div id="mo02-gr"></div>
+  <div id="mo02-rec"><svg viewBox="0 0 24 24" fill="#fff"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg><span>RECESSO FORENSE</span></div>
+</div>
+</markup>
+<script>
+// grade de dezembro/2026 (1º cai numa terça; semana começa no domingo): dias 20–31 = as duas últimas linhas
+const mo02gr = document.querySelector("#mo02-gr");
+for (let n = 1; n <= 31; n++) {
+  const p = n + 1, col = p % 7, lin = Math.floor(p / 7);
+  const e = document.createElement("div");
+  e.className = "mo02-d"; e.id = "mo02-d" + n; e.textContent = n;
+  e.style.left = (col * 91) + "px"; e.style.top = (lin * 37) + "px";
+  mo02gr.appendChild(e);
+}
+const mo02luz = [];
+for (let n = 1; n <= 19; n++) mo02luz.push("#mo02-d" + n);
+// "dezembro": o calendário sobe e assenta
+tl.set("#mo02-cal", { transformOrigin: "50% 100%" }, 0.18);
+tl.fromTo("#mo02-cal", { y: 60, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.18);
+// "oportunidades": os dias acendem em cascata
+tl.fromTo(mo02luz, { backgroundColor: "rgba(1,80,240,0)", color: "#111111", scale: 1 }, { backgroundColor: "rgba(1,80,240,1)", color: "#ffffff", duration: 0.14, ease: "power2.out", stagger: 0.022 }, 1.55);
+tl.fromTo(mo02luz, { scale: 0.7 }, { scale: 1, duration: 0.22, ease: "back.out(2.4)", stagger: 0.022, immediateRender: false }, 1.55);
+// "recesso": a faixa preta tampa do dia 20 ao 31
+tl.set("#mo02-rec", { transformOrigin: "0% 50%" }, 2.39);
+tl.fromTo("#mo02-rec", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.22, ease: "expo.out" }, 2.39);
+tl.fromTo("#mo02-rec span, #mo02-rec svg", { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2, ease: "expo.out", stagger: 0.04 }, 2.5);
+tl.fromTo("#mo02-cal", { y: 0 }, { y: 6, duration: 0.06, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 2.45);
+// os dias 20–31 somem sob a faixa
+const mo02rec = []; for (let n = 20; n <= 31; n++) mo02rec.push("#mo02-d" + n);
+tl.fromTo(mo02rec, { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.out", immediateRender: false }, 2.42);
+// saída: encolhe e some no corte
+tl.fromTo("#mo02-cal", { scale: 1, opacity: 1 }, { scale: 0.85, opacity: 0, duration: 0.18, ease: "power3.in", immediateRender: false }, D - 0.18);
+</script>

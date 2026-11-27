@@ -1,0 +1,3 @@
+- [ ] legendas · quando a 1ª frase é quase a peça toda (hooks do 4x4x4), o destaque Playfair azul fica só na abertura curta ("Advogado, o ano está acabando"); aprovado por Johann (talvez só deste lote) · 24/11
+- [ ] camera · hooks começam com zoom brusco de abertura: do quadro inteiro (1,0×) ao fechado 1,35× em ~0,4 s, expo.out (movimento novo zoom_entrada no camera_calc.py) — pedido de Johann · 24/11
+- [ ] legendas · com o plano fechado 1,35× o rosto sobe e o destaque do hook (y 310) encosta no cabelo; nos hooks do 4x4x4 subiu para y 230 (ajuste por vídeo em legendas.json "estilos") — talvez vire o y do hook no perfil · 24/11

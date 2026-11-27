@@ -1,0 +1,75 @@
+<style>
+#mo05-c { position: absolute; inset: 0; }
+#mo05-t { position: absolute; left: 0; right: 0; top: 270px; text-align: center; font-weight: 800; color: #111; }
+#mo05-l1 { font-size: 88px; line-height: 1.05; }
+#mo05-l2 { font-size: 160px; line-height: 1.05; color: #0150F0; }
+#mo05-l2 .lq-g { padding: 0.06em 0.16em; margin: -0.06em -0.16em; }
+#mo05-l3 { font-size: 88px; line-height: 1.1; }
+#mo05-ano { font-weight: 900; }
+#mo05-gr { position: absolute; left: 110px; top: 720px; width: 860px; height: 430px; }
+#mo05-gr svg { position: absolute; left: 0; top: 0; width: 860px; height: 430px; overflow: visible; }
+.mo05-x { position: absolute; top: 368px; width: 160px; margin-left: -80px; text-align: center; font-weight: 700; font-size: 30px; color: #9AA1AE; }
+#mo05-pt { position: absolute; left: 768px; top: 52px; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: #0150F0; border: 8px solid #fff; box-shadow: 0 0 0 6px rgba(1,80,240,.25), 0 10px 24px rgba(1,80,240,.4); opacity: 0; }
+#mo05-tag { position: absolute; left: 560px; top: 100px; padding: 10px 22px; border-radius: 999px; background: #0150F0; color: #fff; font-weight: 800; font-size: 32px; opacity: 0; white-space: nowrap; }
+#mo05-ag { position: absolute; left: 0; right: 0; top: 1196px; display: flex; justify-content: center; }
+#mo05-agp { display: flex; gap: 22px; align-items: center; padding: 20px 46px; border-radius: 999px; background: #0150F0; color: #fff; font-weight: 900; font-size: 56px; letter-spacing: 0.1em; box-shadow: 0 18px 40px rgba(1,80,240,.35); opacity: 0; }
+#mo05-agp .lq-w { opacity: 0.3; }
+</style>
+<markup>
+<div class="lq-fundo-off-grade"></div>
+<div id="mo05-c">
+  <div id="mo05-t">
+    <div id="mo05-l1"><span class="lq-w" id="mo05-w1">Uma</span> <span class="lq-w" id="mo05-w2">advocacia</span></div>
+    <div id="mo05-l2"><span class="lq-w lq-g lq-brilho-azul" id="mo05-w3">exponencial</span></div>
+    <div id="mo05-l3"><span class="lq-w" id="mo05-w4">para</span> <span class="lq-w" id="mo05-ano">2027</span></div>
+  </div>
+  <div id="mo05-gr" class="lq-card">
+    <svg viewBox="0 0 860 430">
+      <defs><linearGradient id="mo05-gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0150F0" stop-opacity="0.28"/><stop offset="1" stop-color="#0150F0" stop-opacity="0"/></linearGradient>
+      <clipPath id="mo05-clip"><rect id="mo05-cr" x="0" y="0" width="0" height="430"/></clipPath></defs>
+      <path d="M70 340H800" stroke="#E3E7EF" stroke-width="4"/>
+      <path d="M70 250H800M70 160H800M70 70H800" stroke="#EEF0F4" stroke-width="3" stroke-dasharray="8 10"/>
+      <path d="M90 330 C 330 326, 470 306, 590 248 S 735 120, 768 52 L768 340 L90 340 Z" fill="url(#mo05-gd)" clip-path="url(#mo05-clip)"/>
+      <path id="mo05-cv" d="M90 330 C 330 326, 470 306, 590 248 S 735 120, 768 52" stroke="#0150F0" stroke-width="12" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="100 120" stroke-dashoffset="110"/>
+    </svg>
+    <div class="mo05-x" style="left:110px">2025</div>
+    <div class="mo05-x" style="left:430px">2026</div>
+    <div class="mo05-x" id="mo05-x27" style="left:768px">2027</div>
+    <div id="mo05-tag">resultado</div>
+    <div id="mo05-pt"></div>
+  </div>
+  <div id="mo05-ag"><div id="mo05-agp"><span class="lq-w" id="mo05-a1">COMEÇA</span><span class="lq-w" id="mo05-a2">AGORA</span></div></div>
+</div>
+</markup>
+<script>
+// a tela entra no corte ~5% maior e assenta; o gráfico chega por baixo
+tl.fromTo("#mo05-c", { scale: 1.05 }, { scale: 1, duration: 0.25, ease: "expo.out" }, 0);
+tl.fromTo("#mo05-gr", { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "expo.out" }, 0.05);
+// título no tempo da fala (a linha aparece apagada e cada palavra acende)
+[["#mo05-w1", 0.17], ["#mo05-w2", 0.25], ["#mo05-w4", 3.71]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.16, y: 10 }, { opacity: 1, y: 0, duration: 0.2, ease: "power3.out", immediateRender: false }, t);
+});
+// "exponencial": a palavra-chave crava com punch e a curva começa a subir
+tl.set("#mo05-w3", { transformOrigin: "50% 55%" }, 1.31);
+tl.fromTo("#mo05-w3", { opacity: 0.16, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.28, ease: "expo.out", immediateRender: false }, 1.31);
+tl.fromTo("#mo05-cv", { strokeDashoffset: 110 }, { strokeDashoffset: 0, duration: 1.88, ease: "power2.in" }, 1.31);
+tl.fromTo("#mo05-cr", { attr: { width: 0 } }, { attr: { width: 770 }, duration: 1.88, ease: "power2.in" }, 1.31);
+// "resultado": o ponto crava no topo da curva com a etiqueta
+tl.set("#mo05-pt", { transformOrigin: "50% 50%" }, 3.19);
+tl.fromTo("#mo05-pt", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.6)" }, 3.19);
+tl.fromTo("#mo05-tag", { x: 30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 3.24);
+// "2027": o ano acende no título e no eixo
+tl.set("#mo05-ano", { transformOrigin: "50% 60%" }, 4.03);
+tl.fromTo("#mo05-ano", { opacity: 0.16, scale: 1.25, color: "#111111" }, { opacity: 1, scale: 1, color: "#0150F0", duration: 0.25, ease: "expo.out", immediateRender: false }, 4.03);
+tl.fromTo("#mo05-x27", { color: "#9AA1AE", scale: 1 }, { color: "#0150F0", scale: 1.2, duration: 0.2, ease: "expo.out" }, 4.03);
+tl.fromTo("#mo05-pt", { scale: 1 }, { scale: 1.3, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.03);
+// corte (4,767) "Só que isso": a tela dá um assentamento
+tl.fromTo("#mo05-c", { scale: 1 }, { scale: 1.03, duration: 0.05, ease: "none", immediateRender: false }, 4.767);
+tl.fromTo("#mo05-c", { scale: 1.03 }, { scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 4.817);
+// "começa agora": a pílula azul crava embaixo, palavra a palavra
+tl.set("#mo05-agp", { transformOrigin: "50% 50%" }, 5.2);
+tl.fromTo("#mo05-agp", { y: 40, scale: 0.7, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 5.2);
+tl.fromTo("#mo05-a1", { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 5.23);
+tl.fromTo("#mo05-a2", { opacity: 0.3 }, { opacity: 1, duration: 0.15, ease: "power3.out", immediateRender: false }, 5.63);
+tl.fromTo("#mo05-agp", { scale: 1 }, { scale: 1.08, duration: 0.08, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.63);
+</script>

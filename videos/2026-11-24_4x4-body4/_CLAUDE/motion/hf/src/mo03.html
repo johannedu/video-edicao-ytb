@@ -1,0 +1,39 @@
+<style>
+#mo03-logo { position: absolute; left: 50%; top: 1080px; height: 72px; width: 300px; margin-left: -150px; border-radius: 999px; background: #0150F0; box-shadow: 0 12px 28px rgba(1,80,240,0.35);
+  display: flex; align-items: center; justify-content: center; gap: 12px; color: #fff; font-weight: 800; font-size: 34px; opacity: 0; }
+#mo03-logo img { width: 50px; height: 50px; }
+.mo03-cd { position: absolute; left: 50%; top: 1164px; width: 440px; height: 146px; margin-left: -220px; opacity: 0; }
+.mo03-ic { position: absolute; left: 22px; top: 19px; width: 108px; height: 108px; border-radius: 26px; background: #0150F0; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(1,80,240,0.3); }
+.mo03-ic svg { width: 66px; height: 66px; }
+.mo03-tx { position: absolute; left: 150px; right: 14px; top: 26px; }
+.mo03-tx b { display: block; font-weight: 800; font-size: 28px; letter-spacing: 0.12em; color: #6B7280; }
+.mo03-tx span { display: block; margin-top: 4px; font-weight: 900; font-size: 42px; line-height: 1.05; color: #111; }
+.mo03-tx .lq-g { font-weight: 700; font-size: 50px; color: #0150F0; padding: 0 0.08em; margin: 0 -0.08em; }
+</style>
+<markup>
+<div id="mo03-logo"><img src="assets/img/laquila.png" alt=""><span>Laquila</span></div>
+<div class="mo03-cd lq-card" id="mo03-c1">
+  <div class="mo03-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l7 5V5L6 10H3z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg></div>
+  <div class="mo03-tx"><b>ASSESSORIA</b><span>de <span class="lq-g" style="display:inline">marketing</span></span></div>
+</div>
+<div class="mo03-cd lq-card" id="mo03-c2">
+  <div class="mo03-ic" id="mo03-ic2"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><text data-layout-ignore="" x="12" y="14.6" text-anchor="middle" font-size="6.4" font-weight="900" fill="#fff" stroke="none" font-family="Creato">IA</text></svg></div>
+  <div class="mo03-tx"><b>EMPRESA</b><span>de <span class="lq-g" style="display:inline" id="mo03-tec">tecnologia</span></span></div>
+</div>
+</markup>
+<script>
+// "Nós": a Laquila entra sob a legenda
+tl.set("#mo03-logo", { transformOrigin: "50% 50%" }, 0.97);
+tl.fromTo("#mo03-logo", { scale: 0.6, y: 20, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.25, ease: "back.out(1.8)" }, 0.97);
+// "assessoria": o 1º card chega no centro
+tl.fromTo("#mo03-c1", { x: 0, y: 50, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { x: 0, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 2.85);
+// "empresa": o grupo recentraliza e o 2º card chega (fica 1,1 s na tela antes do corte)
+tl.fromTo("#mo03-c1", { x: 0 }, { x: -232, duration: 0.4, ease: "power3.out", immediateRender: false }, 4.73);
+tl.fromTo("#mo03-c2", { x: 232, y: 50, scale: 0.8, opacity: 0, filter: "blur(8px)" }, { x: 232, y: 0, scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 4.73);
+// "tecnologia": o chip de IA pulsa e a palavra bate
+tl.set("#mo03-ic2", { transformOrigin: "50% 50%" }, 5.15);
+tl.fromTo("#mo03-ic2", { scale: 1 }, { scale: 1.18, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.15);
+tl.set("#mo03-tec", { transformOrigin: "50% 60%", display: "inline-block" }, 5.15);
+tl.fromTo("#mo03-tec", { scale: 1 }, { scale: 1.12, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 5.15);
+// sai seca no corte
+</script>

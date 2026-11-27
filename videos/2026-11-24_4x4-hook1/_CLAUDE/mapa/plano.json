@@ -1,0 +1,71 @@
+{
+ "gancho_fim": 10.2,
+ "tipo": "anúncio",
+ "fechamento_inicio": null,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 4.833,
+   "fim": 8.233,
+   "palco": "branca",
+   "painel": "branco #FFFFFF",
+   "legenda": "some",
+   "ideia": "Tela branca com a lista falada: estratégia, estrutura e tecnologia viram 3 cards que sobem na palavra",
+   "fases": {
+    "cards": [
+     {
+      "palavra": "estratégia",
+      "tempo": 4.88,
+      "titulo": "ESTRATÉGIA",
+      "descricao": "o plano para 2027",
+      "icone": "target"
+     },
+     {
+      "palavra": "estrutura",
+      "tempo": 5.9,
+      "titulo": "ESTRUTURA",
+      "descricao": "o escritório pronto para crescer",
+      "icone": "building"
+     },
+     {
+      "palavra": "tecnologia",
+      "tempo": 7.08,
+      "titulo": "TECNOLOGIA",
+      "descricao": "IA de ponta a ponta",
+      "icone": "cpu"
+     }
+    ],
+    "palavra_sob_pilha": "palavra falada embaixo da pilha até o fim da tela"
+   },
+   "cor": "cards em azul da marca #0150F0 (regra do lote 4x4x4, no lugar do #042440)",
+   "gatilhos": [
+    {
+     "palavra": "(2 quadros pretos)",
+     "tempo": 4.833
+    },
+    {
+     "palavra": "estratégia",
+     "tempo": 4.88
+    },
+    {
+     "palavra": "estrutura",
+     "tempo": 5.9
+    },
+    {
+     "palavra": "tecnologia",
+     "tempo": 7.08
+    }
+   ],
+   "saida": "sai inteira depois de 'necessária', antes de 'pra que 2027' (8,233 s), com flash de negativo; 'pra que 2027 seja um ano diferente' fecha com o rosto",
+   "camera": {
+    "antes": "plano fechado 1,35× com deriva lenta",
+    "depois": "volta no fechado (ainda é o bloco do gancho)"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano fechado 1,35× do começo ao fim, deriva lenta (~2,5%/s, máx. 8%); fecha no plano fechado; os 2 últimos quadros com flash de negativo (a emenda hook→body vira a troca fechado→aberto do perfil; o body abre no aberto 1,0×)"
+}

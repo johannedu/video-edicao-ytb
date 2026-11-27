@@ -1,0 +1,6 @@
+- [ ] mapa · CTAs do lote 4x4: estilo da referência (texto em volta da cabeça) no vídeo inteiro, não o motion minimalista; o perfil minimalista não descreve essa peça · 24/11
+- [ ] motion · texto em volta: palavra grande com a base logo abaixo do topo do cabelo (só a ponta das letras do meio atrás); no pescoço/rosto a cabeça tampava o meio da palavra · 24/11
+- [ ] motion · texto em volta: arco largo (raio 800) na faixa escura da janela, palavra grande logo abaixo; botão 'Clique no link ↓' na altura do Mac · 24/11
+- [ ] legendas · CTAs no texto em volta: o motion já é a legenda (legendas nao_precisa); câmera parada 1,0× (recorte) · 24/11
+- [ ] som · CTAs texto em volta: bastante SFX na movimentação das palavras (Johann, 24/11) · 24/11
+- [ ] som · texto em volta: pops/baques soaram infantis; aprovado tecla de teclado (não em toda palavra, ≥0,3 s entre sons) + whoosh leve nas palavras grandes · 24/11

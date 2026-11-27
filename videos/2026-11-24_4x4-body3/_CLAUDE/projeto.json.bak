@@ -1,0 +1,1402 @@
+{
+  "projeto": "2026-11-24_4x4-body3",
+  "perfil": "padrao",
+  "criado_em": "2026-11-24",
+  "ferramentas": {
+    "hyperframes": "0.9.86"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "concluido",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "aguardando_aprovacao"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "50bf123bed26"
+    },
+    "mapa": {
+      "cortes": "79382ea8a73b"
+    },
+    "motion": {
+      "cortes": "79382ea8a73b",
+      "motions.plano": "f19245c6af84"
+    },
+    "legendas": {
+      "cortes": "79382ea8a73b",
+      "motions.itens": "178c30aadfcd"
+    },
+    "camera": {
+      "cortes": "79382ea8a73b",
+      "motions.itens": "178c30aadfcd"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/body 3.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/body 3_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/body 3_16k.wav",
+    "info": {
+      "duracao": 51.805,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "body",
+    "numero": 3,
+    "regras": "body no padrao; abre no plano ABERTO 1,0x (emenda com o hook que fecha no fechado com flash); sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao atravessa inicio/fim, abre e fecha em quadro limpo"
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -26.4
+    },
+    "n_palavras": 170,
+    "n_frases": 9,
+    "estrutura": "só o apresentador, take único com repetição \"no, no, nas campanhas\"",
+    "custo_usd_aprox": 0.004
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 0.5333,
+        "fim": 5.4667,
+        "texto": "Oferta e demanda. É isso que dita parte dos resultados quando nós falamos de plataformas de anúncio.",
+        "de": "w0001",
+        "ate": "w0017"
+      },
+      {
+        "id": "s002",
+        "inicio": 5.7333,
+        "fim": 9.1333,
+        "texto": "E dezembro é um mês de muitas oportunidades. O recesso forense",
+        "de": "w0018",
+        "ate": "w0028"
+      },
+      {
+        "id": "s003",
+        "inicio": 9.3333,
+        "fim": 11.8,
+        "texto": "é o momento que muitos escritórios tão pausando campanhas,",
+        "de": "w0029",
+        "ate": "w0037"
+      },
+      {
+        "id": "s004",
+        "inicio": 12.0,
+        "fim": 13.5333,
+        "texto": "que estão tirando o pé do acelerador.",
+        "de": "w0038",
+        "ate": "w0044"
+      },
+      {
+        "id": "s005",
+        "inicio": 13.7333,
+        "fim": 16.8333,
+        "texto": "E pode ser a oportunidade pra você que quer salvar 2026,",
+        "de": "w0045",
+        "ate": "w0055"
+      },
+      {
+        "id": "s006",
+        "inicio": 17.0333,
+        "fim": 21.8,
+        "texto": "ter uma advocacia completamente exponencial, ter uma advocacia de completo resultado para 2027.",
+        "de": "w0056",
+        "ate": "w0068"
+      },
+      {
+        "id": "s007",
+        "inicio": 22.0,
+        "fim": 23.2667,
+        "texto": "Só que isso começa agora.",
+        "de": "w0069",
+        "ate": "w0073"
+      },
+      {
+        "id": "s008",
+        "inicio": 23.5,
+        "fim": 26.4,
+        "texto": "É surfando nesse mês, onde você pode se alocar bem",
+        "de": "w0074",
+        "ate": "w0083"
+      },
+      {
+        "id": "s009",
+        "inicio": 26.9333,
+        "fim": 28.1333,
+        "texto": "nas campanhas, no leilão,",
+        "de": "w0086",
+        "ate": "w0089"
+      },
+      {
+        "id": "s010",
+        "inicio": 28.3667,
+        "fim": 30.3,
+        "texto": "onde você pode se alocar bem no mercado",
+        "de": "w0090",
+        "ate": "w0097"
+      },
+      {
+        "id": "s011",
+        "inicio": 30.5,
+        "fim": 33.9667,
+        "texto": "pra quando os concorrentes voltarem a anunciar, você já está bem posicionado.",
+        "de": "w0098",
+        "ate": "w0109"
+      },
+      {
+        "id": "s012",
+        "inicio": 34.2,
+        "fim": 37.4667,
+        "texto": "E o melhor de tudo é que ainda assim cê pode sim tirar o pé do acelerador,",
+        "de": "w0110",
+        "ate": "w0126"
+      },
+      {
+        "id": "s013",
+        "inicio": 37.6667,
+        "fim": 40.3,
+        "texto": "porque você pode automatizar boa parte desse processo,",
+        "de": "w0127",
+        "ate": "w0134"
+      },
+      {
+        "id": "s014",
+        "inicio": 40.5,
+        "fim": 49.2667,
+        "texto": "primeiro contando com a nossa assessoria pra gerar leads e segundo, contando com as nossas ferramentas de tecnologia pra fazer toda a parte de comercial e pré-processual pra você.",
+        "de": "w0135",
+        "ate": "w0163"
+      },
+      {
+        "id": "s015",
+        "inicio": 49.5,
+        "fim": 50.9667,
+        "texto": "Se você quer entender mais sobre isso",
+        "de": "w0164",
+        "ate": "w0170"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -44.4
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "plano": {
+      "gancho_fim": 0,
+      "tipo": "anúncio",
+      "fechamento_inicio": 45.633,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 1.0,
+        "fim": 4.933,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: balança OFERTA × DEMANDA; em 'plataformas de anúncio' entram os logos reais da Meta e do Google",
+        "gatilhos": [
+          {
+            "palavra": "resultados",
+            "tempo": 2.5
+          },
+          {
+            "palavra": "plataformas",
+            "tempo": 3.8
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [
+          "a01",
+          "a02"
+        ],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 4.933,
+        "fim": 8.333,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Calendário de dezembro com os dias acendendo em 'oportunidades'; faixa RECESSO FORENSE em 'recesso'",
+        "gatilhos": [
+          {
+            "palavra": "oportunidades",
+            "tempo": 6.5
+          },
+          {
+            "palavra": "recesso",
+            "tempo": 7.3
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 8.333,
+        "fim": 12.333,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: cards de campanha de outros escritórios ganham o selo '⏸ pausada' um a um; em 'acelerador' o velocímetro cai",
+        "gatilhos": [
+          {
+            "palavra": "escritórios",
+            "tempo": 9.1
+          },
+          {
+            "palavra": "pausando",
+            "tempo": 9.8
+          },
+          {
+            "palavra": "acelerador",
+            "tempo": 11.7
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 12.333,
+        "fim": 15.433,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Carimbo '2026 SALVO' bate sobre uma folha de 2026 em 'salvar'",
+        "gatilhos": [
+          {
+            "palavra": "oportunidade",
+            "tempo": 12.9
+          },
+          {
+            "palavra": "salvar",
+            "tempo": 14.2
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 15.433,
+        "fim": 21.467,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela clara: 'Advocacia *exponencial* em 2027', palavra a palavra, com uma curva que sobe; em 'começa agora' o kicker COMEÇA AGORA",
+        "gatilhos": [
+          {
+            "palavra": "advocacia",
+            "tempo": 15.7
+          },
+          {
+            "palavra": "exponencial",
+            "tempo": 16.7
+          },
+          {
+            "palavra": "2027",
+            "tempo": 19.5
+          },
+          {
+            "palavra": "agora",
+            "tempo": 21.1
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 21.467,
+        "fim": 27.5,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: ranking do leilão; o seu anúncio sobe para o 1º lugar em 'leilão' (martelo bate) e fica no topo em 'mercado'",
+        "gatilhos": [
+          {
+            "palavra": "surfando",
+            "tempo": 21.7
+          },
+          {
+            "palavra": "campanhas",
+            "tempo": 24.6
+          },
+          {
+            "palavra": "leilão",
+            "tempo": 25.2
+          },
+          {
+            "palavra": "mercado",
+            "tempo": 27.0
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 27.5,
+        "fim": 30.967,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Os concorrentes voltam (avatares entram), mas o seu card já está no pódio em 1º em 'posicionado'",
+        "gatilhos": [
+          {
+            "palavra": "concorrentes",
+            "tempo": 28.3
+          },
+          {
+            "palavra": "posicionado",
+            "tempo": 30.3
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 30.967,
+        "fim": 34.233,
+        "palco": "enfase",
+        "legenda": "normal",
+        "ideia": "Ênfase: 'Pode *tirar o pé* do acelerador' sobre o apresentador desfocado",
+        "gatilhos": [
+          {
+            "palavra": "pode",
+            "tempo": 32.7
+          },
+          {
+            "palavra": "acelerador",
+            "tempo": 33.6
+          }
+        ],
+        "saida": "o desfoque sai junto com o texto no corte 34.333",
+        "camera": {},
+        "assets": [],
+        "desfocar_camera": true,
+        "status": "construido"
+      },
+      {
+        "id": "mo09",
+        "inicio": 34.233,
+        "fim": 36.867,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Engrenagens que começam a girar sozinhas em 'automatizar'",
+        "gatilhos": [
+          {
+            "palavra": "automatizar",
+            "tempo": 34.9
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo10",
+        "inicio": 36.867,
+        "fim": 45.633,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: 1 ASSESSORIA gera leads; 2 TECNOLOGIA faz o comercial e o pré-processual; logo Laquila no topo",
+        "gatilhos": [
+          {
+            "palavra": "primeiro",
+            "tempo": 36.9
+          },
+          {
+            "palavra": "assessoria",
+            "tempo": 38.1
+          },
+          {
+            "palavra": "leads",
+            "tempo": 39.0
+          },
+          {
+            "palavra": "segundo",
+            "tempo": 39.7
+          },
+          {
+            "palavra": "tecnologia",
+            "tempo": 41.3
+          },
+          {
+            "palavra": "comercial",
+            "tempo": 43.6
+          },
+          {
+            "palavra": "pré-processual",
+            "tempo": 44.4
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [
+          "a03"
+        ],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v02.mov",
+      "versao": 2,
+      "frames": 1369,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo02": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo03": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo04": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo05": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "mo06": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo07": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo08": {},
+        "mo09": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo10": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        }
+      },
+      "batidas": []
+    },
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1413
+    },
+    "movimentos": [
+      {
+        "tipo": "chega",
+        "desde": 4.933,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo01 saiu no corte 4.933",
+        "id": "cam01"
+      },
+      {
+        "tipo": "sobe",
+        "de": 4.933,
+        "ate": 8.333,
+        "dy": -50,
+        "nota": "peça embaixo (mo02)",
+        "id": "cam02"
+      },
+      {
+        "tipo": "chega",
+        "desde": 12.333,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo03 saiu no corte 12.333",
+        "id": "cam03"
+      },
+      {
+        "tipo": "sobe",
+        "de": 12.333,
+        "ate": 15.433,
+        "dy": -50,
+        "nota": "peça embaixo (mo04)",
+        "id": "cam04"
+      },
+      {
+        "tipo": "acelera",
+        "ate": 15.433,
+        "dur": 0.22,
+        "forca": 0.1,
+        "nota": "entra na tela cheia (mo05)",
+        "id": "cam05"
+      },
+      {
+        "tipo": "chega",
+        "desde": 27.5,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo06 saiu no corte 27.5",
+        "id": "cam06"
+      },
+      {
+        "tipo": "sobe",
+        "de": 27.5,
+        "ate": 30.967,
+        "dy": -50,
+        "nota": "peça embaixo (mo07)",
+        "id": "cam07"
+      },
+      {
+        "tipo": "punch",
+        "tempo": 33.6,
+        "alvo": 1.08,
+        "nota": "ênfase (mo08): 'acelerador'",
+        "id": "cam08"
+      },
+      {
+        "tipo": "sobe",
+        "de": 34.233,
+        "ate": 36.867,
+        "dy": -50,
+        "nota": "peça embaixo (mo09)",
+        "id": "cam09"
+      },
+      {
+        "tipo": "chega",
+        "desde": 45.633,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo10 saiu no corte 45.633",
+        "id": "cam10"
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.2,
+      "push": 0.04,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "nota": "lote 4x4x4: o 1º segmento abre no ABERTO (emenda com o hook que fecha no fechado)"
+    }
+  },
+  "assets": {
+    "itens": [
+      {
+        "id": "a01",
+        "tipo": "logo",
+        "o_que": "logo da Meta",
+        "fonte": "videos/2026-11-23_isca-playbook-4773/Assets/a05_meta.svg",
+        "status": "tem"
+      },
+      {
+        "id": "a02",
+        "tipo": "logo",
+        "o_que": "logo do Google",
+        "busca": "Google logo (Iconify, CC0)",
+        "status": "falta"
+      },
+      {
+        "id": "a03",
+        "tipo": "logo",
+        "o_que": "logo Laquila",
+        "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+        "status": "tem"
+      }
+    ]
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v01.mov",
+      "versao": 1
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 1.0,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo01 painel_abre_balanca_chega: painel off-white cobre a metade de cima e a balança chega desfocando p",
+        "inicio": 0.38,
+        "ganho_db": -9.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx02",
+        "tempo": 2.47,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo01 palavra_chave_punch: 'resultados' em Garamond azul acende com punch; a balança dá um tranco",
+        "inicio": 2.4367,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx03",
+        "tempo": 3.83,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo01 logos_pulam: logos da Meta e do Google pulam em cards brancos, em sequência (0,1 s)",
+        "inicio": 3.7967,
+        "ganho_db": -11.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx04",
+        "tempo": 4.51,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo01 kicker_acende_logos_pulsam: 'DE ANÚNCIO' acende e os logos pulsam",
+        "inicio": 4.4767,
+        "ganho_db": -28.3,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx05",
+        "tempo": 4.933,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo01 painel_sai_seco_no_corte: o fundo do painel some seco no corte e a câmera volta cheia",
+        "inicio": 4.763,
+        "ganho_db": -15.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx06",
+        "tempo": 6.483,
+        "arquivo": "extras/extras_35_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo02 dias_acendem_cascata: dias 1 a 19 acendem em azul um a um, com pop (tique-tique)",
+        "inicio": 6.4497,
+        "ganho_db": -24.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx07",
+        "tempo": 7.323,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo02 faixa_bate: faixa preta RECESSO FORENSE varre da esquerda e tampa do dia 20 ao 31;",
+        "inicio": 7.2897,
+        "ganho_db": -8.9,
+        "dur": 0.823
+      },
+      {
+        "id": "sfx08",
+        "tempo": 7.323,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo02 grave sob faixa_bate",
+        "inicio": 7.2897,
+        "ganho_db": -17.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx09",
+        "tempo": 8.153,
+        "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -10,
+        "max": 0.8,
+        "evento": "mo02 card_encolhe_sai: calendário encolhe e some",
+        "inicio": 6.953,
+        "ganho_db": -20.2,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx10",
+        "tempo": 9.063,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 cards_entram_cascata: três cards de campanha de escritórios entram da direita em cascata",
+        "inicio": 9.0297,
+        "ganho_db": -21.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx11",
+        "tempo": 9.763,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 selo_pausada_crava: selo PAUSADA crava no 1º card (o card apaga e treme)",
+        "inicio": 9.7297,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx12",
+        "tempo": 10.223,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 selo_pausada_crava: selo PAUSADA crava no 3º card",
+        "inicio": 10.1897,
+        "ganho_db": -21.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx13",
+        "tempo": 10.533,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 lista_sai_lateral_esquerda: lista acelera e sai pela esquerda (whoosh)",
+        "inicio": 10.4997,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx14",
+        "tempo": 11.413,
+        "arquivo": "extras/ES_Clocks, Tick, Designed, Ticking Clock, Speed, Fast, Loop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo03 ponteiro_despenca: ponteiro despenca do máximo ao mínimo e o arco esvazia; trava em 'acel",
+        "inicio": 11.3797,
+        "ganho_db": -10.3,
+        "dur": 1.2
+      },
+      {
+        "id": "sfx15",
+        "tempo": 12.333,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo03 painel_sai_seco_no_corte: o quadro some seco no corte e a câmera volta cheia",
+        "inicio": 12.093,
+        "ganho_db": -17.4,
+        "dur": 1.06
+      },
+      {
+        "id": "sfx16",
+        "tempo": 12.863,
+        "arquivo": "extras/ES_Objects, Book, Flip Page - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "mo04 folha_sobe: folha de 2026 sobe e assenta abaixo da legenda",
+        "inicio": 12.8297,
+        "ganho_db": -11.0,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx17",
+        "tempo": 14.043,
+        "arquivo": "extras/ES_Objects, Office, Office Supplies, Rubber Stamp, Document - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.0,
+        "evento": "mo04 carimbo_bate: carimbo 2026 SALVO desce grande e bate na folha (tranco)",
+        "inicio": 14.0097,
+        "ganho_db": -10.4,
+        "dur": 0.215
+      },
+      {
+        "id": "sfx18",
+        "tempo": 14.043,
+        "arquivo": "impact/impact_10_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo04 grave sob carimbo_bate",
+        "inicio": 14.0097,
+        "ganho_db": -16.3,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx19",
+        "tempo": 15.253,
+        "arquivo": "whoosh/ES_User Interface, Motion, Swipe 08 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -10,
+        "max": 0.8,
+        "evento": "mo04 peca_encolhe_sai: folha e carimbo encolhem e somem",
+        "inicio": 15.203,
+        "ganho_db": -17.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx20",
+        "tempo": 15.433,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo05 tela_cheia_clara_entra: tela off-white cobre tudo no corte e assenta",
+        "inicio": 14.873,
+        "ganho_db": -20.1,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx21",
+        "tempo": 16.743,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo05 palavra_chave_punch: 'exponencial' em Garamond azul crava com punch; a curva começa a subir",
+        "inicio": 16.7097,
+        "ganho_db": -5.7,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx22",
+        "tempo": 18.623,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo05 ponto_crava_etiqueta: ponto azul crava no topo da curva com a etiqueta 'resultado'",
+        "inicio": 18.5897,
+        "ganho_db": -4.7,
+        "dur": 0.542
+      },
+      {
+        "id": "sfx23",
+        "tempo": 19.463,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo05 ano_acende: '2027' acende em azul no título e no eixo; o ponto pulsa",
+        "inicio": 19.4297,
+        "ganho_db": -29.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx24",
+        "tempo": 20.2,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo05 tela_assenta_no_corte: tela dá um pequeno assentamento no corte",
+        "inicio": 20.1667,
+        "ganho_db": -22.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx25",
+        "tempo": 20.633,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo05 pilula_crava: pílula azul COMEÇA AGORA crava embaixo",
+        "inicio": 20.5997,
+        "ganho_db": -15.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx26",
+        "tempo": 21.467,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Option - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo06 painel_abre: painel off-white cobre a metade de cima",
+        "inicio": 21.4337,
+        "ganho_db": 2.0,
+        "dur": 0.263
+      },
+      {
+        "id": "sfx27",
+        "tempo": 21.467,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": 0,
+        "max": 1.4,
+        "evento": "mo05 sai (corte seco) para o especialista",
+        "inicio": 20.847,
+        "ganho_db": -11.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx28",
+        "tempo": 21.637,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo05 volta para o especialista (chegada)",
+        "inicio": 21.307,
+        "ganho_db": -13.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx29",
+        "tempo": 22.607,
+        "arquivo": "extras/extras_37_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo06 kicker_acende: 'DEZEMBRO' acende no kicker",
+        "inicio": 22.5737,
+        "ganho_db": -32.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx30",
+        "tempo": 23.407,
+        "arquivo": "pop/pop_13_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo06 concorrentes_pausam: lances dos concorrentes viram 'pausado' um a um",
+        "inicio": 23.3737,
+        "ganho_db": -24.5,
+        "dur": 0.532
+      },
+      {
+        "id": "sfx31",
+        "tempo": 24.637,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo06 linha_sobe_posicao: o seu anúncio sobe uma posição (troca com o 3º)",
+        "inicio": 24.6037,
+        "ganho_db": -11.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx32",
+        "tempo": 25.197,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo06 martelo_bate: martelo bate no bloco (estalo) e o seu anúncio salta para o 1º lugar",
+        "inicio": 25.1637,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx33",
+        "tempo": 25.197,
+        "arquivo": "impact/impact_13_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo06 grave sob martelo_bate",
+        "inicio": 25.1637,
+        "ganho_db": -18.8,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx34",
+        "tempo": 25.967,
+        "arquivo": "pop/ES_Games, Video, Menu UI, Notification 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo06 martelo_sai: martelo e bloco descem e somem",
+        "inicio": 25.9337,
+        "ganho_db": -15.8,
+        "dur": 0.365
+      },
+      {
+        "id": "sfx35",
+        "tempo": 26.957,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo06 chip_crava_1o_pulsa: chip 'topo do mercado' crava embaixo e o 1º pulsa",
+        "inicio": 26.9237,
+        "ganho_db": -25.3,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx36",
+        "tempo": 27.5,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo06 painel_sai_seco_no_corte: o quadro some seco no corte e a câmera volta cheia",
+        "inicio": 27.33,
+        "ganho_db": -15.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx37",
+        "tempo": 28.28,
+        "arquivo": "pop/pop_02_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo07 avatares_caem: dois concorrentes caem nos degraus 2 e 3, um depois do outro",
+        "inicio": 28.2467,
+        "ganho_db": -14.2,
+        "dur": 0.485
+      },
+      {
+        "id": "sfx38",
+        "tempo": 29.2,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo07 etiquetas_ad_pulam: etiquetas AD pulam nos concorrentes",
+        "inicio": 29.1667,
+        "ganho_db": -24.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx39",
+        "tempo": 30.32,
+        "arquivo": "extras/extras_57_success-confirm.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo07 check_crava: check verde crava no seu avatar, que dá um pulo; o 1º degrau pulsa",
+        "inicio": 30.2867,
+        "ganho_db": -16.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx40",
+        "tempo": 30.967,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo08 desfoque_entra: câmera desfoca (montar.py) para a ênfase",
+        "inicio": 30.677,
+        "ganho_db": -12.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx41",
+        "tempo": 32.687,
+        "arquivo": "extras/extras_35_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo08 palavras_acendem: 'Pode tirar o pé' acende palavra a palavra; 'tirar' e 'pé' com punch",
+        "inicio": 32.6537,
+        "ganho_db": -24.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx42",
+        "tempo": 33.447,
+        "arquivo": "extras/ES_User Interface, Alert, Notification, Video Game, Error, Wrong, Negative 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -5,
+        "max": 0.8,
+        "evento": "mo08 traco_risca: traço azul risca embaixo de 'tirar o pé'",
+        "inicio": 33.4137,
+        "ganho_db": -24.8,
+        "dur": 0.597
+      },
+      {
+        "id": "sfx43",
+        "tempo": 34.083,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Airy - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -5,
+        "max": 1.4,
+        "evento": "mo08 texto_e_desfoque_saem: texto some rápido e o desfoque sai junto, no corte",
+        "inicio": 33.003,
+        "ganho_db": -23.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx44",
+        "tempo": 34.903,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo09 engrenagens_giram: engrenagens começam a girar sozinhas (mecânico, contínuo até o fim) e ",
+        "inicio": 34.8697,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx45",
+        "tempo": 36.687,
+        "arquivo": "whoosh/ES_User Interface, Motion, Short Swish, Thin, Fast, Variations - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -10,
+        "max": 0.8,
+        "evento": "mo09 card_encolhe_sai: card encolhe e some",
+        "inicio": 35.487,
+        "ganho_db": -20.2,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx46",
+        "tempo": 38.067,
+        "arquivo": "extras/extras_38_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo10 titulo_acende: 'Assessoria' acende com punch",
+        "inicio": 38.0337,
+        "ganho_db": -22.7,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx47",
+        "tempo": 38.747,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 leads_pipocam: seis contatos pipocam em cascata e 'leads' crava",
+        "inicio": 38.7137,
+        "ganho_db": -21.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx48",
+        "tempo": 39.727,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 passo_2_chega: card do passo 2 chega da esquerda com o losango '2'",
+        "inicio": 39.6937,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx49",
+        "tempo": 41.327,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo10 titulo_acende: 'Tecnologia' acende com punch",
+        "inicio": 41.2937,
+        "ganho_db": -29.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx50",
+        "tempo": 43.627,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 chip_crava: chip 'Comercial' crava",
+        "inicio": 43.5937,
+        "ganho_db": -5.7,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx51",
+        "tempo": 44.407,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo10 chip_crava: chip 'Pré-processual' (azul) crava",
+        "inicio": 44.3737,
+        "ganho_db": -19.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx52",
+        "tempo": 45.187,
+        "arquivo": "extras/extras_37_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo10 cards_e_logo_pulsam: os dois cards e o logo pulsam juntos em 'pra você'",
+        "inicio": 45.1537,
+        "ganho_db": -32.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx53",
+        "tempo": 45.633,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.2,
+        "evento": "mo10 painel_sai_seco_no_corte: o quadro some seco no corte e a câmera volta cheia",
+        "inicio": 45.393,
+        "ganho_db": -17.4,
+        "dur": 1.06
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v01.wav",
+      "versao": 1
+    }
+  },
+  "musica": null,
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-21.88",
+      "input_tp": "-3.59",
+      "input_lra": "4.10",
+      "input_thresh": "-31.88",
+      "output_i": "-14.23",
+      "output_tp": "-1.00",
+      "output_lra": "3.40",
+      "output_thresh": "-24.23",
+      "normalization_type": "dynamic",
+      "target_offset": "0.23"
+    }
+  }
+}

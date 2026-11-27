@@ -1,0 +1,1206 @@
+{
+  "projeto": "2026-11-24_4x4-body1",
+  "perfil": "padrao",
+  "criado_em": "2026-11-24",
+  "ferramentas": {
+    "hyperframes": "0.9.86"
+  },
+  "etapas": {
+    "iniciar": "concluido",
+    "preparar": "concluido",
+    "cortes": "concluido",
+    "mapa": "concluido",
+    "assets": "concluido",
+    "motion": "concluido",
+    "legendas": "concluido",
+    "camera": "concluido",
+    "som": "aguardando_aprovacao"
+  },
+  "pendencias": [],
+  "assinaturas": {
+    "cortes": {
+      "transcricao": "d30dff8dc2bd"
+    },
+    "mapa": {
+      "cortes": "53d46ceb1a36"
+    },
+    "motion": {
+      "cortes": "53d46ceb1a36",
+      "motions.plano": "f280091a2223"
+    },
+    "legendas": {
+      "cortes": "53d46ceb1a36",
+      "motions.itens": "a5428c264ed7"
+    },
+    "camera": {
+      "cortes": "53d46ceb1a36",
+      "motions.itens": "a5428c264ed7"
+    }
+  },
+  "midia": {
+    "brutos": [
+      "Brutos/body 1.MOV"
+    ],
+    "normalizado": "_CLAUDE/midia/body 1_30fps.mp4",
+    "audio_16k": "_CLAUDE/midia/body 1_16k.wav",
+    "info": {
+      "duracao": 46.705,
+      "largura": 1080,
+      "altura": 1920,
+      "fps": 30,
+      "vfr": false,
+      "hdr": true,
+      "rotacao": -90,
+      "normalizacao": "reencodado (30 fps CFR, HDR→SDR, rotação aplicada)"
+    }
+  },
+  "lote": {
+    "nome": "4x4x4",
+    "parte": "body",
+    "numero": 1,
+    "regras": "body no padrao; abre no plano ABERTO 1,0x (emenda com o hook que fecha no fechado com flash); sem musica na peca (musica e loudness na montagem da combinacao); nenhuma animacao atravessa inicio/fim, abre e fecha em quadro limpo"
+  },
+  "docs": {
+    "briefing": "Docs/briefing.md"
+  },
+  "transcricao": {
+    "servico": "elevenlabs scribe_v2",
+    "raw": "_CLAUDE/transcricao/scribe_raw.json",
+    "palavras": "_CLAUDE/transcricao/palavras.json",
+    "frases": "_CLAUDE/transcricao/frases.txt",
+    "frases_json": "_CLAUDE/transcricao/frases.json",
+    "pausas": "_CLAUDE/transcricao/pausas.json",
+    "voz_principal": "speaker_0",
+    "nivel_db": {
+      "speaker_0": -26.7
+    },
+    "n_palavras": 140,
+    "n_frases": 8,
+    "estrutura": "só o apresentador; \"Uhum\" solto no começo",
+    "custo_usd_aprox": 0.004
+  },
+  "notas_edicao": [],
+  "cortes": {
+    "versao": 1,
+    "segmentos": [
+      {
+        "id": "s001",
+        "inicio": 3.3333,
+        "fim": 7.4667,
+        "texto": "2027 começa agora. É o recesso forense que vai determinar",
+        "de": "w0002",
+        "ate": "w0011"
+      },
+      {
+        "id": "s002",
+        "inicio": 7.6333,
+        "fim": 10.5667,
+        "texto": "quem serão os escritórios que vão sair na frente pro próximo ano.",
+        "de": "w0012",
+        "ate": "w0023"
+      },
+      {
+        "id": "s003",
+        "inicio": 10.8,
+        "fim": 14.9667,
+        "texto": "Eu digo isso porque se você não colocar estratégia, se você não tem uma assessoria te auxiliando,",
+        "de": "w0024",
+        "ate": "w0040"
+      },
+      {
+        "id": "s004",
+        "inicio": 15.1333,
+        "fim": 23.3,
+        "texto": "gerando boas oportunidades, se você não tiver a tecnologia pra permitir você qualificar um grande volume de leads, fazer fechamentos, entrevistas, coleta de documentos",
+        "de": "w0041",
+        "ate": "w0064"
+      },
+      {
+        "id": "s005",
+        "inicio": 23.5,
+        "fim": 25.8,
+        "texto": "e até mesmo a parte de confecção de PECs,",
+        "de": "w0065",
+        "ate": "w0073"
+      },
+      {
+        "id": "s006",
+        "inicio": 26.0667,
+        "fim": 28.3,
+        "texto": "você não vai estar no jogo em 2027.",
+        "de": "w0074",
+        "ate": "w0081"
+      },
+      {
+        "id": "s007",
+        "inicio": 28.6667,
+        "fim": 31.1,
+        "texto": "Esse é um diferencial do advogado que está atento",
+        "de": "w0082",
+        "ate": "w0090"
+      },
+      {
+        "id": "s008",
+        "inicio": 31.2667,
+        "fim": 33.4667,
+        "texto": "e quer fazer do próximo ano, um ano exponencial.",
+        "de": "w0091",
+        "ate": "w0099"
+      },
+      {
+        "id": "s009",
+        "inicio": 33.7333,
+        "fim": 38.9,
+        "texto": "E obviamente, tudo isso respeitando toda a parte ética. Nosso intuito não é substituir o trabalho do advogado,",
+        "de": "w0100",
+        "ate": "w0117"
+      },
+      {
+        "id": "s010",
+        "inicio": 39.1,
+        "fim": 41.5667,
+        "texto": "mas permitir que ele faça com muito mais otimização",
+        "de": "w0118",
+        "ate": "w0126"
+      },
+      {
+        "id": "s011",
+        "inicio": 41.8,
+        "fim": 43.9333,
+        "texto": "e com a sua fiscalização, obviamente.",
+        "de": "w0127",
+        "ate": "w0132"
+      },
+      {
+        "id": "s012",
+        "inicio": 44.1,
+        "fim": 45.7333,
+        "texto": "Então, se você quer entender como isso funciona",
+        "de": "w0133",
+        "ate": "w0140"
+      }
+    ],
+    "parametros": {
+      "folga_ini": 0.06,
+      "folga_fim": 0.1,
+      "pausa_max": 0.3,
+      "ar": 0.14,
+      "limiar_db": -44.7
+    }
+  },
+  "marcadores": [],
+  "motions": {
+    "plano": {
+      "gancho_fim": 0,
+      "tipo": "anúncio",
+      "fechamento_inicio": 38.333,
+      "versao_cortes": 1
+    },
+    "itens": [
+      {
+        "id": "mo01",
+        "inicio": 2.2,
+        "fim": 4.133,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Folha de calendário de dezembro: uma faixa azul RECESSO FORENSE cobre do dia 20 em diante",
+        "gatilhos": [
+          {
+            "palavra": "recesso",
+            "tempo": 2.3
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo02",
+        "inicio": 4.133,
+        "fim": 7.067,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Pista de corrida com 3 escritórios (prédio com balança); em 'frente' um deles dispara e cruza a faixa 2027",
+        "gatilhos": [
+          {
+            "palavra": "escritórios",
+            "tempo": 4.7
+          },
+          {
+            "palavra": "frente",
+            "tempo": 5.9
+          },
+          {
+            "palavra": "ano",
+            "tempo": 6.8
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo03",
+        "inicio": 7.067,
+        "fim": 11.233,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Chips em pílula que entram na palavra: ESTRATÉGIA · ASSESSORIA",
+        "gatilhos": [
+          {
+            "palavra": "estratégia",
+            "tempo": 8.7
+          },
+          {
+            "palavra": "assessoria",
+            "tempo": 10.0
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo04",
+        "inicio": 11.233,
+        "fim": 19.4,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel azul: TECNOLOGIA no topo; muitos leads (pontinhos) caem num funil em 'volume'; as etapas acendem com ✓ uma a uma: Qualificação · Fechamento · Entrevista · Documentos",
+        "gatilhos": [
+          {
+            "palavra": "tecnologia",
+            "tempo": 13.6
+          },
+          {
+            "palavra": "qualificar",
+            "tempo": 15.3
+          },
+          {
+            "palavra": "volume",
+            "tempo": 16.2
+          },
+          {
+            "palavra": "fechamentos",
+            "tempo": 17.2
+          },
+          {
+            "palavra": "entrevistas",
+            "tempo": 17.8
+          },
+          {
+            "palavra": "documentos",
+            "tempo": 18.8
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo05",
+        "inicio": 19.4,
+        "fim": 21.7,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Documento 'Petição' com linhas se escrevendo sozinhas em 'confecção'; selo 'peça' no canto",
+        "gatilhos": [
+          {
+            "palavra": "confecção",
+            "tempo": 20.6
+          },
+          {
+            "palavra": "peças",
+            "tempo": 21.4
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo06",
+        "inicio": 21.7,
+        "fim": 23.933,
+        "palco": "3",
+        "legenda": "some",
+        "ideia": "Tela azul: 'Você não vai estar no *jogo* em 2027', palavra a palavra",
+        "gatilhos": [
+          {
+            "palavra": "você",
+            "tempo": 21.8
+          },
+          {
+            "palavra": "jogo",
+            "tempo": 22.8
+          },
+          {
+            "palavra": "2027",
+            "tempo": 23.2
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "azul",
+        "status": "construido"
+      },
+      {
+        "id": "mo07",
+        "inicio": 23.933,
+        "fim": 28.567,
+        "palco": "1",
+        "legenda": "normal",
+        "ideia": "Gráfico de linha pequeno: anda reto em 'diferencial', em 'exponencial' dispara para cima com o rótulo 2027",
+        "gatilhos": [
+          {
+            "palavra": "diferencial",
+            "tempo": 24.3
+          },
+          {
+            "palavra": "exponencial",
+            "tempo": 27.8
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "status": "construido"
+      },
+      {
+        "id": "mo08",
+        "inicio": 28.567,
+        "fim": 33.733,
+        "palco": "2",
+        "legenda": "faixa_apresentador",
+        "ideia": "Painel: escudo com balança e ✓ 'Respeitando a ética' em 'ética'; em 'substituir' a palavra SUBSTITUIR aparece e é riscada; o card 'Advogado' fica",
+        "gatilhos": [
+          {
+            "palavra": "ética",
+            "tempo": 30.9
+          },
+          {
+            "palavra": "substituir",
+            "tempo": 32.2
+          },
+          {
+            "palavra": "advogado",
+            "tempo": 33.2
+          }
+        ],
+        "saida": "sai seca no corte",
+        "camera": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "assets": [],
+        "desfocar_camera": false,
+        "painel": "off-white",
+        "status": "construido"
+      },
+      {
+        "id": "mo09",
+        "inicio": 33.733,
+        "fim": 38.333,
+        "palco": "enfase",
+        "legenda": "normal",
+        "ideia": "Ênfase sobre o apresentador desfocado: 'Mais *otimização*' e embaixo 'com a sua fiscalização' (lupa)",
+        "gatilhos": [
+          {
+            "palavra": "otimização",
+            "tempo": 35.4
+          },
+          {
+            "palavra": "fiscalização",
+            "tempo": 36.8
+          }
+        ],
+        "saida": "o desfoque sai junto com o texto no corte 38.333",
+        "camera": {},
+        "assets": [],
+        "desfocar_camera": true,
+        "status": "construido"
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/motion/renders/motion_v01.mov",
+      "versao": 1,
+      "frames": 1150,
+      "codec": "prores",
+      "pix_fmt": "yuva444p12le"
+    },
+    "eventos": "_CLAUDE/motion/eventos.json"
+  },
+  "camera": {
+    "intencoes": {
+      "itens": {
+        "mo01": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo02": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo03": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo04": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo05": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo06": {
+          "antes": "acelera para dentro do rosto até o corte"
+        },
+        "mo07": {
+          "durante": "rosto sobe um pouco por causa da peça embaixo"
+        },
+        "mo08": {
+          "durante": "tela dividida: rosto centrado na metade de baixo"
+        },
+        "mo09": {}
+      },
+      "batidas": []
+    },
+    "render": {
+      "arquivo": "_CLAUDE/camera/camera_v01.mp4",
+      "versao": 1,
+      "quadros": 1199
+    },
+    "movimentos": [
+      {
+        "tipo": "sobe",
+        "de": 2.2,
+        "ate": 4.133,
+        "dy": -50,
+        "nota": "peça embaixo (mo01)",
+        "id": "cam01"
+      },
+      {
+        "tipo": "chega",
+        "desde": 7.067,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo02 saiu no corte 7.067",
+        "id": "cam02"
+      },
+      {
+        "tipo": "sobe",
+        "de": 7.067,
+        "ate": 11.233,
+        "dy": -50,
+        "nota": "peça embaixo (mo03)",
+        "id": "cam03"
+      },
+      {
+        "tipo": "chega",
+        "desde": 19.4,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo04 saiu no corte 19.4",
+        "id": "cam04"
+      },
+      {
+        "tipo": "sobe",
+        "de": 19.4,
+        "ate": 21.7,
+        "dy": -50,
+        "nota": "peça embaixo (mo05)",
+        "id": "cam05"
+      },
+      {
+        "tipo": "acelera",
+        "ate": 21.7,
+        "dur": 0.22,
+        "forca": 0.1,
+        "nota": "entra na tela cheia (mo06)",
+        "id": "cam06"
+      },
+      {
+        "tipo": "chega",
+        "desde": 23.933,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo06 saiu no corte 23.933",
+        "id": "cam07"
+      },
+      {
+        "tipo": "sobe",
+        "de": 23.933,
+        "ate": 28.567,
+        "dy": -50,
+        "nota": "peça embaixo (mo07)",
+        "id": "cam08"
+      },
+      {
+        "tipo": "chega",
+        "desde": 33.733,
+        "dir": "baixo",
+        "dur": 0.5,
+        "nota": "mo08 saiu no corte 33.733",
+        "id": "cam09"
+      },
+      {
+        "tipo": "punch",
+        "tempo": 36.8,
+        "alvo": 1.08,
+        "nota": "ênfase (mo09): 'fiscalização'",
+        "id": "cam10"
+      }
+    ],
+    "parametros": {
+      "aberto": 1.0,
+      "fechado": 1.2,
+      "push": 0.04,
+      "olhos_y": 0.35,
+      "split_escala": 1.15,
+      "split_alvo_y": 680,
+      "nota": "lote 4x4x4: o 1º segmento abre no ABERTO (emenda com o hook que fecha no fechado)"
+    }
+  },
+  "assets": {
+    "itens": []
+  },
+  "legendas": {
+    "arquivo": "_CLAUDE/legendas/legendas.json",
+    "render": {
+      "arquivo": "_CLAUDE/legendas/legendas_v01.mov",
+      "versao": 1
+    }
+  },
+  "sfx": {
+    "itens": [
+      {
+        "id": "sfx01",
+        "tempo": 2.2,
+        "arquivo": "extras/ES_Objects, Book, Flip Page - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -7,
+        "max": 1.0,
+        "evento": "mo01 card_chega: folha de dezembro chega seca sob a legenda",
+        "inicio": 2.1667,
+        "ganho_db": -14.0,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx02",
+        "tempo": 2.847,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo01 rotulo_entra: rótulo RECESSO FORENSE desliza para dentro",
+        "inicio": 2.8137,
+        "ganho_db": -14.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx03",
+        "tempo": 4.003,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo01 card_sai: folha encolhe e some no corte",
+        "inicio": 3.833,
+        "ganho_db": -18.0,
+        "dur": 0.652
+      },
+      {
+        "id": "sfx04",
+        "tempo": 4.133,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "apoio",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo02 painel_e_pista_chegam: tela dividida abre; pista de corrida chega no painel off-white",
+        "inicio": 3.513,
+        "ganho_db": -13.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx05",
+        "tempo": 4.72,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 icones_pop: três prédios pulam na largada em cascata",
+        "inicio": 4.6867,
+        "ganho_db": -21.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx06",
+        "tempo": 5.92,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 arrancada: prédio do meio fica azul e dispara com rastro de velocidade",
+        "inicio": 5.8867,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx07",
+        "tempo": 6.38,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo02 acelera: prédio azul acelera de novo rumo à chegada",
+        "inicio": 6.3467,
+        "ganho_db": -21.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx08",
+        "tempo": 6.8,
+        "arquivo": "extras/extras_34_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo02 cruza_chegada: prédio cruza a faixa quadriculada; selo 2027 pulsa",
+        "inicio": 6.7667,
+        "ganho_db": -25.3,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx09",
+        "tempo": 7.067,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Short, Car, Fast, Dry - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -4,
+        "max": 1.0,
+        "evento": "cam02 câmera chega",
+        "inicio": 6.737,
+        "ganho_db": -17.8,
+        "dur": 0.909
+      },
+      {
+        "id": "sfx10",
+        "tempo": 8.727,
+        "arquivo": "pop/ES_User Interface, Click, UI Buttons, Bubbly, Select - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 chip_pop: chip ESTRATÉGIA nasce no centro",
+        "inicio": 8.6937,
+        "ganho_db": -4.3,
+        "dur": 0.187
+      },
+      {
+        "id": "sfx11",
+        "tempo": 10.007,
+        "arquivo": "pop/pop_14_ui-pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo03 chip_pop_desliza: grupo desliza para a esquerda e chip ASSESSORIA chega ao lado",
+        "inicio": 9.9737,
+        "ganho_db": -5.7,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx12",
+        "tempo": 10.687,
+        "arquivo": "extras/extras_35_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -12,
+        "max": 0.8,
+        "evento": "mo03 chip_acende: chip ASSESSORIA enche de azul com punch",
+        "inicio": 10.6537,
+        "ganho_db": -27.6,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx13",
+        "tempo": 11.233,
+        "arquivo": "extras/extras_36_plim.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -9,
+        "max": 0.8,
+        "evento": "mo04 painel_abre: tela dividida com painel azul; kicker GERANDO BOAS OPORTUNIDADES acend",
+        "inicio": 11.1997,
+        "ganho_db": -29.0,
+        "dur": 0.8
+      },
+      {
+        "id": "sfx14",
+        "tempo": 13.58,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo04 palavra_bate: 'tecnologia' em Garamond bate grande e desfoca para nítido",
+        "inicio": 13.5467,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx15",
+        "tempo": 13.58,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo04 grave sob palavra_bate",
+        "inicio": 13.5467,
+        "ganho_db": -17.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx16",
+        "tempo": 15.34,
+        "arquivo": "extras/extras_57_success-confirm.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo04 check_pop: etapa Qualificação acende com ✓",
+        "inicio": 15.3067,
+        "ganho_db": -16.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx17",
+        "tempo": 16.22,
+        "arquivo": "pop/ES_Cartoon, Pop, Pull Out, Release, Plop - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo04 pontos_caem: muitos leads (pontinhos) chovem dentro do funil",
+        "inicio": 16.1867,
+        "ganho_db": -19.3,
+        "dur": 0.078
+      },
+      {
+        "id": "sfx18",
+        "tempo": 17.18,
+        "arquivo": "extras/extras_49_ding.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo04 check_pop: etapa Fechamento acende com ✓",
+        "inicio": 17.1467,
+        "ganho_db": -10.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx19",
+        "tempo": 17.82,
+        "arquivo": "extras/extras_52_success.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo04 check_pop: etapa Entrevista acende com ✓",
+        "inicio": 17.7867,
+        "ganho_db": -23.0,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx20",
+        "tempo": 18.8,
+        "arquivo": "extras/extras_53_success.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo04 check_pop: etapa Documentos acende com ✓ (última)",
+        "inicio": 18.7667,
+        "ganho_db": -22.9,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx21",
+        "tempo": 19.48,
+        "arquivo": "pop/pop_06_pop.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo05 card_chega: documento Petição inicial chega sob a legenda",
+        "inicio": 19.4467,
+        "ganho_db": -18.1,
+        "dur": 0.501
+      },
+      {
+        "id": "sfx22",
+        "tempo": 20.6,
+        "arquivo": "extras/ES_Computers, Keyboard e Mouse, Keyboard, Small, Bluetooth, Typing, Short, Key Presses 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -5,
+        "max": 1.2,
+        "evento": "mo05 digitacao: texto se escreve sozinho, rápido, e as linhas se preenchem",
+        "inicio": 20.5667,
+        "ganho_db": -22.0,
+        "dur": 1.067
+      },
+      {
+        "id": "sfx23",
+        "tempo": 21.38,
+        "arquivo": "extras/ES_Objects, Office, Office Supplies, Rubber Stamp, Document - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.0,
+        "evento": "mo05 carimbo: selo PEÇA PRONTA crava no canto com tranco",
+        "inicio": 21.3467,
+        "ganho_db": -10.4,
+        "dur": 0.215
+      },
+      {
+        "id": "sfx24",
+        "tempo": 21.38,
+        "arquivo": "impact/impact_10_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo05 grave sob carimbo",
+        "inicio": 21.3467,
+        "ganho_db": -16.3,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx25",
+        "tempo": 21.7,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Classic, Pitch, Medium 02 - Epidemic Sound.mp3",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo06 tela_cheia_entra: corte para tela azul cheia; frase acende palavra a palavra",
+        "inicio": 21.14,
+        "ganho_db": -20.1,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx26",
+        "tempo": 22.773,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Skin, Light, Small - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo06 palavra_bate: 'jogo' em Garamond bate grande",
+        "inicio": 22.7397,
+        "ganho_db": -8.9,
+        "dur": 0.823
+      },
+      {
+        "id": "sfx27",
+        "tempo": 22.773,
+        "arquivo": "impact/impact_13_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo06 grave sob palavra_bate",
+        "inicio": 22.7397,
+        "ganho_db": -18.8,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx28",
+        "tempo": 23.193,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Short, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo06 palavra_bate: '2027' crava com tranco",
+        "inicio": 23.1597,
+        "ganho_db": -4.7,
+        "dur": 0.542
+      },
+      {
+        "id": "sfx29",
+        "tempo": 23.193,
+        "arquivo": "impact/impact_07_bass.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo06 grave sob palavra_bate",
+        "inicio": 23.1597,
+        "ganho_db": -16.6,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx30",
+        "tempo": 23.933,
+        "arquivo": "whoosh/ES_Swooshes, Whoosh, Tech, Data Transition 02 - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.4,
+        "evento": "mo06 sai (corte seco) para o especialista",
+        "inicio": 23.593,
+        "ganho_db": -4.7,
+        "dur": 1.39
+      },
+      {
+        "id": "sfx31",
+        "tempo": 23.983,
+        "arquivo": "pop/ES_Cartoon, Pop, Small Lid - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "apoio",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo07 card_chega: card do gráfico chega sob a legenda",
+        "inicio": 23.9497,
+        "ganho_db": -18.6,
+        "dur": 0.389
+      },
+      {
+        "id": "sfx32",
+        "tempo": 24.103,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Tonal Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo06 volta para o especialista (chegada)",
+        "inicio": 23.863,
+        "ganho_db": -14.4,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx33",
+        "tempo": 27.84,
+        "arquivo": "pop/pop_12_ui-popup.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo07 linha_dispara: linha dispara para cima (exponencial)",
+        "inicio": 27.8067,
+        "ganho_db": -21.5,
+        "dur": 0.436
+      },
+      {
+        "id": "sfx34",
+        "tempo": 28.567,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Medium Transition - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo08 painel_e_escudo_chegam: tela dividida off-white; escudo com balança chega",
+        "inicio": 27.947,
+        "ganho_db": -9.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx35",
+        "tempo": 30.893,
+        "arquivo": "click/ES_User Interface, Click, UI Buttons, Confirm, Menu - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 1.0,
+        "evento": "mo08 check_pop: 'ética' bate e o ✓ verde pula no escudo",
+        "inicio": 30.8597,
+        "ganho_db": -0.2,
+        "dur": 0.636
+      },
+      {
+        "id": "sfx36",
+        "tempo": 32.213,
+        "arquivo": "impact/ES_Rubber, Impact, Balloon, Hit, Thud 01 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo08 palavra_crava: SUBSTITUIR crava grande",
+        "inicio": 32.1797,
+        "ganho_db": -12.0,
+        "dur": 0.344
+      },
+      {
+        "id": "sfx37",
+        "tempo": 32.213,
+        "arquivo": "impact/ES_Designed, Boom, Impact, Dark, Cinematic, Downer - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo08 grave sob palavra_crava",
+        "inicio": 32.1797,
+        "ganho_db": -9.8,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx38",
+        "tempo": 32.747,
+        "arquivo": "extras/ES_User Interface, Alert, Notification, Video Game, Error, Wrong, Negative 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -5,
+        "max": 0.8,
+        "evento": "mo08 risco: risco vermelho atravessa SUBSTITUIR",
+        "inicio": 32.7137,
+        "ganho_db": -24.8,
+        "dur": 0.597
+      },
+      {
+        "id": "sfx39",
+        "tempo": 33.193,
+        "arquivo": "pop/ES_Cartoon, Pop, Mouth, Finger - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -3,
+        "max": 0.6,
+        "evento": "mo08 card_destaca: card Advogado ganha anel azul com punch",
+        "inicio": 33.1597,
+        "ganho_db": -12.8,
+        "dur": 0.4
+      },
+      {
+        "id": "sfx40",
+        "tempo": 33.813,
+        "arquivo": "whoosh/ES_Designed, Whoosh, Soft Airy - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -5,
+        "max": 1.4,
+        "evento": "mo09 texto_entra: desfoque entra e 'Mais otimização' aparece apagado",
+        "inicio": 33.523,
+        "ganho_db": -15.9,
+        "dur": 0.811
+      },
+      {
+        "id": "sfx41",
+        "tempo": 35.373,
+        "arquivo": "impact/ES_Fight, Impact, Thud, Cloth, Generic, Deep - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo09 palavra_bate: 'otimização' acende com punch",
+        "inicio": 35.3397,
+        "ganho_db": -12.0,
+        "dur": 0.401
+      },
+      {
+        "id": "sfx42",
+        "tempo": 35.373,
+        "arquivo": "impact/ES_Designed, Boom, Cinematic Hit, Low Boom - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "grave",
+        "ganho": -2,
+        "max": 1.4,
+        "evento": "mo09 grave sob palavra_bate",
+        "inicio": 35.3397,
+        "ganho_db": -17.0,
+        "dur": 1.4
+      },
+      {
+        "id": "sfx43",
+        "tempo": 36.233,
+        "arquivo": "pop/pop_15_minimal.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 0.6,
+        "evento": "mo09 linha_entra: 2ª linha 'com a sua fiscalização' aparece",
+        "inicio": 36.1997,
+        "ganho_db": -24.5,
+        "dur": 0.6
+      },
+      {
+        "id": "sfx44",
+        "tempo": 36.82,
+        "arquivo": "impact/ES_Designed, Impact, Glitch Impact, Thud 02 - Epidemic Sound.wav",
+        "alinhar": "inicio",
+        "camada": "principal",
+        "ganho": 0,
+        "max": 1.0,
+        "evento": "mo09 palavra_bate_lupa: 'fiscalização' acende e a lupa entra e varre a palavra",
+        "inicio": 36.7867,
+        "ganho_db": -12.0,
+        "dur": 1.0
+      },
+      {
+        "id": "sfx45",
+        "tempo": 38.133,
+        "arquivo": "whoosh/ES_Swooshes, Swish, Short, Bright, Fast, Flyby - Epidemic Sound.wav",
+        "alinhar": "pico",
+        "camada": "principal",
+        "ganho": -6,
+        "max": 1.2,
+        "evento": "mo09 texto_sai: texto sobe e some junto com o desfoque no corte",
+        "inicio": 37.963,
+        "ganho_db": -18.0,
+        "dur": 0.652
+      }
+    ],
+    "render": {
+      "arquivo": "_CLAUDE/som/sfx_v01.wav",
+      "versao": 1
+    }
+  },
+  "musica": null,
+  "som": {
+    "loudnorm_medido": {
+      "input_i": "-22.03",
+      "input_tp": "-3.42",
+      "input_lra": "3.70",
+      "input_thresh": "-32.06",
+      "output_i": "-15.51",
+      "output_tp": "-1.00",
+      "output_lra": "3.50",
+      "output_thresh": "-25.53",
+      "normalization_type": "dynamic",
+      "target_offset": "1.51"
+    }
+  }
+}

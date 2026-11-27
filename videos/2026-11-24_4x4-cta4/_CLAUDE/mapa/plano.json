@@ -1,0 +1,311 @@
+{
+ "gancho_fim": null,
+ "tipo": "anúncio",
+ "fechamento_inicio": 0.0,
+ "estilo": "texto em volta (referência Docs/referencia-texto-em-volta.mp4 + teste aprovado _CLAUDE/teste_recorte_v03.mp4), não o motion minimalista: a CTA inteira vira legenda cinética em volta da cabeça; cada palavra cai no lugar na hora em que é falada; o grupo inteiro sai seco quando começa o próximo; palavras grandes em azul #0150F0 passam atrás da pessoa (recorte rembg u2net_human_seg); resto branco Helvetica Neue Bold com sombra; arco sobre a cabeça como no teste ('CLIQUE NO')",
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 0.1,
+   "fim": 1.1,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'e aquela' em arco; 'MÁXIMA' grande branco atrás; 'as coisas' pequeno na frente",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "E",
+     "tempo": 0.1
+    },
+    {
+     "palavra": "máxima",
+     "tempo": 0.5
+    },
+    {
+     "palavra": "coisas",
+     "tempo": 0.9
+    }
+   ],
+   "saida": "sai seco em 1,1 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo02",
+   "inicio": 1.1,
+   "fim": 2.3,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'só mudam quando' em arco; 'VOCÊ MUDA' grande azul atrás",
+   "destaques": [
+    "você muda"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "só",
+     "tempo": 1.1
+    },
+    {
+     "palavra": "você",
+     "tempo": 1.8
+    },
+    {
+     "palavra": "muda",
+     "tempo": 2.1
+    }
+   ],
+   "saida": "sai seco em 2,3 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 2.3,
+   "fim": 4.8,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'então pra ter um' em arco; 'RESULTADO' grande branco atrás; 'DIFERENTE' azul na frente; 'em 2027' pequeno embaixo",
+   "destaques": [
+    "diferente"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "Então",
+     "tempo": 2.3
+    },
+    {
+     "palavra": "resultado",
+     "tempo": 2.8
+    },
+    {
+     "palavra": "diferente",
+     "tempo": 3.2
+    },
+    {
+     "palavra": "2027",
+     "tempo": 3.7
+    }
+   ],
+   "saida": "sai seco em 4,8 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo04",
+   "inicio": 4.8,
+   "fim": 6.5,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'o passo começa' em arco; 'AGORA' grande azul atrás",
+   "destaques": [
+    "agora"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "o",
+     "tempo": 4.8
+    },
+    {
+     "palavra": "agora",
+     "tempo": 5.8
+    }
+   ],
+   "saida": "sai seco em 6,5 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 6.5,
+   "fim": 9.0,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'aproveita esse final de ano' em arco; 'pra organizar' pequeno; 'A CASA' grande branco atrás",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "Aproveita",
+     "tempo": 6.5
+    },
+    {
+     "palavra": "organizar",
+     "tempo": 7.8
+    },
+    {
+     "palavra": "casa",
+     "tempo": 8.4
+    }
+   ],
+   "saida": "sai seco em 9,0 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo06",
+   "inicio": 9.0,
+   "fim": 12.3,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'e pra fazer da sua advocacia' em arco; 'completamente' pequeno na frente; 'EXPONENCIAL' grande azul atrás",
+   "destaques": [
+    "exponencial"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "e",
+     "tempo": 9.0
+    },
+    {
+     "palavra": "advocacia",
+     "tempo": 9.7
+    },
+    {
+     "palavra": "completamente",
+     "tempo": 10.7
+    },
+    {
+     "palavra": "exponencial",
+     "tempo": 11.3
+    }
+   ],
+   "saida": "sai seco em 12,3 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo07",
+   "inicio": 12.3,
+   "fim": 13.3,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'contando com o grupo' em arco; 'LAQUILA' grande azul atrás",
+   "destaques": [
+    "Laquila"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "contando",
+     "tempo": 12.3
+    },
+    {
+     "palavra": "Laquila (falado 'Lar')",
+     "tempo": 12.8
+    }
+   ],
+   "saida": "sai seco em 13,3 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 13.3,
+   "fim": 15.1,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'que nós somos um' em arco; 'HUB' gigante branco atrás; 'de soluções' na frente, 'soluções' em azul",
+   "destaques": [
+    "soluções"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "que",
+     "tempo": 13.3
+    },
+    {
+     "palavra": "hub",
+     "tempo": 13.9
+    },
+    {
+     "palavra": "soluções",
+     "tempo": 14.2
+    }
+   ],
+   "saida": "sai seco em 15,1 s, quando começa o próximo grupo",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo09",
+   "inicio": 15.1,
+   "fim": 17.433,
+   "palco": "texto_em_volta",
+   "legenda": "some",
+   "ideia": "'e eu tenho certeza que nós vamos te ajudar a ir pro' em arco (duas linhas); 'PRÓXIMO NÍVEL' grande azul atrás",
+   "destaques": [
+    "próximo nível"
+   ],
+   "gatilhos": [
+    {
+     "palavra": "e",
+     "tempo": 15.1
+    },
+    {
+     "palavra": "ajudar",
+     "tempo": 16.2
+    },
+    {
+     "palavra": "próximo",
+     "tempo": 16.7
+    },
+    {
+     "palavra": "nível",
+     "tempo": 17.1
+    }
+   ],
+   "saida": "fica até o fim da peça (é o fim do anúncio)",
+   "camera": {
+    "durante": "plano aberto 1,0× quase parado: texto ancorado na cabeça"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo10",
+   "inicio": 15.4,
+   "fim": 17.433,
+   "palco": "botao",
+   "legenda": "some",
+   "ideia": "botão azul 'Clique no link ↓' sobe até a altura do Mac e pulsa até o fim (igual ao CTA 1 e ao teste v03)",
+   "destaques": [],
+   "gatilhos": [
+    {
+     "palavra": "certeza",
+     "tempo": 15.4
+    }
+   ],
+   "saida": "fica até o fim",
+   "camera": {
+    "durante": "parado"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [],
+ "camera_geral": "plano aberto 1,0× quase parado do começo ao fim; sem punch nem flash de negativo; os 3 primeiros quadros limpos (emenda com o body)"
+}

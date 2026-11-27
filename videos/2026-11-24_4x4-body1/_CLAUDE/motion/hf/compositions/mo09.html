@@ -1,0 +1,89 @@
+<template>
+  <style>
+/* Peças-base do perfil padrao (Laquila) — injetado em toda cena HyperFrames pelo motion_hf_build.py.
+   Fontes copiadas para assets/fonts/ do projeto. Cores e materiais de identidade.md. */
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Medium.otf"); font-weight: 500; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-ExtraBold.otf"); font-weight: 800; }
+@font-face { font-family: "Creato"; src: url("assets/fonts/CreatoDisplay-Black.otf"); font-weight: 900; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Garamond"; src: url("assets/fonts/AppleGaramond-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+
+#root { position: absolute; inset: 0; font-family: "Creato", sans-serif; color: #111; }
+.lq-abs { position: absolute; }
+.lq-azul { color: #0150F0; }
+.lq-g { font-family: "Garamond", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.lq-card { background: #fff; border-radius: 28px; box-shadow: 0 18px 44px rgba(17, 17, 17, 0.14), 0 2px 6px rgba(17, 17, 17, 0.06); }
+.lq-card-azul { background: #0150F0; border-radius: 28px; box-shadow: 0 18px 44px rgba(1, 52, 158, 0.35); color: #fff; }
+.lq-chip { display: inline-flex; align-items: center; gap: 12px; border: 3px solid #0150F0; border-radius: 999px;
+  padding: 14px 30px; color: #0150F0; background: #fff; font-weight: 700; font-size: 40px; }
+.lq-pill-escura { background: #111; color: #fff; border-radius: 26px; }
+/* fundos de tela cheia */
+.lq-fundo-off { position: absolute; inset: 0; background: #F5F3EE; }
+.lq-fundo-off-grade { position: absolute; inset: 0; background-color: #F5F3EE;
+  background-image: linear-gradient(rgba(1,80,240,0.06) 2px, transparent 2px), linear-gradient(90deg, rgba(1,80,240,0.06) 2px, transparent 2px);
+  background-size: 72px 72px; }
+.lq-fundo-azul { position: absolute; inset: 0; background-color: #0150F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 20%, rgba(255,255,255,0.22), transparent 70%),
+    linear-gradient(rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 2px, transparent 2px),
+    linear-gradient(180deg, #2A68EA 0%, #1D4FC4 100%);
+  background-size: 100% 100%, 80px 80px, 80px 80px, 100% 100%; }
+.lq-luz { position: absolute; left: -20%; width: 40%; top: -10%; height: 120%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.18), transparent); transform: skewX(-18deg); }
+/* texto que acende palavra a palavra: a linha toda aparece apagada e cada palavra acende quando é dita */
+.lq-w { display: inline-block; opacity: 0.16; }
+.lq-sombra { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+/* brilho azul no texto (pedido 18/11: sem sombra branca; um brilho azul que reluz) */
+.lq-brilho-azul { text-shadow: 0 0 34px rgba(1,80,240,0.55), 0 6px 22px rgba(1,80,240,0.35); }
+
+/* ênfase sobre o apresentador desfocado (o desfoque é do montar.py): "Mais otimização" / "com a sua fiscalização" + lupa */
+#mo09-c { position: absolute; left: 0; right: 0; top: 520px; text-align: center; color: #fff; font-weight: 800;
+  text-shadow: 0 0 30px rgba(12,32,90,.6), 0 4px 18px rgba(12,32,90,.5); }
+#mo09-l1 { font-size: 100px; line-height: 1.1; opacity: 0; }
+#mo09-w2 { font-size: 150px; padding: 0 0.12em; }
+#mo09-l2 { margin-top: 18px; font-size: 72px; line-height: 1.15; opacity: 0; }
+#mo09-w6 { position: relative; font-size: 104px; padding: 0 0.12em; }
+#mo09-c .lq-w { opacity: 0.3; }
+#mo09-lupa { position: absolute; left: 0; top: -36px; width: 140px; height: 140px; margin-left: -50px; opacity: 0; filter: drop-shadow(0 6px 16px rgba(12,32,90,.55)); }
+  </style>
+  <div id="root" data-composition-id="mo09" data-width="1080" data-height="1920">
+    <div id="mo09-cena" class="clip" data-start="0" data-duration="4.6" data-track-index="0" style="position:absolute;inset:0">
+<div id="mo09-c">
+  <div id="mo09-l1"><span class="lq-w" id="mo09-w1">Mais</span> <span class="lq-w lq-g" id="mo09-w2">otimização</span></div>
+  <div id="mo09-l2"><span class="lq-w" id="mo09-w3">com</span> <span class="lq-w" id="mo09-w4">a</span> <span class="lq-w" id="mo09-w5">sua</span> <span class="lq-w lq-g" id="mo09-w6">fiscalização<svg id="mo09-lupa" viewBox="0 0 100 100"><circle cx="40" cy="40" r="28" fill="rgba(255,255,255,0.14)" stroke="#fff" stroke-width="7"/><path d="M61 61l26 26" stroke="#fff" stroke-width="11" stroke-linecap="round"/></svg></span></div>
+</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.6;
+// a 1ª linha aparece apagada logo depois do corte (o desfoque entra junto)
+tl.fromTo("#mo09-l1", { y: 30, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "expo.out" }, 0.08);
+// "mais" (35,17) · "otimização" (35,37) com punch
+tl.fromTo("#mo09-w1", { opacity: 0.3, y: 12 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, 1.44);
+tl.set("#mo09-w2", { transformOrigin: "50% 60%" }, 1.64);
+tl.fromTo("#mo09-w2", { opacity: 0.3, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 1.64);
+// "e com a sua" (36,26): a 2ª linha aparece apagada e acende na fala
+tl.fromTo("#mo09-l2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "expo.out" }, 2.5);
+[["#mo09-w3", 2.627], ["#mo09-w4", 2.707], ["#mo09-w5", 2.827]].forEach(([s, t]) => {
+  tl.fromTo(s, { opacity: 0.3, y: 10 }, { opacity: 1, y: 0, duration: 0.15, ease: "power3.out", immediateRender: false }, t);
+});
+// "fiscalização" (36,82): acende com punch e a lupa entra e varre a palavra
+tl.set("#mo09-w6", { transformOrigin: "50% 60%" }, 3.087);
+tl.fromTo("#mo09-w6", { opacity: 0.3, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, 3.087);
+tl.set("#mo09-lupa", { transformOrigin: "40% 40%" }, 3.087);
+// a lupa varre a palavra: medir a largura depois das fontes (transform, não left)
+document.fonts.ready.then(() => {
+  const w = document.querySelector("#mo09-w6").offsetWidth;
+  tl.fromTo("#mo09-lupa", { x: 0, scale: 0.4, opacity: 0 }, { x: w * 0.08, scale: 1, opacity: 1, duration: 0.25, ease: "expo.out" }, 3.087);
+  tl.fromTo("#mo09-lupa", { x: w * 0.08 }, { x: w - 60, duration: 0.75, ease: "sine.inOut", immediateRender: false }, 3.34);
+  tl.fromTo("#mo09-lupa", { scale: 1 }, { scale: 1.15, duration: 0.1, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 4.09);
+});
+// saída: o texto some junto com o desfoque, no corte
+tl.fromTo("#mo09-c", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.2, ease: "power3.in", immediateRender: false }, D - 0.2);
+    window.__timelines["mo09"] = tl;
+  </script>
+</template>

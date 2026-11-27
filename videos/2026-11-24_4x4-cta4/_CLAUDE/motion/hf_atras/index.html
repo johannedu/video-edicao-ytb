@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+@font-face { font-family: "HN"; src: url("assets/fonts/HelveticaNeue-Bold.ttf"); font-weight: 700; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:transparent; }
+#root { position:relative; width:100%; height:100%; font-family:"HN", sans-serif; font-weight:700; }
+.grp { position:absolute; inset:0; }
+.w { position:absolute; inset:0; opacity:0; letter-spacing:-0.03em; line-height:1; white-space:nowrap; }
+.w.t-grande, .w.t-frente, .w.t-frente_grande { inset:auto; transform:translateY(-50%); }
+.w.t-grande { letter-spacing:-0.045em; }
+.l { position:absolute; display:block; line-height:1; }
+.botao { position:absolute; left:50%; transform:translate(-50%,-50%); opacity:0; display:flex; align-items:center; gap:18px;
+  background:#0150F0; color:#fff; font-size:50px; letter-spacing:-0.02em; padding:26px 52px; border-radius:999px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35); white-space:nowrap; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="17.4333" data-width="1080" data-height="1920">
+      <div id="cena" class="clip" data-start="0" data-duration="17.4333" data-track-index="0" style="position:absolute;inset:0">
+      <div id="mo01" class="grp">
+      <div id="mo01-e1-w0" class="w t-grande" style="left:300.2px;top:434.2px;font-size:130px;color:#FFFFFF;text-shadow:0 4px 16px rgba(0,0,0,.55)">MÁXIMA</div>
+      </div>
+      <div id="mo02" class="grp">
+      <div id="mo02-e1-w0" class="w t-grande" style="left:172.7px;top:434.2px;font-size:130px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">VOCÊ</div>
+      <div id="mo02-e1-w1" class="w t-grande" style="left:560.0px;top:434.2px;font-size:130px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">MUDA</div>
+      </div>
+      <div id="mo03" class="grp">
+      <div id="mo03-e1-w0" class="w t-grande" style="left:175.6px;top:434.2px;font-size:130px;color:#FFFFFF;text-shadow:0 4px 16px rgba(0,0,0,.55)">RESULTADO</div>
+      </div>
+      <div id="mo04" class="grp">
+      <div id="mo04-e1-w0" class="w t-grande" style="left:331.8px;top:434.2px;font-size:130px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">AGORA</div>
+      </div>
+      <div id="mo05" class="grp">
+      <div id="mo05-e2-w0" class="w t-grande" style="left:324.4px;top:434.2px;font-size:130px;color:#FFFFFF;text-shadow:0 4px 16px rgba(0,0,0,.55)">A</div>
+      <div id="mo05-e2-w1" class="w t-grande" style="left:449.4px;top:434.2px;font-size:130px;color:#FFFFFF;text-shadow:0 4px 16px rgba(0,0,0,.55)">CASA</div>
+      </div>
+      <div id="mo06" class="grp">
+      <div id="mo06-e2-w0" class="w t-grande" style="left:132.0px;top:437.8px;font-size:120px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">EXPONENCIAL</div>
+      </div>
+      <div id="mo07" class="grp">
+      <div id="mo07-e1-w0" class="w t-grande" style="left:288.2px;top:434.2px;font-size:130px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">LAQUILA</div>
+      </div>
+      <div id="mo08" class="grp">
+      <div id="mo08-e1-w0" class="w t-grande" style="left:421.9px;top:434.2px;font-size:130px;color:#FFFFFF;text-shadow:0 4px 16px rgba(0,0,0,.55)">HUB</div>
+      </div>
+      <div id="mo09" class="grp">
+      <div id="mo09-e2-w0" class="w t-grande" style="left:117.3px;top:441.4px;font-size:110px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">PRÓXIMO</div>
+      <div id="mo09-e2-w1" class="w t-grande" style="left:657.5px;top:441.4px;font-size:110px;color:#0150F0;text-shadow:0 4px 16px rgba(0,0,0,.55)">NÍVEL</div>
+      </div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#mo01-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 0.48);
+      tl.set("#mo01", {opacity:0}, 1.1);
+      tl.fromTo("#mo02-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 1.78);
+      tl.fromTo("#mo02-e1-w1", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 2.06);
+      tl.set("#mo02", {opacity:0}, 2.3);
+      tl.fromTo("#mo03-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 2.84);
+      tl.set("#mo03", {opacity:0}, 4.8);
+      tl.fromTo("#mo04-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 5.76);
+      tl.set("#mo04", {opacity:0}, 6.5);
+      tl.fromTo("#mo05-e2-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 8.32);
+      tl.fromTo("#mo05-e2-w1", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 8.44);
+      tl.set("#mo05", {opacity:0}, 9.0);
+      tl.fromTo("#mo06-e2-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 11.32);
+      tl.set("#mo06", {opacity:0}, 12.3);
+      tl.fromTo("#mo07-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 13.12);
+      tl.set("#mo07", {opacity:0}, 13.3);
+      tl.fromTo("#mo08-e1-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 13.92);
+      tl.set("#mo08", {opacity:0}, 15.1);
+      tl.fromTo("#mo09-e2-w0", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 16.72);
+      tl.fromTo("#mo09-e2-w1", {opacity:0, y:-70, filter:"blur(10px)"}, {opacity:1, y:0, filter:"blur(0px)", duration:0.2, ease:"expo.out", immediateRender:false}, 17.1);
+      tl.set("#mo09", {opacity:0}, 17.433);
+      tl.set({}, {}, 17.4333);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,316 @@
+{
+ "gancho_fim": 0,
+ "tipo": "anúncio",
+ "fechamento_inicio": 45.733,
+ "itens": [
+  {
+   "id": "mo01",
+   "inicio": 1.0,
+   "fim": 4.933,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: balança OFERTA × DEMANDA; em 'plataformas de anúncio' entram os logos reais da Meta e do Google",
+   "gatilhos": [
+    {
+     "palavra": "resultados",
+     "tempo": 2.5
+    },
+    {
+     "palavra": "plataformas",
+     "tempo": 3.8
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [
+    "a01",
+    "a02"
+   ],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo02",
+   "inicio": 4.933,
+   "fim": 8.333,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Calendário de dezembro com os dias acendendo em 'oportunidades'; faixa RECESSO FORENSE em 'recesso'",
+   "gatilhos": [
+    {
+     "palavra": "oportunidades",
+     "tempo": 6.5
+    },
+    {
+     "palavra": "recesso",
+     "tempo": 7.3
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo03",
+   "inicio": 8.333,
+   "fim": 12.333,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: cards de campanha de outros escritórios ganham o selo '⏸ pausada' um a um; em 'acelerador' o velocímetro cai",
+   "gatilhos": [
+    {
+     "palavra": "escritórios",
+     "tempo": 9.1
+    },
+    {
+     "palavra": "pausando",
+     "tempo": 9.8
+    },
+    {
+     "palavra": "acelerador",
+     "tempo": 11.7
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "azul"
+  },
+  {
+   "id": "mo04",
+   "inicio": 12.333,
+   "fim": 15.433,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Carimbo '2026 SALVO' bate sobre uma folha de 2026 em 'salvar'",
+   "gatilhos": [
+    {
+     "palavra": "oportunidade",
+     "tempo": 12.9
+    },
+    {
+     "palavra": "salvar",
+     "tempo": 14.2
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo05",
+   "inicio": 15.433,
+   "fim": 21.467,
+   "palco": "3",
+   "legenda": "some",
+   "ideia": "Tela clara: 'Advocacia *exponencial* em 2027', palavra a palavra, com uma curva que sobe; em 'começa agora' o kicker COMEÇA AGORA",
+   "gatilhos": [
+    {
+     "palavra": "advocacia",
+     "tempo": 15.7
+    },
+    {
+     "palavra": "exponencial",
+     "tempo": 16.7
+    },
+    {
+     "palavra": "2027",
+     "tempo": 19.5
+    },
+    {
+     "palavra": "agora",
+     "tempo": 21.1
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "antes": "acelera para dentro do rosto até o corte"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo06",
+   "inicio": 21.467,
+   "fim": 27.6,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel: ranking do leilão; o seu anúncio sobe para o 1º lugar em 'leilão' (martelo bate) e fica no topo em 'mercado'",
+   "gatilhos": [
+    {
+     "palavra": "surfando",
+     "tempo": 21.7
+    },
+    {
+     "palavra": "campanhas",
+     "tempo": 24.7
+    },
+    {
+     "palavra": "leilão",
+     "tempo": 25.3
+    },
+    {
+     "palavra": "mercado",
+     "tempo": 27.1
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [],
+   "desfocar_camera": false,
+   "painel": "off-white"
+  },
+  {
+   "id": "mo07",
+   "inicio": 27.6,
+   "fim": 31.067,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Os concorrentes voltam (avatares entram), mas o seu card já está no pódio em 1º em 'posicionado'",
+   "gatilhos": [
+    {
+     "palavra": "concorrentes",
+     "tempo": 28.4
+    },
+    {
+     "palavra": "posicionado",
+     "tempo": 30.4
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo08",
+   "inicio": 31.067,
+   "fim": 34.333,
+   "palco": "enfase",
+   "legenda": "normal",
+   "ideia": "Ênfase: 'Pode *tirar o pé* do acelerador' sobre o apresentador desfocado",
+   "gatilhos": [
+    {
+     "palavra": "pode",
+     "tempo": 32.8
+    },
+    {
+     "palavra": "acelerador",
+     "tempo": 33.7
+    }
+   ],
+   "saida": "o desfoque sai junto com o texto no corte 34.333",
+   "camera": {},
+   "assets": [],
+   "desfocar_camera": true
+  },
+  {
+   "id": "mo09",
+   "inicio": 34.333,
+   "fim": 36.967,
+   "palco": "1",
+   "legenda": "normal",
+   "ideia": "Engrenagens que começam a girar sozinhas em 'automatizar'",
+   "gatilhos": [
+    {
+     "palavra": "automatizar",
+     "tempo": 35.0
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "rosto sobe um pouco por causa da peça embaixo"
+   },
+   "assets": [],
+   "desfocar_camera": false
+  },
+  {
+   "id": "mo10",
+   "inicio": 36.967,
+   "fim": 45.733,
+   "palco": "2",
+   "legenda": "faixa_apresentador",
+   "ideia": "Painel azul: 1 ASSESSORIA gera leads; 2 TECNOLOGIA faz o comercial e o pré-processual; logo Laquila no topo",
+   "gatilhos": [
+    {
+     "palavra": "primeiro",
+     "tempo": 37.0
+    },
+    {
+     "palavra": "assessoria",
+     "tempo": 38.2
+    },
+    {
+     "palavra": "leads",
+     "tempo": 39.1
+    },
+    {
+     "palavra": "segundo",
+     "tempo": 39.8
+    },
+    {
+     "palavra": "tecnologia",
+     "tempo": 41.4
+    },
+    {
+     "palavra": "comercial",
+     "tempo": 43.7
+    },
+    {
+     "palavra": "pré-processual",
+     "tempo": 44.5
+    }
+   ],
+   "saida": "sai seca no corte",
+   "camera": {
+    "durante": "tela dividida: rosto centrado na metade de baixo"
+   },
+   "assets": [
+    "a03"
+   ],
+   "desfocar_camera": false,
+   "painel": "azul"
+  }
+ ],
+ "batidas_camera": [],
+ "assets": [
+  {
+   "id": "a01",
+   "tipo": "logo",
+   "o_que": "logo da Meta",
+   "fonte": "videos/2026-11-23_isca-playbook-4773/Assets/a05_meta.svg",
+   "status": "tem"
+  },
+  {
+   "id": "a02",
+   "tipo": "logo",
+   "o_que": "logo do Google",
+   "busca": "Google logo (Iconify, CC0)",
+   "status": "falta"
+  },
+  {
+   "id": "a03",
+   "tipo": "logo",
+   "o_que": "logo Laquila",
+   "fonte": "_ferramentas/perfis/padrao/marca/logo_500_branco_sem_fundo.png",
+   "status": "tem"
+  }
+ ],
+ "camera_geral": "abre no plano ABERTO 1,0× e sem animação até ~1 s (emenda com o hook); último trecho limpo, sem animação"
+}
