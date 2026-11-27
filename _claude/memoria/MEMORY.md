@@ -3,3 +3,11 @@
 - [Entrega de vídeos por dia](entrega-videos-por-dia.md) — finais copiados para entrega videos\DD-MM - ASSUNTO
 - [Sempre em pt-br](sempre-pt-br.md) — toda mensagem para Johann em português, inclusive avisos e recaps
 - [Lote etapa por etapa](lote-etapa-por-etapa.md) — em lote, levar todos os vídeos até a mesma etapa antes da próxima
+- [Voz da narração: Matheus](voz-narracao-matheus.md) — ElevenLabs Matheus Friendly and Energetic; clonada do Eduardo ainda não
+- [Lote 4x4x4 Hormozi](lote-4x4x4-hormozi.md) — hooks/CTAs minimalista com azul #0150F0, bodies padrao, sem música na peça, 1 por 1
+- [Marca: Laquila](marca-laquila-grafia.md) — em tela sempre "Laquila", nunca L'Aquila
+- [Perfil caixinha](perfil-caixinha.md) — resposta à caixinha do Instagram: caixinha no topo, flash branco, chicote; aprovado 25/11
+- [Fonte azul: sombra azul-clara](fonte-azul-sombra.md) — texto azul nunca com sombra branca; só leve sombra azul mais clara
+- [Leva 2 (26/11)](leva2-26-11.md) — 4 hooks, 4 bodies, 2 CTAs; mesma estrutura/música da leva do recesso; hook forte
+- [Catálogo de assets](catalogo-de-assets.md) — assets/CATALOGO.md: linhas, ambientações, letterings e animações para qualquer modelo
+- [Nome Grupo Laquila](nome-grupo-laquila.md) — escrever GRUPO LAQUILA, nunca "L'Aquila"; cor dourado + preto + off-white; base em marca/
