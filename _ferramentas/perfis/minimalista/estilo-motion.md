@@ -5,7 +5,14 @@ Origem: refs 02–05 analisadas em 19/11/2026 (`analises/sintese.md`, tiras quad
 ## §0 Densidade
 - **BAIXA.** Num vídeo de 30–60 s: **uma tela branca só** (duas, no máximo, num vídeo acima de 50 s), de 10–18 s, no trecho em que a fala **lista ou explica etapas** (refs 02–05: começa em 15–19 s e vai até 26–37 s).
 - Fora da tela branca: **nada de motion**, só a legenda.
-- Gancho (0–3 s): **sem animação**. O plano fechado e a frase seguram sozinhos (as 4 refs). O som de abertura em ~0,8 s marca o começo.
+- Gancho (0–3 s): **hook forte** (aprovado por Johann em 26/11, ref 06 `analises/hook_ref_06.md`, protótipo `videos/2026-11-24_4x4-hook1/Renders/..._TESTE-hook-forte_v02.mp4`). Substitui o antigo "sem animação, palavra azul pequena no topo", que Johann achou fraco:
+  1. 1ª palavra (~0–0,4 s): fundo real, plano fechado 1,35×, a palavra já **gigante** no topo (Helvetica Neue Bold caixa alta, ~960 px de largura), entrando letra por letra (1 letra por quadro, fade de 3 quadros), sombra preta leve.
+  2. Na 2ª palavra: **corte seco** para o **fundo preto quadriculado** (#060606, grade branca 11% de 72 px sumindo nas bordas, vinheta, **luz azul #0150F0 suave do alto**; não usar azul chapado, Johann recusou) com **Johann recortado** (rembg `u2net_human_seg`; o `birefnet-portrait` leva ~35 s/quadro, só para a versão final se precisar), câmera ~1,30× com o tronco saindo pela borda de baixo.
+  3. Título em 2 linhas: linha de cima Helvetica Bold caixa alta (~165 px); embaixo a palavra/número **gigante atrás da cabeça** (o topo da cabeça cobre a base das letras). Número: dígitos sobem um a um (2 quadros de intervalo, 4 de subida, desfoque vertical); vale trocar um dígito no meio (2026 → 2027).
+  4. Troca de frase: o bloco sobe e sai com desfoque em 4 quadros; o novo entra de baixo. A palavra-payoff em **Playfair SemiBold Italic branca**, gigante, atrás da cabeça, letra por letra (2 quadros de intervalo).
+  5. Detalhe pequeno opcional: rótulo informativo em Helvetica 30 px espaçado, digitando (ex.: "RECESSO FORENSE · 20/12 A 20/01").
+  6. Fim do hook: flash de negativo de 2 quadros e volta ao fundo real.
+  - Sem legenda pequena durante o fundo preto (o título já mostra a fala). Som: whoosh na troca para o preto, pop no dígito que troca, whoosh leve na troca de frase.
 - Fechamento: CTA falado ("aqui embaixo") com o apresentador e a legenda, sem peça de interface (refs 03–05).
 
 ## §1 Velocidade

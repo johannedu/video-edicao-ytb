@@ -20,7 +20,7 @@ Em uma linha: **apresentador limpo, câmera parada, uma tela branca com palavra 
 ## Material
 - Plano. Card com cantos arredondados (~22 px), degradê leve, sombra suave só para separar do branco.
 - Ícone do card: quadrado arredondado pequeno à esquerda, com traço fino dourado e ícone de linha (Lucide/Tabler).
-- Sem textura, quadriculado, luz, vidro ou 3D. (A ref 02 usa cards de "vidro" azul e dourado: fica como variação rara, ver `catalogo.md`.)
+- Sem textura, quadriculado, luz, vidro ou 3D. **Exceção (26/11, Johann):** o hook usa o fundo preto quadriculado com luz azul suave e Johann recortado (ver `estilo-motion.md` §0). (A ref 02 usa cards de "vidro" azul e dourado: fica como variação rara, ver `catalogo.md`.)
 
 ## Vídeo
 - Manter a cor da gravação do iPhone, sem correção nem LUT (mesma regra do `padrao`).
